@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>flat 3d</title>
+<style>
+  @font-face { font-family: Anton;   src: url(fonts/Anton-Regular.ttf); }
+  @font-face { font-family: Archivo; src: url(fonts/ArchivoBlack-Regular.ttf); }
+  @font-face { font-family: Bebas;   src: url(fonts/BebasNeue-Regular.ttf); }
+  @font-face { font-family: Oswald;  src: url(fonts/Oswald.ttf); }
+  @font-face { font-family: Inter;   src: url(fonts/Inter.ttf); }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #wrap { position: relative; width: 1080px; height: 1920px; transform-origin: top left; }
+  canvas { position: absolute; top: 0; left: 0; display: block; width: 1080px; height: 1920px; }
+  #ui { pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <canvas id="ui" width="1080" height="1920"></canvas>
+</div>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js" } }
+</script>
+<script type="module" src="player3d.js"></script>
+</body>
+</html>

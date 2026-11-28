@@ -1,0 +1,84 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "PROTOTYPE 051",
+  "title": "Floor 50 Doesn't Exist. So I'm Pressing It Anyway.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "Floor fifty does not exist. Everyone in this building knows that.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 1, "counterLabel": "FLOOR", "objective": "RIDE IT DOWN", "label": "THE RULE" },
+        { "on": "Everyone", "art": "elevator", "counter": 1, "counterLabel": "FLOOR", "objective": "RIDE IT DOWN", "speed": 0.2 }
+      ]
+    },
+    {
+      "line": "The lift only goes down. That is the whole game.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 12, "counterLabel": "FLOOR", "objective": "KEEP PRESSING" },
+        { "on": "whole", "art": "board", "label": "THE WHOLE GAME" }
+      ]
+    },
+    {
+      "line": "Twelve. Twenty five. Forty. Nothing bad yet.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 12, "counterLabel": "FLOOR", "objective": "KEEP PRESSING" },
+        { "on": "Twenty", "art": "elevator", "counter": 25, "counterLabel": "FLOOR", "objective": "KEEP PRESSING", "speed": 1.3 },
+        { "on": "bad", "art": "elevator", "counter": 40, "counterLabel": "FLOOR", "objective": "ALMOST THERE", "speed": 1.8 }
+      ]
+    },
+    {
+      "line": "At forty nine, the lights give up.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 49, "counterLabel": "FLOOR", "objective": "LIGHTS FAILING", "speed": 2.2, "label": "FLOOR 49" }
+      ]
+    },
+    {
+      "line": "Fifty is not on the panel. There is no button.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 50, "counterLabel": "FLOOR", "objective": "FIND FLOOR 50", "label": "NO BUTTON", "speed": 0.5 },
+        { "on": "button", "art": "combo", "pegs": [[160, 520], [400, 700], [700, 560], [880, 760]] }
+      ]
+    },
+    {
+      "line": "So I press the empty slot anyway.",
+      "shots": [
+        { "on": 0, "art": "fail", "text": "NO SUCH FLOOR", "label": "THE LIFT DOES NOT AGREE", "shake": 9 }
+      ]
+    },
+    {
+      "line": "The door opens on a city with nobody in it.",
+      "shots": [
+        { "on": 0, "art": "city", "label": "FLOOR 50" },
+        { "on": "nobody", "art": "city", "label": "ZERO PEOPLE", "zoom": 0.86 }
+      ]
+    },
+    {
+      "line": "Two hundred thousand players pressed this button before me.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "200,000", "label": "PRESSED IT BEFORE ME", "body": "That is the number on the wall." }
+      ]
+    },
+    {
+      "line": "Not one of them came back up.",
+      "shots": [
+        { "on": 0, "art": "fail", "text": "NO RETURN", "label": "YOUR RUN IS SAVED" }
+      ]
+    },
+    {
+      "line": "I am pressing it again. Follow me if I come back.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 50, "counterLabel": "FLOOR", "objective": "PRESS IT AGAIN", "label": "AGAIN" },
+        { "on": "Follow", "art": "elevator", "counter": 50, "counterLabel": "FLOOR", "objective": "PRESS IT AGAIN", "speed": 2.4 }
+      ]
+    }
+  ]
+}

@@ -30,3 +30,5 @@ fetch_chrome_deps.py
 fetchdeps.log
 headers.txt
 roblox-shorts/
+channels/*/stills-3d/
+channels/*/out-3d/

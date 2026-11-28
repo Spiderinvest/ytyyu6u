@@ -1,0 +1,86 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "title": "What If Everyone Had to Tell the Truth for One Day?",
+  "kicker": "ONE RULE. ONE DAY.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHAT-IF EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "What if nobody on Earth could lie for one whole day?",
+      "shots": [
+        { "on": 0, "art": "title", "text": "What if nobody could lie for one day?", "size": 112, "face": "shock" },
+        { "on": "whole", "art": "stage", "people": [{ "face": "flat", "turn": 0.24 }, { "face": "shock", "turn": -0.24 }] }
+      ]
+    },
+    {
+      "line": "Your group chat dies in about four minutes.",
+      "shots": [
+        { "on": 0, "art": "phone", "chat": ["who took my charger", "it was me, i took it", "i never liked your hair"] },
+        { "on": "four", "art": "phone", "zoom": 0.84, "chat": ["who took my charger", "it was me, i took it", "i never liked your hair", "i only invited you for the lift"] }
+      ]
+    },
+    {
+      "line": "Every “I’m fine” turns into a full report.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "sad", "say": "No. Not fine." }] },
+        { "on": "report", "art": "stage", "people": [{ "face": "sad", "say": "Twenty things" }, { "face": "flat", "turn": -0.3 }] }
+      ]
+    },
+    {
+      "line": "Nobody can say “nice haircut” ever again.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "It is a bowl." }, { "face": "shock" }] },
+        { "on": "again", "art": "crowd", "rows": 1, "cols": 4 }
+      ]
+    },
+    {
+      "line": "Teachers would tell you what they actually think.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "smug", "h": 3.6, "say": "Your essay? No." }, { "face": "sad", "h": 3.1, "turn": -0.2 }] },
+        { "on": "think", "art": "stage", "people": [{ "face": "smug", "h": 3.6, "say": "No." }, { "face": "dead", "h": 3.1, "turn": -0.2 }] }
+      ]
+    },
+    {
+      "line": "Every wedding speech would end a family.",
+      "shots": [
+        { "on": 0, "art": "crowd", "rows": 2, "cols": 5 },
+        { "on": "family", "art": "crowd", "rows": 2, "cols": 6 }
+      ]
+    },
+    {
+      "line": "By noon, the planet runs out of small talk.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [100, 82, 60, 34, 4], "num": "0", "label": "CONVERSATIONS LEFT" },
+        { "on": "small", "art": "chart", "bars": [100, 82, 60, 34, 4], "num": "0", "label": "CONVERSATIONS LEFT" }
+      ]
+    },
+    {
+      "line": "And then the strange part: everyone gets nicer.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "happy", "say": "Sorry. I was wrong." }, { "face": "happy", "say": "Thank you.", "turn": -0.2 }] }
+      ]
+    },
+    {
+      "line": "Because nobody has to guess any more.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "ZERO GUESSING", "size": 148 },
+        { "on": "any", "art": "tower" }
+      ]
+    },
+    {
+      "line": "So: would you survive a truth day? Tell me down there.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Would you survive truth day?", "size": 116, "face": "smug" },
+        { "on": "Tell", "art": "title", "text": "Would you survive?", "size": 132, "face": "smug" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "edition": "THE DAILY RECORD",
+  "title": "A Tsunami of Beer Flooded London",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.4,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "On October 17th, 1814, London was hit by a tsunami.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "OCTOBER 17, 1814", "headline": "London was hit by a tsunami", "people": [] },
+        { "on": "tsunami", "art": "street", "kicker": "TOTTENHAM COURT ROAD", "headline": "", "wet": true, "lamp": true }
+      ]
+    },
+    {
+      "line": "Not water. Beer.",
+      "shots": [
+        { "on": 0, "art": "street", "headline": "NOT WATER." },
+        { "on": "Beer", "art": "wave", "headline": "BEER.", "rise": 1.4, "people": [[2.6, 2.4]] }
+      ]
+    },
+    {
+      "line": "One brewery vat held a hundred and thirty five thousand gallons of it.",
+      "shots": [
+        { "on": 0, "art": "barrel", "kicker": "MEUX'S BREWERY", "headline": "One vat", "figure": "135,000" },
+        { "on": "thousand", "art": "barrel", "headline": "", "body": "Twenty-two feet tall. The largest vat in London.", "bodyAt": 700 }
+      ]
+    },
+    {
+      "line": "Then an iron hoop snapped.",
+      "shots": [
+        { "on": 0, "art": "barrel", "kicker": "THE VAT", "headline": "22 feet tall" },
+        { "on": "snapped", "art": "barrel", "kicker": "THE HOOP", "headline": "It snapped", "crack": true }
+      ]
+    },
+    {
+      "line": "Half the brewery hit the street at once.",
+      "shots": [
+        { "on": 0, "art": "wave", "kicker": "610,000 LITRES", "headline": "Half the brewery", "rise": 2.6, "people": [[-2, 2.2], [2.4, 1.8]] }
+      ]
+    },
+    {
+      "line": "The wave was taller than the houses.",
+      "shots": [
+        { "on": 0, "art": "wave", "headline": "Taller than the houses", "rise": 5.4, "yaw": 0.06 }
+      ]
+    },
+    {
+      "line": "People were swept into their own cellars and drowned.",
+      "shots": [
+        { "on": 0, "art": "cellar", "kicker": "THE CELLARS", "headline": "", "rise": 2.0 }
+      ]
+    },
+    {
+      "line": "Eight people died. In beer.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE TOLL", "headline": "Eight people", "count": 8, "mark": 8, "figure": "8" },
+        { "on": "beer", "art": "fact", "headline": "", "body": "In beer. On a Monday afternoon.", "count": 8, "mark": 8, "bodyAt": 620 }
+      ]
+    },
+    {
+      "line": "The brewery was never charged.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "MEUX'S BREWERY", "headline": "Never charged", "stampText": "NO CHARGES" }
+      ]
+    },
+    {
+      "line": "It got a tax refund on the beer it lost.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THEN THIS HAPPENED", "headline": "A tax refund", "stampText": "£7,250 BACK" }
+      ]
+    },
+    {
+      "line": "So. Dumbest disaster in history? Tell me below.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest disaster in history?", "stampText": "COMMENT BELOW", "lamp": true },
+        { "on": "Tell", "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest disaster?", "lamp": true }
+      ]
+    }
+  ]
+}

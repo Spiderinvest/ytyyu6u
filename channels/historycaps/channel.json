@@ -2,8 +2,8 @@
   "channel": "HistoryCaps",
   "handle": "@HistoryCaps",
   "url": "https://youtube.com/@historycaps",
-  "engine": "flat:paper",
-  "render": "node engines/flat/render.mjs video --channel channels/historycaps",
+  "engine": "flat:diorama3d (3D: a paper diorama filmed with a long lens) — story3d.json; the 2D paper cut stays in story.json",
+  "render": "node engines/flat/render.mjs video --channel channels/historycaps --story story3d.json
   "positioning": "One weird true thing from history per day, told as a newspaper front page: a familiar object, an impossible-sounding event, and the institutional absurdity that follows.",
   "audience": "16-34, history-curious scrollers who watch weird-fact Shorts and do not want a lecture. They comment when a fact feels unfair.",
   "voice": { "provider": "free", "id": "en-US-ChristopherNeural", "speed": 1.35, "measuredWpm": 199 },

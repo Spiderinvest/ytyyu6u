@@ -2,8 +2,8 @@
   "channel": "Sticklabs",
   "handle": "@Sticklabsss",
   "url": "https://youtube.com/@sticklabsss",
-  "engine": "flat:stick",
-  "render": "node engines/flat/render.mjs video --channel channels/sticklabs",
+  "engine": "flat:stick3d (3D: 3D stick figures in a white studio) — story3d.json; the 2D ink cut stays in story.json",
+  "render": "node engines/flat/render.mjs video --channel channels/sticklabs --story story3d.json
   "positioning": "One 'what if' or one 'why do you' question per day, answered out loud in 20 seconds by stick figures. The pleasure is recognition: the viewer has done the thing being described.",
   "audience": "13-24. They share the ones that describe their own brain or their own group chat. Comments are confessions and 'this is literally me'.",
   "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.55, "measuredWpm": 269 },

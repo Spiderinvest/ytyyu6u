@@ -1,11 +1,17 @@
-# flat — the 2D channel engine
+# flat — the channel engine
 
-Four channel looks, one renderer. It draws every frame on a canvas in headless Chrome and pipes the
-frames straight into ffmpeg, so a 20-second short takes about a minute on a machine with no GPU.
+Seven channel looks, two renderers. Every frame is drawn in headless Chrome and piped straight into
+ffmpeg, so a 20-second short takes about a minute flat and two to three minutes in 3D on a machine with
+no GPU.
 
-It is the sibling of the 3D engine in `roblox-shorts/` (BloxTales). That one builds a 3D scene and films
-it; this one draws flat graphic shorts, which is what the other five channels need and what makes a daily
-upload possible.
+- **2D** (`player.html`, `skins/`): flat graphic cuts on a canvas.
+- **3D** (`player3d.html`, `skins3d/`): real three.js sets — a stick figure in a white studio, a lift
+  shaft, a paper diorama — filmed by a moving camera.
+
+Both read the same `voice/timing.json`, cut on the same words, draw the same karaoke captions and mux the
+same way, so an episode can be rendered in either look from one voice track. It is the sibling of the
+Roblox-look engine in `roblox-shorts/` (BloxTales), which films a full game world; this one keeps the
+scene small enough to render a video while you make the next one.
 
 ## Run it
 
@@ -22,7 +28,8 @@ node engines/flat/render.mjs stills --channel channels/historycaps    # one pict
 node engines/flat/render.mjs video  --channel channels/historycaps    # out/video.mp4
 ```
 
-Flags: `--res 720` (quick look), `--until 12` (first 12 s), `--silent` (no voice or bed), `--out file.mp4`.
+Flags: `--res 720` (quick look), `--until 12` (first 12 s), `--silent` (no voice or bed), `--out file.mp4`,
+`--story story3d.json` (render the 3D cut instead; its output goes to `stills-3d/` and `out-3d/`).
 
 `node render.mjs check --channel ...` prints the beat/shot plan and the total length without drawing.
 
@@ -64,6 +71,44 @@ script is written once.
 | `stick` | Sticklabs | ink doodles on warm white, one marker colour | `title` `stage` `phone` `crowd` `chart` `tower` `word` |
 | `arena` | Blitzstudios, Blitzstudios+ | game capture: dark UI, grid, neon HUD, scanlines | `elevator` `mine` `board` `combo` `fail` `win` `hud` |
 | `verdict` | Were They Wrong? | a warm room, two people, evidence, a vote bar | `room` `closeup` `object` `split` `vote` `flashback` |
+
+## The 3D skins
+
+A 3D script sets `"view": "3d"` and names a skin in `skin`; it then renders through `player3d.html` with
+the same `beats`, `shots`, `on`-a-word cuts and `p` props as a 2D script:
+
+```json
+{ "view": "3d", "skin": "stick3d", "channel": "STICKLABS", "fps": 30, "beats": [ … ] }
+```
+
+| skin | channel | the set | pictures |
+|---|---|---|---|
+| `stick3d` | Sticklabs | 3D stick figures, white seamless studio, speech bubbles anchored to the heads | `title` `stage` `phone` `crowd` `chart` `tower` `word` |
+| `arena3d` | Blitzstudios | a lift shaft you ride down, neon floor markers, HUD, a city with nobody in it | `elevator` `board` `combo` `city` `fail` `win` `hud` |
+| `diorama3d` | HistoryCaps | a card-and-paper diorama of a street, water volumes, a barrel, a rubber stamp | `street` `wave` `barrel` `fact` `stamp` `cellar` |
+
+A 3D skin is an ES module with four parts:
+
+```js
+import { box, cyl, stick, stickFace, poseStick, frameSubject } from './kit3d.js';
+export default {
+  name: 'mine',
+  init(ctx) {},        // lights and backdrop, once
+  build(c) {},         // the meshes for this shot: c.world is emptied before every cut
+  update(c) {},        // move them: everything is a function of c.t, so a still is reproducible
+  overlay(ctx, c) {},  // its type and HUD, on the 2D canvas over the 3D one
+  frame(ctx) {},       // grain, vignette, scanlines
+};
+```
+
+`kit3d.js` holds the shared pieces: `stick()` (a 3D figure of cylinders with a pivoted pose and a face),
+`shadow()` (a contact shadow, so a figure stands on something), `box/cyl/sphere/plane`, `studioLight`,
+`gridFloor`, and `frameSubject(camera, { h, w, margin, screenMid, zoom })` — the camera move every shot
+uses: fit the subject in the safe area between the header and the caption band, then push in.
+
+Rendering is three.js r187 from `node_modules` through an import map; nothing is fetched at picture time.
+
+## A 2D skin
 
 A skin is a plain object registered on `window.FLAT.skins`:
 
