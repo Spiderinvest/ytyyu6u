@@ -1,0 +1,59 @@
+{
+  "channel": "Blitzstudios+",
+  "handle": "@BLTZPLUS",
+  "url": "https://youtube.com/@bltzplus",
+  "engine": "flat:arena (puzzle)",
+  "render": "node engines/flat/render.mjs video --channel channels/blitzplus",
+  "positioning": "One solvable puzzle per video, on screen, with one constraint and no second try. The viewer is meant to pause and answer before the solution lands.",
+  "audience": "13-25, puzzle and game-mechanic watchers. They comment the solution they found, or the one they think is better.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural", "speed": 1.6, "measuredWpm": 240 },
+  "format": {
+    "length": "18-25 s",
+    "words": "70-90",
+    "wpm": "230-250",
+    "beats": "8-10",
+    "captions": "karaoke in a dark pill, spoken word in acid green",
+    "look": "top-down arena, neon, a visible board and a visible counter"
+  },
+  "structure": [
+    "0-2 s: the constraint and the board in the same frame ('one ball, seven hits, one throw')",
+    "2-5 s: the obvious attempt, shown, so the viewer has something to beat",
+    "5-9 s: why it fails, in one line, while the counter stops short",
+    "9-13 s: the rule the viewer has not noticed (the wall is a peg)",
+    "13-18 s: the solution playing out, counter climbing to the target",
+    "18-22 s: the payoff number, full screen",
+    "22-25 s: 'draw your line below' -> loops back to the board"
+  ],
+  "hook_formulas": [
+    "You can't [do the thing] — or can you?",
+    "How do you hit a x[n] combo with one [tool]?",
+    "One [object]. One try. [Impossible number].",
+    "What opens a door made of [thing]?",
+    "The obvious move gets you [small number]. The corner gets you [target]."
+  ],
+  "title_rules": [
+    "state the number the viewer will be measuring against",
+    "the second sentence is the constraint, not the answer",
+    "never put the solution in the title: the comment section is the solution"
+  ],
+  "titles": [
+    "How Do You Hit a x7 Combo With One Ball?",
+    "You Can't Build the Perfect Bug-Killer",
+    "How Do You Beat a Snake Game When the Walls Close In?",
+    "What Opens a Door Made Entirely of Fire?",
+    "Can You Stack 20 Blocks Before One Brings It Down?"
+  ],
+  "thumbnail": "the board, the ball or the bug, and the target number. No face, no text beyond the number.",
+  "comment_bait": [
+    "'draw your line below' (a concrete artefact the viewer can describe)",
+    "'is the wall a peg? yes or no' (binary, decidable, argues)",
+    "'what is your score on your first try?'"
+  ],
+  "posting": { "cadence": "1 puzzle per day", "best_slots": ["17:00-21:00"], "batch": "design 5 boards, verify 5 solutions by hand, render 5" },
+  "kpi": { "firstTarget": "viewed vs swiped > 70%", "retention": "> 90% at 10 s (they are pausing, not swiping)", "comments": "> 0.8% (this format lives on solutions)", "rewatch": "the ending loops into the opening board" },
+  "guardrails": [
+    "the puzzle must actually be solvable in the engine that renders it, and the solution must be shown step by step",
+    "one rule of the world per puzzle; do not add a second mechanic for spectacle",
+    "never show the answer in the first 8 seconds: the solve window is the product"
+  ]
+}

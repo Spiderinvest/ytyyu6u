@@ -1,0 +1,71 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 014",
+  "title": "How Do You Hit a x7 Combo With One Ball?",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "One ball. Seven hits. You get one throw.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 1, "label": "ONE THROW. SEVEN HITS.", "pegs": [[200, 560], [420, 660], [660, 560], [840, 720], [300, 900], [600, 960], [860, 1060]] }
+      ]
+    },
+    {
+      "line": "The obvious shot gets you three.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "ATTEMPT 1", "pause": "PAUSE AND PICK YOUR LINE", "towers": [[150, 1180, 120], [320, 1120, 130]], "bugX": 700, "bugY": 800 }
+      ]
+    },
+    {
+      "line": "Straight up the middle, three pegs, then the floor.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 3, "label": "THE OBVIOUS LINE", "pegs": [[540, 520], [560, 700], [540, 880], [820, 620], [880, 900]] }
+      ]
+    },
+    {
+      "line": "You need the corner. The corner is the whole puzzle.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE CORNER RULE", "towers": [[140, 1200, 150], [240, 1010, 130], [180, 860, 110]], "bugX": 640, "bugY": 780, "pause": "THE WALL IS A PEG" }
+      ]
+    },
+    {
+      "line": "Bank it off the left wall first.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 2, "label": "BANK LEFT", "pegs": [[260, 600], [180, 820], [420, 700], [700, 560], [860, 860]] }
+      ]
+    },
+    {
+      "line": "The wall gives you a hit nobody counts.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 4, "label": "THE FREE HIT", "pegs": [[200, 560], [200, 760], [200, 960], [560, 620], [820, 900]] }
+      ]
+    },
+    {
+      "line": "Then it comes back through the same peg twice.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 6, "label": "THE DOUBLE TAP", "pegs": [[300, 560], [520, 700], [520, 700], [760, 560], [880, 860]] }
+      ]
+    },
+    {
+      "line": "Seven. That is the entire trick.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "x7", "statLabel": "COMBO", "stat": "7 / 7", "label": "ONE THROW. NO RETRY." }
+      ]
+    },
+    {
+      "line": "Could you do it in one throw? Draw your line below.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "YOUR LINE?", "towers": [[150, 1180, 120], [340, 1100, 140]], "bugX": 680, "bugY": 800, "pause": "COMMENT YOUR SOLUTION" }
+      ]
+    }
+  ]
+}

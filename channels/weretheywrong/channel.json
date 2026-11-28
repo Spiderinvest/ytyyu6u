@@ -1,0 +1,58 @@
+{
+  "channel": "Were They Wrong?",
+  "handle": "@WereTheyWrongTV",
+  "url": "https://youtube.com/@weretheywrongtv",
+  "engine": "flat:verdict",
+  "render": "node engines/flat/render.mjs video --channel channels/weretheywrong",
+  "positioning": "A messy thing somebody did, acted out in half a minute, then handed to the comments as a vote. The comment section is the show; the video is only the case file.",
+  "audience": "15-30, AITA and Reddit-story watchers who enjoy judging. They comment a verdict and a reason, in one line.",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural", "speed": 1.45, "measuredWpm": 224 },
+  "format": {
+    "length": "28-45 s",
+    "words": "90-130",
+    "wpm": "210-230",
+    "beats": "7-10",
+    "captions": "karaoke, the spoken word underlined in red",
+    "look": "a warm kitchen-sink set, two people, the object of the argument photographed like evidence"
+  },
+  "structure": [
+    "0-3 s: the act itself, not the backstory ('my brother ate my birthday cake. so I ate his Xbox')",
+    "3-10 s: the detail that makes it worse (one bite, one fork, 3 AM)",
+    "10-16 s: the exhibit: show the object, do not describe it twice",
+    "16-25 s: both reactions, one close-up each, then whoever else weighed in",
+    "25-32 s: the vote: two teams, two numbers, one question",
+    "32-40 s: 'tell me why' + 'best comment gets tomorrow's episode'"
+  ],
+  "hook_formulas": [
+    "My [relative] [did the outrageous thing]. So I [did the equal and opposite thing].",
+    "AITA for [boundary] after [provocation]?",
+    "I [did the thing] and now [relationship] will not speak to me.",
+    "She said [line]. I said [line]. Who is wrong?"
+  ],
+  "title_rules": [
+    "two clauses, both concrete, joined by a full stop: the act and the retaliation",
+    "symmetry beats outrage: cake vs Xbox is rememberable, 'my brother was disrespectful' is not",
+    "no 'AITA' in the title of the acted version (it reads as a Reddit read); use it in the description"
+  ],
+  "titles": [
+    "My brother ate my birthday cake. So I ate his Xbox.",
+    "AITA for not paying for my friend's wedding?",
+    "She read my diary. So I read hers out loud.",
+    "My roommate ate my food for a month. So I locked the fridge.",
+    "He proposed at my wedding. So I said no at his."
+  ],
+  "thumbnail": "the two objects, or two faces, split down the middle with VS. The cake and the controller do the work; the text is five words.",
+  "comment_bait": [
+    "a two-team vote with percentages already on screen (people argue with the number)",
+    "'tell me why' so the comment is a sentence, not a letter",
+    "promise to read the best verdict in the next video (a reason to come back)",
+    "pin one deliberately arguable verdict"
+  ],
+  "posting": { "cadence": "1 per day", "best_slots": ["18:00-22:00"], "batch": "write 10 dilemmas, keep the 7 with two objects you can draw" },
+  "kpi": { "firstTarget": "viewed vs swiped > 65%", "retention": "> 75% at 20 s", "comments": "> 1% of views (this format is a comment machine or it is dead)", "follows": "> 2 per 1,000 views" },
+  "guardrails": [
+    "invent the dilemma, never lift a real Reddit post verbatim",
+    "no identifying details of real people; these are characters",
+    "keep both sides defensible: a video where one side is obviously right gets no comments"
+  ]
+}

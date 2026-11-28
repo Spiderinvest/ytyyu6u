@@ -1,0 +1,61 @@
+{
+  "channel": "HistoryCaps",
+  "handle": "@HistoryCaps",
+  "url": "https://youtube.com/@historycaps",
+  "engine": "flat:paper",
+  "render": "node engines/flat/render.mjs video --channel channels/historycaps",
+  "positioning": "One weird true thing from history per day, told as a newspaper front page: a familiar object, an impossible-sounding event, and the institutional absurdity that follows.",
+  "audience": "16-34, history-curious scrollers who watch weird-fact Shorts and do not want a lecture. They comment when a fact feels unfair.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural", "speed": 1.35, "measuredWpm": 199 },
+  "format": {
+    "length": "25-45 s",
+    "words": "75-115",
+    "wpm": "190-210",
+    "beats": "8-12",
+    "captions": "karaoke, 5 words a group, the spoken word in crimson",
+    "look": "newsprint + halftone + paper cut-outs + a rubber stamp on the twist"
+  },
+  "structure": [
+    "0-3 s: the contradiction, stated flat (LONDON WAS HIT BY A TSUNAMI)",
+    "3-8 s: the correction that pays the hook (Not water. Beer.)",
+    "8-20 s: concrete numbers, each on its own card (135,000 gallons, 610,000 litres)",
+    "20-30 s: the human cost, quiet and held (the cellar)",
+    "30-38 s: the twist nobody believes (no charges, then a tax refund)",
+    "38-45 s: one verdict question, answerable in three words"
+  ],
+  "hook_formulas": [
+    "A [familiar disaster] hit [familiar place].",
+    "They [absurd action] with [specific quantity].",
+    "The [ordinary thing] that [unexpected consequence].",
+    "[Year]: [impossible-sounding thing] was legal."
+  ],
+  "title_rules": [
+    "under 55 characters so it never truncates on mobile",
+    "one concrete noun the viewer can picture: beer, whale, Eiffel Tower",
+    "a contradiction or a question; never 'Did you know'",
+    "no year in the title (the year is the thumbnail's job)"
+  ],
+  "titles": [
+    "A Tsunami of Beer Flooded London",
+    "They Blew Up a Whale With Dynamite",
+    "The Man Who Sold the Eiffel Tower Twice",
+    "The Government Almost Fell to a Smell",
+    "The $180 Million Tanks Full of Water",
+    "They Filled a Mansion With Junk and Died In It",
+    "The Fake Diamond Mine That Fooled America",
+    "Australia Lost a War to 20,000 Birds"
+  ],
+  "thumbnail": "newsprint ground, three words in Anton caps, one crimson stamp, one cut-out silhouette. Same layout every video so the channel is recognisable at 40 px.",
+  "comment_bait": [
+    "a verdict on the institution, not on the viewer: 'dumbest disaster in history?'",
+    "a correction invite: 'what did I get wrong?'",
+    "a choice between two stories from the same era"
+  ],
+  "posting": { "cadence": "1 per day", "best_slots": ["17:00-20:00 local"], "batch": "write 7, voice 7, render 7 in one sitting" },
+  "kpi": { "firstTarget": "viewed vs swiped > 70%", "retention": "> 80% at 15 s", "comments": "> 0.5% of views", "follows": "> 1 per 1,000 views" },
+  "guardrails": [
+    "every number must be checkable in a secondary source before it goes on screen",
+    "no archival photo or footage: the engine draws everything, so there is nothing to license",
+    "never invent a quote: the quote card is only for attested lines"
+  ]
+}

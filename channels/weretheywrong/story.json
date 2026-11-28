@@ -1,0 +1,58 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "title": "My brother ate my birthday cake. So I ate his Xbox.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "My brother ate my entire birthday cake. At three in the morning.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "3:00 AM", "people": [{ "n": "ME", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "mad" }, { "n": "MY BROTHER", "x": 750, "shirt": "#d0492f", "hair": "spike", "e": "smug" }], "item": "cake" }
+      ]
+    },
+    {
+      "line": "He left one bite. On the plate. With a fork in it.",
+      "shots": [
+        { "on": 0, "art": "object", "item": "plate", "label": "THE EVIDENCE", "exhibit": true, "say": "One bite. One fork." }
+      ]
+    },
+    {
+      "line": "So I ate his Xbox controller.",
+      "shots": [
+        { "on": 0, "art": "object", "item": "console", "label": "SO I ATE THIS", "size": 460, "say": "Every stick. Every button." }
+      ]
+    },
+    {
+      "line": "He screamed for forty minutes. My mum said we were both wrong.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "shock", "hair": "spike", "shirt": "#d0492f", "say": "MY CONTROLLER.", "label": "HIS SIDE" },
+        { "on": "mum", "art": "split", "eA": "sad", "eB": "mad", "hairA": "bun", "title": "", "left": "ME", "right": "HIM" }
+      ]
+    },
+    {
+      "line": "My dad said it was fair, which started a second argument.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "DAD’S VERDICT", "people": [{ "n": "ME", "x": 300, "shirt": "#3b6b8f", "hair": "bun", "e": "smug" }, { "n": "MY BROTHER", "x": 780, "shirt": "#d0492f", "hair": "spike", "e": "mad", "armL": 0.9 }] }
+      ]
+    },
+    {
+      "line": "So, internet. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 58, "left": "TEAM ME", "right": "TEAM HIM", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "Vote below and I will read the best verdict out tomorrow.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 58, "left": "TEAM ME", "right": "TEAM HIM", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

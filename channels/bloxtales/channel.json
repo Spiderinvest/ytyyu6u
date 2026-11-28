@@ -1,0 +1,57 @@
+{
+  "channel": "BloxTales",
+  "handle": "@BloxTales-w7m",
+  "url": "https://youtube.com/@bloxtales-w7m",
+  "engine": "roblox-shorts 3.8 (the 3D engine already in this repo)",
+  "render": "cd roblox-shorts && source ../env.sh && node plan-scene.mjs story --force && node render.mjs video --res 720",
+  "positioning": "'In this world, [one rule]' — a single absurd law of physics, played completely straight until it ruins someone's afternoon. Roblox-looking 3D, deadpan kid narrator.",
+  "audience": "8-16 Roblox players. They watch for the rule and stay for the loophole; the comments are people inventing new rules.",
+  "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 2.0, "note": "the existing engine's kid voice; keep the same voice on every video or the channel loses its narrator" },
+  "format": {
+    "length": "25-40 s",
+    "words": "80-120",
+    "wpm": "215-240",
+    "beats": "11-14 (the 3D engine cuts about once a second)",
+    "captions": "off in the current render; the 3D read carries it",
+    "look": "Roblox-style 3D, one place per scene, faces readable, no on-screen text"
+  },
+  "structure": [
+    "line 1: the rule, over the hero doing the signature action ('in this world, you turn invisible when nobody is looking at you')",
+    "lines 2-4: the rule taken literally, once, cleanly",
+    "lines 5-9: three escalations, each one a new place and a bigger consequence",
+    "lines 10-12: the loophole: somebody weaponises the rule",
+    "line 13: the reversal, then a comment question"
+  ],
+  "hook_formulas": [
+    "In this world, [rule].",
+    "In this world, your [body part] [does the impossible thing].",
+    "Everyone in this world [has the trait]. I don't.",
+    "What if [ordinary thing] was [absurd rule]?"
+  ],
+  "title_rules": [
+    "'In This World, ...' is the series stamp: same four words on every episode",
+    "the rule must be understandable in one read, with no second clause",
+    "the funniest word goes last"
+  ],
+  "titles": [
+    "In This World, You Turn Invisible When Nobody Is Looking at You",
+    "In This World, You Switch Bodies With Whoever You High-Five",
+    "In This World, Your Shadow Does The Opposite Of You",
+    "In This World, Homework Eats Your Memories",
+    "In This World, The Last Person Awake Controls The Weather",
+    "What If Whispering Was Louder Than Shouting?"
+  ],
+  "thumbnail": "the rule broken in one picture: two characters, one impossible thing, no text.",
+  "comment_bait": [
+    "'what rule should this world have next?' (the engine can build it)",
+    "'would you survive this world?'",
+    "a loophole challenge: 'find a way to cheat the rule'"
+  ],
+  "posting": { "cadence": "1 per day when the render budget allows (a 30 s short is ~30 min at 720p on this machine)", "best_slots": ["15:00-19:00"], "batch": "plan 3 stories, render overnight" },
+  "kpi": { "firstTarget": "viewed vs swiped > 70%", "retention": "> 70% at 15 s", "comments": "> 0.5%", "series": "the rule format repeats; the places must not" },
+  "guardrails": [
+    "the engine draws every frame (render.mjs); no Blender, no image generator, no Roblox Studio",
+    "one rule per video, never two",
+    "the story only names things the engine can actually build (see DIRECTING.md and `node lists.mjs`)"
+  ]
+}

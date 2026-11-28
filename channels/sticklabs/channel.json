@@ -1,0 +1,59 @@
+{
+  "channel": "Sticklabs",
+  "handle": "@Sticklabsss",
+  "url": "https://youtube.com/@sticklabsss",
+  "engine": "flat:stick",
+  "render": "node engines/flat/render.mjs video --channel channels/sticklabs",
+  "positioning": "One 'what if' or one 'why do you' question per day, answered out loud in 20 seconds by stick figures. The pleasure is recognition: the viewer has done the thing being described.",
+  "audience": "13-24. They share the ones that describe their own brain or their own group chat. Comments are confessions and 'this is literally me'.",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.55, "measuredWpm": 269 },
+  "format": {
+    "length": "18-30 s",
+    "words": "70-100",
+    "wpm": "240-270 (fast on purpose: it feels like a friend telling you)",
+    "beats": "8-11",
+    "captions": "karaoke, yellow marker on the spoken word",
+    "look": "ink doodles on warm white, one blue accent, one highlighter yellow"
+  },
+  "structure": [
+    "0-2 s: the whole question, on screen, in the first frame",
+    "2-6 s: the first concrete consequence, with a figure doing it",
+    "6-16 s: three escalations, each one funnier or more specific than the last",
+    "16-22 s: the turn: 'and then the strange part'",
+    "22-27 s: the warm or unsettling close",
+    "27-30 s: 'would you survive it?'"
+  ],
+  "hook_formulas": [
+    "What if [rule] for one day?",
+    "Why does your [body] do [annoying thing]?",
+    "Every [place] has these five people.",
+    "What if everyone [did the thing] at once?",
+    "Your brain at [time] vs your brain at [time]."
+  ],
+  "title_rules": [
+    "the question IS the title: no cleverness, no channel branding",
+    "put the strange noun last, so the sentence reads fast",
+    "one series at a time ('every group chat has these 5 people') so the channel is a habit"
+  ],
+  "titles": [
+    "What If Nobody Could Lie for One Day?",
+    "Why Does Your Brain Replay Embarrassing Moments?",
+    "What If Everyone Woke Up at 3AM?",
+    "Every Group Chat Has These 5 People",
+    "What If the Internet Died for 24 Hours?",
+    "Why Do You Re-Read the Same Text Five Times?"
+  ],
+  "thumbnail": "white ground, black question in Archivo, one yellow marker stroke, one stick figure reacting. The question is readable at thumbnail size or the video is not published.",
+  "comment_bait": [
+    "'would you survive it?' (a yes/no the viewer can answer in one word)",
+    "'which one are you?' for the five-people series",
+    "a confession prompt: 'what is the version of this that happens to you?'"
+  ],
+  "posting": { "cadence": "1-2 per day", "best_slots": ["15:00-18:00", "20:00-22:00"], "batch": "10 questions a week; the series formats carry the days you are tired" },
+  "kpi": { "firstTarget": "viewed vs swiped > 75%", "retention": "> 85% at 10 s (these are short: a dip at 10 s is fatal)", "comments": "> 0.4%", "rewatch": "loop back into the first frame" },
+  "guardrails": [
+    "the claim has to be true or obviously a joke; stick figures do not excuse a made-up fact",
+    "no more than one figure per idea: a crowded frame stops reading as a doodle",
+    "the question appears on screen, not only in the voice"
+  ]
+}

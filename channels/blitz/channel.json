@@ -1,0 +1,59 @@
+{
+  "channel": "Blitzstudios",
+  "handle": "@BLTZSTDIO",
+  "url": "https://youtube.com/@bltzstdio",
+  "engine": "flat:arena (run)",
+  "render": "node engines/flat/render.mjs video --channel channels/blitz",
+  "positioning": "A new chaotic game prototype every day, broken on camera in 25 seconds: one impossible rule, one run, one thing the game does back.",
+  "audience": "12-22, Roblox and indie-prototype watchers. They do not want a devlog; they want to see a rule get tested and lose.",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural", "speed": 1.6, "measuredWpm": 239 },
+  "format": {
+    "length": "20-30 s",
+    "words": "75-105",
+    "wpm": "230-250",
+    "beats": "9-12",
+    "captions": "karaoke in a dark pill, spoken word in acid green",
+    "look": "game capture: dark UI, grid, HUD counter, scanlines, screen shake on impact"
+  },
+  "structure": [
+    "0-3 s: the rule, stated as a fact ('Floor 50 does not exist')",
+    "3-8 s: the loop and the numbers climbing, one per beat",
+    "8-14 s: the first thing that goes wrong (lights, textures, physics)",
+    "14-20 s: the act: you do the forbidden thing anyway",
+    "20-25 s: the consequence, which is stranger than a fail screen",
+    "25-30 s: 'I'm doing it again. Follow me if I come back.'"
+  ],
+  "hook_formulas": [
+    "Floor [n] doesn't exist. So I'm pressing it anyway.",
+    "How do you [win condition] with [one absurd tool]?",
+    "[Number] metres down. Past the last warning.",
+    "What if your [building/vehicle] could [impossible verb]?",
+    "One [object]. One run. How far does it go?"
+  ],
+  "title_rules": [
+    "name the forbidden thing in the title; that is the thumbnail",
+    "second clause is the decision, not the outcome",
+    "keep the same first clause across a series so episode 20 still reads as episode 20"
+  ],
+  "titles": [
+    "Floor 50 Doesn't Exist. So I'm Pressing It Anyway.",
+    "How Do You Rob a Diner With a Giant Hand?",
+    "One Block. One Island. How High Can It Go?",
+    "How Deep Can You Dig Before the Dark Pushes Back?",
+    "Floor 404 Is the Last Floor. The Void.",
+    "Can You Grab Five Stars Without Landing Once?"
+  ],
+  "thumbnail": "one HUD number, one impossible object, the rule in five words. Same font and same corner badge as the video's own HUD, so the thumbnail is a frame the video promised.",
+  "comment_bait": [
+    "a rule debate: 'should floor 50 count as a floor?'",
+    "'what should I break next?' with two named options",
+    "a personal stake: 'comment the floor you would never press'"
+  ],
+  "posting": { "cadence": "1 prototype per day", "best_slots": ["16:00-19:00"], "batch": "build 3 prototypes, capture 3 runs, cut 9 shorts (3 per run)" },
+  "kpi": { "firstTarget": "viewed vs swiped > 65%", "retention": "> 70% at 15 s", "comments": "> 0.3%", "series": "episode 5+ should hold the same first-10-second retention as episode 1" },
+  "guardrails": [
+    "the clip must show the mechanic, not describe it: if the run is not on screen, it is not a Blitz short",
+    "one prototype per video; two mechanics in 25 seconds reads as a compilation",
+    "never fake a fail: the fail is the channel's honesty"
+  ]
+}

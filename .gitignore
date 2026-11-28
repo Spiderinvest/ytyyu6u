@@ -9,3 +9,24 @@ _site
 *.tgz
 .header.json
 .simstate.json
+
+# flat channel engine + channel renders (rebuildable)
+engines/flat/node_modules/
+channels/*/out/
+channels/*/voice/
+channels/*/stills/
+*.wav
+*.picture.mp4
+*.part.mp4
+
+# no-root Chrome runtime and the 3D engine's assets (rebuilt locally by setup.mjs / fetch_chrome_deps.py)
+debs/
+sysroot/
+downloads/
+chrome-wrap.sh
+env.sh
+ldpath.txt
+fetch_chrome_deps.py
+fetchdeps.log
+headers.txt
+roblox-shorts/
