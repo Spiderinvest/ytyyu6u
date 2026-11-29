@@ -153,6 +153,49 @@ const arts = {
     }
     world.userData.conf = conf;
   },
+  // the RPM prototype: a bike on a road that only exists ahead of it
+  bike({ world, p, THREE }) {
+    gridFloor(world, '#101821', 90, 2);
+    const road = box(70, 0.06, 14, '#0b1219'); road.position.set(0, 0.01, 0); world.add(road);
+    neon(70, 0.05, 0.1, A.cyan, 0, 0.03, -6.4, world, 0.5);
+    neon(70, 0.05, 0.1, A.cyan, 0, 0.03, 6.4, world, 0.5);
+    const dashes = [];
+    for (let i = 0; i < 14; i++) {
+      const d = box(2.4, 0.02, 0.18, '#2c3d4f'); d.position.set(-22 + i * 3.4, 0.05, 0); world.add(d); dashes.push(d);
+    }
+    world.userData.dashes = dashes;
+    // the bike: two wheels, a frame, a rider — all boxes and rings
+    const b = new THREE.Group(); b.position.set(0, 0, 0); world.add(b);
+    const wheel = (x) => {
+      const g = new THREE.Group();
+      g.add(new THREE.Mesh(new THREE.TorusGeometry(0.58, 0.15, 10, 24), flat('#141b25')));
+      g.add(new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.035, 8, 22), flat(A.lime, { emissive: A.lime, emissiveIntensity: 1.3 })));
+      for (let s = 0; s < 3; s++) { const sp = box(0.05, 0.62, 0.05, '#5d6e82'); sp.rotation.z = s * 1.05; g.add(sp); }
+      g.position.set(x, 0.6, 0); b.add(g); return g;
+    };
+    world.userData.wheels = [wheel(-1.15), wheel(1.15)];
+    const tank = box(1.0, 0.26, 0.34, A.mag, { emissive: A.mag, emissiveIntensity: 0.28 }); tank.position.set(0.05, 0.96, 0); b.add(tank);
+    const seat = box(0.62, 0.14, 0.34, '#1b2431'); seat.position.set(-0.5, 1.12, 0); b.add(seat);
+    const fork = box(0.1, 1.0, 0.1, '#8fa3bb'); fork.position.set(0.92, 0.92, 0); fork.rotation.z = -0.34; b.add(fork);
+    const bars = box(0.1, 0.1, 0.86, '#8fa3bb'); bars.position.set(0.72, 1.5, 0); b.add(bars);
+    const swing = box(0.9, 0.1, 0.1, '#8fa3bb'); swing.position.set(-0.65, 0.62, 0); b.add(swing);
+    const pipe = box(0.9, 0.11, 0.11, '#6d7c90'); pipe.position.set(-0.55, 0.5, 0.22); b.add(pipe);
+    const lamp = box(0.16, 0.2, 0.3, '#ffe9a8', { emissive: '#ffd36b', emissiveIntensity: 1.7 }); lamp.position.set(1.02, 1.18, 0); b.add(lamp);
+    const rider = stick({ h: 1.55, color: '#f2f6ff', lw: 0.075 });
+    rider.position.set(0.05, 0.5, 0.02); rider.rotation.y = 0.15; b.add(rider);
+    stickFace(rider, 'smug', '#0a0c11');
+    poseStick(rider, { armL: 1.0, armR: 1.0 });
+    world.userData.bike = b;
+    // speed streaks: neon dashes flying past
+    const streaks = [];
+    for (let i = 0; i < 26; i++) {
+      const col = i % 4 ? A.cyan : A.lime;
+      const s = box(0.06, 0.06, 1.6 + Math.random() * 2.4, col, { emissive: col, emissiveIntensity: 0.9 });
+      s.position.set((Math.random() - 0.5) * 12, 0.3 + Math.random() * 3.4, -8 - Math.random() * 20);
+      world.add(s); streaks.push(s);
+    }
+    world.userData.streaks = streaks;
+  },
   hud({ world, p }) {
     gridFloor(world, '#1b2431', 40, 1.5);
     const ring = new THREE.Mesh(new THREE.TorusGeometry(2.6, 0.14, 10, 48), flat(A.lime, { emissive: A.lime, emissiveIntensity: 1.2 }));
@@ -177,8 +220,8 @@ export default {
   update(c) {
     const { t, k, camera, world, p } = c;
     const push = 1 + 0.05 * smooth(k);
-    const s = { elevator: { h: 4.6, margin: 0.44, screenMid: 900 }, mine: { h: 4.8, margin: 0.5, screenMid: 880 }, board: { h: 4.4, margin: 0.55, screenMid: 900 }, combo: { h: 4.4, margin: 0.5, screenMid: 880 }, city: { h: 13, margin: 0.74, screenMid: 900 }, fail: { h: 6.0, margin: 0.5, screenMid: 880 }, win: { h: 9.0, margin: 0.62, screenMid: 880 }, hud: { h: 7.0, margin: 0.5, screenMid: 880 } }[c.shot.art] ?? { h: 4.6, margin: 0.5, screenMid: 880 };
-    frameSubject(camera, { h: s.h, margin: s.margin, screenMid: s.screenMid, zoom: p.zoom ?? 1, pushK: 0.06 * smooth(k) });
+    const s = { elevator: { h: 4.6, margin: 0.44, screenMid: 900 }, mine: { h: 4.8, margin: 0.5, screenMid: 880 }, board: { h: 4.4, margin: 0.55, screenMid: 900 }, combo: { h: 4.4, margin: 0.5, screenMid: 880 }, city: { h: 13, margin: 0.74, screenMid: 900 }, fail: { h: 6.0, margin: 0.5, screenMid: 880 }, win: { h: 9.0, margin: 0.62, screenMid: 880 }, hud: { h: 7.0, margin: 0.5, screenMid: 880 }, bike: { h: 3.3, margin: 0.46, screenMid: 930 } }[c.shot.art] ?? { h: 4.6, margin: 0.5, screenMid: 880 };
+    frameSubject(camera, { h: s.h, margin: s.margin, screenMid: s.screenMid, zoom: p.zoom ?? 1, pushK: 0.06 * smooth(k), yaw: p.yaw ?? 0 });
     if (p.shake) { camera.position.x += Math.sin(t * 60) * 0.06 * (p.shake / 9); camera.position.y += Math.cos(t * 47) * 0.05 * (p.shake / 9); }
     const lines = world.userData.lines ?? [];
     const scroll = (p.speed ?? 1) * 1.1;
@@ -192,6 +235,17 @@ export default {
     if (world.userData.x) world.userData.x.rotation.y = Math.sin(t * 3) * 0.1;
     (world.userData.conf ?? []).forEach((c2, i) => { c2.position.y -= 0.012; c2.rotation.x += 0.03; c2.rotation.y += 0.02; if (c2.position.y < 0) c2.position.y = 14; });
     if (world.userData.ring) { world.userData.ring.rotation.z = t * 0.6; world.userData.ring.scale.setScalar(1 + 0.04 * Math.sin(t * 3)); }
+    if (world.userData.bike) {
+      const sp = p.speed ?? 1;
+      (world.userData.wheels ?? []).forEach((w) => { w.rotation.z -= 0.06 * (0.4 + sp); });
+      world.userData.bike.rotation.z = (p.lean ?? 0) * 0.12 + Math.sin(t * 2.2) * 0.014 * sp;
+      world.userData.bike.position.y = Math.sin(t * 7) * 0.012 * sp;
+      (world.userData.dashes ?? []).forEach((d) => { d.position.x = ((((d.position.x - 2 - t * 16 * sp) % 47) + 47) % 47) - 22; });
+      (world.userData.streaks ?? []).forEach((s2, i) => {
+        s2.position.z += (0.5 + sp) * 0.9;
+        if (s2.position.z > 6) { s2.position.z = -28; s2.position.x = (Math.random() - 0.5) * 12; s2.position.y = 0.3 + Math.random() * 3.4; }
+      });
+    }
     const path = world.userData.path;
     if (path) path.children.forEach((d, i) => { d.visible = (Math.floor(t * 6) % 12) > i; });
   },

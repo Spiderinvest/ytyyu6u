@@ -32,3 +32,8 @@ headers.txt
 roblox-shorts/
 channels/*/stills-3d/
 channels/*/out-3d/
+channels/*/episodes/*/out/
+channels/*/episodes/*/out-3d/
+channels/*/episodes/*/voice/
+channels/*/episodes/*/stills/
+channels/*/episodes/*/stills-3d/

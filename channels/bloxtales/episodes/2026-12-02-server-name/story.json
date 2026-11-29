@@ -1,0 +1,418 @@
+{
+  "kind": "comedy",
+  "title": "In This World, Every Server Already Knows Your Name",
+  "premise": "In this world every server already knows your name, and one day a stranger says a name you have not chosen yet.",
+  "device": "name",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free"
+  },
+  "keys": [
+    "name",
+    "Kai",
+    "server",
+    "list",
+    "cake",
+    "Friday"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: joins a server and tests what it knows"
+    },
+    {
+      "name": "shopkeeper",
+      "preset": "dad",
+      "why": "greets him by a name he never gave"
+    },
+    {
+      "name": "stranger",
+      "preset": "cozy girl",
+      "why": "says the name he has not chosen yet"
+    },
+    {
+      "name": "other kid",
+      "preset": "school kid",
+      "why": "the player in the plaza who turns around at the lie"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2,
+        4,
+        9,
+        10
+      ],
+      "build": "city:store"
+    },
+    {
+      "name": "the shop",
+      "lines": [
+        3,
+        5,
+        7
+      ],
+      "build": "building:store:shop"
+    },
+    {
+      "name": "the plaza",
+      "lines": [
+        6,
+        8
+      ],
+      "build": "world:plaza"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, every server already knows your name.",
+      "place": "the street",
+      "see": "A kid stands on a town street in front of a shop, and the shop sign is lit",
+      "how": [
+        "establish"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stand on the street and look up at the shop sign"
+        },
+        {
+          "on": "name",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I point at myself and shrug at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I join a game I have never played. The shopkeeper says hi, Kai.",
+      "place": "the street",
+      "see": "The kid walks into the shop and the shopkeeper waves at him",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "shopkeeper"
+          ],
+          "face": {
+            "me": "blank",
+            "shopkeeper": "happy"
+          },
+          "does": "I walk to the shop door while the shopkeeper waves from inside"
+        },
+        {
+          "on": "Kai",
+          "frame": "face",
+          "who": [
+            "shopkeeper"
+          ],
+          "face": {
+            "shopkeeper": "happy"
+          },
+          "does": "the shopkeeper grins and waves at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I never told him my name. Not once.",
+      "place": "the shop",
+      "see": "The kid stands in the shop and looks at the shopkeeper with a shocked face",
+      "how": [
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "I freeze in the middle of the shop with my mouth open"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I make a new account with a stupid name. He says it perfectly.",
+      "place": "the street",
+      "see": "The kid stands outside the shop and the shopkeeper calls the stupid name from the door",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I type on a phone and nod at the screen"
+        },
+        {
+          "on": "perfectly",
+          "frame": "wide",
+          "who": [
+            "me",
+            "shopkeeper"
+          ],
+          "face": {
+            "me": "scared",
+            "shopkeeper": "happy"
+          },
+          "does": "the shopkeeper leans out of the door and calls me by the stupid name"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I test it. I say one lie in the plaza.",
+      "place": "the plaza",
+      "see": "The kid stands in an open plaza and says something to the people there",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I stand in the middle of the plaza with my hands on my hips"
+        },
+        {
+          "on": "lie",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "does": "I say one short sentence to the plaza and cross my arms"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Everyone turns around. They all know it is a lie.",
+      "place": "the plaza",
+      "see": "Every person in the plaza turns to look at the kid at once",
+      "how": [
+        "whole",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "other kid"
+          ],
+          "face": {
+            "me": "nervous",
+            "other kid": "mad"
+          },
+          "does": "the other kid spins round and points at me"
+        },
+        {
+          "on": "lie",
+          "frame": "face",
+          "who": [
+            "other kid"
+          ],
+          "face": {
+            "other kid": "angry"
+          },
+          "does": "the other kid stares straight at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then I use it. Free cake, every single time.",
+      "place": "the shop",
+      "see": "The kid holds a cake in each hand in the shop while the shopkeeper hands over another",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "shopkeeper"
+          ],
+          "face": {
+            "me": "grin",
+            "shopkeeper": "happy"
+          },
+          "does": "the shopkeeper hands me a cake and I take it"
+        },
+        {
+          "on": "time",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I stand in the shop holding two cakes"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "On day three, a stranger says a name I have not picked yet.",
+      "place": "the plaza",
+      "see": "A girl in the plaza says a name to the kid and the kid stops walking",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "two",
+          "who": [
+            "me",
+            "stranger"
+          ],
+          "face": {
+            "me": "blank",
+            "stranger": "calm"
+          },
+          "does": "the stranger walks up to me and says one word"
+        },
+        {
+          "on": "yet",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "I stop walking and my arms drop"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She says I will know it on Friday. It is Friday.",
+      "place": "the street",
+      "see": "The kid stands alone on the street in front of the shop at night",
+      "how": [
+        "sign",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stand on the empty street and look down the road"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Comment the name this server should know next.",
+      "place": "the street",
+      "see": "The kid points at the camera and the shopkeeper waves behind him",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I point at the camera and grin"
+        },
+        {
+          "on": "next",
+          "frame": "wide",
+          "who": [
+            "me",
+            "shopkeeper"
+          ],
+          "face": {
+            "me": "grin",
+            "shopkeeper": "happy"
+          },
+          "does": "the shopkeeper waves at the camera behind me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

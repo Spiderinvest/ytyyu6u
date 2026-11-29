@@ -1,0 +1,71 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 015",
+  "title": "The Exit Is Up. You Can't Jump.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "The exit is up. You cannot jump. You have one box.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "NO JUMPING", "towers": [[140, 1180, 150], [250, 1020, 140], [360, 860, 130]], "bugX": 620, "bugY": 760, "pause": "THE EXIT IS UP", "path": false }
+      ]
+    },
+    {
+      "line": "The obvious move is to stack it under the door.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "ATTEMPT 1", "towers": [[150, 1200, 150], [180, 1040, 140], [210, 880, 130]], "bugX": 700, "bugY": 700, "pause": "STACK THE BOX" }
+      ]
+    },
+    {
+      "line": "That gets you halfway.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 2, "pegs": [[260, 620], [300, 900]], "label": "HALFWAY" },
+        { "on": "halfway", "art": "fail", "text": "SHORT", "label": "TWO BLOCKS LEFT", "retry": false }
+      ]
+    },
+    {
+      "line": "The door only opens if something is standing on the button.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE RULE", "towers": [[180, 1180, 140]], "bugX": 880, "bugY": 560, "pause": "THE BUTTON HOLDS THE DOOR" }
+      ]
+    },
+    {
+      "line": "So the box is not a step. The box is a person.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 1, "pegs": [[820, 560], [300, 900]], "label": "IT STANDS ON THE BUTTON" }
+      ]
+    },
+    {
+      "line": "You put it on the button, and the door stays open.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE MOVE", "towers": [[820, 600, 120]], "bugX": 200, "bugY": 1180, "pause": "DOOR OPEN", "path": false }
+      ]
+    },
+    {
+      "line": "Then you walk out. The box does not.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "OUT", "statLabel": "MOVES", "stat": "1", "label": "THE BOX STAYS" }
+      ]
+    },
+    {
+      "line": "One box, one rule, no jump.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "1", "label": "BOX", "body": "One rule: the button holds the door." }
+      ]
+    },
+    {
+      "line": "Could you do it without the box? Draw your line.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "YOUR LINE?", "towers": [[150, 1180, 130], [300, 1100, 140]], "bugX": 700, "bugY": 800, "pause": "COMMENT YOUR SOLUTION" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "edition": "THE DAILY RECORD",
+  "title": "The War That Lasted 38 Minutes",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.4,
+  "cta": "ONE WEIRD TRUE STORY A DAY",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "In 1896, Britain fought a war that lasted thirty eight minutes.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "ZANZIBAR · 27 AUGUST 1896", "headline": "A war of 38 minutes", "people": [[-1.2, 1.4]] },
+        { "on": "thirty", "art": "street", "kicker": "ZANZIBAR", "headline": "38 minutes", "lamp": true, "people": [] }
+      ]
+    },
+    {
+      "line": "One man sat on a throne he was not allowed to sit on.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "THE THRONE", "headline": "He sat on the wrong chair", "people": [[0.4, 1.2]] },
+        { "on": "allowed", "art": "street", "kicker": "THE BRITISH VIEW", "headline": "Not that one", "people": [] }
+      ]
+    },
+    {
+      "line": "Britain gave him until nine in the morning. He said no.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE ULTIMATUM", "headline": "Surrender by 9 AM", "stampText": "9:00 AM" },
+        { "on": "no", "art": "stamp", "kicker": "HIS ANSWER", "headline": "No", "stampText": "REFUSED" }
+      ]
+    },
+    {
+      "line": "At nine oh two, five warships opened fire on his palace.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE HARBOUR", "headline": "Five warships", "stampText": "5 SHIPS" },
+        { "on": "fire", "art": "street", "kicker": "09:02", "headline": "They opened fire", "lamp": true }
+      ]
+    },
+    {
+      "line": "By nine forty it was on fire, and the flag was up.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "09:40", "headline": "The palace was on fire" },
+        { "on": "flag", "art": "street", "kicker": "09:40", "headline": "Thirty eight minutes later", "lamp": true }
+      ]
+    },
+    {
+      "line": "Five hundred of his men were killed or wounded. Britain lost one sailor, injured.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE TOLL", "headline": "Five hundred men", "stampText": "500 LOST" },
+        { "on": "one", "art": "stamp", "kicker": "THE OTHER SIDE", "headline": "One sailor", "stampText": "1 INJURED" }
+      ]
+    },
+    {
+      "line": "The Sultan ran to the German consulate, who helped him leave the country.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "THE SULTAN", "headline": "He ran to the consulate", "people": [[1.6, 1.0]] },
+        { "on": "leave", "art": "street", "kicker": "THEN THIS", "headline": "They helped him leave", "people": [[2.2, 1.6]] }
+      ]
+    },
+    {
+      "line": "The whole war was shorter than a school lesson.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "FOR SCALE", "headline": "Shorter than a lesson", "stampText": "40 MINUTES", "body": "Start to surrender.", "bodyAt": 900 }
+      ]
+    },
+    {
+      "line": "Shortest war in history. Most pointless war in history? Tell me.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "YOUR VERDICT", "headline": "Most pointless war?", "stampText": "COMMENT BELOW", "lamp": true },
+        { "on": "Tell", "art": "street", "kicker": "YOUR VERDICT", "headline": "Most pointless?", "lamp": true }
+      ]
+    }
+  ]
+}

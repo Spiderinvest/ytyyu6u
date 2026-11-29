@@ -103,6 +103,34 @@ const arts = {
     }
     if (p.showBarrel) arts.barrel({ world, p: {}, THREE });
   },
+  // a Chappe semaphore: a paper tower on a hill, two arms, a line of towers behind it
+  tower({ world, p, THREE }) {
+    const ground = box(34, 0.2, 14, '#d9caa8'); ground.position.y = -2.7; world.add(ground);
+    const hill = new THREE.Mesh(new THREE.ConeGeometry(9, 2.8, 4), flat('#cfbf9d'));
+    hill.rotation.y = Math.PI / 4; hill.position.y = -1.4; world.add(hill);
+    const g = new THREE.Group(); world.add(g);
+    for (const [x, z, rot] of [[-0.9, 0.7, 0.3], [0.9, 0.7, -0.3], [0, -0.9, 0]]) {
+      const leg = box(0.22, 6.4, 0.22, P.wood);
+      leg.position.set(x, 2.9, z); leg.rotation.z = rot; leg.rotation.x = z < 0 ? -0.22 : 0.16; g.add(leg);
+    }
+    const deck = box(2.6, 0.2, 2.2, P.wood); deck.position.y = 5.4; g.add(deck);
+    const mast = box(0.18, 3.4, 0.18, P.dark); mast.position.set(0, 7.1, 0); g.add(mast);
+    // the two arms pivot on the mast, like the real machine
+    const pivotL = new THREE.Group(); pivotL.position.set(0, 8.15, 0); g.add(pivotL);
+    const armL = box(1.8, 0.26, 0.14, P.ink); armL.position.set(-0.9, 0, 0); pivotL.add(armL);
+    const pivotR = new THREE.Group(); pivotR.position.set(0, 8.15, 0); g.add(pivotR);
+    const armR = box(1.8, 0.26, 0.14, P.ink); armR.position.set(0.9, 0, 0); pivotR.add(armR);
+    world.userData.pivotL = pivotL; world.userData.pivotR = pivotR;
+    const op = personCard(THREE, { w: 0.9, h: 2.1, coat: P.dark });
+    op.position.set(-0.75, 5.5, 0.55); op.rotation.y = 0.2; g.add(op);
+    // the next towers, small, in a line to the horizon
+    for (let i = 1; i <= 3; i++) {
+      const t2 = new THREE.Group(); t2.position.set(-3.8 - i * 5.6, -0.7 - i * 0.5, -3.2 - i * 1.7); t2.scale.setScalar(1 - i * 0.17);
+      const m = box(0.12, 2.3, 0.12, P.ink); m.position.y = 1.15; t2.add(m);
+      const a1 = box(1.2, 0.16, 0.08, P.ink); a1.position.set(-0.6, 2.1, 0); t2.add(a1);
+      world.add(t2);
+    }
+  },
   // a rubber stamp coming down on the page
   stamp({ world, p, THREE }) {
     const desk = box(8, 0.3, 5, P.wood); desk.position.set(0, -0.15, 0); world.add(desk);
@@ -163,7 +191,7 @@ export default {
   update(c) {
     const { t, k, camera, world, p } = c;
     const push = 1 + 0.06 * smooth(k);
-    const s = { street: { h: 8.2, margin: 0.52, screenMid: 1010 }, wave: { h: 8.6, margin: 0.56, screenMid: 1010 }, barrel: { h: 3.4, margin: 0.32, screenMid: 700 }, fact: { h: 2.6, margin: 0.28, screenMid: 690 }, stamp: { h: 3.6, margin: 0.4, screenMid: 760 }, cellar: { h: 6.4, margin: 0.48, screenMid: 940 } }[c.shot.art] ?? { h: 8, margin: 0.52, screenMid: 1010 };
+    const s = { street: { h: 8.2, margin: 0.52, screenMid: 1010 }, wave: { h: 8.6, margin: 0.56, screenMid: 1010 }, barrel: { h: 3.4, margin: 0.32, screenMid: 700 }, fact: { h: 2.6, margin: 0.28, screenMid: 690 }, stamp: { h: 3.6, margin: 0.4, screenMid: 760 }, cellar: { h: 6.4, margin: 0.48, screenMid: 940 }, tower: { h: 10.6, margin: 0.5, screenMid: 1010 } }[c.shot.art] ?? { h: 8, margin: 0.52, screenMid: 1010 };
     frameSubject(camera, { h: s.h, margin: s.margin, screenMid: s.screenMid, zoom: p.zoom ?? 1, pushK: 0.06 * smooth(k), yaw: p.yaw ?? 0, eye: 1.2 });
     if (world.userData.sea) {
       const rise = Math.max(0.02, 0.2 + (p.rise ?? 2.2) * easeOut(clamp((t - c.shot.t0) / Math.max(0.8, c.dur * 0.85))));
@@ -175,6 +203,10 @@ export default {
       world.userData.barrel.rotation.y = 0.35 + Math.sin(t * 0.7) * 0.05;
       world.userData.barrel.rotation.z = snap;
       world.userData.barrel.position.y = Math.sin(t * 1.4) * 0.01;
+    }
+    if (world.userData.pivotL) {
+      world.userData.pivotL.rotation.z = (p.armA ?? -0.5) + Math.sin(t * 2.1) * 0.03;
+      world.userData.pivotR.rotation.z = (p.armB ?? 0.55) + Math.sin(t * 1.7 + 1) * 0.03;
     }
     if (world.userData.stamp) {
       const d = clamp((t - c.shot.t0) / Math.max(0.4, c.dur * 0.75));

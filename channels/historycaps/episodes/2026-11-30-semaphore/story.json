@@ -1,0 +1,87 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "edition": "THE DAILY RECORD",
+  "title": "France Had a Text Message in 1794",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.2,
+  "cta": "ONE WEIRD TRUE STORY A DAY",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "In 1794, France built a text message out of towers.",
+      "shots": [
+        { "on": 0, "art": "tower", "kicker": "FRANCE · 1794", "headline": "A text message made of towers", "armA": -0.6, "armB": 0.7 },
+        { "on": "towers", "art": "tower", "kicker": "THE CHAPPE TELEGRAPH", "headline": "", "armA": 0.4, "armB": -0.5, "yaw": 0.1 }
+      ]
+    },
+    {
+      "line": "Each tower could just see the next one, to Lille.",
+      "shots": [
+        { "on": 0, "art": "tower", "kicker": "PARIS TO LILLE", "headline": "One tower in sight of the next", "armA": -0.3, "armB": 0.3 },
+        { "on": "Lille", "art": "tower", "kicker": "220 KILOMETRES", "headline": "", "armA": 0.6, "armB": -0.2 }
+      ]
+    },
+    {
+      "line": "An operator moved two wooden arms. The next tower copied him.",
+      "shots": [
+        { "on": 0, "art": "tower", "kicker": "THE MACHINE", "headline": "Two wooden arms", "armA": -1.0, "armB": 1.0 },
+        { "on": "copied", "art": "tower", "kicker": "THE SIGNAL", "headline": "", "armA": 0.9, "armB": 0.9 }
+      ]
+    },
+    {
+      "line": "One hour, instead of a day.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE SPEED", "headline": "One hour", "stampText": "PARIS TO LILLE", "body": "Two hundred kilometres.", "bodyAt": 900 },
+        { "on": "day", "art": "stamp", "kicker": "BY HORSE", "headline": "One day", "stampText": "10 HOURS MORE" }
+      ]
+    },
+    {
+      "line": "Napoleon could send an order and get the answer the same day.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "NAPOLEON", "headline": "An order and an answer, one day", "lamp": true, "people": [[-1.4, 1.2]] },
+        { "on": "answer", "art": "tower", "kicker": "THE LINE GREW", "headline": "", "armA": -0.5, "armB": 0.5 }
+      ]
+    },
+    {
+      "line": "The line was government only. So two bankers bought an operator.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "THE RULE", "headline": "Government messages only", "people": [] },
+        { "on": "bankers", "art": "street", "kicker": "THE HACK", "headline": "Two bankers bought a man", "people": [[-1.6, 1.2], [1.4, 0.9]] }
+      ]
+    },
+    {
+      "line": "Gloves in the post meant up. Socks meant down.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE CODE", "headline": "Gloves meant up", "stampText": "BUY" },
+        { "on": "Socks", "art": "stamp", "kicker": "THE CODE", "headline": "Socks meant down", "stampText": "SELL" }
+      ]
+    },
+    {
+      "line": "They knew the market a day early for two years, then got caught.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "1834 TO 1836", "headline": "Two years of knowing first", "stampText": "121 PARCELS", "body": "Gloves, socks, and a false signal in the official line.", "bodyAt": 980 },
+        { "on": "caught", "art": "stamp", "kicker": "THE POLICE", "headline": "", "stampText": "CAUGHT" }
+      ]
+    },
+    {
+      "line": "They were acquitted. No law said it was a crime.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "TOURS · 1837", "headline": "Acquitted", "stampText": "NO LAW" },
+        { "on": "crime", "art": "stamp", "kicker": "THE REASON", "headline": "", "stampText": "NOT ILLEGAL" }
+      ]
+    },
+    {
+      "line": "First text message. First insider trading. Which is worse, tell me.",
+      "shots": [
+        { "on": 0, "art": "tower", "kicker": "YOUR VERDICT", "headline": "Which is worse?", "armA": -0.7, "armB": 0.2, "stampText": "COMMENT BELOW" },
+        { "on": "worse", "art": "tower", "kicker": "YOUR VERDICT", "headline": "Which is worse?", "armA": 0.5, "armB": -0.5 }
+      ]
+    }
+  ]
+}

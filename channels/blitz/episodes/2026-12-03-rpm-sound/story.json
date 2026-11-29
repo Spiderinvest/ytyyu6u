@@ -1,0 +1,81 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "RPM · BUILD 02",
+  "title": "The Bike Sounds Wrong. So I Built the Sound First.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "RPM · A NEW BUILD EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "The bike looked fast. It felt slow. The problem was the sound.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 180, "counterLabel": "KM/H", "objective": "FEELS SLOW", "speed": 1.6, "yaw": 0.4 },
+        { "on": "sound", "art": "hud", "num": "0", "label": "SOUND", "body": "A silent bike reads as slow." }
+      ]
+    },
+    {
+      "line": "A silent bike at two hundred feels like a scooter in a car park.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 200, "counterLabel": "KM/H", "objective": "NO ENGINE NOTE", "speed": 1.8, "yaw": 0.2 }
+      ]
+    },
+    {
+      "line": "So I built the engine note from one saw wave and a pitch curve.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "1", "label": "SAW WAVE", "body": "One oscillator. No samples." },
+        { "on": "curve", "art": "hud", "num": "RPM", "label": "PITCH CURVE", "body": "Pitch follows revs, not speed." }
+      ]
+    },
+    {
+      "line": "Four thousand revs doubles the pitch. Simple.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "4,000", "label": "RPM", "body": "Double the pitch. That is it." }
+      ]
+    },
+    {
+      "line": "It still felt fake, because real engines do not rise in a straight line.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "FAKE", "label": "THE PROBLEM", "body": "A straight line is not an engine." },
+        { "on": "straight", "art": "bike", "counter": 120, "counterLabel": "KM/H", "objective": "TOO SMOOTH", "speed": 1.2, "yaw": 0.3 }
+      ]
+    },
+    {
+      "line": "They stutter. They drop when you change gear.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 96, "counterLabel": "KM/H", "objective": "SHIFT", "speed": 0.6, "yaw": 0.5 }
+      ]
+    },
+    {
+      "line": "So the sound drops for a quarter of a second on every shift.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "0.25s", "label": "GAP ON EVERY SHIFT", "body": "The silence is the loud part." }
+      ]
+    },
+    {
+      "line": "That gap is the thing your body reads as speed.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 214, "counterLabel": "KM/H", "objective": "THAT GAP", "speed": 2.2, "lean": 0.5, "yaw": 0.2 }
+      ]
+    },
+    {
+      "line": "Then I turned the sound off and the bike felt slow again.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "0", "label": "SOUND OFF", "body": "Same speed. Feels like a scooter." }
+      ]
+    },
+    {
+      "line": "The engine is a lawnmower sample. Do not tell anyone.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 60, "counterLabel": "KM/H", "objective": "MOWING", "speed": 0.4, "yaw": 0.7 },
+        { "on": "anyone", "art": "win", "text": "LAWNMOWER", "statLabel": "ENGINE SOURCE", "stat": "1", "label": "DO NOT TELL ANYONE" }
+      ]
+    }
+  ]
+}

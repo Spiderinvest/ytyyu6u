@@ -1,0 +1,400 @@
+{
+  "kind": "horror",
+  "title": "In This World, There Is a Player Who Is Not on the List",
+  "premise": "In this world the server list counts every player, and the thirteenth person in the lobby is not on it.",
+  "device": "list",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free"
+  },
+  "keys": [
+    "list",
+    "thirteen",
+    "name",
+    "wall",
+    "chair",
+    "lights"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: counts the players and follows the extra one"
+    },
+    {
+      "name": "friend",
+      "preset": "brother",
+      "why": "the friend who counts with him and stops at twelve"
+    },
+    {
+      "name": "the extra",
+      "preset": "ghost kid",
+      "why": "the player with no name above their head"
+    }
+  ],
+  "places": [
+    {
+      "name": "the lobby",
+      "lines": [
+        1,
+        2,
+        3,
+        9,
+        10
+      ],
+      "build": "building:cinema:lobby"
+    },
+    {
+      "name": "the corridor",
+      "lines": [
+        4,
+        5
+      ],
+      "build": "building:cinema:screen 1"
+    },
+    {
+      "name": "the hidden room",
+      "lines": [
+        6,
+        7,
+        8
+      ],
+      "build": "building:office:meeting"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, the server list shows every player. All twelve of them.",
+      "place": "the lobby",
+      "see": "Two kids stand in a bright lobby while a board on the wall lists the players",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "blank",
+            "friend": "happy"
+          },
+          "does": "my friend and I stand in the middle of the lobby"
+        },
+        {
+          "on": "twelve",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I point at the board on the wall"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I count the people in the lobby. Thirteen.",
+      "place": "the lobby",
+      "see": "The kid counts the people in the lobby on his fingers and stares at one more person",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "determined",
+            "friend": "blank"
+          },
+          "does": "I count on my fingers while my friend watches me"
+        },
+        {
+          "on": "Thirteen",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "I hold up one last finger and stare past the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The extra one has no name above their head.",
+      "place": "the lobby",
+      "see": "A grey kid stands among the players with nothing written above them",
+      "how": [
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "the extra"
+          ],
+          "face": {
+            "the extra": "neutral"
+          },
+          "does": "the grey kid stands still and looks at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I follow them through a wall like it is a door.",
+      "place": "the corridor",
+      "see": "The grey kid walks at a wall and the kid follows them into the corridor",
+      "how": [
+        "chase",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "the extra",
+            "me"
+          ],
+          "face": {
+            "the extra": "neutral",
+            "me": "nervous"
+          },
+          "does": "the grey kid walks straight at the wall and I hurry after them"
+        },
+        {
+          "on": "door",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "I stop in the corridor and look back at the wall"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Behind the wall is a room the game does not have.",
+      "place": "the corridor",
+      "see": "A doorway opens in the wall and a dark room is behind it",
+      "how": [
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "I stand in front of an open doorway that was a wall a second ago"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "There are eleven chairs in it. One is taller.",
+      "place": "the hidden room",
+      "see": "Eleven chairs stand in a row in a dark meeting room and one chair is taller than the rest",
+      "how": [
+        "whole",
+        "insert"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I walk into the dark room and look at the row of chairs"
+        },
+        {
+          "on": "taller",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I stop in front of the tall chair and look up at it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I sit in the tall one. The lights go out.",
+      "place": "the hidden room",
+      "see": "The kid sits in the tall chair and the room goes dark",
+      "how": [
+        "action",
+        "scare"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I climb onto the tall chair and sit down"
+        },
+        {
+          "on": "out",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scream"
+          },
+          "does": "I sit still in the dark and my hands grip the chair"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "When they come back, my name is not on the list either.",
+      "place": "the hidden room",
+      "see": "The kid stands in the room in front of the board and his name is gone",
+      "how": [
+        "reveal",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stand in front of the board with nothing written beside my face"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I am the thirteenth now. Nobody counts me.",
+      "place": "the lobby",
+      "see": "The kid stands in the lobby and his friend counts the players and walks past him",
+      "how": [
+        "sightline",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "sad",
+            "friend": "neutral"
+          },
+          "does": "my friend counts on his fingers and walks past me without looking"
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I watch him go and say nothing"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I wave at the next player who joins. Comment what they should do.",
+      "place": "the lobby",
+      "see": "The grey kid stands at the lobby door and waves at a new player walking in",
+      "how": [
+        "whole",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I lift one hand and wave at the door"
+        },
+        {
+          "on": "do",
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "blank",
+            "friend": "nervous"
+          },
+          "does": "my friend walks in through the lobby door and stops"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

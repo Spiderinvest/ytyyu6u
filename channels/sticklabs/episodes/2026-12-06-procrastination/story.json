@@ -1,0 +1,80 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "title": "Why Do We Procrastinate on Things We Love?",
+  "kicker": "NOT LAZY. SCARED.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHAT-IF EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "You have a thing you actually want to do. You have not started it.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "You want to do the thing. You have not started.", "size": 96, "face": "flat" },
+        { "on": "started", "art": "stage", "people": [{ "face": "blank", "say": "Tomorrow." }] }
+      ]
+    },
+    {
+      "line": "That is not laziness. Laziness feels good.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "NOT LAZY", "size": 180 },
+        { "on": "good", "art": "stage", "people": [{ "face": "happy", "h": 3.4 }] }
+      ]
+    },
+    {
+      "line": "You are not delaying the work. You are avoiding a feeling.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [100, 92, 84, 70, 40], "num": "3 HRS", "label": "TIME SPENT NOT STARTING" },
+        { "on": "feeling", "art": "stage", "people": [{ "face": "nervous", "say": "What if it is bad?" }] }
+      ]
+    },
+    {
+      "line": "The feeling is: this matters, and I might be bad at it.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "sad", "say": "It matters." }, { "face": "nervous", "turn": -0.3 }] },
+        { "on": "bad", "art": "word", "text": "WHAT IF I AM BAD", "size": 120 }
+      ]
+    },
+    {
+      "line": "So you clean your room. You watch a video about the thing.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "blank", "say": "Clean room." }] },
+        { "on": "video", "art": "phone", "chat": ["how to start a project", "10 tips for focus", "why you procrastinate"] }
+      ]
+    },
+    {
+      "line": "You research it for three hours. You do not start it.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [12, 28, 52, 68, 74], "num": "0", "label": "LINES WRITTEN" },
+        { "on": "start", "art": "chart", "bars": [12, 28, 52, 68, 74], "num": "0", "label": "LINES WRITTEN" }
+      ]
+    },
+    {
+      "line": "Psychologists call it short term mood repair. You trade now for later.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "MOOD REPAIR", "size": 150 },
+        { "on": "later", "art": "tower" }
+      ]
+    },
+    {
+      "line": "The fix is not a better plan. It is a worse first draft.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "smug", "say": "Bad first draft." }] },
+        { "on": "worse", "art": "stage", "people": [{ "face": "happy", "say": "Done counts." }, { "face": "flat", "turn": -0.2 }] }
+      ]
+    },
+    {
+      "line": "What are you avoiding right now? Tell me below.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "What are you avoiding today?", "size": 110, "face": "nervous" },
+        { "on": "Tell", "art": "title", "text": "What are you avoiding?", "size": 118, "face": "nervous" }
+      ]
+    }
+  ]
+}

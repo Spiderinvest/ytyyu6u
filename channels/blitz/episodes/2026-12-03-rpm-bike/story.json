@@ -1,0 +1,83 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "RPM · BUILD 01",
+  "title": "The Bike Has No Physics. I'm Riding It Anyway.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "RPM · A NEW BUILD EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "This bike has no suspension, no tyre model, and one line of code.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 0, "counterLabel": "KM/H", "objective": "RIDE IT", "label": "RPM · PROTOTYPE 01", "yaw": 0.5, "speed": 0.2 },
+        { "on": "code", "art": "hud", "num": "1", "label": "LINE OF CODE", "body": "No suspension. No tyre model. No idea." }
+      ]
+    },
+    {
+      "line": "The wheels do not know about the road. They just turn.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 0, "counterLabel": "KM/H", "objective": "NO TYRE MODEL", "yaw": 0.75, "speed": 0.3 },
+        { "on": "turn", "art": "bike", "counter": 12, "counterLabel": "KM/H", "objective": "NO TYRE MODEL", "yaw": 0.2, "speed": 0.6 }
+      ]
+    },
+    {
+      "line": "So I gave it one rule: lean, and it follows.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 24, "counterLabel": "KM/H", "objective": "ONE RULE: LEAN", "label": "THE RULE", "yaw": 0.6, "lean": 0.6, "speed": 0.5 }
+      ]
+    },
+    {
+      "line": "Nought to a hundred in two point one seconds.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "2.1s", "label": "0 TO 100", "body": "One line of code, one number." },
+        { "on": "hundred", "art": "bike", "counter": 100, "counterLabel": "KM/H", "objective": "KEEP GOING", "yaw": 0.2, "speed": 1.2 }
+      ]
+    },
+    {
+      "line": "At two hundred, the camera cannot keep up with the road.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 200, "counterLabel": "KM/H", "objective": "CAMERA LOSING", "yaw": 0.15, "speed": 2.0, "lean": 0.4 }
+      ]
+    },
+    {
+      "line": "So the road builds itself ahead of the bike, one tile at a time.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 212, "counterLabel": "KM/H", "objective": "ROAD BUILDS AHEAD", "speed": 2.2, "yaw": 0.1 },
+        { "on": "tile", "art": "bike", "counter": 224, "counterLabel": "KM/H", "objective": "ONE TILE AHEAD", "speed": 2.4, "yaw": 0.05 }
+      ]
+    },
+    {
+      "line": "Then I turn the lean up past what the code expects.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 238, "counterLabel": "KM/H", "objective": "LEAN: MAX", "lean": 2.4, "speed": 2.4, "yaw": 0.3 }
+      ]
+    },
+    {
+      "line": "The bike goes sideways through a corner and keeps going.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 240, "counterLabel": "KM/H", "objective": "STILL GOING", "lean": 3.4, "speed": 2.6, "yaw": 0.9 },
+        { "on": "going", "art": "bike", "counter": 240, "counterLabel": "KM/H", "objective": "STILL GOING", "lean": 2.8, "speed": 2.6, "yaw": -0.6 }
+      ]
+    },
+    {
+      "line": "That is not a bug. That is the whole prototype.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "NOT A BUG", "statLabel": "TOP SPEED", "stat": "240", "label": "RPM · PROTOTYPE 01" }
+      ]
+    },
+    {
+      "line": "RPM. New build tomorrow. Follow if it survives.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 240, "counterLabel": "KM/H", "objective": "NEXT BUILD TOMORROW", "label": "RPM", "speed": 2.0, "yaw": 0.4 },
+        { "on": "survives", "art": "bike", "counter": 240, "counterLabel": "KM/H", "objective": "FOLLOW THE BUILD", "speed": 2.4, "yaw": 0.1 }
+      ]
+    }
+  ]
+}

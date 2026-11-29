@@ -1,0 +1,75 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "RPM · BUILD 03",
+  "title": "RPM: Two Upgrades. You Pick One.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "RPM · YOU PICK THE NEXT BUILD",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "RPM has one bike, one road, and no idea what it wants to be.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 120, "counterLabel": "KM/H", "objective": "ONE BIKE. ONE ROAD.", "label": "RPM · BUILD 03", "speed": 1.2, "yaw": 0.4 }
+      ]
+    },
+    {
+      "line": "So this build is yours. Two options, one vote.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "2", "label": "OPTIONS", "body": "You pick the next build." }
+      ]
+    },
+    {
+      "line": "Option A: wheelies. The front wheel lifts when you throttle too hard.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 138, "counterLabel": "KM/H", "objective": "OPTION A: WHEELIE", "lean": -1.4, "speed": 1.6, "yaw": 0.6 },
+        { "on": "hard", "art": "bike", "counter": 150, "counterLabel": "KM/H", "objective": "FRONT WHEEL UP", "lean": -2.6, "speed": 1.8, "yaw": 0.3 }
+      ]
+    },
+    {
+      "line": "It sounds simple. It means every corner is a decision.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "A", "label": "WHEELIES", "body": "Every corner becomes a decision." }
+      ]
+    },
+    {
+      "line": "Option B: rain. Half the grip, twice the braking distance.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 112, "counterLabel": "KM/H", "objective": "OPTION B: RAIN", "speed": 1.0, "yaw": 0.35, "lean": 0.8 },
+        { "on": "twice", "art": "hud", "num": "2x", "label": "BRAKING DISTANCE", "body": "Half the grip. Twice the panic." }
+      ]
+    },
+    {
+      "line": "Every corner becomes a maths problem you solve with your hands.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "B", "label": "RAIN", "body": "A maths problem in your hands." }
+      ]
+    },
+    {
+      "line": "I have already built both. They are both broken in different ways.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 88, "counterLabel": "KM/H", "objective": "BOTH BROKEN", "speed": 0.8, "yaw": 0.5 }
+      ]
+    },
+    {
+      "line": "A is fun for ten minutes. B is terrifying for an hour.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "10 MIN", "label": "OPTION A", "body": "Fun." },
+        { "on": "hour", "art": "hud", "num": "1 HR", "label": "OPTION B", "body": "Terrifying." }
+      ]
+    },
+    {
+      "line": "Comment A or B. The one with more comments ships tomorrow.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "A OR B", "statLabel": "YOUR VOTE", "stat": "?", "label": "MORE COMMENTS WINS" },
+        { "on": "ships", "art": "bike", "counter": 0, "counterLabel": "KM/H", "objective": "SHIPS TOMORROW", "speed": 0.2, "yaw": 0.4 }
+      ]
+    }
+  ]
+}

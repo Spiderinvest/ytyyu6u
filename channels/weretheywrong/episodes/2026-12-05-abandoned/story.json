@@ -1,0 +1,69 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "title": "He Planned the Whole Trip. So We Left Him at the Museum.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "I planned the whole trip. Every train, every ticket, every museum.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THE PLANNER", "people": [{ "n": "ME", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }, { "n": "THE GROUP", "x": 750, "shirt": "#d0492f", "hair": "spike", "e": "smug" }], "say": "Every train. Every ticket." }
+      ]
+    },
+    {
+      "line": "On day two, my friends voted to leave me at the museum.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "shock", "eB": "smug", "hairA": "bun", "left": "ME", "right": "THE GROUP" }
+      ]
+    },
+    {
+      "line": "I was in the gift shop for twenty minutes.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "happy", "hair": "bun", "shirt": "#3b6b8f", "label": "TWENTY MINUTES", "say": "Buying a magnet." }
+      ]
+    },
+    {
+      "line": "I came out and the group chat said: we are getting lunch.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "shock", "hair": "bun", "shirt": "#3b6b8f", "say": "we are getting lunch", "label": "THE MESSAGE" }
+      ]
+    },
+    {
+      "line": "No one came back for me. I took the bus home.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THE BUS", "people": [{ "n": "ME", "x": 540, "shirt": "#3b6b8f", "hair": "bun", "e": "sad" }], "say": "On my own." }
+      ]
+    },
+    {
+      "line": "They said I was bossy. I said they were ungrateful.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "mad", "eB": "mad", "hairA": "bun", "left": "BOSSY", "right": "UNGRATEFUL" }
+      ]
+    },
+    {
+      "line": "My mum said I was being a king about it.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "blank", "hair": "long", "shirt": "#8a6b4a", "say": "You were being a king.", "label": "MUM'S VERDICT" }
+      ]
+    },
+    {
+      "line": "So. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 44, "left": "TEAM ME", "right": "THE GROUP", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "Vote below. Best verdict gets read tomorrow.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 44, "left": "TEAM ME", "right": "THE GROUP", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

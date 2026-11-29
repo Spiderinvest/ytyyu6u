@@ -63,7 +63,7 @@ const arts = {
       f.userData.say = who.say ?? null;
     });
   },
-  phone({ world, p }) {
+  phone({ world, p, THREE }) {
     groundLine(world, 16);
     const ph = phoneBody(world, { x: 0.7, y: 2.55, ry: -0.5 });
     figure(world, -2.2, 1.0, { h: 3.3, face: 'shock', turn: 0.55 });
@@ -73,6 +73,18 @@ const arts = {
       const b = box(cw, 0.36, 0.03, mine ? K.blue : '#dcd9d0');
       b.position.set(mine ? 0.28 : -0.3, 1.05 - i * 0.44, 0.1);
       b.userData.at = i;
+      // the message itself, on a canvas texture across the bubble (the box alone is a blank pill)
+      if (THREE) {
+        const cv = document.createElement('canvas'); cv.width = 512; cv.height = 128;
+        const x = cv.getContext('2d');
+        x.fillStyle = mine ? '#ffffff' : '#1b1b1b';
+        x.textAlign = 'center'; x.textBaseline = 'middle';
+        x.font = `600 ${Math.min(50, Math.floor(450 / Math.max(6, m.length * 0.5)))}px Inter, Archivo, sans-serif`;
+        x.fillText(m, 256, 66);
+        const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+        const plane = new THREE.Mesh(new THREE.PlaneGeometry(cw * 0.94, cw * 0.94 * 0.25), new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
+        plane.position.z = 0.021; b.add(plane);
+      }
       ph.add(b);
     });
     world.userData.phone = ph;

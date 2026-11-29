@@ -1,0 +1,79 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "title": "Why Does Embarrassment Replay in Your Head?",
+  "kicker": "YOUR BRAIN AT 2 AM",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHAT-IF EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "You said one weird thing at lunch. Ten words. It took two seconds.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "You said one weird thing at lunch.", "size": 104, "face": "flat" },
+        { "on": "two", "art": "stage", "people": [{ "face": "flat", "say": "Ten words." }] }
+      ]
+    },
+    {
+      "line": "Nine hours later, your brain is still playing it.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [100, 96, 88, 80, 74], "num": "9 HRS", "label": "SINCE LUNCH" },
+        { "on": "playing", "art": "stage", "people": [{ "face": "sad", "h": 3.4 }] }
+      ]
+    },
+    {
+      "line": "It replays the exact face you made, at double speed.",
+      "shots": [
+        { "on": 0, "art": "phone", "chat": ["did i say that out loud", "why did i say that", "everyone saw"] },
+        { "on": "speed", "art": "phone", "zoom": 0.82, "chat": ["did i say that out loud", "why did i say that", "everyone saw", "still thinking about it"] }
+      ]
+    },
+    {
+      "line": "And it is sure that everyone else remembers it too.",
+      "shots": [
+        { "on": 0, "art": "crowd", "rows": 1, "cols": 5 },
+        { "on": "too", "art": "crowd", "rows": 2, "cols": 6 }
+      ]
+    },
+    {
+      "line": "They do not. People wore an embarrassing shirt into a room of strangers.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "shock", "say": "Barry Manilow?" }] },
+        { "on": "room", "art": "crowd", "rows": 1, "cols": 4 }
+      ]
+    },
+    {
+      "line": "They guessed forty six percent would notice.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [100, 46], "num": "46%", "label": "THEIR GUESS" }
+      ]
+    },
+    {
+      "line": "Twenty three percent did. Half.",
+      "shots": [
+        { "on": 0, "art": "chart", "bars": [100, 46, 23], "num": "23%", "label": "ACTUALLY NOTICED" },
+        { "on": "Half", "art": "word", "text": "HALF", "size": 200 }
+      ]
+    },
+    {
+      "line": "The replay is not punishment. It is your brain rehearsing how to stay in the group.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "sad", "say": "I will do better." }, { "face": "happy", "turn": -0.25 }] },
+        { "on": "group", "art": "tower" }
+      ]
+    },
+    {
+      "line": "Which line do you still replay? Tell me below.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Which line do you replay?", "size": 112, "face": "sad" },
+        { "on": "Tell", "art": "title", "text": "Which line?", "size": 140, "face": "sad" }
+      ]
+    }
+  ]
+}

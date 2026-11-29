@@ -1,0 +1,70 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 016",
+  "title": "Can You Win a Game Using Only One Button?",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "One button. It does one thing: it swaps you with the nearest wall.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "1", "label": "BUTTON", "body": "Swap with the nearest wall." }
+      ]
+    },
+    {
+      "line": "The room has five walls and one door.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE ROOM", "towers": [[140, 1180, 150], [320, 1180, 150], [560, 1180, 150], [800, 1180, 150], [960, 1120, 120]], "bugX": 540, "bugY": 700, "pause": "FIVE WALLS. ONE DOOR." }
+      ]
+    },
+    {
+      "line": "Press once, and you are inside the wall.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 1, "pegs": [[540, 520], [420, 900]], "label": "PRESS 1" }
+      ]
+    },
+    {
+      "line": "Press twice, and you are through it.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 2, "pegs": [[420, 900], [760, 520]], "label": "PRESS 2" }
+      ]
+    },
+    {
+      "line": "The door is not a door. It is the sixth wall.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE DOOR", "towers": [[880, 700, 160]], "bugX": 540, "bugY": 760, "pause": "SIXTH WALL", "path": false }
+      ]
+    },
+    {
+      "line": "So you swap into the door, not through it.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 5, "pegs": [[880, 700], [540, 700]], "label": "SWAP INTO IT" }
+      ]
+    },
+    {
+      "line": "That is the whole solution. Six presses.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "x6", "statLabel": "PRESSES", "stat": "6", "label": "ONE BUTTON" }
+      ]
+    },
+    {
+      "line": "One button. One rule. Five walls too many.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "5", "label": "WALLS TOO MANY", "body": "One button is enough." }
+      ]
+    },
+    {
+      "line": "What is your first press? Tell me.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "YOUR FIRST PRESS?", "towers": [[150, 1180, 130]], "bugX": 700, "bugY": 820, "pause": "COMMENT BELOW" }
+      ]
+    }
+  ]
+}

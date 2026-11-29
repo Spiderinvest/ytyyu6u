@@ -15,6 +15,20 @@ one now has a production engine, a packaging pack and a finished demo short in t
 Research behind the packs — what the six channels do, what the large channels in each niche do, and which
 mechanics are actually supported by sources — is in [RESEARCH.md](RESEARCH.md).
 
+The slate for the week of 30 November 2026 (14 shorts, two a day, with titles, descriptions, pinned comments and
+the rules for deciding what becomes a longer video) is in [WEEK-2026-11-30.md](WEEK-2026-11-30.md).
+
+Each released episode lives in its own folder, `channels/<name>/episodes/<date-slug>/`, with the story, its voice
+track, its stills and its render. The `story.json` / `story3d.json` at the channel root are the original demos.
+Voice and render run from inside the episode folder:
+
+```bash
+cd channels/historycaps/episodes/2026-11-30-war38
+node ../../../../engines/flat/voice.mjs make --provider free --speed 1.4
+node ../../../../engines/flat/render.mjs stills --channel channels/historycaps/episodes/2026-11-30-war38 --res 720
+node ../../../../engines/flat/render.mjs video  --channel channels/historycaps/episodes/2026-11-30-war38 --res 720
+```
+
 ## What "an engine" means here
 
 Two things, and both are in the folder:
@@ -38,6 +52,7 @@ small enough to do three times in an evening.
 channels/<name>/channel.json   the pack: format, hooks, titles, thumbnail, cadence, KPIs, guardrails
 channels/<name>/story.json     the episode: beats, lines, pictures (the 2D cut)
 channels/<name>/story3d.json   the same episode for the 3D renderer ("view": "3d", a skins3d skin)
+channels/<name>/episodes/<date-slug>/story.json   one folder per released episode (its own voice/, out/, stills/)
 channels/<name>/voice/         voice.mp3, timing.json (made by voice.mjs; not committed)
 channels/<name>/out/video.mp4  the render (not committed; the published copy lives in shorts/)
 channels/<name>/out-3d/        the same for story3d.json (not committed)

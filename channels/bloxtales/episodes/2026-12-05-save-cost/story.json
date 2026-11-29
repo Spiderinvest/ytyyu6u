@@ -1,0 +1,371 @@
+{
+  "kind": "heartfelt",
+  "title": "In This World, Saving a Friend Costs You Everything",
+  "premise": "In this world every rescue is paid for by the rescuer, and one friend decides to pay it back.",
+  "device": "rescue",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free"
+  },
+  "keys": [
+    "save",
+    "bag",
+    "name",
+    "house",
+    "slips",
+    "fine"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: pays for every rescue with something he owns"
+    },
+    {
+      "name": "friend",
+      "preset": "brother",
+      "why": "the friend who keeps slipping, and pays it all back"
+    }
+  ],
+  "places": [
+    {
+      "name": "the cliff",
+      "lines": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "build": "world:hills"
+    },
+    {
+      "name": "the house",
+      "lines": [
+        4,
+        7,
+        8,
+        9
+      ],
+      "build": "building:house:living"
+    },
+    {
+      "name": "the porch",
+      "lines": [
+        10
+      ],
+      "build": "city:house"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, saving a friend costs you something real.",
+      "place": "the cliff",
+      "see": "Two kids stand on a green hill above a drop and look down at it",
+      "how": [
+        "establish"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "determined",
+            "friend": "happy"
+          },
+          "does": "we stand on the hill and look over the edge"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "My friend slips on the cliff. I pull him up, and my bag is gone.",
+      "place": "the cliff",
+      "see": "The friend falls at the edge and the kid grabs his arm and pulls him back",
+      "how": [
+        "cause",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "scared",
+            "me": "shock"
+          },
+          "does": "my friend slips at the edge and I grab his arm"
+        },
+        {
+          "on": "gone",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand up with empty hands and look at my shoulder"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "He slips again. I pull him up, and my name is gone.",
+      "place": "the cliff",
+      "see": "The friend slips a second time and the kid pulls him up, then reads the empty space above his own head",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "scared",
+            "me": "determined"
+          },
+          "does": "my friend slips again and I drag him back onto the grass"
+        },
+        {
+          "on": "gone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I look up above my own head and there is nothing there"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Nobody can say it. Not even me.",
+      "place": "the house",
+      "see": "The kid sits on a sofa and opens his mouth and nothing comes out",
+      "how": [
+        "reaction",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I sit on the sofa and start to say my own name and stop"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "He slips a third time. I look at the drop for a long time.",
+      "place": "the cliff",
+      "see": "The friend hangs at the edge of the hill and the kid stands still above him",
+      "how": [
+        "hold",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "scared",
+            "me": "blank"
+          },
+          "does": "my friend hangs at the edge and I stand over him without moving"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I pull him up. The game takes my house.",
+      "place": "the cliff",
+      "see": "The kid pulls his friend up and then looks at the empty place where his house was",
+      "how": [
+        "action",
+        "empty"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "cry",
+            "me": "sad"
+          },
+          "does": "I pull my friend up and he holds onto my arm"
+        },
+        {
+          "on": "house",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stand on the hill and look at the empty grass where my house was"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So we live at his house now. He says it is fine.",
+      "place": "the house",
+      "see": "The two kids sit on a sofa in the friend's house and the friend shrugs",
+      "how": [
+        "establish",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "sad",
+            "friend": "happy"
+          },
+          "does": "we sit on the sofa in his living room and he shrugs at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then he slips on purpose. He pulls me up instead.",
+      "place": "the house",
+      "see": "The friend drops off the sofa on purpose and pulls the kid up by the arm",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "determined",
+            "me": "shock"
+          },
+          "does": "my friend drops onto the floor on purpose and grabs my arm"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Now he has nothing. We sit outside, and he says it is fine.",
+      "place": "the house",
+      "see": "The two kids sit on the floor of an empty room",
+      "how": [
+        "empty",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "sad",
+            "friend": "happy"
+          },
+          "does": "we sit on the floor of an empty room and he nods at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Comment what you would have paid.",
+      "place": "the porch",
+      "see": "The two kids sit on the steps outside a house and the kid points at the camera",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I point at the camera from the steps"
+        },
+        {
+          "on": "paid",
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "determined",
+            "friend": "happy"
+          },
+          "does": "we sit side by side on the steps outside the house"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}
