@@ -1,0 +1,156 @@
+{
+  "channel": "HistoryCaps",
+  "slug": "the-run",
+  "title": "Seven Days That Should Not Have Worked",
+  "file": "longs/historycaps-the-run.mp4",
+  "seconds": 350.29,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:41:20.222Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 53.39,
+      "kind": "intro"
+    },
+    {
+      "label": "The War That Lasted 38 Minutes",
+      "start": 53.39,
+      "seconds": 27.88,
+      "kind": "chapter"
+    },
+    {
+      "label": "Australia Lost a War to 20,000 Birds",
+      "start": 81.27,
+      "seconds": 42.88,
+      "kind": "chapter"
+    },
+    {
+      "label": "The Man Who Sold the Eiffel Tower Twice",
+      "start": 124.15,
+      "seconds": 43.15,
+      "kind": "chapter"
+    },
+    {
+      "label": "France Had a Text Message in 1794",
+      "start": 167.3,
+      "seconds": 29.06,
+      "kind": "chapter"
+    },
+    {
+      "label": "DAY 04 - A Wave of Molasses Broke Boston",
+      "start": 196.36,
+      "seconds": 37.78,
+      "kind": "chapter"
+    },
+    {
+      "label": "DAY 05 - The Smell So Bad Parliament Left the Building",
+      "start": 234.14,
+      "seconds": 41.7,
+      "kind": "chapter"
+    },
+    {
+      "label": "DAY 06 - Thirty Students Dug Under the Berlin Wall",
+      "start": 275.84,
+      "seconds": 43.44,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 319.28,
+      "seconds": 30.97,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Seven Days That Should Not Have Worked",
+    "description": "Seven days from HistoryCaps, in the order they went out: a war that lasted thirty-eight minutes, a tower sold twice, a wave of molasses, the smell that emptied Parliament, twenty thousand emus, a message in 1794, and thirty students under the Berlin Wall.\n\nEvery number on screen has a source. The sources for each story sit on that story's own video, and the full list for this cut is under the chapters below.\n\nChapters\n0:00 Opening\n0:53 The War That Lasted 38 Minutes\n1:21 Australia Lost a War to 20,000 Birds\n2:04 The Man Who Sold the Eiffel Tower Twice\n2:47 France Had a Text Message in 1794\n3:16 DAY 04 - A Wave of Molasses Broke Boston\n3:54 DAY 05 - The Smell So Bad Parliament Left the Building\n4:36 DAY 06 - Thirty Students Dug Under the Berlin Wall\n5:19 Close\n\n#history #historyfacts #documentary",
+    "tags": [
+      "history",
+      "history facts",
+      "weird history",
+      "true story",
+      "documentary",
+      "boston molasses",
+      "berlin wall",
+      "great stink",
+      "eiffel tower",
+      "emu war",
+      "zanzibar"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 53.39,
+        "kind": "intro"
+      },
+      {
+        "label": "The War That Lasted 38 Minutes",
+        "start": 53.39,
+        "seconds": 27.88,
+        "kind": "chapter"
+      },
+      {
+        "label": "Australia Lost a War to 20,000 Birds",
+        "start": 81.27,
+        "seconds": 42.88,
+        "kind": "chapter"
+      },
+      {
+        "label": "The Man Who Sold the Eiffel Tower Twice",
+        "start": 124.15,
+        "seconds": 43.15,
+        "kind": "chapter"
+      },
+      {
+        "label": "France Had a Text Message in 1794",
+        "start": 167.3,
+        "seconds": 29.06,
+        "kind": "chapter"
+      },
+      {
+        "label": "DAY 04 - A Wave of Molasses Broke Boston",
+        "start": 196.36,
+        "seconds": 37.78,
+        "kind": "chapter"
+      },
+      {
+        "label": "DAY 05 - The Smell So Bad Parliament Left the Building",
+        "start": 234.14,
+        "seconds": 41.7,
+        "kind": "chapter"
+      },
+      {
+        "label": "DAY 06 - Thirty Students Dug Under the Berlin Wall",
+        "start": 275.84,
+        "seconds": 43.44,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 319.28,
+        "seconds": 30.97,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "DAY 01, the 38-minute war: the war's own cut (shorts/historycaps-war38.mp4); the source list is in that video's description.",
+    "Australia and the emus: that cut's description lists the sources it used.",
+    "The Eiffel Tower sold twice: that cut's description lists the sources it used.",
+    "France's 1794 semaphore: Chronik der Mauer is not the source here - the description of shorts/historycaps-semaphore.mp4 carries the Chappe material.",
+    "DAY 04, Boston molasses: the sources are in that cut's description (the molasses flood's own accounts).",
+    "DAY 05, the Great Stink: Hansard, 11 June 1858; Thames Water and the London Museum.",
+    "DAY 06, Tunnel 29: Chronik der Mauer; the Berliner Zeitung; Cicero; the US National Archives account."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already say on screen: every number, date and claim in them appears in a chapter of this same video.",
+    "The first four cuts went out before the run number existed, so their footers carry no number; the open says that on screen instead of pretending the count covers them.",
+    "Chapters are the channel's published cuts, in the order they went out - no cut was re-rendered to make this."
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "_notes": "The long-form spec for Sticklabs. engines/flat/longform.mjs build reads it: the open and the close are ordinary stick3d stories (same voice, same footer, same white studio), and the chapters are the channel's own cuts in the order they went out. The open and the close add no fact the chapters do not already say on screen - see the notes block at the bottom.",
+  "channel": "Sticklabs",
+  "slug": "question-run",
+  "file": "sticklabs-question-run.mp4",
+  "speed": 1.55,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "view": "3d",
+      "skin": "stick3d",
+      "channel": "STICKLABS",
+      "handle": "@Sticklabsss",
+      "run": "QUESTION 04-06",
+      "kicker": "EIGHT QUESTIONS. IN ORDER.",
+      "title": "Eight Questions, In Order",
+      "mood": "stick",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW WHY EVERY DAY",
+      "voice": {
+        "provider": "free",
+        "id": "en-US-AriaNeural"
+      },
+      "beats": [
+        {
+          "line": "Eight questions about the thing behind your eyes. Not one of them is trivia.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "text": "Eight questions.",
+              "size": 132,
+              "face": "flat"
+            }
+          ]
+        },
+        {
+          "line": "Why you still replay one sentence from lunch, nine hours later.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "people": [
+                {
+                  "face": "sad",
+                  "say": "Ten words."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": "Why one year felt enormous at seven, and almost nothing at forty.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "people": [
+                {
+                  "face": "shock",
+                  "say": "Already?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": "Why you read the same four lines five times and store none of it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "FIVE TIMES",
+              "size": 148
+            }
+          ]
+        },
+        {
+          "line": "Why you clean your room instead of starting the thing you actually want to do.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "people": [
+                {
+                  "face": "flat",
+                  "say": "I will start tomorrow."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": "Why five people can call the video good and one can still ruin your midnight.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "chart",
+              "bars": [
+                100,
+                96,
+                88,
+                80,
+                74
+              ],
+              "num": "ONE",
+              "label": "STILL THINKING ABOUT IT"
+            }
+          ]
+        },
+        {
+          "line": "Why every group chat has the same five people, and one of them is you.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "crowd",
+              "rows": 1,
+              "cols": 5
+            }
+          ]
+        },
+        {
+          "line": "And why one day without the internet ends with everyone knocking on doors.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "ONE DAY",
+              "size": 160
+            }
+          ]
+        },
+        {
+          "line": "Then the what-if: one whole day where nobody on Earth can lie.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "people": [
+                {
+                  "face": "shock",
+                  "say": "It was me."
+                },
+                {
+                  "face": "shock",
+                  "say": "I know.",
+                  "turn": -0.26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": "Eight questions, in the order they went out. Three of them carry a number in the corner; the first five went out before the count started.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "title",
+              "text": "In order",
+              "size": 140,
+              "face": "flat"
+            }
+          ]
+        },
+        {
+          "line": "No new finding is invented for this cut. If a name or a number appears, it is already on screen in its chapter.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "ON SCREEN",
+              "size": 148
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "clip": "shorts/sticklabs-cringe.mp4",
+      "label": "Why Does Embarrassment Replay in Your Head"
+    },
+    {
+      "clip": "shorts/sticklabs-internet-day.mp4",
+      "label": "What If the Internet Died for 24 Hours"
+    },
+    {
+      "clip": "shorts/sticklabs-group-chat.mp4",
+      "label": "Every Group Chat Has These 5 People"
+    },
+    {
+      "clip": "shorts/sticklabs-truth-day-3d.mp4",
+      "label": "What If Nobody Could Lie for One Day"
+    },
+    {
+      "clip": "shorts/sticklabs-procrastination.mp4",
+      "label": "Why Do We Procrastinate on Things We Love"
+    },
+    {
+      "clip": "shorts/sticklabs-time-speeds-up.mp4",
+      "label": "QUESTION 04 - Why Does Time Speed Up as You Get Older"
+    },
+    {
+      "clip": "shorts/sticklabs-rereading.mp4",
+      "label": "QUESTION 05 - Why Do You Read the Same Line Five Times"
+    },
+    {
+      "clip": "shorts/sticklabs-one-bad-comment.mp4",
+      "label": "QUESTION 06 - Why Does One Bad Comment Erase Five Good Ones"
+    }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "view": "3d",
+      "skin": "stick3d",
+      "channel": "STICKLABS",
+      "handle": "@Sticklabsss",
+      "run": "QUESTION 04-06",
+      "kicker": "EIGHT QUESTIONS. IN ORDER.",
+      "title": "The Run, So Far",
+      "mood": "stick",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW WHY EVERY DAY",
+      "voice": {
+        "provider": "free",
+        "id": "en-US-AriaNeural"
+      },
+      "beats": [
+        {
+          "line": "That is eight questions, and not one of them had a trick answer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "EIGHT FOR EIGHT",
+              "size": 140
+            }
+          ]
+        },
+        {
+          "line": "The replay after lunch is not punishment. It is your brain rehearsing how to stay in the group.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "people": [
+                {
+                  "face": "sad",
+                  "say": "Not punishment."
+                },
+                {
+                  "face": "happy",
+                  "turn": -0.26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": "The reread is not the failure either. It is the repair.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "THE REPAIR",
+              "size": 150
+            }
+          ]
+        },
+        {
+          "line": "And the year is not faster. There is just less of it worth remembering.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "NOT FASTER",
+              "size": 150
+            }
+          ]
+        },
+        {
+          "line": "If you only rewatch one, pick the one about the thing you are avoiding. Then tell me which line you still replay, below.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "title",
+              "text": "Which one?",
+              "size": 150,
+              "face": "smug"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Eight Questions About Your Brain, In Order",
+    "description": "Eight questions from Sticklabs, in the order they went out: the sentence you replay from lunch, a year that felt enormous at seven, the line you read five times, the thing you are avoiding, the one comment that outlasts five good ones, the five people in every group chat, a day without the internet, and a day nobody could lie.\n\nEach chapter is its own short and gives its own answer on screen, in about twenty-five seconds. Nothing is answered here.\n\nChapters\n{{chapters}}\n\n#psychology #brain #humanbehavior #why",
+    "tags": [
+      "psychology",
+      "brain",
+      "why do we",
+      "human behavior",
+      "psychology facts",
+      "what if",
+      "negativity bias",
+      "procrastination",
+      "memory",
+      "stick figures",
+      "sticklabs"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "Chapter 1, embarrassment: the shirt experiment and the 46% / 23% numbers are stated on screen in that cut.",
+    "Chapter 2, the internet: a hypothetical, not a study - nothing in it is presented as a finding.",
+    "Chapter 3, group chats: observational comedy, no study claimed.",
+    "Chapter 4, truth day: a hypothetical, no study claimed.",
+    "Chapter 5, procrastination: short term mood repair is named on screen in that cut.",
+    "Chapter 6, time: Paul Janet, 1897, is named on screen in that cut; the 20% and 2% are its arithmetic, not a new source.",
+    "Chapter 7, rereading: mindless reading is named on screen in that cut.",
+    "Chapter 8, bad comments: negativity bias and the review of the research are named on screen in that cut."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already say on screen: every claim in them is a line from one of the eight chapters.",
+    "Five chapters went out before the run number existed and carry no number in the corner; the open says that on screen instead of pretending the count covers them.",
+    "Chapters are the channel's published cuts in the order they went out - no cut was re-rendered to make this."
+  ]
+}

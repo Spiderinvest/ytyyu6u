@@ -1,0 +1,89 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "run": "PUZZLE 015-019",
+  "title": "The Run, So Far",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.2,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "Eight boards, easiest to hardest, and the last two are the ones that need a pen.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "8/8",
+          "label": "DONE",
+          "body": "Eight boards."
+        }
+      ]
+    },
+    {
+      "line": "Every one of them had one solution, and it was drawn, not described.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 1,
+          "countLabel": "SOLUTION",
+          "label": "ONE PER BOARD"
+        }
+      ]
+    },
+    {
+      "line": "One new puzzle goes up on this channel, numbered, with the answer drawn on screen.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "NEXT",
+          "label": "ONE AT A TIME",
+          "body": "Numbered. Answer drawn."
+        }
+      ]
+    },
+    {
+      "line": "Which one did you refuse to draw? Put it in the comments.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "prompt": "YOUR FIRST LINE?",
+          "towers": [
+            [
+              150,
+              1180,
+              130
+            ]
+          ],
+          "bugX": 700,
+          "bugY": 820,
+          "pause": "COMMENT BELOW"
+        }
+      ]
+    },
+    {
+      "line": "The run is in the corner of every one of them. Start at the top.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "015-019",
+          "label": "THE RUN",
+          "body": "Start at the top."
+        }
+      ]
+    }
+  ]
+}

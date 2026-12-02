@@ -27,6 +27,11 @@ before adding a scene.
 The fortnight of 2-13 December - what is ready, the 3 December scheduling collision and the seven days of next week
 that still need cuts - is in [WEEK-2026-12-02.md](WEEK-2026-12-02.md).
 
+Every channel now has a long-form cut: a new cold open, its own cuts in run order as chapters, and a close, built by
+`engines/flat/longform.mjs` from `channels/<name>/longform.json`. The eight cuts, the builder and their limits are in
+[LONG-FORM.md](LONG-FORM.md). What actually went live on 2 December - and what is uploaded but still private - is in
+[UPLOAD-2026-12-02.json](UPLOAD-2026-12-02.json).
+
 ## Posting cadence - the rule for every channel
 
 - **Two uploads per channel per day, maximum.** Two is the ceiling, not a target: no batch posting, no third

@@ -1,0 +1,111 @@
+{
+  "channel": "BloxTales",
+  "slug": "worlds-in-order",
+  "title": "Every World So Far, In Order",
+  "file": "longs/bloxtales-worlds-in-order.mp4",
+  "seconds": 142.87,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:57:47.690Z",
+  "chapters": [
+    {
+      "label": "The cake test (the channel's first cut)",
+      "start": 0,
+      "seconds": 25.89,
+      "kind": "chapter"
+    },
+    {
+      "label": "There Is a Player Who Is Not on the List",
+      "start": 25.89,
+      "seconds": 21.79,
+      "kind": "chapter"
+    },
+    {
+      "label": "Every Server Already Knows Your Name",
+      "start": 47.68,
+      "seconds": 23.16,
+      "kind": "chapter"
+    },
+    {
+      "label": "Every Ball You Throw Comes Back To You",
+      "start": 70.84,
+      "seconds": 21.49,
+      "kind": "chapter"
+    },
+    {
+      "label": "Saving a Friend Costs You Everything",
+      "start": 92.33,
+      "seconds": 23.27,
+      "kind": "chapter"
+    },
+    {
+      "label": "WORLD 01 - You Stand Up When Someone Says Your Name",
+      "start": 115.6,
+      "seconds": 27.23,
+      "kind": "chapter"
+    }
+  ],
+  "packaging": {
+    "title": "Every World So Far, In Order",
+    "description": "Six worlds from BloxTales, back to back, in the order they were made: a cake test, a player who is not on the list, a server that already knows your name, a ball that comes back, a friend worth saving, and the rule about your name.\n\nEach world is one rule. Watch them in order and the town starts to make sense.\n\nChapters\n0:00 The cake test (the channel's first cut)\n0:26 There Is a Player Who Is Not on the List\n0:48 Every Server Already Knows Your Name\n1:11 Every Ball You Throw Comes Back To You\n1:32 Saving a Friend Costs You Everything\n1:56 WORLD 01 - You Stand Up When Someone Says Your Name\n\n#roblox #story #robloxtales",
+    "tags": [
+      "roblox",
+      "roblox story",
+      "in this world",
+      "roblox animation",
+      "roblox shorts",
+      "story",
+      "bloxtales",
+      "roblox edit"
+    ],
+    "categoryId": "20",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "The cake test (the channel's first cut)",
+        "start": 0,
+        "seconds": 25.89,
+        "kind": "chapter"
+      },
+      {
+        "label": "There Is a Player Who Is Not on the List",
+        "start": 25.89,
+        "seconds": 21.79,
+        "kind": "chapter"
+      },
+      {
+        "label": "Every Server Already Knows Your Name",
+        "start": 47.68,
+        "seconds": 23.16,
+        "kind": "chapter"
+      },
+      {
+        "label": "Every Ball You Throw Comes Back To You",
+        "start": 70.84,
+        "seconds": 21.49,
+        "kind": "chapter"
+      },
+      {
+        "label": "Saving a Friend Costs You Everything",
+        "start": 92.33,
+        "seconds": 23.27,
+        "kind": "chapter"
+      },
+      {
+        "label": "WORLD 01 - You Stand Up When Someone Says Your Name",
+        "start": 115.6,
+        "seconds": 27.23,
+        "kind": "chapter"
+      }
+    ]
+  },
+  "sources": [
+    "Every world is drawn by roblox-shorts/, the channel's own engine; nothing in this cut is borrowed footage."
+  ],
+  "notes": [
+    "Chapters only: no cold open and no close, because roblox-shorts renders roughly a minute of wall time per second of video and the assembled cut is already two and a half minutes.",
+    "The six cuts are unchanged; the assembler re-encodes them once at crf 25 and normalises them to 720x1280, 30 fps, AAC 48 kHz mono.",
+    "WORLD 01 is the only numbered cut; the five before it went out before the run number existed."
+  ]
+}

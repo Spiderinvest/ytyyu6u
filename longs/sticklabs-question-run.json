@@ -1,0 +1,169 @@
+{
+  "channel": "Sticklabs",
+  "slug": "question-run",
+  "title": "Eight Questions About Your Brain, In Order",
+  "file": "longs/sticklabs-question-run.mp4",
+  "seconds": 251.67,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T13:08:46.957Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 35.72,
+      "kind": "intro"
+    },
+    {
+      "label": "Why Does Embarrassment Replay in Your Head",
+      "start": 35.72,
+      "seconds": 24.14,
+      "kind": "chapter"
+    },
+    {
+      "label": "What If the Internet Died for 24 Hours",
+      "start": 59.86,
+      "seconds": 25.33,
+      "kind": "chapter"
+    },
+    {
+      "label": "Every Group Chat Has These 5 People",
+      "start": 85.19,
+      "seconds": 22.62,
+      "kind": "chapter"
+    },
+    {
+      "label": "What If Nobody Could Lie for One Day",
+      "start": 107.81,
+      "seconds": 18.73,
+      "kind": "chapter"
+    },
+    {
+      "label": "Why Do We Procrastinate on Things We Love",
+      "start": 126.54,
+      "seconds": 25.55,
+      "kind": "chapter"
+    },
+    {
+      "label": "QUESTION 04 - Why Does Time Speed Up as You Get Older",
+      "start": 152.09,
+      "seconds": 28.54,
+      "kind": "chapter"
+    },
+    {
+      "label": "QUESTION 05 - Why Do You Read the Same Line Five Times",
+      "start": 180.63,
+      "seconds": 28.42,
+      "kind": "chapter"
+    },
+    {
+      "label": "QUESTION 06 - Why Does One Bad Comment Erase Five Good Ones",
+      "start": 209.05,
+      "seconds": 24.58,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 233.63,
+      "seconds": 17.95,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Eight Questions About Your Brain, In Order",
+    "description": "Eight questions from Sticklabs, in the order they went out: the sentence you replay from lunch, a year that felt enormous at seven, the line you read five times, the thing you are avoiding, the one comment that outlasts five good ones, the five people in every group chat, a day without the internet, and a day nobody could lie.\n\nEach chapter is its own short and gives its own answer on screen, in about twenty-five seconds. Nothing is answered here.\n\nChapters\n0:00 Opening\n0:36 Why Does Embarrassment Replay in Your Head\n0:60 What If the Internet Died for 24 Hours\n1:25 Every Group Chat Has These 5 People\n1:48 What If Nobody Could Lie for One Day\n2:07 Why Do We Procrastinate on Things We Love\n2:32 QUESTION 04 - Why Does Time Speed Up as You Get Older\n3:01 QUESTION 05 - Why Do You Read the Same Line Five Times\n3:29 QUESTION 06 - Why Does One Bad Comment Erase Five Good Ones\n3:54 Close\n\n#psychology #brain #humanbehavior #why",
+    "tags": [
+      "psychology",
+      "brain",
+      "why do we",
+      "human behavior",
+      "psychology facts",
+      "what if",
+      "negativity bias",
+      "procrastination",
+      "memory",
+      "stick figures",
+      "sticklabs"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 35.72,
+        "kind": "intro"
+      },
+      {
+        "label": "Why Does Embarrassment Replay in Your Head",
+        "start": 35.72,
+        "seconds": 24.14,
+        "kind": "chapter"
+      },
+      {
+        "label": "What If the Internet Died for 24 Hours",
+        "start": 59.86,
+        "seconds": 25.33,
+        "kind": "chapter"
+      },
+      {
+        "label": "Every Group Chat Has These 5 People",
+        "start": 85.19,
+        "seconds": 22.62,
+        "kind": "chapter"
+      },
+      {
+        "label": "What If Nobody Could Lie for One Day",
+        "start": 107.81,
+        "seconds": 18.73,
+        "kind": "chapter"
+      },
+      {
+        "label": "Why Do We Procrastinate on Things We Love",
+        "start": 126.54,
+        "seconds": 25.55,
+        "kind": "chapter"
+      },
+      {
+        "label": "QUESTION 04 - Why Does Time Speed Up as You Get Older",
+        "start": 152.09,
+        "seconds": 28.54,
+        "kind": "chapter"
+      },
+      {
+        "label": "QUESTION 05 - Why Do You Read the Same Line Five Times",
+        "start": 180.63,
+        "seconds": 28.42,
+        "kind": "chapter"
+      },
+      {
+        "label": "QUESTION 06 - Why Does One Bad Comment Erase Five Good Ones",
+        "start": 209.05,
+        "seconds": 24.58,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 233.63,
+        "seconds": 17.95,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "Chapter 1, embarrassment: the shirt experiment and the 46% / 23% numbers are stated on screen in that cut.",
+    "Chapter 2, the internet: a hypothetical, not a study - nothing in it is presented as a finding.",
+    "Chapter 3, group chats: observational comedy, no study claimed.",
+    "Chapter 4, truth day: a hypothetical, no study claimed.",
+    "Chapter 5, procrastination: short term mood repair is named on screen in that cut.",
+    "Chapter 6, time: Paul Janet, 1897, is named on screen in that cut; the 20% and 2% are its arithmetic, not a new source.",
+    "Chapter 7, rereading: mindless reading is named on screen in that cut.",
+    "Chapter 8, bad comments: negativity bias and the review of the research are named on screen in that cut."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already say on screen: every claim in them is a line from one of the eight chapters.",
+    "Five chapters went out before the run number existed and carry no number in the corner; the open says that on screen instead of pretending the count covers them.",
+    "Chapters are the channel's published cuts in the order they went out - no cut was re-rendered to make this."
+  ]
+}

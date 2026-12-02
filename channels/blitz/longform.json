@@ -1,0 +1,140 @@
+{
+  "_notes": "The long-form spec for Blitzstudios. engines/flat/longform.mjs build reads it: the open and the close are ordinary arena3d stories (same voice, same footer, same neon HUD), and the chapters are the channel's own cuts in the order they went out.",
+  "channel": "Blitzstudios",
+  "slug": "prototype-run",
+  "file": "blitz-prototype-run.mp4",
+  "speed": 1.46,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "view": "3d",
+      "skin": "arena3d",
+      "channel": "BLITZSTUDIOS",
+      "handle": "@BLTZSTDIO",
+      "run": "PROTOTYPE 052-055",
+      "title": "Seven Builds, In Order",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+      "beats": [
+        {
+          "line": "Three RPM builds and four numbered prototypes. Every build goes out here, win or fail.",
+          "shots": [{ "on": 0, "art": "bike", "counter": 1, "counterLabel": "THE RUN", "label": "SEVEN BUILDS", "speed": 0.8 }]
+        },
+        {
+          "line": "Build one: no suspension, no tyre model, one line of code. Lean, and it follows.",
+          "shots": [{ "on": 0, "art": "bike", "counter": 1, "counterLabel": "RPM", "label": "ONE LINE OF CODE", "speed": 1.1, "lean": 0.9 }]
+        },
+        {
+          "line": "Nought to a hundred in two point one seconds, and the road building itself one tile ahead.",
+          "shots": [{ "on": 0, "art": "hud", "stat": "2.1 S", "statLabel": "0 TO 100", "speed": 1.8 }]
+        },
+        {
+          "line": "Build two was sound: one saw wave, a pitch curve, and a hole on every gear change.",
+          "shots": [{ "on": 0, "art": "hud", "label": "ONE SAW WAVE", "stat": "4,000", "statLabel": "RPM", "speed": 1.2 }]
+        },
+        {
+          "line": "Build three was yours. Wheelies or rain, and one vote to decide.",
+          "shots": [{ "on": 0, "art": "hud", "label": "OPTION A OR B", "body": "wheelies, or rain", "speed": 1 }]
+        },
+        {
+          "line": "Fifty two: the lift to floor four oh four, and the patch note that says it no longer exists.",
+          "shots": [{ "on": 0, "art": "elevator", "counter": 404, "counterLabel": "FLOOR", "label": "IT NO LONGER EXISTS" }]
+        },
+        {
+          "line": "Fifty three: the drill that had to stop at a hundred metres, and a ceiling painted like a floor.",
+          "shots": [{ "on": 0, "art": "mine", "counter": 100, "counterLabel": "METRES", "label": "IT HIT A FLOOR" }]
+        },
+        {
+          "line": "Fifty four: the road built one corner behind the bike, so every corner arrives before you see it.",
+          "shots": [{ "on": 0, "art": "bike", "counter": 54, "counterLabel": "PROTOTYPE", "label": "THE ROAD IS BEHIND YOU", "speed": 1.4 }]
+        },
+        {
+          "line": "Fifty five: press left, the bike goes right. The mirror is the level.",
+          "shots": [{ "on": 0, "art": "bike", "counter": 55, "counterLabel": "PROTOTYPE", "label": "INPUTS MIRRORED", "speed": 1.2, "lean": -2.2, "zoom": 1.4 }]
+        },
+        {
+          "line": "Seven builds, in the order they went out. The number is in the corner of every one.",
+          "shots": [{ "on": 0, "art": "city", "label": "IN ORDER" }]
+        },
+        {
+          "line": "Start anywhere. Each build is short, and each one breaks.",
+          "shots": [{ "on": 0, "art": "win", "text": "EACH ONE BREAKS" }]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "shorts/blitz-rpm-bike.mp4", "label": "RPM BUILD 01 - The Bike Has No Physics" },
+    { "clip": "shorts/blitz-rpm-sound.mp4", "label": "RPM BUILD 02 - The Bike Sounds Wrong" },
+    { "clip": "shorts/blitz-rpm-next.mp4", "label": "RPM BUILD 03 - Two Upgrades, You Pick One" },
+    { "clip": "shorts/blitz-floor-404.mp4", "label": "PROTOTYPE 052 - Floor 404 Is the Last Floor" },
+    { "clip": "shorts/blitz-deep-dig.mp4", "label": "PROTOTYPE 053 - How Deep Can You Dig" },
+    { "clip": "shorts/blitz-road-behind.mp4", "label": "PROTOTYPE 054 - The Road Builds Itself Behind Me" },
+    { "clip": "shorts/blitz-mirror.mp4", "label": "PROTOTYPE 055 - The Whole Game Is a Mirror" }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "view": "3d",
+      "skin": "arena3d",
+      "channel": "BLITZSTUDIOS",
+      "handle": "@BLTZSTDIO",
+      "run": "PROTOTYPE 052-055",
+      "title": "What the Run Broke",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+      "beats": [
+        {
+          "line": "Seven builds, and not one of them is a game yet.",
+          "shots": [{ "on": 0, "art": "city", "label": "NOT A GAME YET" }]
+        },
+        {
+          "line": "The bike still has no tyre model. The mirror still wins. The drill is still digging.",
+          "shots": [{ "on": 0, "art": "bike", "label": "STILL BROKEN", "speed": 1.3 }]
+        },
+        {
+          "line": "Every build was one rule, and every video was that rule being tested until it broke.",
+          "shots": [{ "on": 0, "art": "hud", "label": "ONE RULE PER BUILD", "body": "tested until it broke" }]
+        },
+        {
+          "line": "Fifty five prototypes in, the scariest thing in the game is still looking back.",
+          "shots": [{ "on": 0, "art": "bike", "counter": 55, "counterLabel": "PROTOTYPE", "label": "STILL LOOKING BACK", "speed": 1.1 }]
+        },
+        {
+          "line": "Comment what I break next. The one with the most comments gets built.",
+          "shots": [{ "on": 0, "art": "hud", "label": "WHAT DO I BREAK NEXT", "body": "comment it" }]
+        },
+        {
+          "line": "New build tomorrow, win or fail.",
+          "shots": [{ "on": 0, "art": "win", "text": "WIN OR FAIL" }]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Seven Builds, Every One Broken",
+    "description": "Seven builds from Blitzstudios, in the order they went out: three RPM bike builds, then prototypes 052 to 055 - the lift to floor 404, the drill that hits a ceiling painted like a floor, the road built one corner behind the bike, and the mirror that swaps left and right.\n\nEvery build goes out here, win or fail, numbered in the corner.\n\nChapters\n{{chapters}}\n\n#gamedev #indiegame #prototype",
+    "tags": ["gamedev", "indie game", "devlog", "game prototype", "physics game", "motorcycle game", "rpm", "game dev", "prototype build", "unity devlog"],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "No outside sources: every build in this cut is the channel's own prototype, and every number on screen comes from that build's own video."
+  ],
+  "notes": [
+    "The open and the close add no fact, number or claim the seven chapter cuts do not already say on screen - read from the episodes' own story.json lines.",
+    "The format promise (every build goes out, win or fail) is the channel's own posting rule from channels/blitz/channel.json, not a claim about how games or YouTube behave; it is stated as what this channel does.",
+    "Chapters are the channel's published cuts in the order they went out; nothing was re-rendered to make this.",
+    "Two chapters (052, 053) were drawn by the 2D arena skin when they shipped; the open and the close use arena3d, the skin the channel uses now."
+  ]
+}

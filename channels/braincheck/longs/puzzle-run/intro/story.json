@@ -1,0 +1,195 @@
+{
+  "skin": "quiz",
+  "channel": "BRAIN CHECK",
+  "handle": "@braincheckpuzzles",
+  "run": "PUZZLE 001-003",
+  "title": "Three Puzzles, In Order",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.7,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "Three puzzles. Ten seconds each. No hints, and no second try.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "all": true,
+          "tag": "THREE PUZZLES",
+          "note": "TEN SECONDS EACH"
+        }
+      ]
+    },
+    {
+      "line": "This channel has one rule. Nothing goes up until the answer has been checked by something other than me.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "tag": "THE RULE",
+          "note": "CHECKED BEFORE IT SHIPS"
+        }
+      ]
+    },
+    {
+      "line": "Checked by arithmetic, by a script, or by reading the pixels back out of the finished video.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "all": true,
+          "tag": "HOW IT IS CHECKED",
+          "note": "ARITHMETIC OR A SCRIPT"
+        }
+      ]
+    },
+    {
+      "line": "Give yourself ten seconds on each one. Pause if you need longer. Nobody here is timing you.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "time",
+          "note": "PAUSE IF YOU NEED LONGER"
+        }
+      ]
+    },
+    {
+      "line": "The first one is a sequence. Five numbers, and one gap at the end of the board.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "tag": "PUZZLE 001",
+          "note": "A SEQUENCE"
+        }
+      ]
+    },
+    {
+      "line": "The second is a board of thirty six triangles. One of them is the wrong way up.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            6,
+            6
+          ],
+          "all": true,
+          "tag": "PUZZLE 002",
+          "note": "ONE IS UPSIDE DOWN"
+        }
+      ]
+    },
+    {
+      "line": "The third is the one where your eyes lie to you, and they lie well.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            2
+          ],
+          "all": true,
+          "tag": "PUZZLE 003",
+          "note": "DO NOT TRUST YOUR EYES"
+        }
+      ]
+    },
+    {
+      "line": "Every answer is shown on screen, inside its own puzzle, after you have had your go.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "tag": "THE ANSWERS",
+          "note": "ON SCREEN, IN EACH PUZZLE"
+        }
+      ]
+    },
+    {
+      "line": "The answer is never in the description. That is on purpose.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "all": true,
+          "tag": "NOT IN THE DESCRIPTION",
+          "note": "ON PURPOSE"
+        }
+      ]
+    },
+    {
+      "line": "They are numbered 001 to 003, in the order they went out, in this video, in that order.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "tag": "IN ORDER",
+          "note": "001, 002, 003"
+        }
+      ]
+    },
+    {
+      "line": "Stay for the third one. It is the one people argue with the longest.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            3
+          ],
+          "all": true,
+          "tag": "STAY FOR THE THIRD",
+          "note": "THE ONE PEOPLE ARGUE WITH"
+        }
+      ]
+    },
+    {
+      "line": "Ten seconds. Go.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "time",
+          "note": "PUZZLE 001"
+        }
+      ]
+    }
+  ]
+}

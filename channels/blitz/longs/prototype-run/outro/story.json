@@ -1,0 +1,85 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "PROTOTYPE 052-055",
+  "title": "What the Run Broke",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-GuyNeural"
+  },
+  "beats": [
+    {
+      "line": "Seven builds, and not one of them is a game yet.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "city",
+          "label": "NOT A GAME YET"
+        }
+      ]
+    },
+    {
+      "line": "The bike still has no tyre model. The mirror still wins. The drill is still digging.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "label": "STILL BROKEN",
+          "speed": 1.3
+        }
+      ]
+    },
+    {
+      "line": "Every build was one rule, and every video was that rule being tested until it broke.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "label": "ONE RULE PER BUILD",
+          "body": "tested until it broke"
+        }
+      ]
+    },
+    {
+      "line": "Fifty five prototypes in, the scariest thing in the game is still looking back.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "PROTOTYPE",
+          "label": "STILL LOOKING BACK",
+          "speed": 1.1
+        }
+      ]
+    },
+    {
+      "line": "Comment what I break next. The one with the most comments gets built.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "label": "WHAT DO I BREAK NEXT",
+          "body": "comment it"
+        }
+      ]
+    },
+    {
+      "line": "New build tomorrow, win or fail.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "WIN OR FAIL"
+        }
+      ]
+    }
+  ]
+}

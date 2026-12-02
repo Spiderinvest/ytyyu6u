@@ -1,6 +1,9 @@
 # The run, as it stands
 
-Snapshot: 2 December 2026. The rule is [rule 3 in HOW-WE-RUN-IT.md](HOW-WE-RUN-IT.md); this file is the
+Snapshot: 2 December 2026, after the 2 December publishing pass (seven channels live, one each - the ids are in
+[UPLOAD-2026-12-02.json](UPLOAD-2026-12-02.json)).
+
+Snapshot before that pass: 2 December 2026. The rule is [rule 3 in HOW-WE-RUN-IT.md](HOW-WE-RUN-IT.md); this file is the
 ledger the number is counted from, so the next cut's number is never a guess. It is a snapshot, not a live
 counter - when a cut goes out, add it here in the same commit that writes the story.
 
@@ -10,13 +13,13 @@ Only uploaded cuts are counted. A cut that was written, voiced and blocked is no
 
 | channel | unit | uploaded so far | last number in use | the next cut gets |
 |---|---|---|---|---|
-| HistoryCaps | `DAY` | 3 - war38, emu war, Eiffel Tower | none (all three predate the rule) | `DAY 04` - molasses flood; `DAY 05` - the Great Stink and `DAY 06` - Tunnel 29 are built and wait behind it |
-| Sticklabs | `QUESTION` | 3 - embarrassment, internet day, group chat | none (all three predate the rule) | `QUESTION 04` - time speeding up; `QUESTION 05` - re-reading and `QUESTION 06` - one bad comment are built and wait behind it |
-| Were They Wrong? | `VERDICT` | 3 - abandoned trip, fridge lock, console cake | none (all three predate the rule) | `VERDICT 04` - landlord, `VERDICT 05` - car keys, `VERDICT 06` - the sublet |
-| Blitzstudios | `PROTOTYPE` | 5 - three RPM builds, floor 404, deep dig | `PROTOTYPE 053` | `PROTOTYPE 054` - the road behind you; `055` - the mirror is built and waits behind it |
-| Blitzstudios+ | `PUZZLE` | 3 - one button, snake walls, three doors | `017` (long-hop combo, not yet out) | `PUZZLE 017`, then `018` - nine dots, then `019` - the star |
-| BloxTales | `WORLD` | 4 - server list, server name, ball back, saving a friend | none | `WORLD 01` - the name rule, built and waiting |
-| Brain Check | `PUZZLE` | 2 - the sequence (30 Nov, 1,084 views) and 36 triangles (1 Dec, 1,073 views) | `PUZZLE 002` | `PUZZLE 003` - the checker shadow, built and waiting |
+| HistoryCaps | `DAY` | 4 - war38, emu war, Eiffel Tower, molasses | `DAY 04` (molasses, live 2 Dec) | `DAY 05` - the Great Stink (uploaded private, waiting on its slot); `DAY 06` - Tunnel 29 behind it |
+| Sticklabs | `QUESTION` | 4 - embarrassment, internet day, group chat, time speeding up | `QUESTION 04` (live 2 Dec) | `QUESTION 05` - re-reading; `QUESTION 06` - one bad comment behind it |
+| Were They Wrong? | `VERDICT` | 4 - abandoned trip, fridge lock, console cake, landlord | `VERDICT 04` (live 2 Dec) | `VERDICT 05` - car keys, `VERDICT 06` - the sublet, `VERDICT 07` - the nephew |
+| Blitzstudios | `PROTOTYPE` | 6 - three RPM builds, floor 404, deep dig, 054 | `PROTOTYPE 054` (live 2 Dec) | `PROTOTYPE 055` - the mirror, built |
+| Blitzstudios+ | `PUZZLE` | 4 - three doors, snake walls, one button, 017 | `PUZZLE 017` (live 2 Dec) | `PUZZLE 018` - nine dots (uploaded private, waiting on its slot), then `019` - the star |
+| BloxTales | `WORLD` | 5 - server list, server name, ball back, saving a friend, 01 | `WORLD 01` (live 2 Dec) | `WORLD 02` - not written yet |
+| Brain Check | `PUZZLE` | 3 - the sequence, 36 triangles, the checker shadow | `PUZZLE 003` (live 2 Dec) | `PUZZLE 004` - not written yet |
 | Wait, That Works?! | `TIP` | 0 (only the brand bumper) | none | `TIP 01` - built as a scripted plate only; it has no recorded demo, so it is not shippable |
 
 ## Cuts published before the rule

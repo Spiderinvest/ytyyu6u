@@ -111,7 +111,8 @@ window.FLAT.skins.demo = {
   },
   frame(ctx) {
     txt(ctx, S.script.handle ?? '@waitthatworks', 62, LY.foot, { f: 'Inter', s: 26, c: 'rgba(17,17,17,0.6)', weight: '800', track: 3 });
-    txt(ctx, 'ONE TAKE', 1018, LY.foot, { f: 'Inter', s: 24, c: 'rgba(17,17,17,0.6)', a: 'right', weight: '800', track: 4 });
+    // the right slot carries the run (TIP 01), like every other skin; the badge on the plate keeps ONE TAKE
+    txt(ctx, S.script.run ?? S.script.ep ?? 'ONE TAKE', 1018, LY.foot, { f: 'Inter', s: 24, c: 'rgba(17,17,17,0.6)', a: 'right', weight: '800', track: 4 });
   },
 };
 

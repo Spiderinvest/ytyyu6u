@@ -1,0 +1,155 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "PROTOTYPE 052-055",
+  "title": "Seven Builds, In Order",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-GuyNeural"
+  },
+  "beats": [
+    {
+      "line": "Three RPM builds and four numbered prototypes. Every build goes out here, win or fail.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 1,
+          "counterLabel": "THE RUN",
+          "label": "SEVEN BUILDS",
+          "speed": 0.8
+        }
+      ]
+    },
+    {
+      "line": "Build one: no suspension, no tyre model, one line of code. Lean, and it follows.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 1,
+          "counterLabel": "RPM",
+          "label": "ONE LINE OF CODE",
+          "speed": 1.1,
+          "lean": 0.9
+        }
+      ]
+    },
+    {
+      "line": "Nought to a hundred in two point one seconds, and the road building itself one tile ahead.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "stat": "2.1 S",
+          "statLabel": "0 TO 100",
+          "speed": 1.8
+        }
+      ]
+    },
+    {
+      "line": "Build two was sound: one saw wave, a pitch curve, and a hole on every gear change.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "label": "ONE SAW WAVE",
+          "stat": "4,000",
+          "statLabel": "RPM",
+          "speed": 1.2
+        }
+      ]
+    },
+    {
+      "line": "Build three was yours. Wheelies or rain, and one vote to decide.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "label": "OPTION A OR B",
+          "body": "wheelies, or rain",
+          "speed": 1
+        }
+      ]
+    },
+    {
+      "line": "Fifty two: the lift to floor four oh four, and the patch note that says it no longer exists.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "elevator",
+          "counter": 404,
+          "counterLabel": "FLOOR",
+          "label": "IT NO LONGER EXISTS"
+        }
+      ]
+    },
+    {
+      "line": "Fifty three: the drill that had to stop at a hundred metres, and a ceiling painted like a floor.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "mine",
+          "counter": 100,
+          "counterLabel": "METRES",
+          "label": "IT HIT A FLOOR"
+        }
+      ]
+    },
+    {
+      "line": "Fifty four: the road built one corner behind the bike, so every corner arrives before you see it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 54,
+          "counterLabel": "PROTOTYPE",
+          "label": "THE ROAD IS BEHIND YOU",
+          "speed": 1.4
+        }
+      ]
+    },
+    {
+      "line": "Fifty five: press left, the bike goes right. The mirror is the level.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "PROTOTYPE",
+          "label": "INPUTS MIRRORED",
+          "speed": 1.2,
+          "lean": -2.2,
+          "zoom": 1.4
+        }
+      ]
+    },
+    {
+      "line": "Seven builds, in the order they went out. The number is in the corner of every one.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "city",
+          "label": "IN ORDER"
+        }
+      ]
+    },
+    {
+      "line": "Start anywhere. Each build is short, and each one breaks.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "EACH ONE BREAKS"
+        }
+      ]
+    }
+  ]
+}

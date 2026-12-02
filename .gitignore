@@ -37,6 +37,12 @@ channels/*/episodes/*/out-3d/
 channels/*/episodes/*/voice/
 channels/*/episodes/*/stills/
 channels/*/episodes/*/stills-3d/
+
+# long-form parts: the story and the manifest are committed, the renders are rebuilt by longform.mjs
+channels/*/longs/*/*/out/
+channels/*/longs/*/*/out-3d/
+channels/*/longs/*/*/voice/
+channels/*/longs/*/*/stills/
 /freebuff-sites-build/
 
 # local Chrome libraries (no root on the VM)

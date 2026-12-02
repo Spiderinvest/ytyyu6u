@@ -1,0 +1,172 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "QUESTION 04-06",
+  "kicker": "EIGHT QUESTIONS. IN ORDER.",
+  "title": "Eight Questions, In Order",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural"
+  },
+  "beats": [
+    {
+      "line": "Eight questions about the thing behind your eyes. Not one of them is trivia.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "text": "Eight questions.",
+          "size": 132,
+          "face": "flat"
+        }
+      ]
+    },
+    {
+      "line": "Why you still replay one sentence from lunch, nine hours later.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "sad",
+              "say": "Ten words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Why one year felt enormous at seven, and almost nothing at forty.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "shock",
+              "say": "Already?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Why you read the same four lines five times and store none of it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "FIVE TIMES",
+          "size": 148
+        }
+      ]
+    },
+    {
+      "line": "Why you clean your room instead of starting the thing you actually want to do.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat",
+              "say": "I will start tomorrow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Why five people can call the video good and one can still ruin your midnight.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "chart",
+          "bars": [
+            100,
+            96,
+            88,
+            80,
+            74
+          ],
+          "num": "ONE",
+          "label": "STILL THINKING ABOUT IT"
+        }
+      ]
+    },
+    {
+      "line": "Why every group chat has the same five people, and one of them is you.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "crowd",
+          "rows": 1,
+          "cols": 5
+        }
+      ]
+    },
+    {
+      "line": "And why one day without the internet ends with everyone knocking on doors.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "ONE DAY",
+          "size": 160
+        }
+      ]
+    },
+    {
+      "line": "Then the what-if: one whole day where nobody on Earth can lie.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "shock",
+              "say": "It was me."
+            },
+            {
+              "face": "shock",
+              "say": "I know.",
+              "turn": -0.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Eight questions, in the order they went out. Three of them carry a number in the corner; the first five went out before the count started.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "title",
+          "text": "In order",
+          "size": 140,
+          "face": "flat"
+        }
+      ]
+    },
+    {
+      "line": "No new finding is invented for this cut. If a name or a number appears, it is already on screen in its chapter.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "ON SCREEN",
+          "size": 148
+        }
+      ]
+    }
+  ]
+}

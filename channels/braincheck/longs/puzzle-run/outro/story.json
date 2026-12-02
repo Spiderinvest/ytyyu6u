@@ -1,0 +1,90 @@
+{
+  "skin": "quiz",
+  "channel": "BRAIN CHECK",
+  "handle": "@braincheckpuzzles",
+  "run": "PUZZLE 001-003",
+  "title": "Score Out Of Three",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.7,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "Three puzzles. Score out of three.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "SCORE OUT OF 3",
+          "line2": "WHICH ONE GOT YOU?",
+          "line3": "PUT IT IN THE COMMENTS"
+        }
+      ]
+    },
+    {
+      "line": "If you argued with the third one, you are not the first, and you will not be the last.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            3
+          ],
+          "all": true,
+          "tag": "THE THIRD ONE",
+          "note": "EVERYONE ARGUES WITH IT"
+        }
+      ]
+    },
+    {
+      "line": "Every answer is on screen inside its own video, and pinned underneath it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1,
+            2,
+            3
+          ],
+          "all": true,
+          "tag": "WHERE THE ANSWERS ARE",
+          "note": "ON SCREEN AND PINNED"
+        }
+      ]
+    },
+    {
+      "line": "If you skipped the first one, go back to it. The board is at the top of this video.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "terms": [
+            1
+          ],
+          "all": true,
+          "tag": "GO BACK",
+          "note": "START AT PUZZLE 001"
+        }
+      ]
+    },
+    {
+      "line": "A new puzzle goes up on this channel, numbered, with its answer checked before it ships.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "A NEW PUZZLE",
+          "line2": "NUMBERED, CHECKED FIRST",
+          "line3": "EVERY DAY ON THIS CHANNEL"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "skin": "demo",
+  "channel": "WAIT, THAT WORKS?!",
+  "handle": "@waitthatworkstv",
+  "run": "THE FORMAT",
+  "title": "One Tip. One Take. No Cuts.",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural",
+    "speed": 1.6
+  },
+  "beats": [
+    {
+      "line": "Most life hacks are filmed eleven times and edited into something that looks easy.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bumper"
+        }
+      ]
+    },
+    {
+      "line": "One tip.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "One take.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "No cuts.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "If a tip needs an edit to work, it did not work. That is the whole channel.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "The take is the proof. A phone, a thumb, and one unbroken shot, with the sound it actually made.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "the take",
+          "line2": "is the proof",
+          "line3": "no edit, no second try"
+        }
+      ]
+    },
+    {
+      "line": "That standard is why this channel is slow. It is also why a tip that goes up here works when you try it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "The first tip is a keyboard trick. The space bar is a trackpad, and your thumb is the pointer.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "tip 01",
+          "line2": "the space bar",
+          "line3": "hold it, then drag"
+        }
+      ]
+    },
+    {
+      "line": "We have not filmed that take yet. What follows is the storyboard, and it says so on the plate.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "Tip 01, not filmed yet"
+        }
+      ]
+    },
+    {
+      "line": "The voice on the storyboard times the hold, the drag and the lift, so the take can drop straight into the slot.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "The storyboard times the take"
+        }
+      ]
+    },
+    {
+      "line": "No borrowed footage. No stock clips. No second try.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "That is the format. The tips start when the first take is in.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bumper"
+        }
+      ]
+    }
+  ]
+}

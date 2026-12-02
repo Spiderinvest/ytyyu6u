@@ -1,0 +1,88 @@
+{
+  "channel": "Wait, That Works?!",
+  "slug": "format-cut",
+  "title": "One Tip. One Take. No Cuts.",
+  "file": "longs/waitthatworks-format-cut.mp4",
+  "seconds": 79.13,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:30:53.405Z",
+  "chapters": [
+    {
+      "label": "The format",
+      "start": 0,
+      "seconds": 36.36,
+      "kind": "intro"
+    },
+    {
+      "label": "The channel card",
+      "start": 36.36,
+      "seconds": 10.3,
+      "kind": "chapter"
+    },
+    {
+      "label": "TIP 01 - the space bar (storyboard, not a demo)",
+      "start": 46.66,
+      "seconds": 19.62,
+      "kind": "chapter"
+    },
+    {
+      "label": "The ask",
+      "start": 66.28,
+      "seconds": 12.81,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "One Tip. One Take. No Cuts.",
+    "description": "The whole channel in one rule: a tip goes up only if it works in one unbroken take, on camera, with nobody helping. No edits, no second try, no borrowed footage.\n\nWhat is in this cut: the format, the standard, and the storyboard for tip 01, the space-bar trackpad trick. The storyboard is a timing plate for filming against - it is labelled on screen and it is not a demo, so this cut makes no claim that the trick has been filmed working.\n\nChapters\n0:00 The format\n0:36 The channel card\n0:47 TIP 01 - the space bar (storyboard, not a demo)\n1:06 The ask\n\n#lifehacks #tips #iphone #keyboard",
+    "tags": [
+      "life hacks",
+      "lifehacks",
+      "iphone tips",
+      "keyboard tricks",
+      "one take",
+      "no cuts",
+      "tested tips",
+      "space bar trackpad"
+    ],
+    "categoryId": "26",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "The format",
+        "start": 0,
+        "seconds": 36.36,
+        "kind": "intro"
+      },
+      {
+        "label": "The channel card",
+        "start": 36.36,
+        "seconds": 10.3,
+        "kind": "chapter"
+      },
+      {
+        "label": "TIP 01 - the space bar (storyboard, not a demo)",
+        "start": 46.66,
+        "seconds": 19.62,
+        "kind": "chapter"
+      },
+      {
+        "label": "The ask",
+        "start": 66.28,
+        "seconds": 12.81,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "The space-bar trackpad tip itself is not claimed here: it is a storyboard plate until a real take exists.",
+    "The three rules are the channel's own guardrails in channels/waitthatworks/channel.json."
+  ],
+  "notes": [
+    "This is a format cut. It is not shippable as a tip video and the file name says so.",
+    "The plate inside it is shorts/wtw-tip01-space-bar-PLACEHOLDER.mp4, dropped in unchanged, with its on-screen RECORDED TAKE slot still empty.",
+    "The only change made for this cut is the demo skin's footer, which now prints the run (TIP 01) instead of a hard-coded ONE TAKE; the ONE TAKE badge on the plate is untouched."
+  ]
+}

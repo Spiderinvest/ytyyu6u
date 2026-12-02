@@ -1,0 +1,131 @@
+{
+  "_notes": "Wait, That Works?!'s long-form is a FORMAT CUT, not a tip video. The channel's first guardrail is that no tip ships without a demo recorded in one unbroken take, and this repo holds no footage of the space-bar tip - so the file is named -FORMAT-CUT, the plate inside it says so on screen, and nothing here claims a tip has been demonstrated. It exists so the format can be watched and filmed against.",
+  "channel": "Wait, That Works?!",
+  "slug": "format-cut",
+  "file": "waitthatworks-format-cut.mp4",
+  "speed": 1.6,
+  "crf": 25,
+  "intro": {
+    "label": "The format",
+    "story": {
+      "skin": "demo",
+      "channel": "WAIT, THAT WORKS?!",
+      "handle": "@waitthatworkstv",
+      "run": "THE FORMAT",
+      "title": "One Tip. One Take. No Cuts.",
+      "mood": "paper",
+      "bedLevel": 0,
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.6 },
+      "beats": [
+        {
+          "line": "Most life hacks are filmed eleven times and edited into something that looks easy.",
+          "shots": [{ "on": 0, "art": "bumper" }]
+        },
+        {
+          "line": "One tip.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "One take.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "No cuts.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "If a tip needs an edit to work, it did not work. That is the whole channel.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "The take is the proof. A phone, a thumb, and one unbroken shot, with the sound it actually made.",
+          "shots": [{ "on": 0, "art": "cta", "line1": "the take", "line2": "is the proof", "line3": "no edit, no second try" }]
+        },
+        {
+          "line": "That standard is why this channel is slow. It is also why a tip that goes up here works when you try it.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "The first tip is a keyboard trick. The space bar is a trackpad, and your thumb is the pointer.",
+          "shots": [{ "on": 0, "art": "cta", "line1": "tip 01", "line2": "the space bar", "line3": "hold it, then drag" }]
+        },
+        {
+          "line": "We have not filmed that take yet. What follows is the storyboard, and it says so on the plate.",
+          "shots": [{ "on": 0, "art": "slot", "tip": "Tip 01, not filmed yet" }]
+        },
+        {
+          "line": "The voice on the storyboard times the hold, the drag and the lift, so the take can drop straight into the slot.",
+          "shots": [{ "on": 0, "art": "slot", "tip": "The storyboard times the take" }]
+        },
+        {
+          "line": "No borrowed footage. No stock clips. No second try.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "That is the format. The tips start when the first take is in.",
+          "shots": [{ "on": 0, "art": "bumper" }]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "shorts/wtw-brand-bumper.mp4", "label": "The channel card" },
+    { "clip": "shorts/wtw-tip01-space-bar-PLACEHOLDER.mp4", "label": "TIP 01 - the space bar (storyboard, not a demo)" }
+  ],
+  "outro": {
+    "label": "The ask",
+    "story": {
+      "skin": "demo",
+      "channel": "WAIT, THAT WORKS?!",
+      "handle": "@waitthatworkstv",
+      "run": "THE FORMAT",
+      "title": "Send a Tip That Survives One Take",
+      "mood": "paper",
+      "bedLevel": 0,
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.6 },
+      "beats": [
+        {
+          "line": "If you have a tip, put it in the comments. The test is the same for yours as for mine.",
+          "shots": [{ "on": 0, "art": "cta", "line1": "your tip", "line2": "one take", "line3": "can it survive?" }]
+        },
+        {
+          "line": "It has to work the first time, on camera, with nobody helping.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "The worst tip wins if it survives the take. The best one loses if it does not.",
+          "shots": [{ "on": 0, "art": "rules" }]
+        },
+        {
+          "line": "Wait, that works? We will find out on camera.",
+          "shots": [{ "on": 0, "art": "bumper" }]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "One Tip. One Take. No Cuts.",
+    "description": "The whole channel in one rule: a tip goes up only if it works in one unbroken take, on camera, with nobody helping. No edits, no second try, no borrowed footage.\n\nWhat is in this cut: the format, the standard, and the storyboard for tip 01, the space-bar trackpad trick. The storyboard is a timing plate for filming against - it is labelled on screen and it is not a demo, so this cut makes no claim that the trick has been filmed working.\n\nChapters\n{{chapters}}\n\n#lifehacks #tips #iphone #keyboard",
+    "tags": ["life hacks", "lifehacks", "iphone tips", "keyboard tricks", "one take", "no cuts", "tested tips", "space bar trackpad"],
+    "categoryId": "26",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "The space-bar trackpad tip itself is not claimed here: it is a storyboard plate until a real take exists.",
+    "The three rules are the channel's own guardrails in channels/waitthatworks/channel.json."
+  ],
+  "notes": [
+    "This is a format cut. It is not shippable as a tip video and the file name says so.",
+    "The plate inside it is shorts/wtw-tip01-space-bar-PLACEHOLDER.mp4, dropped in unchanged, with its on-screen RECORDED TAKE slot still empty.",
+    "The only change made for this cut is the demo skin's footer, which now prints the run (TIP 01) instead of a hard-coded ONE TAKE; the ONE TAKE badge on the plate is untouched."
+  ]
+}

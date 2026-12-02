@@ -1,0 +1,32 @@
+{
+  "_notes": "BloxTales' long-form is chapters only: its engine (roblox-shorts/) draws about a second of video per minute of render, so a new cold open in that engine would cost longer than the whole cut. The six worlds are joined in order and nothing is re-rendered. Adding an open and a close here is the first follow-up once that engine has a cheap title-card path - see channels/RUNS.md.",
+  "channel": "BloxTales",
+  "slug": "worlds-in-order",
+  "file": "bloxtales-worlds-in-order.mp4",
+  "speed": 1.7,
+  "crf": 25,
+  "chapters": [
+    { "clip": "shorts/grandma-cake-test.mp4", "label": "The cake test (the channel's first cut)" },
+    { "clip": "shorts/bloxtales-2026-12-02-server-list.mp4", "label": "There Is a Player Who Is Not on the List" },
+    { "clip": "shorts/bloxtales-2026-12-02-server-name.mp4", "label": "Every Server Already Knows Your Name" },
+    { "clip": "shorts/bloxtales-2026-12-04-ball-back.mp4", "label": "Every Ball You Throw Comes Back To You" },
+    { "clip": "shorts/bloxtales-2026-12-05-save-cost.mp4", "label": "Saving a Friend Costs You Everything" },
+    { "clip": "shorts/bloxtales-2026-12-05-world-01.mp4", "label": "WORLD 01 - You Stand Up When Someone Says Your Name" }
+  ],
+  "packaging": {
+    "title": "Every World So Far, In Order",
+    "description": "Six worlds from BloxTales, back to back, in the order they were made: a cake test, a player who is not on the list, a server that already knows your name, a ball that comes back, a friend worth saving, and the rule about your name.\n\nEach world is one rule. Watch them in order and the town starts to make sense.\n\nChapters\n{{chapters}}\n\n#roblox #story #robloxtales",
+    "tags": ["roblox", "roblox story", "in this world", "roblox animation", "roblox shorts", "story", "bloxtales", "roblox edit"],
+    "categoryId": "20",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "Every world is drawn by roblox-shorts/, the channel's own engine; nothing in this cut is borrowed footage."
+  ],
+  "notes": [
+    "Chapters only: no cold open and no close, because roblox-shorts renders roughly a minute of wall time per second of video and the assembled cut is already two and a half minutes.",
+    "The six cuts are unchanged; the assembler re-encodes them once at crf 25 and normalises them to 720x1280, 30 fps, AAC 48 kHz mono.",
+    "WORLD 01 is the only numbered cut; the five before it went out before the run number existed."
+  ]
+}

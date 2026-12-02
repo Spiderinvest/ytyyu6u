@@ -1,0 +1,109 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "run": "VERDICT 04-07",
+  "title": "The Block, Closed",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-JennyNeural"
+  },
+  "beats": [
+    {
+      "line": "That is the block: eight stories, eight verdicts, and none of them settled by us.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "EIGHT VERDICTS",
+          "people": [
+            {
+              "n": "ME",
+              "x": 330,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "flat"
+            },
+            {
+              "n": "THEM",
+              "x": 750,
+              "shirt": "#6d6050",
+              "hair": "short",
+              "e": "flat"
+            }
+          ],
+          "say": "None settled by us."
+        }
+      ]
+    },
+    {
+      "line": "Every one of them had a reason on both sides. That is why you argue about them.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "split",
+          "eA": "flat",
+          "eB": "flat",
+          "hairA": "bun",
+          "hairB": "short",
+          "left": "BOTH HAD A REASON",
+          "right": "THAT IS THE POINT"
+        }
+      ]
+    },
+    {
+      "line": "Nobody here is keeping score, because the vote is yours, not ours.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "closeup",
+          "e": "flat",
+          "hair": "long",
+          "shirt": "#8a6b4a",
+          "say": "THE VOTE IS YOURS.",
+          "label": "THE SCORE"
+        }
+      ]
+    },
+    {
+      "line": "There is a new one on this channel, and the best comment from this block gets read first.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "NEXT SESSION",
+          "people": [
+            {
+              "n": "ME",
+              "x": 540,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "smug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "So tell me why, then vote. The comment with the best argument wins the read.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "split",
+          "eA": "smug",
+          "eB": "mad",
+          "hairA": "bun",
+          "hairB": "spike",
+          "left": "TELL ME WHY",
+          "right": "THEN VOTE"
+        }
+      ]
+    }
+  ]
+}

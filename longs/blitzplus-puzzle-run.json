@@ -1,0 +1,161 @@
+{
+  "channel": "Blitzstudios+",
+  "slug": "puzzle-run",
+  "title": "Eight Puzzles, Easiest First. No Clock.",
+  "file": "longs/blitzplus-puzzle-run.mp4",
+  "seconds": 226.6,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T13:12:30.983Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 33.93,
+      "kind": "intro"
+    },
+    {
+      "label": "X7 Combo",
+      "start": 33.93,
+      "seconds": 18.49,
+      "kind": "chapter"
+    },
+    {
+      "label": "One Button",
+      "start": 52.42,
+      "seconds": 20.61,
+      "kind": "chapter"
+    },
+    {
+      "label": "The Walls Close In",
+      "start": 73.03,
+      "seconds": 21.69,
+      "kind": "chapter"
+    },
+    {
+      "label": "Three Doors, One of Them Lies",
+      "start": 94.72,
+      "seconds": 24.14,
+      "kind": "chapter"
+    },
+    {
+      "label": "The Exit Is Up, You Cannot Jump",
+      "start": 118.86,
+      "seconds": 19.94,
+      "kind": "chapter"
+    },
+    {
+      "label": "Every Peg Doubles the Combo",
+      "start": 138.8,
+      "seconds": 23.31,
+      "kind": "chapter"
+    },
+    {
+      "label": "Nine Dots, Four Lines",
+      "start": 162.11,
+      "seconds": 24.63,
+      "kind": "chapter"
+    },
+    {
+      "label": "A Star in Five Lines",
+      "start": 186.74,
+      "seconds": 24.42,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 211.16,
+      "seconds": 15.37,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Eight Puzzles, Easiest First. No Clock.",
+    "description": "Eight puzzles from Blitzstudios+, in the order they went out: one button, walls that close in, three doors with one liar behind them, an exit you cannot reach, a peg combo, nine dots in four lines, and a star in five.\n\nPause on any board and take your time. There is no clock here. The answer to every one of them is drawn on screen at the end of its own puzzle, line by line, so it is never given away up here.\n\nChapters\n0:00 Opening\n0:34 X7 Combo\n0:52 One Button\n1:13 The Walls Close In\n1:35 Three Doors, One of Them Lies\n1:59 The Exit Is Up, You Cannot Jump\n2:19 Every Peg Doubles the Combo\n2:42 Nine Dots, Four Lines\n3:07 A Star in Five Lines\n3:31 Close\n\n#puzzle #brainteaser #gamedev",
+    "tags": [
+      "puzzle",
+      "brainteaser",
+      "puzzle game",
+      "nine dots",
+      "riddles",
+      "game design",
+      "indie game",
+      "logic puzzle",
+      "one button",
+      "star puzzle"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 33.93,
+        "kind": "intro"
+      },
+      {
+        "label": "X7 Combo",
+        "start": 33.93,
+        "seconds": 18.49,
+        "kind": "chapter"
+      },
+      {
+        "label": "One Button",
+        "start": 52.42,
+        "seconds": 20.61,
+        "kind": "chapter"
+      },
+      {
+        "label": "The Walls Close In",
+        "start": 73.03,
+        "seconds": 21.69,
+        "kind": "chapter"
+      },
+      {
+        "label": "Three Doors, One of Them Lies",
+        "start": 94.72,
+        "seconds": 24.14,
+        "kind": "chapter"
+      },
+      {
+        "label": "The Exit Is Up, You Cannot Jump",
+        "start": 118.86,
+        "seconds": 19.94,
+        "kind": "chapter"
+      },
+      {
+        "label": "Every Peg Doubles the Combo",
+        "start": 138.8,
+        "seconds": 23.31,
+        "kind": "chapter"
+      },
+      {
+        "label": "Nine Dots, Four Lines",
+        "start": 162.11,
+        "seconds": 24.63,
+        "kind": "chapter"
+      },
+      {
+        "label": "A Star in Five Lines",
+        "start": 186.74,
+        "seconds": 24.42,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 211.16,
+        "seconds": 15.37,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "No outside source is used. Every board, rule and solution in this cut is drawn by the repo's own engine and was already on screen in the chapter it appears in."
+  ],
+  "notes": [
+    "The open and the close add no fact that is not already on screen in one of the eight chapters.",
+    "No chapter was re-rendered to make this cut. Where a footer number repeats (two pairs of early puzzles share 015 and 016), the repeat is in the shipped file and is left as it is.",
+    "The answer to no puzzle appears in this file's title, description or tags."
+  ]
+}

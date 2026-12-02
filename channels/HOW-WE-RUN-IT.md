@@ -65,8 +65,11 @@ Two consequences that are now rules rather than taste:
 - **No audio has been listened to and no cut has been watched on a phone**, for any batch. The frames were
   checked; the mix and the small-screen read were not. That is a gap in verification, not in the rules.
 - **Long-form.** Three of the eleven videos are about 20-minute videos - a stated challenge, chapters by day, a
-  result admitted at the end. None of the channels make long-form yet, so only the "run" half of that lesson is
-  encoded. The first long-form cut is where the rest of it gets tested.
+  result admitted at the end. All eight channels now have a first long-form cut ([LONG-FORM.md](LONG-FORM.md)): the
+  open states the run and the promise, the chapters are the run, the close admits where it stands. They run 1:19 to
+  5:50 rather than 20 minutes, because that is all the material the runs hold so far; the builder takes more chapters
+  as the runs grow. BloxTales' cut has no open or close (its engine's render cost), and Wait, That Works?!'s is a
+  format cut, not a tip video.
 - **Titles are still chosen by hand** from each pack's bank. The check catches length and absence; it cannot tell
   you the title is boring.
 

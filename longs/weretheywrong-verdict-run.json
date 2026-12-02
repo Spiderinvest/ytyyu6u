@@ -1,0 +1,161 @@
+{
+  "channel": "Were They Wrong?",
+  "slug": "verdict-run",
+  "title": "Eight Verdicts in a Row. You Are the Jury.",
+  "file": "longs/weretheywrong-verdict-run.mp4",
+  "seconds": 271.75,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:53:33.142Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 44.29,
+      "kind": "intro"
+    },
+    {
+      "label": "He Planned the Whole Trip. So We Left Him at the Museum.",
+      "start": 44.29,
+      "seconds": 21.96,
+      "kind": "chapter"
+    },
+    {
+      "label": "He Sold My Console. So I Ate His Birthday Cake.",
+      "start": 66.25,
+      "seconds": 18.5,
+      "kind": "chapter"
+    },
+    {
+      "label": "My Roommate Ate My Food for a Month. So I Locked the Fridge.",
+      "start": 84.75,
+      "seconds": 28.82,
+      "kind": "chapter"
+    },
+    {
+      "label": "My Brother Sold My Console. So I Ate His Cake.",
+      "start": 113.57,
+      "seconds": 28.19,
+      "kind": "chapter"
+    },
+    {
+      "label": "VERDICT 04 - My Landlord Walked In Mid-Exam. So I Changed the Locks.",
+      "start": 141.76,
+      "seconds": 27.96,
+      "kind": "chapter"
+    },
+    {
+      "label": "VERDICT 05 - My Dad Gave My Car Away. So I Stopped Paying His Rent.",
+      "start": 169.72,
+      "seconds": 27.96,
+      "kind": "chapter"
+    },
+    {
+      "label": "VERDICT 06 - He Sublet My Room While I Was Away. So I Boxed His Things.",
+      "start": 197.68,
+      "seconds": 27.3,
+      "kind": "chapter"
+    },
+    {
+      "label": "VERDICT 07 - My Nephew Wiped My Save. So I Wiped His.",
+      "start": 224.98,
+      "seconds": 28.32,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 253.3,
+      "seconds": 18.39,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Eight Verdicts in a Row. You Are the Jury.",
+    "description": "Eight verdicts from Were They Wrong?, back to back and in the order they went out. Every one is a story with two sides: a trip somebody planned, a console sold, a fridge locked, a room sublet, a landlord with a key, a nephew with a save file.\n\nWe do not vote. The vote bar on screen is the comments, and the best argument in each one gets read out on the channel.\n\nChapters\n0:00 Opening\n0:44 He Planned the Whole Trip. So We Left Him at the Museum.\n1:06 He Sold My Console. So I Ate His Birthday Cake.\n1:25 My Roommate Ate My Food for a Month. So I Locked the Fridge.\n1:54 My Brother Sold My Console. So I Ate His Cake.\n2:22 VERDICT 04 - My Landlord Walked In Mid-Exam. So I Changed the Locks.\n2:50 VERDICT 05 - My Dad Gave My Car Away. So I Stopped Paying His Rent.\n3:18 VERDICT 06 - He Sublet My Room While I Was Away. So I Boxed His Things.\n3:45 VERDICT 07 - My Nephew Wiped My Save. So I Wiped His.\n4:13 Close\n\n#aita #storytime #drama #verdict",
+    "tags": [
+      "aita",
+      "am i the asshole",
+      "storytime",
+      "drama",
+      "verdict",
+      "reddit stories",
+      "roommate",
+      "opinion",
+      "vote",
+      "were they wrong"
+    ],
+    "categoryId": "24",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 44.29,
+        "kind": "intro"
+      },
+      {
+        "label": "He Planned the Whole Trip. So We Left Him at the Museum.",
+        "start": 44.29,
+        "seconds": 21.96,
+        "kind": "chapter"
+      },
+      {
+        "label": "He Sold My Console. So I Ate His Birthday Cake.",
+        "start": 66.25,
+        "seconds": 18.5,
+        "kind": "chapter"
+      },
+      {
+        "label": "My Roommate Ate My Food for a Month. So I Locked the Fridge.",
+        "start": 84.75,
+        "seconds": 28.82,
+        "kind": "chapter"
+      },
+      {
+        "label": "My Brother Sold My Console. So I Ate His Cake.",
+        "start": 113.57,
+        "seconds": 28.19,
+        "kind": "chapter"
+      },
+      {
+        "label": "VERDICT 04 - My Landlord Walked In Mid-Exam. So I Changed the Locks.",
+        "start": 141.76,
+        "seconds": 27.96,
+        "kind": "chapter"
+      },
+      {
+        "label": "VERDICT 05 - My Dad Gave My Car Away. So I Stopped Paying His Rent.",
+        "start": 169.72,
+        "seconds": 27.96,
+        "kind": "chapter"
+      },
+      {
+        "label": "VERDICT 06 - He Sublet My Room While I Was Away. So I Boxed His Things.",
+        "start": 197.68,
+        "seconds": 27.3,
+        "kind": "chapter"
+      },
+      {
+        "label": "VERDICT 07 - My Nephew Wiped My Save. So I Wiped His.",
+        "start": 224.98,
+        "seconds": 28.32,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 253.3,
+        "seconds": 18.39,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "These are written stories for the format, not a real person's post: there is no post to cite, and the description does not claim one. The vote percentages are the channel's own framing, not a survey."
+  ],
+  "notes": [
+    "No vote is spoiled: no percentage appears in the open, the close, the title or the description - the numbers stay inside the chapters where they were rendered.",
+    "The open and the close add no fact the chapters do not already say on screen.",
+    "Chapters are the channel's published cuts, in the order they went out - no cut was re-rendered to make this."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "DAY 01-07",
+  "edition": "THE DAILY RECORD",
+  "title": "The Run, So Far",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "Seven days, and not one of them was planned. Nobody sets out to become a chapter heading.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "street",
+          "kicker": "THE RUN",
+          "headline": "Seven for seven"
+        }
+      ]
+    },
+    {
+      "line": "The shape is the same every time: a thing everyone had learned to live with, and one person who would not.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "fact",
+          "kicker": "THE PATTERN",
+          "headline": "One person"
+        }
+      ]
+    },
+    {
+      "line": "A smell. A wave. A tower. A wall. None of it needed a genius. It needed somebody to refuse the version where nothing changes.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stamp",
+          "kicker": "THE POINT",
+          "headline": "Refuse it"
+        }
+      ]
+    },
+    {
+      "line": "That is the run so far. The next day goes up on this channel, numbered, with its sources underneath.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "street",
+          "kicker": "NEXT",
+          "headline": "The next day"
+        }
+      ]
+    },
+    {
+      "line": "If there is a day you want covered, put it in the comments. Then start at the top, with the war that ended before lunch.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "street",
+          "kicker": "THE ASK",
+          "headline": "Name a day"
+        }
+      ]
+    }
+  ]
+}

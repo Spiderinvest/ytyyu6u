@@ -1,0 +1,143 @@
+{
+  "_notes": "The long-form spec for HistoryCaps. engines/flat/longform.mjs build reads it: the open and the close are ordinary diorama3d stories (same voice, same footer, same paper), and the chapters are the channel's own cuts in the order they went out. The open and the close add no fact the chapters do not already say on screen - see the notes block at the bottom.",
+  "channel": "HistoryCaps",
+  "slug": "the-run",
+  "file": "historycaps-the-run.mp4",
+  "speed": 1.28,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "view": "3d",
+      "skin": "diorama3d",
+      "channel": "HISTORYCAPS",
+      "handle": "@HistoryCaps",
+      "run": "DAY 01-07",
+      "edition": "THE DAILY RECORD",
+      "title": "Seven Days, In Order",
+      "mood": "paper",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 5,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+      "beats": [
+        {
+          "line": "Seven days. Seven stories. Every one of them was a problem somebody had already called impossible.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "THE RUN", "headline": "Seven days" }]
+        },
+        {
+          "line": "In nineteen twenty five, a man sold the Eiffel Tower for scrap metal. Twice.",
+          "shots": [{ "on": 0, "art": "tower", "kicker": "PARIS, 1925", "headline": "Sold twice" }]
+        },
+        {
+          "line": "In nineteen nineteen, a wave of molasses came down a street in Boston.",
+          "shots": [{ "on": "wave", "art": "wave", "kicker": "BOSTON, 1919", "headline": "A wave", "rise": 2.4 }]
+        },
+        {
+          "line": "In eighteen fifty eight, the river smelled so bad that Parliament left the building.",
+          "shots": [{ "on": 0, "art": "cellar", "kicker": "LONDON, 1858", "headline": "The Great Stink" }]
+        },
+        {
+          "line": "In nineteen sixty two, students dug under the Berlin Wall with a shovel and a cart.",
+          "shots": [{ "on": 0, "art": "tunnel", "kicker": "BERLIN, 1962", "headline": "Under the wall" }]
+        },
+        {
+          "line": "In nineteen thirty two, Australia went to war with twenty thousand emus. Australia lost.",
+          "shots": [{ "on": 0, "art": "barrel", "kicker": "AUSTRALIA, 1932", "headline": "Twenty thousand birds" }]
+        },
+        {
+          "line": "In eighteen ninety six, a war ended in thirty eight minutes.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "ZANZIBAR, 1896", "headline": "Thirty-eight minutes" }]
+        },
+        {
+          "line": "In seventeen ninety four, a message crossed France in about an hour, without a wire.",
+          "shots": [{ "on": 0, "art": "stamp", "kicker": "FRANCE, 1794", "headline": "A message" }]
+        },
+        {
+          "line": "These are those days, in the order they went out. The ones with a day number count up in the corner. The first four went out before the count started.",
+          "shots": [{ "on": 0, "art": "fact", "kicker": "THE ORDER", "headline": "In order" }]
+        },
+        {
+          "line": "Nothing here is invented. Every number on screen has a source, and the sources sit in the description, under the chapter list.",
+          "shots": [{ "on": 0, "art": "fact", "kicker": "SOURCES", "headline": "Under each one" }]
+        },
+        {
+          "line": "This is the run. Start at the top, or jump to the one you cannot believe.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "THE DAILY RECORD", "headline": "The run" }]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "shorts/historycaps-war38.mp4", "label": "The War That Lasted 38 Minutes" },
+    { "clip": "shorts/historycaps-emu-war.mp4", "label": "Australia Lost a War to 20,000 Birds" },
+    { "clip": "shorts/historycaps-eiffel-twice.mp4", "label": "The Man Who Sold the Eiffel Tower Twice" },
+    { "clip": "shorts/historycaps-semaphore.mp4", "label": "France Had a Text Message in 1794" },
+    { "clip": "shorts/historycaps-molasses-flood.mp4", "label": "DAY 04 - A Wave of Molasses Broke Boston" },
+    { "clip": "shorts/historycaps-great-stink.mp4", "label": "DAY 05 - The Smell So Bad Parliament Left the Building" },
+    { "clip": "shorts/historycaps-tunnel-29.mp4", "label": "DAY 06 - Thirty Students Dug Under the Berlin Wall" }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "view": "3d",
+      "skin": "diorama3d",
+      "channel": "HISTORYCAPS",
+      "handle": "@HistoryCaps",
+      "run": "DAY 01-07",
+      "edition": "THE DAILY RECORD",
+      "title": "The Run, So Far",
+      "mood": "paper",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 5,
+      "tail": 1.5,
+      "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+      "beats": [
+        {
+          "line": "Seven days, and not one of them was planned. Nobody sets out to become a chapter heading.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "THE RUN", "headline": "Seven for seven" }]
+        },
+        {
+          "line": "The shape is the same every time: a thing everyone had learned to live with, and one person who would not.",
+          "shots": [{ "on": 0, "art": "fact", "kicker": "THE PATTERN", "headline": "One person" }]
+        },
+        {
+          "line": "A smell. A wave. A tower. A wall. None of it needed a genius. It needed somebody to refuse the version where nothing changes.",
+          "shots": [{ "on": 0, "art": "stamp", "kicker": "THE POINT", "headline": "Refuse it" }]
+        },
+        {
+          "line": "That is the run so far. The next day goes up on this channel, numbered, with its sources underneath.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "NEXT", "headline": "The next day" }]
+        },
+        {
+          "line": "If there is a day you want covered, put it in the comments. Then start at the top, with the war that ended before lunch.",
+          "shots": [{ "on": 0, "art": "street", "kicker": "THE ASK", "headline": "Name a day" }]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Seven Days That Should Not Have Worked",
+    "description": "Seven days from HistoryCaps, in the order they went out: a war that lasted thirty-eight minutes, a tower sold twice, a wave of molasses, the smell that emptied Parliament, twenty thousand emus, a message in 1794, and thirty students under the Berlin Wall.\n\nEvery number on screen has a source. The sources for each story sit on that story's own video, and the full list for this cut is under the chapters below.\n\nChapters\n{{chapters}}\n\n#history #historyfacts #documentary",
+    "tags": ["history", "history facts", "weird history", "true story", "documentary", "boston molasses", "berlin wall", "great stink", "eiffel tower", "emu war", "zanzibar"],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "DAY 01, the 38-minute war: the war's own cut (shorts/historycaps-war38.mp4); the source list is in that video's description.",
+    "Australia and the emus: that cut's description lists the sources it used.",
+    "The Eiffel Tower sold twice: that cut's description lists the sources it used.",
+    "France's 1794 semaphore: Chronik der Mauer is not the source here - the description of shorts/historycaps-semaphore.mp4 carries the Chappe material.",
+    "DAY 04, Boston molasses: the sources are in that cut's description (the molasses flood's own accounts).",
+    "DAY 05, the Great Stink: Hansard, 11 June 1858; Thames Water and the London Museum.",
+    "DAY 06, Tunnel 29: Chronik der Mauer; the Berliner Zeitung; Cicero; the US National Archives account."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already say on screen: every number, date and claim in them appears in a chapter of this same video.",
+    "The first four cuts went out before the run number existed, so their footers carry no number; the open says that on screen instead of pretending the count covers them.",
+    "Chapters are the channel's published cuts, in the order they went out - no cut was re-rendered to make this."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "run": "VERDICT 04-07",
+  "title": "Eight Verdicts, One Jury",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-JennyNeural"
+  },
+  "beats": [
+    {
+      "line": "Eight people did something messy. We act it out, and then you decide who was wrong.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "EIGHT VERDICTS",
+          "people": [
+            {
+              "n": "SIDE A",
+              "x": 330,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "mad"
+            },
+            {
+              "n": "SIDE B",
+              "x": 750,
+              "shirt": "#d0492f",
+              "hair": "spike",
+              "e": "smug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Both sides get a turn. Nobody gets the last word except the comments.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "split",
+          "eA": "mad",
+          "eB": "mad",
+          "hairA": "bun",
+          "hairB": "short",
+          "left": "BOTH SIDES",
+          "right": "ONE VERDICT"
+        }
+      ]
+    },
+    {
+      "line": "Every story has an object in it. A console, a cake, a fridge, a set of keys.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "object",
+          "item": "console",
+          "label": "THE OBJECT",
+          "exhibit": true
+        }
+      ]
+    },
+    {
+      "line": "The rule is simple. Being angry does not make you right, and being calm does not make you wrong.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "closeup",
+          "e": "flat",
+          "hair": "long",
+          "shirt": "#8a6b4a",
+          "say": "ANGER IS NOT AN ARGUMENT.",
+          "label": "THE RULE"
+        }
+      ]
+    },
+    {
+      "line": "At the end of every one, there is one question. Were they wrong?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "THE QUESTION",
+          "people": [
+            {
+              "n": "ME",
+              "x": 360,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "flat"
+            }
+          ],
+          "say": "Were they wrong?"
+        }
+      ]
+    },
+    {
+      "line": "You pick a side in the comments. The vote bar on screen is the audience's, not ours.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "split",
+          "eA": "smug",
+          "eB": "mad",
+          "hairA": "bun",
+          "hairB": "spike",
+          "left": "TEAM ME",
+          "right": "TEAM THEM"
+        }
+      ]
+    },
+    {
+      "line": "The best verdict gets read out in the next one. That is the whole show.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "closeup",
+          "e": "smug",
+          "hair": "bun",
+          "shirt": "#3b6b8f",
+          "say": "THE BEST VERDICT GETS READ.",
+          "label": "THE BEST COMMENT"
+        }
+      ]
+    },
+    {
+      "line": "Eight of them, back to back, in the order they went out. Numbered in the corner.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "EIGHT IN A ROW",
+          "people": [
+            {
+              "n": "ME",
+              "x": 330,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "flat"
+            },
+            {
+              "n": "THEM",
+              "x": 750,
+              "shirt": "#6d6050",
+              "hair": "short",
+              "e": "flat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The first one is a trip somebody planned, and a group that left without him.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "FIRST CASE",
+          "people": [
+            {
+              "n": "ME",
+              "x": 330,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "shock"
+            },
+            {
+              "n": "THE GROUP",
+              "x": 750,
+              "shirt": "#d0492f",
+              "hair": "spike",
+              "e": "smug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The last one is a seven year old, a save file, and a very small amount of tea.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "closeup",
+          "e": "mad",
+          "hair": "short",
+          "shirt": "#7a8f4a",
+          "say": "EIGHTEEN MONTHS.",
+          "label": "THE LAST ONE"
+        }
+      ]
+    },
+    {
+      "line": "Start anywhere. The number in the corner tells you where you are.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "room",
+          "label": "START ANYWHERE",
+          "people": [
+            {
+              "n": "ME",
+              "x": 540,
+              "shirt": "#3b6b8f",
+              "hair": "bun",
+              "e": "flat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The comments are the show. So go and be the jury.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "split",
+          "eA": "smug",
+          "eB": "smug",
+          "hairA": "bun",
+          "hairB": "spike",
+          "left": "COMMENTS",
+          "right": "ARE THE SHOW"
+        }
+      ]
+    }
+  ]
+}

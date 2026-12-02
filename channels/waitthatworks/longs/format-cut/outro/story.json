@@ -1,0 +1,59 @@
+{
+  "skin": "demo",
+  "channel": "WAIT, THAT WORKS?!",
+  "handle": "@waitthatworkstv",
+  "run": "THE FORMAT",
+  "title": "Send a Tip That Survives One Take",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural",
+    "speed": 1.6
+  },
+  "beats": [
+    {
+      "line": "If you have a tip, put it in the comments. The test is the same for yours as for mine.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "your tip",
+          "line2": "one take",
+          "line3": "can it survive?"
+        }
+      ]
+    },
+    {
+      "line": "It has to work the first time, on camera, with nobody helping.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "The worst tip wins if it survives the take. The best one loses if it does not.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "rules"
+        }
+      ]
+    },
+    {
+      "line": "Wait, that works? We will find out on camera.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bumper"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "QUESTION 04-06",
+  "kicker": "EIGHT QUESTIONS. IN ORDER.",
+  "title": "The Run, So Far",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural"
+  },
+  "beats": [
+    {
+      "line": "That is eight questions, and not one of them had a trick answer.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "EIGHT FOR EIGHT",
+          "size": 140
+        }
+      ]
+    },
+    {
+      "line": "The replay after lunch is not punishment. It is your brain rehearsing how to stay in the group.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "sad",
+              "say": "Not punishment."
+            },
+            {
+              "face": "happy",
+              "turn": -0.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The reread is not the failure either. It is the repair.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "THE REPAIR",
+          "size": 150
+        }
+      ]
+    },
+    {
+      "line": "And the year is not faster. There is just less of it worth remembering.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "NOT FASTER",
+          "size": 150
+        }
+      ]
+    },
+    {
+      "line": "If you only rewatch one, pick the one about the thing you are avoiding. Then tell me which line you still replay, below.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "title",
+          "text": "Which one?",
+          "size": 150,
+          "face": "smug"
+        }
+      ]
+    }
+  ]
+}

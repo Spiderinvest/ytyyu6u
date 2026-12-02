@@ -1,0 +1,174 @@
+{
+  "_notes": "The long-form spec for Were They Wrong?. engines/flat/longform.mjs build reads it: the open and the close are ordinary verdict stories (same voice, same warm room, same footer), and the chapters are the channel's own cuts in the order they went out. The open and the close reveal no vote: the percentages stay where they already are, inside the cuts.",
+  "channel": "Were They Wrong?",
+  "slug": "verdict-run",
+  "file": "weretheywrong-verdict-run.mp4",
+  "speed": 1.4,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "skin": "verdict",
+      "channel": "WERE THEY WRONG?",
+      "handle": "@WereTheyWrongTV",
+      "run": "VERDICT 04-07",
+      "title": "Eight Verdicts, One Jury",
+      "mood": "verdict",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.8,
+      "cta": "NEW VERDICT EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+      "beats": [
+        {
+          "line": "Eight people did something messy. We act it out, and then you decide who was wrong.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "EIGHT VERDICTS", "people": [{ "n": "SIDE A", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "mad" }, { "n": "SIDE B", "x": 750, "shirt": "#d0492f", "hair": "spike", "e": "smug" }] }
+          ]
+        },
+        {
+          "line": "Both sides get a turn. Nobody gets the last word except the comments.",
+          "shots": [
+            { "on": 0, "art": "split", "eA": "mad", "eB": "mad", "hairA": "bun", "hairB": "short", "left": "BOTH SIDES", "right": "ONE VERDICT" }
+          ]
+        },
+        {
+          "line": "Every story has an object in it. A console, a cake, a fridge, a set of keys.",
+          "shots": [
+            { "on": 0, "art": "object", "item": "console", "label": "THE OBJECT", "exhibit": true }
+          ]
+        },
+        {
+          "line": "The rule is simple. Being angry does not make you right, and being calm does not make you wrong.",
+          "shots": [
+            { "on": 0, "art": "closeup", "e": "flat", "hair": "long", "shirt": "#8a6b4a", "say": "ANGER IS NOT AN ARGUMENT.", "label": "THE RULE" }
+          ]
+        },
+        {
+          "line": "At the end of every one, there is one question. Were they wrong?",
+          "shots": [
+            { "on": 0, "art": "room", "label": "THE QUESTION", "people": [{ "n": "ME", "x": 360, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }], "say": "Were they wrong?" }
+          ]
+        },
+        {
+          "line": "You pick a side in the comments. The vote bar on screen is the audience's, not ours.",
+          "shots": [
+            { "on": 0, "art": "split", "eA": "smug", "eB": "mad", "hairA": "bun", "hairB": "spike", "left": "TEAM ME", "right": "TEAM THEM" }
+          ]
+        },
+        {
+          "line": "The best verdict gets read out in the next one. That is the whole show.",
+          "shots": [
+            { "on": 0, "art": "closeup", "e": "smug", "hair": "bun", "shirt": "#3b6b8f", "say": "THE BEST VERDICT GETS READ.", "label": "THE BEST COMMENT" }
+          ]
+        },
+        {
+          "line": "Eight of them, back to back, in the order they went out. Numbered in the corner.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "EIGHT IN A ROW", "people": [{ "n": "ME", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }, { "n": "THEM", "x": 750, "shirt": "#6d6050", "hair": "short", "e": "flat" }] }
+          ]
+        },
+        {
+          "line": "The first one is a trip somebody planned, and a group that left without him.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "FIRST CASE", "people": [{ "n": "ME", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "shock" }, { "n": "THE GROUP", "x": 750, "shirt": "#d0492f", "hair": "spike", "e": "smug" }] }
+          ]
+        },
+        {
+          "line": "The last one is a seven year old, a save file, and a very small amount of tea.",
+          "shots": [
+            { "on": 0, "art": "closeup", "e": "mad", "hair": "short", "shirt": "#7a8f4a", "say": "EIGHTEEN MONTHS.", "label": "THE LAST ONE" }
+          ]
+        },
+        {
+          "line": "Start anywhere. The number in the corner tells you where you are.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "START ANYWHERE", "people": [{ "n": "ME", "x": 540, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }] }
+          ]
+        },
+        {
+          "line": "The comments are the show. So go and be the jury.",
+          "shots": [
+            { "on": 0, "art": "split", "eA": "smug", "eB": "smug", "hairA": "bun", "hairB": "spike", "left": "COMMENTS", "right": "ARE THE SHOW" }
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "shorts/weretheywrong-abandoned.mp4", "label": "He Planned the Whole Trip. So We Left Him at the Museum." },
+    { "clip": "shorts/weretheywrong-cake-xbox.mp4", "label": "He Sold My Console. So I Ate His Birthday Cake." },
+    { "clip": "shorts/weretheywrong-fridge-lock.mp4", "label": "My Roommate Ate My Food for a Month. So I Locked the Fridge." },
+    { "clip": "shorts/weretheywrong-console-cake.mp4", "label": "My Brother Sold My Console. So I Ate His Cake." },
+    { "clip": "shorts/weretheywrong-landlord-lock.mp4", "label": "VERDICT 04 - My Landlord Walked In Mid-Exam. So I Changed the Locks." },
+    { "clip": "shorts/weretheywrong-dad-car-keys.mp4", "label": "VERDICT 05 - My Dad Gave My Car Away. So I Stopped Paying His Rent." },
+    { "clip": "shorts/weretheywrong-sublet-boxes.mp4", "label": "VERDICT 06 - He Sublet My Room While I Was Away. So I Boxed His Things." },
+    { "clip": "shorts/weretheywrong-nephew-save.mp4", "label": "VERDICT 07 - My Nephew Wiped My Save. So I Wiped His." }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "skin": "verdict",
+      "channel": "WERE THEY WRONG?",
+      "handle": "@WereTheyWrongTV",
+      "run": "VERDICT 04-07",
+      "title": "The Block, Closed",
+      "mood": "verdict",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.8,
+      "cta": "NEW VERDICT EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+      "beats": [
+        {
+          "line": "That is the block: eight stories, eight verdicts, and none of them settled by us.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "EIGHT VERDICTS", "people": [{ "n": "ME", "x": 330, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }, { "n": "THEM", "x": 750, "shirt": "#6d6050", "hair": "short", "e": "flat" }], "say": "None settled by us." }
+          ]
+        },
+        {
+          "line": "Every one of them had a reason on both sides. That is why you argue about them.",
+          "shots": [
+            { "on": 0, "art": "split", "eA": "flat", "eB": "flat", "hairA": "bun", "hairB": "short", "left": "BOTH HAD A REASON", "right": "THAT IS THE POINT" }
+          ]
+        },
+        {
+          "line": "Nobody here is keeping score, because the vote is yours, not ours.",
+          "shots": [
+            { "on": 0, "art": "closeup", "e": "flat", "hair": "long", "shirt": "#8a6b4a", "say": "THE VOTE IS YOURS.", "label": "THE SCORE" }
+          ]
+        },
+        {
+          "line": "There is a new one on this channel, and the best comment from this block gets read first.",
+          "shots": [
+            { "on": 0, "art": "room", "label": "NEXT SESSION", "people": [{ "n": "ME", "x": 540, "shirt": "#3b6b8f", "hair": "bun", "e": "smug" }] }
+          ]
+        },
+        {
+          "line": "So tell me why, then vote. The comment with the best argument wins the read.",
+          "shots": [
+            { "on": 0, "art": "split", "eA": "smug", "eB": "mad", "hairA": "bun", "hairB": "spike", "left": "TELL ME WHY", "right": "THEN VOTE" }
+          ]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Eight Verdicts in a Row. You Are the Jury.",
+    "description": "Eight verdicts from Were They Wrong?, back to back and in the order they went out. Every one is a story with two sides: a trip somebody planned, a console sold, a fridge locked, a room sublet, a landlord with a key, a nephew with a save file.\n\nWe do not vote. The vote bar on screen is the comments, and the best argument in each one gets read out on the channel.\n\nChapters\n{{chapters}}\n\n#aita #storytime #drama #verdict",
+    "tags": ["aita", "am i the asshole", "storytime", "drama", "verdict", "reddit stories", "roommate", "opinion", "vote", "were they wrong"],
+    "categoryId": "24",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "These are written stories for the format, not a real person's post: there is no post to cite, and the description does not claim one. The vote percentages are the channel's own framing, not a survey."
+  ],
+  "notes": [
+    "No vote is spoiled: no percentage appears in the open, the close, the title or the description - the numbers stay inside the chapters where they were rendered.",
+    "The open and the close add no fact the chapters do not already say on screen.",
+    "Chapters are the channel's published cuts, in the order they went out - no cut was re-rendered to make this."
+  ]
+}

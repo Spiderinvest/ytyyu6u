@@ -1,0 +1,150 @@
+{
+  "channel": "Blitzstudios",
+  "slug": "prototype-run",
+  "title": "Seven Builds, Every One Broken",
+  "file": "longs/blitz-prototype-run.mp4",
+  "seconds": 241.95,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:47:33.013Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 40.99,
+      "kind": "intro"
+    },
+    {
+      "label": "RPM BUILD 01 - The Bike Has No Physics",
+      "start": 40.99,
+      "seconds": 23.9,
+      "kind": "chapter"
+    },
+    {
+      "label": "RPM BUILD 02 - The Bike Sounds Wrong",
+      "start": 64.89,
+      "seconds": 25.21,
+      "kind": "chapter"
+    },
+    {
+      "label": "RPM BUILD 03 - Two Upgrades, You Pick One",
+      "start": 90.1,
+      "seconds": 26.05,
+      "kind": "chapter"
+    },
+    {
+      "label": "PROTOTYPE 052 - Floor 404 Is the Last Floor",
+      "start": 116.15,
+      "seconds": 25.77,
+      "kind": "chapter"
+    },
+    {
+      "label": "PROTOTYPE 053 - How Deep Can You Dig",
+      "start": 141.92,
+      "seconds": 24.61,
+      "kind": "chapter"
+    },
+    {
+      "label": "PROTOTYPE 054 - The Road Builds Itself Behind Me",
+      "start": 166.53,
+      "seconds": 28.3,
+      "kind": "chapter"
+    },
+    {
+      "label": "PROTOTYPE 055 - The Whole Game Is a Mirror",
+      "start": 194.83,
+      "seconds": 28.59,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 223.42,
+      "seconds": 18.47,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Seven Builds, Every One Broken",
+    "description": "Seven builds from Blitzstudios, in the order they went out: three RPM bike builds, then prototypes 052 to 055 - the lift to floor 404, the drill that hits a ceiling painted like a floor, the road built one corner behind the bike, and the mirror that swaps left and right.\n\nEvery build goes out here, win or fail, numbered in the corner.\n\nChapters\n0:00 Opening\n0:41 RPM BUILD 01 - The Bike Has No Physics\n1:05 RPM BUILD 02 - The Bike Sounds Wrong\n1:30 RPM BUILD 03 - Two Upgrades, You Pick One\n1:56 PROTOTYPE 052 - Floor 404 Is the Last Floor\n2:22 PROTOTYPE 053 - How Deep Can You Dig\n2:47 PROTOTYPE 054 - The Road Builds Itself Behind Me\n3:15 PROTOTYPE 055 - The Whole Game Is a Mirror\n3:43 Close\n\n#gamedev #indiegame #prototype",
+    "tags": [
+      "gamedev",
+      "indie game",
+      "devlog",
+      "game prototype",
+      "physics game",
+      "motorcycle game",
+      "rpm",
+      "game dev",
+      "prototype build",
+      "unity devlog"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 40.99,
+        "kind": "intro"
+      },
+      {
+        "label": "RPM BUILD 01 - The Bike Has No Physics",
+        "start": 40.99,
+        "seconds": 23.9,
+        "kind": "chapter"
+      },
+      {
+        "label": "RPM BUILD 02 - The Bike Sounds Wrong",
+        "start": 64.89,
+        "seconds": 25.21,
+        "kind": "chapter"
+      },
+      {
+        "label": "RPM BUILD 03 - Two Upgrades, You Pick One",
+        "start": 90.1,
+        "seconds": 26.05,
+        "kind": "chapter"
+      },
+      {
+        "label": "PROTOTYPE 052 - Floor 404 Is the Last Floor",
+        "start": 116.15,
+        "seconds": 25.77,
+        "kind": "chapter"
+      },
+      {
+        "label": "PROTOTYPE 053 - How Deep Can You Dig",
+        "start": 141.92,
+        "seconds": 24.61,
+        "kind": "chapter"
+      },
+      {
+        "label": "PROTOTYPE 054 - The Road Builds Itself Behind Me",
+        "start": 166.53,
+        "seconds": 28.3,
+        "kind": "chapter"
+      },
+      {
+        "label": "PROTOTYPE 055 - The Whole Game Is a Mirror",
+        "start": 194.83,
+        "seconds": 28.59,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 223.42,
+        "seconds": 18.47,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "No outside sources: every build in this cut is the channel's own prototype, and every number on screen comes from that build's own video."
+  ],
+  "notes": [
+    "The open and the close add no fact, number or claim the seven chapter cuts do not already say on screen - read from the episodes' own story.json lines.",
+    "The format promise (every build goes out, win or fail) is the channel's own posting rule from channels/blitz/channel.json, not a claim about how games or YouTube behave; it is stated as what this channel does.",
+    "Chapters are the channel's published cuts in the order they went out; nothing was re-rendered to make this.",
+    "Two chapters (052, 053) were drawn by the 2D arena skin when they shipped; the open and the close use arena3d, the skin the channel uses now."
+  ]
+}

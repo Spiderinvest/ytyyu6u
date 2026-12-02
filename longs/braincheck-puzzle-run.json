@@ -1,0 +1,105 @@
+{
+  "channel": "Brain Check",
+  "slug": "puzzle-run",
+  "title": "Three Puzzles. Ten Seconds Each. No Second Try.",
+  "file": "longs/braincheck-puzzle-run.mp4",
+  "seconds": 122.39,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T12:56:05.487Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 41.9,
+      "kind": "intro"
+    },
+    {
+      "label": "PUZZLE 001 - 2, 6, 12, 20, 30, ?",
+      "start": 41.9,
+      "seconds": 24.03,
+      "kind": "chapter"
+    },
+    {
+      "label": "PUZZLE 002 - 36 Triangles, One Is Upside Down",
+      "start": 65.93,
+      "seconds": 17.5,
+      "kind": "chapter"
+    },
+    {
+      "label": "PUZZLE 003 - Two Squares, One Grey",
+      "start": 83.43,
+      "seconds": 23.22,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 106.65,
+      "seconds": 15.69,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Three Puzzles. Ten Seconds Each. No Second Try.",
+    "description": "Three puzzles from Brain Check, in the order they went out: a number sequence, a board of thirty-six triangles with one the wrong way up, and two squares you will not believe.\n\nEvery answer is shown on screen inside its own puzzle, and pinned underneath it. No answer is in this description, on purpose: the pause is the puzzle. Give yourself ten seconds before you unpause, and nobody here is timing you.\n\nChapters\n0:00 Opening\n0:42 PUZZLE 001 - 2, 6, 12, 20, 30, ?\n1:06 PUZZLE 002 - 36 Triangles, One Is Upside Down\n1:23 PUZZLE 003 - Two Squares, One Grey\n1:47 Close\n\n#puzzle #brainteaser #logic #braingames #quiz",
+    "tags": [
+      "brain check",
+      "puzzle",
+      "brain teaser",
+      "logic puzzle",
+      "riddle",
+      "quiz",
+      "spot the difference",
+      "optical illusion",
+      "brain games",
+      "puzzle compilation",
+      "shorts"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 41.9,
+        "kind": "intro"
+      },
+      {
+        "label": "PUZZLE 001 - 2, 6, 12, 20, 30, ?",
+        "start": 41.9,
+        "seconds": 24.03,
+        "kind": "chapter"
+      },
+      {
+        "label": "PUZZLE 002 - 36 Triangles, One Is Upside Down",
+        "start": 65.93,
+        "seconds": 17.5,
+        "kind": "chapter"
+      },
+      {
+        "label": "PUZZLE 003 - Two Squares, One Grey",
+        "start": 83.43,
+        "seconds": 23.22,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 106.65,
+        "seconds": 15.69,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "The channel rule and the three checks are in channels/braincheck/ANSWER-KEY.md (entries 01, 02 and 03).",
+    "PUZZLE 001 is checked by arithmetic in the key; PUZZLE 002 by episodes/2026-12-08-spot-it/check-board.mjs; PUZZLE 003 by episodes/2026-12-09-checker-shadow/check-illusion.mjs, which samples the grey out of the rendered frames.",
+    "The checkerboard effect is Adelson, Checkershadow Illusion (1995) - cited in the answer key, not in this cut's new lines."
+  ],
+  "notes": [
+    "No answer appears in this file: not in a voice line, a shot, the title, the description or a tag. The answers are in the chapters and in ANSWER-KEY.md.",
+    "The open and the close add no fact about any puzzle. They state the channel's own rule (ANSWER-KEY.md) and the order of the three chapters, and nothing else.",
+    "The three chapters are the channel's first three puzzles, in the order they went out. None was re-rendered for this cut.",
+    "The open and the close carry more of this video than on the other channels on purpose: three puzzles are about sixty five seconds, so the framing has to do real work."
+  ]
+}

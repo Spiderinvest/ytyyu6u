@@ -1,0 +1,329 @@
+{
+  "_notes": "The long-form spec for Blitzstudios+. engines/flat/longform.mjs build reads it: the open and the close are ordinary arena stories (same 2D skin, same voice, same footer), and the chapters are the channel's own puzzle cuts in the order they went out. No answer is stated in the open, the close, the title or the description - the answer is drawn on screen inside each puzzle, which is the channel's rule.",
+  "channel": "Blitzstudios+",
+  "slug": "puzzle-run",
+  "file": "blitzplus-puzzle-run.mp4",
+  "speed": 1.52,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "skin": "arena",
+      "channel": "BLITZSTUDIOS+",
+      "handle": "@BLTZPLUS",
+      "run": "PUZZLE 015-019",
+      "title": "Eight Puzzles, Easiest First",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.2,
+      "flash": 1,
+      "cta": "ONE PUZZLE. ONE SOLUTION.",
+      "voice": {
+        "provider": "free",
+        "id": "en-US-ChristopherNeural"
+      },
+      "beats": [
+        {
+          "line": "Eight boards, easiest first. No clock, and no hints until you want one.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "num": "8",
+              "label": "PUZZLES",
+              "body": "Eight boards. Easiest first."
+            }
+          ]
+        },
+        {
+          "line": "Each one has a single rule, and the rule is the whole puzzle.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "prompt": "ONE RULE",
+              "towers": [
+                [
+                  150,
+                  1180,
+                  130
+                ],
+                [
+                  820,
+                  1180,
+                  130
+                ]
+              ],
+              "bugX": 540,
+              "bugY": 860,
+              "pause": "ONE RULE PER BOARD"
+            }
+          ]
+        },
+        {
+          "line": "Pause it whenever you like. This is not a race, and the timer is not running.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "II",
+              "label": "PAUSE",
+              "body": "Take the time you need."
+            }
+          ]
+        },
+        {
+          "line": "One of them is nine dots in four lines. One is a star in five.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "combo",
+              "ball": false,
+              "count": 4,
+              "countLabel": "LINES",
+              "label": "NINE DOTS, FOUR LINES"
+            }
+          ]
+        },
+        {
+          "line": "Both of them need a line you would not draw first.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "combo",
+              "ball": false,
+              "count": 5,
+              "countLabel": "LINES",
+              "label": "A STAR, FIVE LINES"
+            }
+          ]
+        },
+        {
+          "line": "And one has a door that is not a door. It is a wall.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "prompt": "THE DOOR",
+              "towers": [
+                [
+                  880,
+                  700,
+                  160
+                ]
+              ],
+              "bugX": 540,
+              "bugY": 760,
+              "pause": "THE DOOR IS NOT A DOOR",
+              "path": false
+            }
+          ]
+        },
+        {
+          "line": "Every answer is drawn on screen at the end of its own puzzle, line by line. Nothing is skipped.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "1",
+              "label": "SOLUTION",
+              "body": "Drawn at the end of every puzzle."
+            }
+          ]
+        },
+        {
+          "line": "Nothing is given away in the title, and nothing is given away in the description. That is the rule here.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "0",
+              "label": "SPOILERS",
+              "body": "Not in the title. Not in the description."
+            }
+          ]
+        },
+        {
+          "line": "This is eight of them, in the order they went out, numbered in the corner.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "win",
+              "text": "8 BOARDS",
+              "statLabel": "PUZZLES",
+              "stat": "8",
+              "label": "IN THE ORDER THEY WENT OUT"
+            }
+          ]
+        },
+        {
+          "line": "When one of them beats you, say which line you refused to draw. It is usually the answer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": ">",
+              "label": "YOUR MOVE",
+              "body": "Comment the line you refused to draw."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "clip": "shorts/blitzplus-x7-combo.mp4",
+      "label": "X7 Combo"
+    },
+    {
+      "clip": "shorts/blitzplus-one-button.mp4",
+      "label": "One Button"
+    },
+    {
+      "clip": "shorts/blitzplus-snake-walls.mp4",
+      "label": "The Walls Close In"
+    },
+    {
+      "clip": "shorts/blitzplus-three-doors.mp4",
+      "label": "Three Doors, One of Them Lies"
+    },
+    {
+      "clip": "shorts/blitzplus-no-jump.mp4",
+      "label": "The Exit Is Up, You Cannot Jump"
+    },
+    {
+      "clip": "shorts/blitzplus-long-hop-combo.mp4",
+      "label": "Every Peg Doubles the Combo"
+    },
+    {
+      "clip": "shorts/blitzplus-nine-dots.mp4",
+      "label": "Nine Dots, Four Lines"
+    },
+    {
+      "clip": "shorts/blitzplus-star-five-lines.mp4",
+      "label": "A Star in Five Lines"
+    }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "skin": "arena",
+      "channel": "BLITZSTUDIOS+",
+      "handle": "@BLTZPLUS",
+      "run": "PUZZLE 015-019",
+      "title": "The Run, So Far",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.2,
+      "flash": 1,
+      "cta": "ONE PUZZLE. ONE SOLUTION.",
+      "voice": {
+        "provider": "free",
+        "id": "en-US-ChristopherNeural"
+      },
+      "beats": [
+        {
+          "line": "Eight boards, easiest to hardest, and the last two are the ones that need a pen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "8/8",
+              "label": "DONE",
+              "body": "Eight boards."
+            }
+          ]
+        },
+        {
+          "line": "Every one of them had one solution, and it was drawn, not described.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "combo",
+              "ball": false,
+              "count": 1,
+              "countLabel": "SOLUTION",
+              "label": "ONE PER BOARD"
+            }
+          ]
+        },
+        {
+          "line": "One new puzzle goes up on this channel, numbered, with the answer drawn on screen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "NEXT",
+              "label": "ONE AT A TIME",
+              "body": "Numbered. Answer drawn."
+            }
+          ]
+        },
+        {
+          "line": "Which one did you refuse to draw? Put it in the comments.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "prompt": "YOUR FIRST LINE?",
+              "towers": [
+                [
+                  150,
+                  1180,
+                  130
+                ]
+              ],
+              "bugX": 700,
+              "bugY": 820,
+              "pause": "COMMENT BELOW"
+            }
+          ]
+        },
+        {
+          "line": "The run is in the corner of every one of them. Start at the top.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "015-019",
+              "label": "THE RUN",
+              "body": "Start at the top."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Eight Puzzles, Easiest First. No Clock.",
+    "description": "Eight puzzles from Blitzstudios+, in the order they went out: one button, walls that close in, three doors with one liar behind them, an exit you cannot reach, a peg combo, nine dots in four lines, and a star in five.\n\nPause on any board and take your time. There is no clock here. The answer to every one of them is drawn on screen at the end of its own puzzle, line by line, so it is never given away up here.\n\nChapters\n{{chapters}}\n\n#puzzle #brainteaser #gamedev",
+    "tags": [
+      "puzzle",
+      "brainteaser",
+      "puzzle game",
+      "nine dots",
+      "riddles",
+      "game design",
+      "indie game",
+      "logic puzzle",
+      "one button",
+      "star puzzle"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "No outside source is used. Every board, rule and solution in this cut is drawn by the repo's own engine and was already on screen in the chapter it appears in."
+  ],
+  "notes": [
+    "The open and the close add no fact that is not already on screen in one of the eight chapters.",
+    "No chapter was re-rendered to make this cut. Where a footer number repeats (two pairs of early puzzles share 015 and 016), the repeat is in the shipped file and is left as it is.",
+    "The answer to no puzzle appears in this file's title, description or tags."
+  ]
+}
