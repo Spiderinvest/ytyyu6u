@@ -1,0 +1,593 @@
+{
+  "kind": "heartfelt",
+  "title": "I'm Fine 🙂",
+  "premise": "In this world saying I'm fine actually works: the bad thing goes, and so does the reason you were sad. Two kids find out what that costs.",
+  "device": "fine",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "fine",
+    "sad"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: says I'm fine until there is nothing left to be sad about"
+    },
+    {
+      "name": "friend",
+      "preset": "brother",
+      "why": "the friend who says it back, and pays the same price"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "build": "city:house"
+    },
+    {
+      "name": "the house",
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "build": "building:house:living"
+    },
+    {
+      "name": "the porch",
+      "lines": [
+        10
+      ],
+      "build": "city:house"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, saying I'm fine actually works.",
+      "place": "the street",
+      "see": "A kid stands on the pavement in front of a house and talks to the camera",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand on the pavement in front of my house"
+        },
+        {
+          "on": "works",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I tap my chest and nod at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Say it, and the bad thing is gone. All of it.",
+      "place": "the street",
+      "see": "The kid shrugs at the camera with both hands open",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "shrug"
+              }
+            ]
+          },
+          "does": "I open both hands and shrug"
+        },
+        {
+          "on": "the",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "gone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "my face goes empty for a second"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I had a bad day at school. I said it at the gate.",
+      "place": "the street",
+      "see": "The kid walks up to the front door of his house with his bag low on one shoulder",
+      "how": [
+        "establish",
+        "cause"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand at my own front door with my bag hanging off one shoulder"
+        },
+        {
+          "on": "school",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me argues, arms waving"
+        },
+        {
+          "on": "said",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "I say it under my breath and my face goes empty"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "By dinner I could not remember the day at all.",
+      "place": "the house",
+      "see": "The kid sits at a table in his living room and stares at the wall",
+      "how": [
+        "result",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": "sofa:1",
+              "pose": "sit",
+              "facing": "camera"
+            }
+          },
+          "does": "I sit on the sofa and stare at the wall"
+        },
+        {
+          "on": "remember",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I said it every day that week.",
+      "place": "the house",
+      "see": "The kid stands in the middle of the living room and says it to himself",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand in the middle of the room and say it again"
+        },
+        {
+          "on": "week",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "my face empties and I look around the room like I just walked in"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "By Friday I could not remember why I was sad in the first place.",
+      "place": "the house",
+      "see": "The kid sits on a sofa and looks at his own hands",
+      "how": [
+        "reaction",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": "sofa:1",
+              "pose": "sit",
+              "facing": "camera"
+            }
+          },
+          "does": "I sit on the sofa and look at my hands"
+        },
+        {
+          "on": "why",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me cries"
+        },
+        {
+          "on": "the",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me cries"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then my friend came over with a bruise up his arm.",
+      "place": "the house",
+      "see": "The friend stands in the doorway holding his own arm while the kid looks up from the sofa",
+      "how": [
+        "establish",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "sad",
+            "me": "shock"
+          },
+          "blocking": {
+            "me": {
+              "at": "sofa:1",
+              "pose": "sit",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                -1.6,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "my friend stands in the doorway holding his arm and I sit up on the sofa"
+        },
+        {
+          "on": "bruise",
+          "frame": "medium",
+          "who": [
+            "friend"
+          ],
+          "face": {
+            "friend": "sad"
+          },
+          "does": "he lifts his sleeve and shows me his arm"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "He said I'm fine before I could ask him anything.",
+      "place": "the house",
+      "see": "The friend holds both hands up and says it, and his face empties",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "face": {
+            "friend": "happy",
+            "me": "nervous"
+          },
+          "blocking": {
+            "me": {
+              "at": "sofa:1",
+              "pose": "sit",
+              "facing": "camera"
+            },
+            "friend": {
+              "facing": "camera"
+            }
+          },
+          "talk": "friend",
+          "does": "he holds both hands up and says it"
+        },
+        {
+          "on": "could",
+          "frame": "medium",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "does": "Me recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Now neither of us remembers why we came in here.",
+      "place": "the house",
+      "see": "The two kids sit on the floor of the living room facing the camera",
+      "how": [
+        "whole",
+        "empty"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "bored",
+            "friend": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -1.35,
+                -2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                1.35,
+                -2.3
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "we sit on the floor side by side and look at the camera"
+        },
+        {
+          "on": "why",
+          "frame": "medium",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "does": "Friend recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So we said it again, together. Would you keep the pain or the reason?",
+      "place": "the porch",
+      "see": "The two kids sit on the steps outside the house and the kid points at the camera",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "bored",
+            "friend": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -1.75,
+                -1.5
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                1.75,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "we stand side by side outside the house and say it at the same time"
+        },
+        {
+          "on": "together",
+          "frame": "medium",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "does": "Friend recoils, shocked"
+        },
+        {
+          "on": "keep",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -0.7,
+                -1.5
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                1.7,
+                -2.1
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I point at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

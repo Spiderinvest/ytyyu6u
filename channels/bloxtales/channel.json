@@ -4,16 +4,17 @@
   "url": "https://youtube.com/@bloxtales-w7m",
   "run": {"unit": "WORLD", "onScreen": "footer, right", "endsAt": null, "close": "a world that earns a part two keeps its number, so the parts sit together on the channel"},
   "engine": "roblox-shorts 3.8 (the 3D engine already in this repo)",
+  "style": "STYLE.md — the look and packaging of the niche's winners, measured 2 Dec 2026",
   "render": "cd roblox-shorts && source ../env.sh && node plan-scene.mjs story --force && node render.mjs video --res 720",
   "positioning": "'In this world, [one rule]' — a single absurd law of physics, played completely straight until it ruins someone's afternoon. Roblox-looking 3D, deadpan kid narrator.",
   "audience": "8-16 Roblox players. They watch for the rule and stay for the loophole; the comments are people inventing new rules.",
   "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 2.0, "note": "the existing engine's kid voice; keep the same voice on every video or the channel loses its narrator" },
   "format": {
-    "length": "25-40 s",
+    "length": "35-45 s (the winners in this niche run 35-57 s; long enough for three escalations, never padded)",
     "words": "80-120",
     "wpm": "215-240",
     "beats": "11-14 (the 3D engine cuts about once a second)",
-    "captions": "off in the current render; the 3D read carries it",
+    "captions": "on and burned in, 1-3 words at a time: lowercase body, the line's key word in caps and #E8452C red, white rest, black edge (STYLE.md); no yellow active word",
     "look": "Roblox-style 3D, one place per scene, faces readable, no on-screen text"
   },
   "structure": [
@@ -30,9 +31,10 @@
     "What if [ordinary thing] was [absurd rule]?"
   ],
   "title_rules": [
-    "'In This World, ...' is the series stamp: same four words on every episode",
+    "two to four words and one emoji, the way the niche's two biggest accounts title every upload ('The Goose 🪿', 'The Thoughts 💭', 'Stop 13 📍')",
+    "the emoji names the story's device, not a mood: 🍀 for luck you can see, 💭 for thoughts, 🪿 for the goose",
     "the rule must be understandable in one read, with no second clause",
-    "the funniest word goes last"
+    "'In this world' is no longer in the title: it stays the series stamp in the first line of the video, the description and the playlist (the one account in the reference set that titles 'In This World, ...' is its smallest, 1.69K subs)"
   ],
   "titles": [
     "In This World, You Turn Invisible When Nobody Is Looking at You",
