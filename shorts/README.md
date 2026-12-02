@@ -78,6 +78,33 @@ the cold open, the act inside three seconds, two defensible sides, a vote that s
 [`channels/weretheywrong/episodes/2026-12-12-dad-car-keys/`](../channels/weretheywrong/episodes/2026-12-12-dad-car-keys).
 Not uploaded, not scheduled.
 
+## All eight channels, 2 December (eight cuts)
+
+One new cut for every channel, written and rendered after the `windUp`/`impact`/`pulseRing` work in `kit3d.js` where
+that channel is 3D, so each one also tests it: the wind-up before a hit, one effect per hit, and the stills pass
+before the render. Packaging is in [`channels/WEEK-2026-12-02.md`](../channels/WEEK-2026-12-02.md) and in each
+episode folder.
+
+| file | channel | length | title |
+|---|---|---|---|
+| [historycaps-tunnel-29.mp4](historycaps-tunnel-29.mp4) | HistoryCaps · DAY 06 | 43.4 s | Thirty Students Dug Under the Berlin Wall |
+| [sticklabs-one-bad-comment.mp4](sticklabs-one-bad-comment.mp4) | Sticklabs · QUESTION 06 | 24.6 s | Why Does One Bad Comment Erase Five Good Ones? |
+| [blitzplus-star-five-lines.mp4](blitzplus-star-five-lines.mp4) | Blitzstudios+ · PUZZLE 019 | 24.4 s | A Star in Five Lines. Don't Lift the Pen. |
+| [blitz-mirror.mp4](blitz-mirror.mp4) | Blitzstudios · PROTOTYPE 055 | 28.6 s | The Whole Game Is a Mirror. Press Left and It Goes Right. |
+| [weretheywrong-nephew-save.mp4](weretheywrong-nephew-save.mp4) | Were They Wrong? · VERDICT 07 | 28.3 s | My Nephew Wiped My Save. So I Wiped His. |
+| [braincheck-checker-shadow.mp4](braincheck-checker-shadow.mp4) | Brain Check · PUZZLE 003 | 23.2 s | Two Squares, One Grey. Don't Trust Your Eyes. |
+| [bloxtales-2026-12-05-world-01.mp4](bloxtales-2026-12-05-world-01.mp4) | BloxTales · WORLD 01 | 27.2 s | In This World, You Stand Up When Someone Says Your Name |
+| [wtw-tip01-space-bar-PLACEHOLDER.mp4](wtw-tip01-space-bar-PLACEHOLDER.mp4) | Wait, That Works?! · TIP 01 | 19.6 s | Stop Tapping the Screen to Fix a Typo - **a plate, not a shippable tip** |
+
+Same delivery encode as the batch below (crf 22, 2-6 MB each). Three of these carry a check rather than a claim: the
+star's answer is a line the video draws (`check-star.mjs`), the two grey squares are sampled out of the rendered
+frames (`check-illusion.mjs`, in the Brain Check episode), and Tunnel 29 is the `tunnel` set moved from the Great
+Stink's sewers to 1962.
+
+The Wait, That Works?! file is named `-PLACEHOLDER` on purpose. The channel's first guardrail is a demo recorded in
+one unbroken take and there is no footage in this repo, so the demo card is the skin's empty "RECORDED TAKE" slot and
+the file cannot go out as a tip. It is a filming aid: the voice times the hold, the drag and the lift.
+
 ## The 2 December batch (five new cuts, three re-renders)
 
 Five new cuts, and the three earlier cuts that had been rendered before the `run` field existed, re-rendered so their

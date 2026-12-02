@@ -1,0 +1,145 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "QUESTION 06",
+  "title": "Why Does One Bad Comment Erase Five Good Ones?",
+  "kicker": "ONE QUESTION. ONE ANSWER.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural"
+  },
+  "beats": [
+    {
+      "line": "Five people tell you the video was good. One tells you it was garbage.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "chart",
+          "bars": [
+            34,
+            34,
+            34,
+            34,
+            100
+          ]
+        },
+        {
+          "on": "garbage",
+          "art": "stage",
+          "people": [
+            {
+              "face": "shock",
+              "say": "Five said nice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Guess which one you are still thinking about at midnight.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "title",
+          "text": "Which one you remember",
+          "size": 118,
+          "face": "shock"
+        }
+      ]
+    },
+    {
+      "line": "It has a name: negativity bias. Bad hits harder than good, at the same size.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "BAD HITS HARDER",
+          "size": 128
+        }
+      ]
+    },
+    {
+      "line": "A review of the research found it in mood, memory, learning, and how we judge people.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "chart",
+          "bars": [
+            34,
+            34,
+            34,
+            34,
+            100
+          ]
+        },
+        {
+          "on": "learning",
+          "art": "word",
+          "text": "EVERYWHERE",
+          "size": 150
+        }
+      ]
+    },
+    {
+      "line": "So you rehearse the one and forget the five. The brain is filing a threat.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "phone",
+          "chat": [
+            "this was great",
+            "really good",
+            "loved it",
+            "this was garbage"
+          ]
+        }
+      ]
+    },
+    {
+      "line": "A threat gets kept. A compliment gets read once and closed.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "smug",
+              "say": "Noted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The five still happened. They are just quieter.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "word",
+          "text": "THE FIVE STILL HAPPENED",
+          "size": 104
+        }
+      ]
+    },
+    {
+      "line": "Which one do you still remember? Comment it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "title",
+          "text": "Which one sticks?",
+          "size": 132,
+          "face": "flat"
+        }
+      ]
+    }
+  ]
+}

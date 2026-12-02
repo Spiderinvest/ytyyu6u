@@ -1,0 +1,196 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "DAY 06",
+  "edition": "THE DAILY RECORD",
+  "title": "Thirty Students Dug Under the Berlin Wall",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "In nineteen sixty two, a group of students decided to go under the Berlin Wall.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "street",
+          "kicker": "BERLIN, 1962",
+          "headline": "Under the Wall",
+          "lamp": true
+        },
+        {
+          "on": "students",
+          "art": "tunnel",
+          "kicker": "THE PLAN",
+          "headline": "Students"
+        }
+      ]
+    },
+    {
+      "line": "Not over it. A factory floor on Bernauer Strasse to a cellar on the other side.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "street",
+          "kicker": "BERNAUER STRASSE",
+          "headline": "A factory floor",
+          "wet": true
+        },
+        {
+          "on": "cellar",
+          "art": "cellar",
+          "kicker": "THE OTHER SIDE",
+          "headline": "A cellar"
+        }
+      ]
+    },
+    {
+      "line": "Four and a half months, by hand, in the dark, with one cart on a rail.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "THE DIG",
+          "headline": "By hand"
+        },
+        {
+          "on": "cart",
+          "art": "tunnel",
+          "kicker": "THE DIG",
+          "headline": "One cart on a rail"
+        }
+      ]
+    },
+    {
+      "line": "It kept flooding. They pumped thirty thousand litres out of it with a hand pump.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "THE WATER",
+          "headline": "It kept flooding"
+        },
+        {
+          "on": "thirty",
+          "art": "fact",
+          "kicker": "THE WATER",
+          "headline": "30,000 litres",
+          "count": 10,
+          "mark": 10
+        }
+      ]
+    },
+    {
+      "line": "The tunnel ran about a hundred and thirty metres, straight under the wire.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "THE LENGTH",
+          "headline": "About 130 m"
+        }
+      ]
+    },
+    {
+      "line": "To pay for the steel they sold the film rights to an American network, which filmed the dig.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stamp",
+          "kicker": "THE MONEY",
+          "headline": "Sold the film rights",
+          "stampText": "PAID",
+          "body": "The film rights went to NBC for 50,000 DM."
+        },
+        {
+          "on": "filmed",
+          "art": "street",
+          "kicker": "THE CAMERAS",
+          "headline": "Filmed digging",
+          "lamp": true
+        }
+      ]
+    },
+    {
+      "line": "On the fourteenth of September, nineteen sixty two, the first group went through.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "14 SEPTEMBER 1962",
+          "headline": "The first night"
+        },
+        {
+          "on": "through",
+          "art": "stamp",
+          "kicker": "THE FIRST NIGHT",
+          "headline": "Under and out",
+          "stampText": "GO",
+          "body": "Bernauer Strasse 78 to Schonholzer Strasse 7."
+        }
+      ]
+    },
+    {
+      "line": "Twenty nine people came out over two nights. That is where the name comes from.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stamp",
+          "kicker": "THE COUNT",
+          "headline": "29 people",
+          "stampText": "29 OUT",
+          "body": "29 people, over the nights of 14 and 15 September 1962."
+        },
+        {
+          "on": "name",
+          "art": "tunnel",
+          "kicker": "THE NAME",
+          "headline": "Tunnel 29"
+        }
+      ]
+    },
+    {
+      "line": "No one died. No one was caught. Most tunnels ended worse.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stamp",
+          "kicker": "THE ODD PART",
+          "headline": "No one died",
+          "stampText": "NO ARRESTS",
+          "body": "No fatal accidents, injuries or arrests at Tunnel 29."
+        }
+      ]
+    },
+    {
+      "line": "Concrete, wire and guns. They beat it with a shovel.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "THE POINT",
+          "headline": "A shovel and four months"
+        }
+      ]
+    },
+    {
+      "line": "Would you have gone in, knowing it kept flooding? Tell me below.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tunnel",
+          "kicker": "YOUR VERDICT",
+          "headline": "Would you have gone?"
+        }
+      ]
+    }
+  ]
+}

@@ -10,14 +10,14 @@ Only uploaded cuts are counted. A cut that was written, voiced and blocked is no
 
 | channel | unit | uploaded so far | last number in use | the next cut gets |
 |---|---|---|---|---|
-| HistoryCaps | `DAY` | 3 - war38, emu war, Eiffel Tower | none (all three predate the rule) | `DAY 04` - molasses flood; `DAY 05` - the Great Stink is built and waits behind it |
-| Sticklabs | `QUESTION` | 3 - embarrassment, internet day, group chat | none (all three predate the rule) | `QUESTION 04` - time speeding up; `QUESTION 05` - re-reading is built and waits behind it |
+| HistoryCaps | `DAY` | 3 - war38, emu war, Eiffel Tower | none (all three predate the rule) | `DAY 04` - molasses flood; `DAY 05` - the Great Stink and `DAY 06` - Tunnel 29 are built and wait behind it |
+| Sticklabs | `QUESTION` | 3 - embarrassment, internet day, group chat | none (all three predate the rule) | `QUESTION 04` - time speeding up; `QUESTION 05` - re-reading and `QUESTION 06` - one bad comment are built and wait behind it |
 | Were They Wrong? | `VERDICT` | 3 - abandoned trip, fridge lock, console cake | none (all three predate the rule) | `VERDICT 04` - landlord, `VERDICT 05` - car keys, `VERDICT 06` - the sublet |
-| Blitzstudios | `PROTOTYPE` | 5 - three RPM builds, floor 404, deep dig | `PROTOTYPE 053` | `PROTOTYPE 054` - the road behind you |
-| Blitzstudios+ | `PUZZLE` | 3 - one button, snake walls, three doors | `017` (long-hop combo, not yet out) | `PUZZLE 017`, then `PUZZLE 018` - nine dots |
-| BloxTales | `WORLD` | 4 - server list, server name, ball back, saving a friend | none | `WORLD 01` |
-| Brain Check | `PUZZLE` | 2 - the sequence (30 Nov, 1,084 views) and 36 triangles (1 Dec, 1,073 views) | `PUZZLE 002` | `PUZZLE 003` |
-| Wait, That Works?! | `TIP` | 0 (only the brand bumper) | none | `TIP 01` |
+| Blitzstudios | `PROTOTYPE` | 5 - three RPM builds, floor 404, deep dig | `PROTOTYPE 053` | `PROTOTYPE 054` - the road behind you; `055` - the mirror is built and waits behind it |
+| Blitzstudios+ | `PUZZLE` | 3 - one button, snake walls, three doors | `017` (long-hop combo, not yet out) | `PUZZLE 017`, then `018` - nine dots, then `019` - the star |
+| BloxTales | `WORLD` | 4 - server list, server name, ball back, saving a friend | none | `WORLD 01` - the name rule, built and waiting |
+| Brain Check | `PUZZLE` | 2 - the sequence (30 Nov, 1,084 views) and 36 triangles (1 Dec, 1,073 views) | `PUZZLE 002` | `PUZZLE 003` - the checker shadow, built and waiting |
+| Wait, That Works?! | `TIP` | 0 (only the brand bumper) | none | `TIP 01` - built as a scripted plate only; it has no recorded demo, so it is not shippable |
 
 ## Cuts published before the rule
 

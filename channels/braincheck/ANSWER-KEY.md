@@ -46,7 +46,8 @@ Fourteen puzzles, one a day, 7-20 December 2026. Six of the calendar's slots bel
 - **On screen:** `These two squares are the same grey. Don't believe me?` (checkerboard with a shadow)
 - **Answer:** the two squares have the same pixel value - both `#7d7d7d`; the shadow and the surrounding checks make the lighter-looking one read as brighter.
 - **Reveal line:** "Same pixel. Your eye is correcting for a shadow that is painted, not real."
-- **Checked by:** sample both squares out of the finished frame and assert the RGB values are identical; the reveal shows the two swatches side by side, cropped out of the shadow.
+- **Checked by:** `episodes/2026-12-09-checker-shadow/check-illusion.mjs` reads the two square centres out of the story file (the same data the skin draws from), pulls frames at 1.5 s, 3 s and 9 s out of the rendered video, samples an 8x8 patch at each centre and prints `1.5s A=125,125,125 B=125,125,125` for each frame, then `PASS  both squares sample to the same grey in every frame checked`. The reveal shows the two swatches side by side, cropped out of the shadow.
+- **Built:** 2 Dec 2026, 23.2 s, `shorts/braincheck-checker-shadow.mp4`. The `quiz` skin gained `illusion` and `swatch` arts for it; the first draft had the two squares on the wrong parities (A on a light check, B on a dark one), so the picture read as two mid-greys instead of one dark-looking and one light-looking square - the stills pass caught it and the squares moved to a dark check in the light and a light check in the shadow.
 - **Ambiguity:** "what do you see first" has no answer and is not asked. The question is a measurement, and the measurement is on screen. Source for the effect: Adelson, *Checkershadow Illusion* (1995).
 - **Pinned:** "Both squares are #7d7d7d. Cover the middle with your finger and they snap together. Did it work for you?"
 

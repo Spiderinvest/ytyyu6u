@@ -1,0 +1,167 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "PROTOTYPE 055",
+  "title": "The Whole Game Is a Mirror. Press Left and It Goes Right.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-GuyNeural"
+  },
+  "beats": [
+    {
+      "line": "Prototype fifty five. The game is mirrored: press left, the bike goes right.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "PROTOTYPE",
+          "label": "INPUTS MIRRORED",
+          "speed": 0.9,
+          "lean": 2.2,
+          "zoom": 1.45
+        }
+      ]
+    },
+    {
+      "line": "The road is mirrored too. The corner I can see is the one I am not taking.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "PROTOTYPE",
+          "label": "THE CORNER IS A COPY",
+          "speed": 1.5,
+          "lean": -2.3,
+          "zoom": 1.45
+        }
+      ]
+    },
+    {
+      "line": "Run one: I hold left, it leans right. I hold right, it leans left.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "RUN",
+          "label": "RUN 01: HOLD LEFT",
+          "speed": 1.2,
+          "lean": -2.2,
+          "zoom": 1.45
+        },
+        {
+          "on": "right",
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "RUN",
+          "label": "RUN 01: HOLD RIGHT",
+          "speed": 1.2,
+          "lean": 2.3,
+          "zoom": 1.45
+        }
+      ]
+    },
+    {
+      "line": "So the input is fine. The world is flipped.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "1",
+          "label": "THE INPUT IS FINE"
+        }
+      ]
+    },
+    {
+      "line": "Run two: drive it backwards, with my eyes on the mirror.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "RUN",
+          "label": "RUN 02: DRIVE THE MIRROR",
+          "speed": 1.9,
+          "lean": 1.9,
+          "shake": 4,
+          "zoom": 1.45
+        }
+      ]
+    },
+    {
+      "line": "It holds. Two corners, backwards.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "IT HELD",
+          "statLabel": "CORNERS",
+          "stat": "2",
+          "label": "BACKWARDS AND BLIND"
+        }
+      ]
+    },
+    {
+      "line": "Then it draws the corner ahead of me, and I drive into the copy.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "fail",
+          "text": "THE MIRROR COPY",
+          "label": "RUN 03",
+          "retry": false
+        }
+      ]
+    },
+    {
+      "line": "There is no wall there. The mirror is the level.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "0",
+          "label": "WALLS BEHIND THE MIRROR"
+        }
+      ]
+    },
+    {
+      "line": "Fifty five prototypes in, I was the copy the whole time.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 55,
+          "counterLabel": "PROTOTYPE",
+          "label": "I WAS THE COPY",
+          "speed": 0.7,
+          "lean": 0,
+          "zoom": 1.45
+        }
+      ]
+    },
+    {
+      "line": "Follow me if I come back as the reflection.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "bike",
+          "counter": 56,
+          "counterLabel": "NEXT",
+          "label": "NEXT BUILD: THE REFLECTION",
+          "speed": 0.9,
+          "zoom": 1.45
+        }
+      ]
+    }
+  ]
+}

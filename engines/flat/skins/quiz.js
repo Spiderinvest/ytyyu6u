@@ -161,6 +161,59 @@ const arts = {
     note(ctx, p.note);
   },
 
+  // the checker shadow: one board, a painted shadow, and two squares that are the same grey.
+  // The squares are data in the shot (`squares`), so episodes/2026-12-05-checker-shadow/check-illusion.mjs
+  // can sample the pixels this draws instead of trusting the voice.
+  illusion(ctx, c) {
+    ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
+    board(ctx);
+    const p = c.p;
+    tag(ctx, p.tag ?? 'SAME GREY?');
+    const BX = 148, BY = 420, N = 8, S = 98;
+    const light = '#e8e8e8', dark = '#242424';
+    // the shadow is one diagonal band from the top right down to the bottom left: 0 is full light,
+    // 1 is full shadow, and the 0.10 is the penumbra - a hard edge reads as a painting error.
+    const shade = (r, col) => clamp(((col + 0.5) / N + 0.9 * (r + 0.5) / N - 1.0) / 0.10);
+    const dim = (hex, k) => {
+      const n = parseInt(hex.slice(1), 16);
+      const ch = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v * (1 - 0.64 * k)));
+      return `rgb(${ch[0]},${ch[1]},${ch[2]})`;
+    };
+    for (let r = 0; r < N; r++) for (let col = 0; col < N; col++) {
+      ctx.fillStyle = dim((r + col) % 2 ? dark : light, shade(r, col));
+      ctx.fillRect(BX + col * S, BY + r * S, S, S);
+    }
+    // the two squares are painted flat on top of the shadow: identical fill, different surroundings
+    (p.squares ?? []).forEach(([x, y], i) => {
+      ctx.fillStyle = p.color ?? '#7d7d7d';
+      ctx.fillRect(x - S / 2, y - S / 2, S, S);
+      const lx = x + S * (i ? 0.72 : -0.72), ly = y + S * (i ? 0.72 : -0.72);
+      ctx.save(); ctx.translate(lx, ly);
+      ctx.fillStyle = CARD; ctx.fillRect(-30, -30, 60, 60);
+      ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.strokeRect(-30, -30, 60, 60);
+      txt(ctx, i ? 'B' : 'A', 0, 2, { f: 'Archivo', s: 40, c: INK, a: 'center', b: 'middle' });
+      ctx.restore();
+    });
+    note(ctx, p.note);
+  },
+
+  // the reveal: the two squares lifted off the board, side by side, the same flat grey
+  swatch(ctx, c) {
+    ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
+    board(ctx);
+    const p = c.p;
+    tag(ctx, p.tag ?? 'THE SAME PIXEL', 396);
+    const w = 300, h = 300, y = 700;
+    [[540 - 200, 'A'], [540 + 200, 'B']].forEach(([x, l]) => {
+      ctx.fillStyle = p.color ?? '#7d7d7d';
+      ctx.fillRect(x - w / 2, y - h / 2, w, h);
+      ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.strokeRect(x - w / 2, y - h / 2, w, h);
+      txt(ctx, l, x, y + h / 2 + 56, { f: 'Archivo', s: 44, c: INK, a: 'center', b: 'middle' });
+    });
+    txt(ctx, String(p.value ?? '#7D7D7D'), 540, 1140, { f: 'Inter', s: 40, c: INK, a: 'center', weight: '900', track: 6 });
+    note(ctx, p.note);
+  },
+
   // the clock runs out
   time(ctx, c) {
     ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
