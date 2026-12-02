@@ -1,0 +1,55 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "BEFORE THE NUMBERS",
+  "kicker": "SIX BUILDS. STRONGEST FIRST.",
+  "title": "Which One Would You Delete",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-GuyNeural"
+  },
+  "beats": [
+    {
+      "line": "Six builds, and not one of them carries a build number.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "elevator",
+          "counter": 0,
+          "counterLabel": "BUILD",
+          "label": "NO NUMBERS ON THEM"
+        }
+      ]
+    },
+    {
+      "line": "Nothing was rebuilt for this cut. The chapters are the captures as they went out.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "AS IT WENT OUT",
+          "label": "NO RE-RENDER, NO NEW VOICE"
+        }
+      ]
+    },
+    {
+      "line": "So keep one, delete one, and say it below. Then press R and do it again.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "fail",
+          "text": "KEEP ONE",
+          "label": "DELETE ONE, THEN PRESS R"
+        }
+      ]
+    }
+  ]
+}

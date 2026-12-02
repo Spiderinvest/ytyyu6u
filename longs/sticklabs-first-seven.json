@@ -1,0 +1,150 @@
+{
+  "channel": "Sticklabs",
+  "slug": "first-seven",
+  "title": "Seven Questions About Your Brain, Strongest First",
+  "file": "longs/sticklabs-first-seven.mp4",
+  "seconds": 132.12,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T17:38:42.062Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 22.05,
+      "kind": "intro"
+    },
+    {
+      "label": "The Most Awkward Moments Your Brain Remembers Forever",
+      "start": 22.05,
+      "seconds": 14.84,
+      "kind": "chapter"
+    },
+    {
+      "label": "What If the Internet Shut Down Tomorrow?",
+      "start": 36.89,
+      "seconds": 13.86,
+      "kind": "chapter"
+    },
+    {
+      "label": "What If Everyone Disappeared Overnight?",
+      "start": 50.75,
+      "seconds": 12.65,
+      "kind": "chapter"
+    },
+    {
+      "label": "The Five Types of People in Every Classroom",
+      "start": 63.4,
+      "seconds": 13.24,
+      "kind": "chapter"
+    },
+    {
+      "label": "Why Does Nobody Help When Everyone Is Watching?",
+      "start": 76.64,
+      "seconds": 15.37,
+      "kind": "chapter"
+    },
+    {
+      "label": "Ancient People Were Weirder Than You Think",
+      "start": 92.01,
+      "seconds": 14.3,
+      "kind": "chapter"
+    },
+    {
+      "label": "What If Everyone Woke Up at 3AM?",
+      "start": 106.31,
+      "seconds": 14.54,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 120.85,
+      "seconds": 11.25,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Seven Questions About Your Brain, Strongest First",
+    "description": "Seven questions from Sticklabs, strongest first: the awkward moment your brain keeps, a day without the internet, a night everyone disappears, the five people in every classroom, why nobody helps when everyone is watching, how weird ancient people were, and waking up at 3AM.\\n\\nEach chapter is its own short and gives its own answer on screen. Nothing is answered here.\\n\\nChapters\\n0:00 Opening\n0:22 The Most Awkward Moments Your Brain Remembers Forever\n0:37 What If the Internet Shut Down Tomorrow?\n0:51 What If Everyone Disappeared Overnight?\n1:03 The Five Types of People in Every Classroom\n1:17 Why Does Nobody Help When Everyone Is Watching?\n1:32 Ancient People Were Weirder Than You Think\n1:46 What If Everyone Woke Up at 3AM?\n2:01 Close\\n\\n#psychology #brain #humanbehavior #why",
+    "tags": [
+      "psychology",
+      "brain",
+      "why do we",
+      "human behavior",
+      "psychology facts",
+      "what if",
+      "stick figures",
+      "sticklabs"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 22.05,
+        "kind": "intro"
+      },
+      {
+        "label": "The Most Awkward Moments Your Brain Remembers Forever",
+        "start": 22.05,
+        "seconds": 14.84,
+        "kind": "chapter"
+      },
+      {
+        "label": "What If the Internet Shut Down Tomorrow?",
+        "start": 36.89,
+        "seconds": 13.86,
+        "kind": "chapter"
+      },
+      {
+        "label": "What If Everyone Disappeared Overnight?",
+        "start": 50.75,
+        "seconds": 12.65,
+        "kind": "chapter"
+      },
+      {
+        "label": "The Five Types of People in Every Classroom",
+        "start": 63.4,
+        "seconds": 13.24,
+        "kind": "chapter"
+      },
+      {
+        "label": "Why Does Nobody Help When Everyone Is Watching?",
+        "start": 76.64,
+        "seconds": 15.37,
+        "kind": "chapter"
+      },
+      {
+        "label": "Ancient People Were Weirder Than You Think",
+        "start": 92.01,
+        "seconds": 14.3,
+        "kind": "chapter"
+      },
+      {
+        "label": "What If Everyone Woke Up at 3AM?",
+        "start": 106.31,
+        "seconds": 14.54,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 120.85,
+        "seconds": 11.25,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "Every chapter is the owner's own published cut, fetched from the channel on 2 December 2026; nothing in the chapters was re-rendered or re-voiced.",
+    "The order is the exact public view count recorded in channels/MY-TOP-2026-12-02.json on 2026-12-02, strongest first. The publication dates in that record are day-level only, so a strict run order cannot be reconstructed from it - which is why this cut says 'strongest first' on screen instead of claiming a date order.",
+    "The open and the close name the chapters by their published titles and claim nothing else: no figure, finding or name in them is new."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already carry: every line about a chapter is its own title, and the rest is about the cut itself.",
+    "The two new parts are ordinary stick3d stories with the channel's own voice, footer and bed, so a short and this long-form are the same channel at two lengths.",
+    "Chapters are the downloaded published copies in downloads/mine/, which is git-ignored; the assembled cut and its manifest live in longs/ and are the parts worth keeping.",
+    "No thumbnail, no upload. This file is not in the upload record."
+  ]
+}

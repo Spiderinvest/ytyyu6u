@@ -1,0 +1,120 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "BEFORE THE NUMBERS",
+  "kicker": "SIX BUILDS. STRONGEST FIRST.",
+  "title": "The Six Before the Numbers",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-GuyNeural"
+  },
+  "beats": [
+    {
+      "line": "Six builds, all of them from before the lift had numbers on it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "elevator",
+          "counter": 0,
+          "counterLabel": "THE RUN",
+          "label": "SIX BUILDS"
+        }
+      ]
+    },
+    {
+      "line": "They are here strongest first, because that is what the numbers on them say.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "hud",
+          "num": "SIX",
+          "label": "STRONGEST FIRST"
+        }
+      ]
+    },
+    {
+      "line": "Can you stop a tower from falling?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "city",
+          "label": "ONE"
+        }
+      ]
+    },
+    {
+      "line": "Hit the base, not the top.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "count": 2,
+          "countLabel": "HIT THE BASE"
+        }
+      ]
+    },
+    {
+      "line": "A race where everyone is falling out of the sky.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "FALLING",
+          "label": "THREE"
+        }
+      ]
+    },
+    {
+      "line": "An elevator with a floor that does not exist.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "elevator",
+          "counter": 404,
+          "counterLabel": "FLOOR",
+          "label": "FOUR"
+        }
+      ]
+    },
+    {
+      "line": "The tallest tower on the block.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "city",
+          "label": "FIVE"
+        }
+      ]
+    },
+    {
+      "line": "And a city that locked every door against you.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "city",
+          "label": "SIX"
+        }
+      ]
+    },
+    {
+      "line": "Six builds, every one of them under thirty seconds. Start with the tower.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "elevator",
+          "counter": 1,
+          "counterLabel": "BUILD",
+          "label": "START WITH THE TOWER"
+        }
+      ]
+    }
+  ]
+}

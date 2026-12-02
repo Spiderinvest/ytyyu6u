@@ -82,6 +82,14 @@ if (cmd === 'check') {
   const thumb = fs.existsSync(path.join(CHDIR, 'thumbnail.jpg'));
   console.log(`total ${total.toFixed(2)}s at ${FPS} fps · skin ${script.skin} · ${script.captions ?? 'karaoke'} captions`);
   console.log(`packaging: run ${run ?? 'NONE'} · title ${title ? `${title.length} chars, "${title}"` : 'NONE'} · thumbnail ${thumb ? 'present' : 'missing'}`);
+  // hook gate. A Short is already playing when it lands in the feed, so the first frame has to be the
+  // story's most arresting still - never a card announcing the video. See channels/RESEARCH-2026-12-02.md.
+  const CARDS = ['headline', 'title', 'word', 'brand', 'card'];
+  const first = script.beats?.[0]?.shots?.[0] ?? { art: script.beats?.[0]?.art };
+  const named = first.headline && title && first.headline.trim().toLowerCase() === title.trim().toLowerCase();
+  if (CARDS.includes(first.art)) console.log(`hook: FAIL first frame is a "${first.art}" card - open on the arrest still instead`);
+  else if (named) console.log('hook: FAIL first frame says the title back to the viewer - open on the arrest still instead');
+  else console.log(`hook: ok first frame is "${first.art}"${first.headline ? ` / ${first.headline}` : ''}`);
   if (!run) console.log('note: no "run" in this script, so the footer has no series number - see channels/HOW-WE-RUN-IT.md, rule 3');
   if (!title) console.log('note: no "title" in this script - see channels/HOW-WE-RUN-IT.md, rule 4');
   else if (title.length > 60) console.log(`note: title is ${title.length} characters; mobile truncates around 60 - see channels/HOW-WE-RUN-IT.md, rule 4`);

@@ -1,0 +1,174 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "BEFORE THE COUNT",
+  "kicker": "SEVEN QUESTIONS. STRONGEST FIRST.",
+  "title": "The Seven Before the Count",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural"
+  },
+  "beats": [
+    {
+      "line": "Seven questions, all of them from before the count started.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat",
+              "say": "Before the number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "They are here strongest first, because that is what the numbers on them say.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "chart",
+          "bars": [
+            100,
+            96,
+            88,
+            80,
+            74
+          ],
+          "label": "STRONGEST FIRST"
+        }
+      ]
+    },
+    {
+      "line": "The most awkward moments your brain remembers forever.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "sad",
+              "say": "why did I say that"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "What if the internet shut down tomorrow?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "phone",
+          "chat": [
+            "no signal",
+            "anyone?",
+            "no signal",
+            "hello"
+          ]
+        }
+      ]
+    },
+    {
+      "line": "What if everyone disappeared overnight?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "crowd",
+          "rows": 1,
+          "cols": 5
+        }
+      ]
+    },
+    {
+      "line": "Why does nobody help when everyone is watching?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat",
+              "say": "not me"
+            },
+            {
+              "face": "smug",
+              "turn": -0.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The five types of people in every classroom.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat"
+            },
+            {
+              "face": "smug",
+              "turn": -0.2
+            },
+            {
+              "face": "happy",
+              "turn": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Ancient people, who were weirder than you think.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tower"
+        }
+      ]
+    },
+    {
+      "line": "And one about everybody waking up at three in the morning.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "shock",
+              "say": "3am again"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Seven questions, every one of them under twenty seconds. Start anywhere.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "smug",
+              "say": "start anywhere"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

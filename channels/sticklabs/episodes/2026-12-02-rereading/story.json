@@ -17,8 +17,8 @@
     {
       "line": "You get to the bottom of the page and realise you read none of it.",
       "shots": [
-        { "on": 0, "art": "title", "text": "You read none of it", "size": 126, "face": "shock" },
-        { "on": "bottom", "art": "stage", "people": [{ "face": "shock", "say": "Wait. What?" }] }
+        { "on": 0, "art": "stage", "people": [{ "face": "shock", "say": "Wait. What?" }] },
+        { "on": "none", "art": "title", "text": "You read none of it", "size": 126 }
       ]
     },
     {

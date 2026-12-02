@@ -62,6 +62,14 @@ function duration(file) {
 function specs() {
   const out = [];
   const only = opt('--channel');
+  // --spec points at one file that is not channels/<ch>/longform.json, so a channel can carry a second
+  // cut (an earlier run, a different set of chapters) without overwriting the spec it already has
+  const single = opt('--spec');
+  if (single) {
+    const file = path.resolve(ROOT, single);
+    if (!fs.existsSync(file)) die(`missing spec ${file}`);
+    return [{ ch: path.basename(path.dirname(file)), spec: JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '')) }];
+  }
   for (const ch of fs.readdirSync(path.join(ROOT, 'channels')).sort()) {
     const file = path.join(ROOT, 'channels', ch, 'longform.json');
     if (!fs.existsSync(file)) continue;

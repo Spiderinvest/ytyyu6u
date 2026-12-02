@@ -1,0 +1,156 @@
+{
+  "_notes": "A second Blitzstudios long-form, built from the six best-performing published cuts of 21 October - 4 November 2026 - the copies fetched into downloads/mine/ on 2 December and ranked in channels/MY-TOP-2026-12-02.json. Same shape as channels/blitz/longform.json: a new cold open in arena3d, the channel's own cuts as chapters, a new close. No chapter is re-rendered and the two new parts may not add a fact a chapter does not already carry.",
+  "channel": "Blitzstudios",
+  "slug": "six-prototypes",
+  "file": "blitz-six-prototypes.mp4",
+  "speed": 1.25,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "view": "3d",
+      "skin": "arena3d",
+      "channel": "BLITZSTUDIOS",
+      "handle": "@BLTZSTDIO",
+      "run": "BEFORE THE NUMBERS",
+      "kicker": "SIX BUILDS. STRONGEST FIRST.",
+      "title": "The Six Before the Numbers",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW PROTOTYPE EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+      "beats": [
+        {
+          "line": "Six builds, all of them from before the lift had numbers on it.",
+          "shots": [
+            { "on": 0, "art": "elevator", "counter": 0, "counterLabel": "THE RUN", "label": "SIX BUILDS" }
+          ]
+        },
+        {
+          "line": "They are here strongest first, because that is what the numbers on them say.",
+          "shots": [
+            { "on": 0, "art": "hud", "num": "SIX", "label": "STRONGEST FIRST" }
+          ]
+        },
+        {
+          "line": "Can you stop a tower from falling?",
+          "shots": [
+            { "on": 0, "art": "city", "label": "ONE" }
+          ]
+        },
+        {
+          "line": "Hit the base, not the top.",
+          "shots": [
+            { "on": 0, "art": "combo", "count": 2, "countLabel": "HIT THE BASE" }
+          ]
+        },
+        {
+          "line": "A race where everyone is falling out of the sky.",
+          "shots": [
+            { "on": 0, "art": "win", "text": "FALLING", "label": "THREE" }
+          ]
+        },
+        {
+          "line": "An elevator with a floor that does not exist.",
+          "shots": [
+            { "on": 0, "art": "elevator", "counter": 404, "counterLabel": "FLOOR", "label": "FOUR" }
+          ]
+        },
+        {
+          "line": "The tallest tower on the block.",
+          "shots": [
+            { "on": 0, "art": "city", "label": "FIVE" }
+          ]
+        },
+        {
+          "line": "And a city that locked every door against you.",
+          "shots": [
+            { "on": 0, "art": "city", "label": "SIX" }
+          ]
+        },
+        {
+          "line": "Six builds, every one of them under thirty seconds. Start with the tower.",
+          "shots": [
+            { "on": 0, "art": "elevator", "counter": 1, "counterLabel": "BUILD", "label": "START WITH THE TOWER" }
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "downloads/mine/VDa_skHo1nE.mp4", "label": "Can You Stop This Tower From Falling?" },
+    { "clip": "downloads/mine/mAM1Mo65BD4.mp4", "label": "Hit the BASE, Not the Top" },
+    { "clip": "downloads/mine/SdicF4NEom4.mp4", "label": "How Do You Win a Race Where Everybody Is Falling Out of the Sky?" },
+    { "clip": "downloads/mine/PmIZymiUAWA.mp4", "label": "How Do You Run an Elevator With a Floor That Does Not Exist?" },
+    { "clip": "downloads/mine/g-tn_nW4iRU.mp4", "label": "How Do You Build the Tallest Tower on the Block?" },
+    { "clip": "downloads/mine/RqJSpS820xI.mp4", "label": "How Do You Break Into a City That Locked Every Door Against You?" }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "view": "3d",
+      "skin": "arena3d",
+      "channel": "BLITZSTUDIOS",
+      "handle": "@BLTZSTDIO",
+      "run": "BEFORE THE NUMBERS",
+      "kicker": "SIX BUILDS. STRONGEST FIRST.",
+      "title": "Which One Would You Delete",
+      "mood": "arena",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW PROTOTYPE EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+      "beats": [
+        {
+          "line": "Six builds, and not one of them carries a build number.",
+          "shots": [
+            { "on": 0, "art": "elevator", "counter": 0, "counterLabel": "BUILD", "label": "NO NUMBERS ON THEM" }
+          ]
+        },
+        {
+          "line": "Nothing was rebuilt for this cut. The chapters are the captures as they went out.",
+          "shots": [
+            { "on": 0, "art": "win", "text": "AS IT WENT OUT", "label": "NO RE-RENDER, NO NEW VOICE" }
+          ]
+        },
+        {
+          "line": "So keep one, delete one, and say it below. Then press R and do it again.",
+          "shots": [
+            { "on": 0, "art": "fail", "text": "KEEP ONE", "label": "DELETE ONE, THEN PRESS R" }
+          ]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Six Prototypes, Strongest First",
+    "description": "Six builds from Blitzstudios, strongest first: a tower you cannot stop from falling, a base you have to hit instead of the top, a race where everyone falls out of the sky, an elevator that stops at a floor that does not exist, the tallest tower on the block, and a city that locked every door against you.\\n\\nEach chapter is its own build and shows its own rule on screen.\\n\\nChapters\\n{{chapters}}\\n\\n#gamedev #prototype #puzzle #blitz",
+    "tags": [
+      "gamedev",
+      "prototype",
+      "game dev",
+      "puzzle",
+      "gameplay",
+      "blitzstudios"
+    ],
+    "categoryId": "20",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "Every chapter is the owner's own published cut, fetched from the channel on 2 December 2026; nothing in the chapters was re-rendered or re-voiced.",
+    "The order is the exact public view count recorded in channels/MY-TOP-2026-12-02.json on 2026-12-02, strongest first. The publication dates in that record are day-level only, so a strict run order cannot be reconstructed from it - which is why this cut says 'strongest first' on screen instead of claiming a date order.",
+    "The 'under thirty seconds' line is the recorded length of the six chapters, the longest being 29.4 s. The open and the close add no other figure and no finding: every line about a chapter is its own title."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already carry.",
+    "The two new parts are ordinary arena3d stories with the channel's own voice, footer and bed.",
+    "Chapters are the downloaded published copies in downloads/mine/, which is git-ignored; the assembled cut and its manifest live in longs/.",
+    "No thumbnail, no upload. This file is not in the upload record."
+  ]
+}

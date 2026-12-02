@@ -1,0 +1,136 @@
+{
+  "channel": "Blitzstudios",
+  "slug": "six-prototypes",
+  "title": "Six Prototypes, Strongest First",
+  "file": "longs/blitz-six-prototypes.mp4",
+  "seconds": 174.89,
+  "resolution": "720x1280",
+  "fps": 30,
+  "made": "2026-12-02T17:49:34.701Z",
+  "chapters": [
+    {
+      "label": "Opening",
+      "start": 0,
+      "seconds": 22.72,
+      "kind": "intro"
+    },
+    {
+      "label": "Can You Stop This Tower From Falling?",
+      "start": 22.72,
+      "seconds": 12.86,
+      "kind": "chapter"
+    },
+    {
+      "label": "Hit the BASE, Not the Top",
+      "start": 35.58,
+      "seconds": 12.65,
+      "kind": "chapter"
+    },
+    {
+      "label": "How Do You Win a Race Where Everybody Is Falling Out of the Sky?",
+      "start": 48.23,
+      "seconds": 29.16,
+      "kind": "chapter"
+    },
+    {
+      "label": "How Do You Run an Elevator With a Floor That Does Not Exist?",
+      "start": 77.39,
+      "seconds": 27.82,
+      "kind": "chapter"
+    },
+    {
+      "label": "How Do You Build the Tallest Tower on the Block?",
+      "start": 105.21,
+      "seconds": 29.05,
+      "kind": "chapter"
+    },
+    {
+      "label": "How Do You Break Into a City That Locked Every Door Against You?",
+      "start": 134.26,
+      "seconds": 28.93,
+      "kind": "chapter"
+    },
+    {
+      "label": "Close",
+      "start": 163.19,
+      "seconds": 11.68,
+      "kind": "outro"
+    }
+  ],
+  "packaging": {
+    "title": "Six Prototypes, Strongest First",
+    "description": "Six builds from Blitzstudios, strongest first: a tower you cannot stop from falling, a base you have to hit instead of the top, a race where everyone falls out of the sky, an elevator that stops at a floor that does not exist, the tallest tower on the block, and a city that locked every door against you.\\n\\nEach chapter is its own build and shows its own rule on screen.\\n\\nChapters\\n0:00 Opening\n0:23 Can You Stop This Tower From Falling?\n0:36 Hit the BASE, Not the Top\n0:48 How Do You Win a Race Where Everybody Is Falling Out of the Sky?\n1:17 How Do You Run an Elevator With a Floor That Does Not Exist?\n1:45 How Do You Build the Tallest Tower on the Block?\n2:14 How Do You Break Into a City That Locked Every Door Against You?\n2:43 Close\\n\\n#gamedev #prototype #puzzle #blitz",
+    "tags": [
+      "gamedev",
+      "prototype",
+      "game dev",
+      "puzzle",
+      "gameplay",
+      "blitzstudios"
+    ],
+    "categoryId": "20",
+    "audience": "not made for kids",
+    "publish": null,
+    "chapters": [
+      {
+        "label": "Opening",
+        "start": 0,
+        "seconds": 22.72,
+        "kind": "intro"
+      },
+      {
+        "label": "Can You Stop This Tower From Falling?",
+        "start": 22.72,
+        "seconds": 12.86,
+        "kind": "chapter"
+      },
+      {
+        "label": "Hit the BASE, Not the Top",
+        "start": 35.58,
+        "seconds": 12.65,
+        "kind": "chapter"
+      },
+      {
+        "label": "How Do You Win a Race Where Everybody Is Falling Out of the Sky?",
+        "start": 48.23,
+        "seconds": 29.16,
+        "kind": "chapter"
+      },
+      {
+        "label": "How Do You Run an Elevator With a Floor That Does Not Exist?",
+        "start": 77.39,
+        "seconds": 27.82,
+        "kind": "chapter"
+      },
+      {
+        "label": "How Do You Build the Tallest Tower on the Block?",
+        "start": 105.21,
+        "seconds": 29.05,
+        "kind": "chapter"
+      },
+      {
+        "label": "How Do You Break Into a City That Locked Every Door Against You?",
+        "start": 134.26,
+        "seconds": 28.93,
+        "kind": "chapter"
+      },
+      {
+        "label": "Close",
+        "start": 163.19,
+        "seconds": 11.68,
+        "kind": "outro"
+      }
+    ]
+  },
+  "sources": [
+    "Every chapter is the owner's own published cut, fetched from the channel on 2 December 2026; nothing in the chapters was re-rendered or re-voiced.",
+    "The order is the exact public view count recorded in channels/MY-TOP-2026-12-02.json on 2026-12-02, strongest first. The publication dates in that record are day-level only, so a strict run order cannot be reconstructed from it - which is why this cut says 'strongest first' on screen instead of claiming a date order.",
+    "The 'under thirty seconds' line is the recorded length of the six chapters, the longest being 29.4 s. The open and the close add no other figure and no finding: every line about a chapter is its own title."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already carry.",
+    "The two new parts are ordinary arena3d stories with the channel's own voice, footer and bed.",
+    "Chapters are the downloaded published copies in downloads/mine/, which is git-ignored; the assembled cut and its manifest live in longs/.",
+    "No thumbnail, no upload. This file is not in the upload record."
+  ]
+}

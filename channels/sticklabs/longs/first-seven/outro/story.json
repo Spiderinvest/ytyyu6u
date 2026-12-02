@@ -1,0 +1,81 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "BEFORE THE COUNT",
+  "kicker": "SEVEN QUESTIONS. STRONGEST FIRST.",
+  "title": "Which One Is You",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural"
+  },
+  "beats": [
+    {
+      "line": "Seven questions, and not one of them has a number in the corner.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat",
+              "say": "no number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Nothing was redrawn for this cut. The chapters are the cuts as they went out.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "flat",
+              "say": "as it went out"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "So the only question left is the one the series is built on.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "shock",
+              "say": "oh no"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Which one of the seven is you? Say it below.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "stage",
+          "people": [
+            {
+              "face": "smug",
+              "say": "which one is you?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

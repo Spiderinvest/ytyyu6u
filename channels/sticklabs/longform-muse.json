@@ -1,0 +1,171 @@
+{
+  "_notes": "A second Sticklabs long-form, built from the seven best-performing published cuts of 17-24 November 2026 - the copies fetched into downloads/mine/ on 2 December and ranked in channels/MY-TOP-2026-12-02.json. It is the same shape as channels/sticklabs/longform.json: a new cold open in stick3d, the channel's own cuts as chapters, a new close. The chapters are not re-rendered and the two new parts may not add a fact a chapter does not already carry.",
+  "channel": "Sticklabs",
+  "slug": "first-seven",
+  "file": "sticklabs-first-seven.mp4",
+  "speed": 1.55,
+  "crf": 25,
+  "intro": {
+    "label": "Opening",
+    "story": {
+      "view": "3d",
+      "skin": "stick3d",
+      "channel": "STICKLABS",
+      "handle": "@Sticklabsss",
+      "run": "BEFORE THE COUNT",
+      "kicker": "SEVEN QUESTIONS. STRONGEST FIRST.",
+      "title": "The Seven Before the Count",
+      "mood": "stick",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW WHY EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+      "beats": [
+        {
+          "line": "Seven questions, all of them from before the count started.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "Before the number." }] }
+          ]
+        },
+        {
+          "line": "They are here strongest first, because that is what the numbers on them say.",
+          "shots": [
+            { "on": 0, "art": "chart", "bars": [100, 96, 88, 80, 74], "label": "STRONGEST FIRST" }
+          ]
+        },
+        {
+          "line": "The most awkward moments your brain remembers forever.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "sad", "say": "why did I say that" }] }
+          ]
+        },
+        {
+          "line": "What if the internet shut down tomorrow?",
+          "shots": [
+            { "on": 0, "art": "phone", "chat": ["no signal", "anyone?", "no signal", "hello"] }
+          ]
+        },
+        {
+          "line": "What if everyone disappeared overnight?",
+          "shots": [
+            { "on": 0, "art": "crowd", "rows": 1, "cols": 5 }
+          ]
+        },
+        {
+          "line": "Why does nobody help when everyone is watching?",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "not me" }, { "face": "smug", "turn": -0.26 }] }
+          ]
+        },
+        {
+          "line": "The five types of people in every classroom.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "flat" }, { "face": "smug", "turn": -0.2 }, { "face": "happy", "turn": 0.2 }] }
+          ]
+        },
+        {
+          "line": "Ancient people, who were weirder than you think.",
+          "shots": [
+            { "on": 0, "art": "tower" }
+          ]
+        },
+        {
+          "line": "And one about everybody waking up at three in the morning.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "shock", "say": "3am again" }] }
+          ]
+        },
+        {
+          "line": "Seven questions, every one of them under twenty seconds. Start anywhere.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "smug", "say": "start anywhere" }] }
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": [
+    { "clip": "downloads/mine/YeG0BV1xqoc.mp4", "label": "The Most Awkward Moments Your Brain Remembers Forever" },
+    { "clip": "downloads/mine/zBy2hLCLViU.mp4", "label": "What If the Internet Shut Down Tomorrow?" },
+    { "clip": "downloads/mine/538nU5sAtVc.mp4", "label": "What If Everyone Disappeared Overnight?" },
+    { "clip": "downloads/mine/M3xkLxCXIv8.mp4", "label": "The Five Types of People in Every Classroom" },
+    { "clip": "downloads/mine/fHyWv2B31hk.mp4", "label": "Why Does Nobody Help When Everyone Is Watching?" },
+    { "clip": "downloads/mine/3jmaz2YQ4yQ.mp4", "label": "Ancient People Were Weirder Than You Think" },
+    { "clip": "downloads/mine/bMKO4L-C7yE.mp4", "label": "What If Everyone Woke Up at 3AM?" }
+  ],
+  "outro": {
+    "label": "Close",
+    "story": {
+      "view": "3d",
+      "skin": "stick3d",
+      "channel": "STICKLABS",
+      "handle": "@Sticklabsss",
+      "run": "BEFORE THE COUNT",
+      "kicker": "SEVEN QUESTIONS. STRONGEST FIRST.",
+      "title": "Which One Is You",
+      "mood": "stick",
+      "fps": 30,
+      "captions": "karaoke",
+      "captionWords": 4,
+      "tail": 1.5,
+      "cta": "NEW WHY EVERY DAY",
+      "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+      "beats": [
+        {
+          "line": "Seven questions, and not one of them has a number in the corner.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "no number" }] }
+          ]
+        },
+        {
+          "line": "Nothing was redrawn for this cut. The chapters are the cuts as they went out.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "as it went out" }] }
+          ]
+        },
+        {
+          "line": "So the only question left is the one the series is built on.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "shock", "say": "oh no" }] }
+          ]
+        },
+        {
+          "line": "Which one of the seven is you? Say it below.",
+          "shots": [
+            { "on": 0, "art": "stage", "people": [{ "face": "smug", "say": "which one is you?" }] }
+          ]
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "title": "Seven Questions About Your Brain, Strongest First",
+    "description": "Seven questions from Sticklabs, strongest first: the awkward moment your brain keeps, a day without the internet, a night everyone disappears, the five people in every classroom, why nobody helps when everyone is watching, how weird ancient people were, and waking up at 3AM.\\n\\nEach chapter is its own short and gives its own answer on screen. Nothing is answered here.\\n\\nChapters\\n{{chapters}}\\n\\n#psychology #brain #humanbehavior #why",
+    "tags": [
+      "psychology",
+      "brain",
+      "why do we",
+      "human behavior",
+      "psychology facts",
+      "what if",
+      "stick figures",
+      "sticklabs"
+    ],
+    "categoryId": "27",
+    "audience": "not made for kids",
+    "publish": null
+  },
+  "sources": [
+    "Every chapter is the owner's own published cut, fetched from the channel on 2 December 2026; nothing in the chapters was re-rendered or re-voiced.",
+    "The order is the exact public view count recorded in channels/MY-TOP-2026-12-02.json on 2026-12-02, strongest first. The publication dates in that record are day-level only, so a strict run order cannot be reconstructed from it - which is why this cut says 'strongest first' on screen instead of claiming a date order.",
+    "The open and the close name the chapters by their published titles and claim nothing else: no figure, finding or name in them is new."
+  ],
+  "notes": [
+    "The open and the close add no fact the chapters do not already carry: every line about a chapter is its own title, and the rest is about the cut itself.",
+    "The two new parts are ordinary stick3d stories with the channel's own voice, footer and bed, so a short and this long-form are the same channel at two lengths.",
+    "Chapters are the downloaded published copies in downloads/mine/, which is git-ignored; the assembled cut and its manifest live in longs/ and are the parts worth keeping.",
+    "No thumbnail, no upload. This file is not in the upload record."
+  ]
+}

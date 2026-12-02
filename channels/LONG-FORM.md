@@ -34,6 +34,31 @@ real timestamps, so the chapter list can never drift from the file.
 
 All eight were checked with `verify`: 0 decode errors, one h264 720x1280 30 fps stream, one AAC 48 kHz mono stream.
 
+## Two more, built from the published runs
+
+The eight above are built from this repo's own masters. Two more are built from the copies of the channel's
+**published** cuts - the ones that went out before these records existed and so have no `story.json` to re-render.
+Those copies are in `downloads/mine/`, which is git-ignored:
+
+| channel | file | length | chapters | the open and the close |
+|---|---|---|---|---|
+| Sticklabs | `longs/sticklabs-first-seven.mp4` | 2:12 | 7 | `stick3d`, the seven questions from before the run number, strongest first |
+| Blitzstudios | `longs/blitz-six-prototypes.mp4` | 2:55 | 6 | `arena3d`, the six builds from before the numbers, strongest first |
+
+They are built by the same `longform.mjs` from `channels/sticklabs/longform-muse.json` and
+`channels/blitz/longform-muse.json`. A channel can only own one `channels/<ch>/longform.json`, so the builder
+takes `--spec` and reads a second spec instead:
+
+```bash
+node engines/flat/longform.mjs build --spec channels/sticklabs/longform-muse.json
+node engines/flat/longform.mjs verify longs/sticklabs-first-seven.mp4
+```
+
+The chapters are the owner's own uploads, ranked by the exact public view count taken on 2026-12-02 and written
+into [MY-TOP-2026-12-02.json](MY-TOP-2026-12-02.json). The publication dates in that record are day-level only,
+so a strict run order cannot be reconstructed from it: the open says "strongest first" on screen instead of
+claiming a date order, and every spoken line about a chapter is that chapter's own published title.
+
 ## The rule that keeps the long-form honest
 
 **The open and the close may not add a fact.** Every number, date, name and claim spoken in a new line has to be
@@ -62,6 +87,12 @@ the day they were built; the same builder takes more chapters as the runs go on.
 
 ## What this file does not do
 
+- **The two built cuts have not been watched with sound either.** Frames were sampled from each open, a chapter
+  and a chapter's first frame; two composition faults were caught that way and fixed (the Sticklabs open put big
+  type across a figure's head, and the Blitzstudios close printed a label inside the HUD ring). The mix and the
+  small-screen read were not checked.
+- **Their chapters are not in git.** `downloads/mine/` is ignored, so the two longest files in the repo rebuild
+  only on a machine that still has those copies.
 - **Nothing here is uploaded.** The eight cuts are in `longs/`. What went up on 2 December, and what did not, is in
   [UPLOAD-2026-12-02.json](UPLOAD-2026-12-02.json).
 - **BloxTales has no open and no close.** Its engine (`roblox-shorts/`) draws about a second of video per minute of
