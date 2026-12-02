@@ -1,0 +1,79 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "QUESTION 05",
+  "title": "Why Do You Read the Same Line Five Times?",
+  "kicker": "ONE QUESTION. ONE ANSWER.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "You get to the bottom of the page and realise you read none of it.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "You read none of it", "size": 126, "face": "shock" },
+        { "on": "bottom", "art": "stage", "people": [{ "face": "shock", "say": "Wait. What?" }] }
+      ]
+    },
+    {
+      "line": "Your eyes were moving the whole time.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "EYES MOVING", "size": 150 }
+      ]
+    },
+    {
+      "line": "Researchers call it mindless reading. The eyes keep going. Nothing gets stored.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "...and then she said" }, { "face": "smug", "turn": -0.24 }] },
+        { "on": "stored", "art": "word", "text": "NOTHING STORED", "size": 120 }
+      ]
+    },
+    {
+      "line": "You only notice at the end, because that is the first moment nothing makes sense.",
+      "shots": [
+        { "on": 0, "art": "phone", "chat": ["wait what page", "did i read this", "scroll up", "scroll up", "scroll up"] }
+      ]
+    },
+    {
+      "line": "So you scroll back and read the same four lines again.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "SAME FOUR LINES", "size": 126 },
+        { "on": "scroll", "art": "chart", "bars": [88, 74, 60, 47, 35], "label": "WHAT YOU KEEP" }
+      ]
+    },
+    {
+      "line": "The strange part is that the reread is not the failure. It is the repair.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "smug", "say": "Got it." }] },
+        { "on": "repair", "art": "word", "text": "THE REPAIR", "size": 150 }
+      ]
+    },
+    {
+      "line": "It sends you back to the last sentence that actually landed, and you rebuild from there.",
+      "shots": [
+        { "on": 0, "art": "tower" },
+        { "on": "landed", "art": "word", "text": "LAST GOOD LINE", "size": 118 }
+      ]
+    },
+    {
+      "line": "So the fix is not reading slower. It is catching the drift one line earlier.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "NOT SLOWER", "size": 150 },
+        { "on": "earlier", "art": "word", "text": "ONE LINE EARLIER", "size": 104 }
+      ]
+    },
+    {
+      "line": "How far do you get before you notice? Comment the line.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "How far do you get?", "size": 108, "face": "smug" },
+        { "on": "notice", "art": "title", "text": "Comment the line", "size": 126, "face": "smug" }
+      ]
+    }
+  ]
+}

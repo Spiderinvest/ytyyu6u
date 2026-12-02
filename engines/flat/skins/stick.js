@@ -246,7 +246,7 @@ window.FLAT.skins.stick = {
     // footer
     ctx.fillStyle = 'rgba(27,29,33,0.18)'; ctx.fillRect(60, LY.foot - 30, W - 120, 2);
     txt(ctx, S.script.handle ?? '', 60, LY.foot + 6, { f: 'Inter', s: 32, c: K.grey, weight: '700', track: 2 });
-    txt(ctx, S.channel ? `${S.script.ep ?? ''}` : '', W - 60, LY.foot + 6, { f: 'Inter', s: 32, c: K.grey, a: 'right', weight: '700', track: 2 });
+    txt(ctx, S.channel ? `${S.script.run ?? S.script.ep ?? ''}` : '', W - 60, LY.foot + 6, { f: 'Inter', s: 32, c: K.grey, a: 'right', weight: '700', track: 2 });
     if (S.script.cta) txt(ctx, S.script.cta, W / 2, LY.capTop + 176, { f: 'Inter', s: 30, c: 'rgba(27,29,33,0.45)', a: 'center', weight: '700' });
     ctx.restore();
   },

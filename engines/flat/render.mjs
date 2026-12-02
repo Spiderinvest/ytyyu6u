@@ -38,6 +38,14 @@ if (cmd === 'help' || !CH) {
 }
 const CHDIR = path.resolve(ROOT, CH);
 const STORY = opt('--story', 'story.json');
+const storyFile = path.join(CHDIR, STORY);
+if (!fs.existsSync(storyFile)) {
+  const subs = fs.existsSync(path.join(CHDIR, 'episodes'))
+    ? fs.readdirSync(path.join(CHDIR, 'episodes')).filter((d) => fs.existsSync(path.join(CHDIR, 'episodes', d, 'story.json')))
+    : [];
+  console.error(`no ${STORY} in ${CH}` + (subs.length ? ` - a channel folder holds the demo; the episodes are:\n  ${subs.map((d) => `${CH}/episodes/${d}`).join('\n  ')}` : ''));
+  process.exit(1);
+}
 const script = JSON.parse(fs.readFileSync(path.join(CHDIR, STORY), 'utf8').replace(/^\uFEFF/, ''));
 const SUFFIX = STORY === 'story.json' ? '' : '-' + STORY.replace(/^story\.?|\.json$/g, '').replace(/[^a-z0-9]+/gi, '');
 const FPS = Number(script.fps ?? 30);
@@ -69,7 +77,14 @@ if (cmd === 'check') {
     const shots = Array.isArray(b.shots) && b.shots.length ? b.shots : [{ on: 0, art: b.art }];
     console.log(`${String(i + 1).padStart(2)}  ${s.toFixed(2)}s +${(total - s).toFixed(2)}s  ${String(shots.length).padStart(2)} shots  ${(b.line ?? '').slice(0, 64)}`);
   });
+  const run = script.run ?? script.ep ?? null;
+  const title = script.title ?? null;
+  const thumb = fs.existsSync(path.join(CHDIR, 'thumbnail.jpg'));
   console.log(`total ${total.toFixed(2)}s at ${FPS} fps · skin ${script.skin} · ${script.captions ?? 'karaoke'} captions`);
+  console.log(`packaging: run ${run ?? 'NONE'} · title ${title ? `${title.length} chars, "${title}"` : 'NONE'} · thumbnail ${thumb ? 'present' : 'missing'}`);
+  if (!run) console.log('note: no "run" in this script, so the footer has no series number - see channels/HOW-WE-RUN-IT.md, rule 3');
+  if (!title) console.log('note: no "title" in this script - see channels/HOW-WE-RUN-IT.md, rule 4');
+  else if (title.length > 60) console.log(`note: title is ${title.length} characters; mobile truncates around 60 - see channels/HOW-WE-RUN-IT.md, rule 4`);
   process.exit(0);
 }
 
@@ -95,7 +110,7 @@ const failed = await page.evaluate(() => window.FAILED);
 if (failed) { console.error(failed); await browser.close(); server.close(); process.exit(1); }
 const DUR = await page.evaluate(() => window.DUR);
 const BEATS = await page.evaluate(() => window.BEATS);
-const frame = async (t) => { await page.evaluate((v) => window.frame(v), t); return page.screenshot({ type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: Wpx, height: Hpx } }); };
+const frame = async (t) => { await page.evaluate((v) => window.frame(v), t); return page.screenshot({ type: 'jpeg', quality: 95, clip: { x: 0, y: 0, width: Wpx, height: Hpx } }); };
 const close = async () => { try { await browser.close(); } catch {} server.close(); };
 
 // ---------------------------------------------------------------- stills
@@ -153,8 +168,12 @@ if (!silent && fs.existsSync(voice)) {
 // 2. picture
 const N = Math.round(until * FPS);
 const t0 = Date.now();
+// the encode is part of the look: lanczos downscale, bt709 tags so a phone shows the same colour
+// it was graded in, a higher quality target and a tune for flat graphics, still keyframe-aligned at 2 s
 const ff = spawn(FF, ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(FPS), '-i', '-',
-  '-vf', 'scale=in_range=pc:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19', '-preset', 'medium',
+  '-vf', 'scale=in_range=pc:out_range=tv:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-preset', 'medium', '-tune', 'animation',
+  '-profile:v', 'high', '-level', '4.2', '-g', String(Math.round(FPS * 2)), '-x264-params', 'aq-mode=3',
+  '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
   '-movflags', '+faststart', picFile], { stdio: ['pipe', 'inherit', 'inherit'] });
 for (let n = 0; n < N; n++) {
   const buf = await frame(n / FPS);
@@ -164,7 +183,8 @@ for (let n = 0; n < N; n++) {
 ff.stdin.end(); await once(ff, 'close');
 process.stdout.write('\n');
 if (base) {
-  const r = spawnSync(FF, ['-v', 'error', '-y', '-i', picFile, '-i', base, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', outFile], { encoding: 'utf8' });
+  // loudnorm upsamples the mix, so the AAC has to be pulled back to 48 kHz by hand or the file ships 96 kHz mono
+  const r = spawnSync(FF, ['-v', 'error', '-y', '-i', picFile, '-i', base, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-ac', '1', '-b:a', '160k', '-shortest', '-movflags', '+faststart', outFile], { encoding: 'utf8' });
   if (r.status) { console.error('mux failed:', (r.stderr || '').slice(0, 300)); fs.renameSync(picFile, outFile); }
   else fs.rmSync(picFile, { force: true });
 } else fs.renameSync(picFile, outFile);

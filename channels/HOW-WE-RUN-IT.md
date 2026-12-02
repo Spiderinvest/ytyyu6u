@@ -1,0 +1,78 @@
+# How we run this from now on
+
+Eleven creator videos were watched between November and December 2026: ten on growth, packaging and editing,
+and one challenge video. This file is what survived. Each rule below says where it came from, which file or
+command enforces it, and what is still done by hand.
+
+A rule is only on this list if it can be checked. Anything that was interesting but unenforceable lives in
+[RESEARCH.md](RESEARCH.md), [MONETISATION.md](MONETISATION.md) or [NICHE-AND-TOPICS.md](NICHE-AND-TOPICS.md)
+as a finding, not as a rule.
+
+## The seven rules
+
+| # | rule | where it came from | enforced by | still manual |
+|---|---|---|---|---|
+| 1 | One idea per cut, stated in the first frame | the six channels' own habit ([RESEARCH.md](RESEARCH.md) §1), YouTube's hook guidance (§3) | every skin puts the premise in frame one; `render.mjs check` prints the line of each beat | the writing |
+| 2 | A camera operator, not a locked-off frame | Rick's Clips (`Iyg_0vJxnSc`: drone moves, dynamic angles), Ben c Studio (`1pT03q1Jfv8`: readability, wind the shot up before impact, tone effects down), Mr omi (`oiVnIoRoDV0`: why AI 3D reads fake) | `look.js` four-move camera and `LOOK.lens`; `kit3d.js` feathered contact shadow, warm rim, `NeutralToneMapping`, `windUp`/`impact`; the five-stage build below | looking at the stills before rendering |
+| 3 | The run is on screen | Garrett Carlock (`ofnm2BAjXQ0`) | `run` in the script, drawn by all seven skins; `render.mjs check` names it and warns when absent; `run.endsAt` in every pack; the number ledger is [RUNS.md](RUNS.md) | setting the number when a run starts |
+| 4 | The title is the premise; the thumbnail is the click | Mr omi (the thumbnail is roughly 70% of the decision), Blake Ryan (`6For-Z0wgSQ`: non-repetitive titles, a channel brand), the packs' own `title_rules` | `render.mjs check` prints the title and its length and flags anything past 60 characters | choosing the title from the bank; drawing and uploading the thumbnail |
+| 5 | Formatting is the identity | Brem (`AtfHF8RnR6c`: a revived channel is a channel that stopped changing its shape) | the footer never moves, one voice per channel (`voice.mjs`), one caption system, `cta` | keeping it constant when a video underperforms |
+| 6 | Nothing borrowed | house rule, kept against Mr omi's advice to download high-quality models and Poly Haven textures | every pixel is drawn by code in the repo; `bed.mjs` synthesises the music; nothing is licensed | checking a new idea does not sneak in stock |
+| 7 | Judge on retention and comments, 15 uploads before a verdict | [MONETISATION.md](MONETISATION.md), [RESEARCH.md](RESEARCH.md) §3, Blake Ryan's demonetisation story for the guardrails | cadence caps in [README.md](README.md); KPI fields in every pack | reading the retention graph - the Data API is quota-blocked, so numbers are read off the page |
+
+## The 3D build, in five stages
+
+Ben c Studio's *Stop Making Ugly Roblox Models With AI* ([1pT03q1Jfv8](https://youtu.be/1pT03q1Jfv8)) is about
+generating Roblox components with an AI agent and Blender. This repo does neither - rule 6 forbids borrowed models
+and there is no Blender in the pipeline - so the tools are not what transfers. The stages are. A 3D set here is
+drawn by code in `engines/flat/skins3d/`, which makes the video's five steps cheaper to follow, not harder.
+
+| # | the tip, at the timestamp | what it means for a code-drawn set | where it lives |
+|---|---|---|---|
+| 1 | start with **one specific component**, not a whole map (27-53 s) | a scene is one object with a job, not a crowd of props: the lift, the drill, the arch, the board | one `arts.<name>` per scene in each skin; a scene that needs two ideas is two shots |
+| 2 | build it **in stages**: shape, then detail, then motion, then effects (89-140 s) | the silhouette is chosen first (`frameSubject` + one base mesh), detail is a handful of cards and windows, motion is one channel (`update`), effects are the ring and the flash | `frameSubject`, `box`/`cyl`/`sphere`, `update(c)`, `impact` |
+| 3 | direct it in **Blender with an agent**, look at the result after every change (141-206 s) | the equivalent is the stills pass: change one thing, re-render the contact sheet, look, change the next thing | `render.mjs stills --res 720`, then `stills/sheet.jpg` |
+| 4 | animation and effects **match the action**: a wind-up, then a fast hit, then a wave; tone effects down if they hide what is happening (207-252 s) | `windUp()` pulls an object back before it lands, `impact()` is the ring after it, and nothing is allowed to cover the subject | `kit3d.windUp`, `kit3d.impact`, `pulseRing`; used by the stamp, the drill, the X, the counters and the chart bars |
+| 5 | **test it in the game** from the player's distance and fix what the test shows (253-300 s) | the stills pass at 720 is the test: one frame per shot, at the size the phone shows, before the video render | `render.mjs stills` - step 3 of the daily loop in `channels/README.md` |
+
+The tip this repo cannot use is the Blender half of 3: there is no model file to edit, because the set is code. The
+thing that replaces it is the stills contact sheet, which is also the only place a scene has ever been rejected here.
+
+Two consequences that are now rules rather than taste:
+
+- **A hit needs a wind-up.** A stamp that fades down, a drill that slides and a bar that grows without anticipation
+  all read as animation; a pull-back and a strike read as weight. If an object's only motion is `easeOut`, it is
+  unfinished.
+- **One effect per hit.** A flash and a ring, not a particle system. If an effect makes the subject harder to see,
+  the effect is the thing to cut, not the subject.
+
+## What changed because of them
+
+- **The look layer** (`engines/flat/look.js`): an eased camera move that changes from shot to shot, handheld
+  drift, a settle on the cut, a warm-top/cool-bottom grade, a soft vignette, grain that moves every frame, and
+  a better encode (crf 17, bt709, lanczos). Rule 2.
+- **The 3D half of the same idea**: `LOOK.lens` adds camera roll and slide after a skin has posed its camera;
+  `kit3d.js` got the contact shadow, the rim light and the seamless floor. Rule 2.
+- **The run** (`run` in the script, all seven skins, `run` blocks in all eight packs). Rule 3.
+- **Rejected on purpose**: downloading 3D models and texture packs from Poly Haven (rule 6), and re-styling each
+  channel's palette to look more "premium" (the skins own their palette; the house look only has to put them in
+  one light). Both were tempting and both were wrong for this repo.
+
+## What is still open
+
+- **Custom thumbnails.** Every pack specifies one; none is uploaded, because that needs the owner's phone
+  verification ([YOUTUBE-SETUP.md](YOUTUBE-SETUP.md)). Until then rule 4 is half-held.
+- **No audio has been listened to and no cut has been watched on a phone**, for any batch. The frames were
+  checked; the mix and the small-screen read were not. That is a gap in verification, not in the rules.
+- **Long-form.** Three of the eleven videos are about 20-minute videos - a stated challenge, chapters by day, a
+  result admitted at the end. None of the channels make long-form yet, so only the "run" half of that lesson is
+  encoded. The first long-form cut is where the rest of it gets tested.
+- **Titles are still chosen by hand** from each pack's bank. The check catches length and absence; it cannot tell
+  you the title is boring.
+
+## What this file does not do
+
+It makes no claim about views, subscriber growth or monetisation. The videos it distils are one creator's
+experience each, and several are selling a course - the "what works" claims in them are not measurements. What
+is written here is the part this repo can hold constant: the frame, the number, the title, the prohibition on
+borrowed assets, and the metric it refuses to be judged on.

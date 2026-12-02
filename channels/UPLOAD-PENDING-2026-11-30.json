@@ -1,0 +1,177 @@
+{
+  "_notes": {
+    "purpose": "The seven shorts from the week of 30 November that were NOT uploaded on 2026-11-29, ready to hand to YouTube Studio (or the API) once a signed-in session is available. The other seven of the fourteen are recorded in UPLOAD-2026-11-30.json.",
+    "whyPending": "The cloud-browser YouTube session lost its authorisation during the run: every channel, including ones that had accepted uploads minutes earlier, began returning 'Oops, you don't have permission to view this page', and youtube.com/account stopped rendering. Two Google accounts are still listed in the sign-in picker (determining396@gmail.com, which owns only BlitzStudios+; and kildrippy@gmail.com), so this is a dropped session, not a permissions change.",
+    "copy": "Titles, descriptions, hashtags and pinned comments are the approved WEEK-2026-11-30.md copy verbatim, forced to ASCII to match the seven already-uploaded videos. Tags are new.",
+    "audience": "All seven are NOT made for kids, matching the seven uploads already made. Set it before Studio will advance past Details.",
+    "visibility": "Upload private, flip to public at the slot. Pinned comments can only be posted once a video is visible (unlisted or public), never while private.",
+    "mechanics": "Studio's upload dialog opens directly from https://studio.youtube.com/channel/<channelId>/videos/upload?d=ud. Attach with setInputFiles on the hidden input[name=Filedata]. Default category must be changed from People & Blogs. Shorts appear under /videos/short; the long-form Videos tab reads 'No content available' either way.",
+    "truthDayDescription": "The only description not supplied by the slate: 'What If Nobody Could Lie for One Day?' had no copy written for it in WEEK-2026-11-30.md, so the text below was written to match Sticklabs' voice. Replace it if you would rather word it yourself."
+  },
+  "publication": {
+    "at": "2026-11-30T12:37Z",
+    "session": "Clicking 'Return to Studio' on a permission page lands on the default signed-in account. Switching to kildrippy@gmail.com in the account chooser and then navigating straight to the target channel restored access to Blitzstudios and BloxTales, which is how these four went up. HistoryCaps and Sticklabs stay refused under both accounts.",
+    "route": "YOUTUBE_UPDATE_VIDEO privacy_status=public, one call per video, for channels with an API account.",
+    "published": {
+      "blitzstudios-rpm-sound": "https://youtu.be/_mvAAS3Atno",
+      "blitzstudios-rpm-next": "https://youtu.be/YWG-matgIxo"
+    },
+    "stillPrivate": {
+      "blox_tales_server_list": "nZQvDz_vQsg - Public selected and saved in Studio, but the save returns a permanent operational error and the video stays Private",
+      "blox_tales_save_cost": "kvpOnop_IHc - same operational error"
+    },
+    "notUploaded": ["historycaps-semaphore", "sticklabs-truth-day-3d", "sticklabs-procrastination"]
+  },
+  "pending": [
+    {
+      "channel": "HistoryCaps",
+      "account": "youtube_fandom-obit",
+      "channelId": "UCuiDvwdJjqnv_Fv4nRMejrw",
+      "slot": "2026-11-30 20:00",
+      "source": "shorts/historycaps-semaphore.mp4",
+      "length": "29.1 s",
+      "pinned": "First text message, or first insider trading? Which one is worse?",
+      "status": "BLOCKED: neither signed-in Google account can open this channel in Studio; access needs the account that manages HistoryCaps",
+      "call": {
+        "title": "France Had a Text Message in 1794",
+        "description": "The Chappe semaphore carried a message from Paris to Lille in about an hour, over towers that could just see each other. In 1834 two Bordeaux bankers bribed an operator at Tours to send market signals in gloves and socks, and were acquitted in 1837 - no law said receiving information by telegraph was a crime.\n\n#history #france #shorts",
+        "tags": ["history", "chappe semaphore", "optical telegraph", "1794", "france", "telegraph", "history facts", "history shorts"],
+        "categoryId": "27",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "Sticklabs",
+      "account": "youtube_none-smouch",
+      "channelId": "UC7EqGTc2-p5XXA45gt9ijZA",
+      "slot": "2026-12-01 21:00",
+      "source": "shorts/sticklabs-truth-day-3d.mp4",
+      "length": "18.7 s",
+      "pinned": "Would you survive truth day? yes or no.",
+      "note": "Existing 3D cut, publish as-is - the slate says do not re-render it.",
+      "status": "BLOCKED: neither signed-in Google account can open this channel in Studio; access needs the account that manages Sticklabs",
+      "call": {
+        "title": "What If Nobody Could Lie for One Day?",
+        "description": "One day, nobody can lie. No white lies, no polite excuses, no 'five minutes away'. The question is not whether you survive it - it is how much of your day was built on lies.\n\n#psychology #brain #shorts",
+        "tags": ["psychology", "what if", "lying", "thought experiment", "honesty", "psychology facts", "why do we", "sticklabs"],
+        "categoryId": "27",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "BloxTales",
+      "account": null,
+      "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+      "slot": "2026-12-02 19:00",
+      "source": "shorts/bloxtales-2026-12-02-server-list.mp4",
+      "length": "21.8 s",
+      "pinned": "What is behind the wall in your version?",
+      "uploaded": {
+        "at": "2026-11-29",
+        "privacyStatus": "private",
+        "length": "0:22",
+        "via": "cloud browser, YouTube Studio",
+        "verifiedVia": "Studio Shorts list shows Private / Uploaded; this channel has no API account, so no video ID was read"
+      },
+      "status": "UPLOADED",
+      "call": {
+        "title": "In This World, There Is a Player Who Is Not on the List",
+        "description": "Twelve names on the board, thirteen people in the lobby. The extra one has no name, and the room behind the wall has a chair for you.\n\n#roblox #story #shorts",
+        "tags": ["roblox", "roblox story", "in this world", "roblox animation", "roblox shorts", "story", "bloxtales", "roblox edit"],
+        "categoryId": "20",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "Blitzstudios",
+      "account": "youtube_scaler-macron",
+      "channelId": "UCokS2lTwrrUs-mKsJcwdS_Q",
+      "slot": "2026-12-03 20:00",
+      "source": "shorts/blitz-rpm-sound.mp4",
+      "length": "25.2 s",
+      "pinned": "Sound off vs sound on - which one feels faster to you?",
+      "uploaded": {
+        "videoId": "_mvAAS3Atno",
+        "url": "https://youtu.be/_mvAAS3Atno",
+        "at": "2026-11-29",
+        "privacyStatus": "private",
+        "via": "cloud browser, YouTube Studio",
+        "verifiedVia": "YOUTUBE_LIST_CHANNEL_VIDEOS on youtube_scaler-macron"
+      },
+      "status": "UPLOADED",
+      "call": {
+        "title": "The Bike Sounds Wrong. So I Built the Sound First.",
+        "description": "The engine note is one saw wave and a pitch curve, with a quarter-second hole on every gear change. That hole is the part your body reads as speed.\n\n#gamedev #sounddesign #motorcycle #shorts",
+        "tags": ["rpm", "motorcycle game", "sound design", "gamedev", "indie game", "engine sound", "devlog", "blitzstudios", "motorcycle"],
+        "categoryId": "20",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "BloxTales",
+      "account": null,
+      "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+      "slot": "2026-12-05 18:00",
+      "source": "shorts/bloxtales-2026-12-05-save-cost.mp4",
+      "length": "23.3 s",
+      "pinned": "What would you have paid? Comment it.",
+      "uploaded": {
+        "at": "2026-11-29",
+        "privacyStatus": "private",
+        "length": "0:24",
+        "via": "cloud browser, YouTube Studio",
+        "verifiedVia": "Studio Shorts list shows Private / Uploaded; this channel has no API account, so no video ID was read"
+      },
+      "status": "UPLOADED",
+      "call": {
+        "title": "In This World, Saving a Friend Costs You Everything",
+        "description": "Every rescue is paid for by the rescuer: a bag, a name, a house. On the fourth fall the friend decides to pay it himself.\n\n#roblox #story #shorts",
+        "tags": ["roblox", "roblox story", "in this world", "roblox animation", "roblox shorts", "story", "bloxtales", "roblox edit"],
+        "categoryId": "20",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "Sticklabs",
+      "account": "youtube_none-smouch",
+      "channelId": "UC7EqGTc2-p5XXA45gt9ijZA",
+      "slot": "2026-12-06 11:00",
+      "source": "shorts/sticklabs-procrastination.mp4",
+      "length": "25.6 s",
+      "pinned": "What are you avoiding right now? I will go first: this comment section.",
+      "status": "BLOCKED: neither signed-in Google account can open this channel in Studio; access needs the account that manages Sticklabs",
+      "call": {
+        "title": "Why Do We Procrastinate on Things We Love?",
+        "description": "Procrastination is mood repair, not laziness (Sirois & Pychyl, 2013): the task threatens how you see yourself, so you trade now for later. The fix is a worse first draft, not a better plan.\n\n#psychology #procrastination #shorts",
+        "tags": ["psychology", "procrastination", "mood repair", "psychology facts", "motivation", "why do we", "self sabotage", "sticklabs"],
+        "categoryId": "27",
+        "privacyStatus": "private"
+      }
+    },
+    {
+      "channel": "Blitzstudios",
+      "account": "youtube_scaler-macron",
+      "channelId": "UCokS2lTwrrUs-mKsJcwdS_Q",
+      "slot": "2026-12-06 19:00",
+      "source": "shorts/blitz-rpm-next.mp4",
+      "length": "26.1 s",
+      "pinned": "A or B. One letter, no essay.",
+      "uploaded": {
+        "videoId": "YWG-matgIxo",
+        "url": "https://youtu.be/YWG-matgIxo",
+        "at": "2026-11-29",
+        "privacyStatus": "private",
+        "via": "cloud browser, YouTube Studio",
+        "verifiedVia": "YOUTUBE_LIST_CHANNEL_VIDEOS on youtube_scaler-macron"
+      },
+      "status": "UPLOADED",
+      "call": {
+        "title": "RPM: Two Upgrades. You Pick One.",
+        "description": "Option A is wheelies - every corner becomes a decision. Option B is rain - half the grip, twice the braking distance. Both are built and both are broken. More comments wins build 04.\n\n#gamedev #motorcycle #indiegame #shorts",
+        "tags": ["rpm", "motorcycle game", "gamedev", "indie game", "wheelies", "rain", "devlog", "blitzstudios", "vote"],
+        "categoryId": "20",
+        "privacyStatus": "private"
+      }
+    }
+  ]
+}

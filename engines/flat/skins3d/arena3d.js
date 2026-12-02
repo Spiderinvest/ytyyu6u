@@ -3,7 +3,7 @@
 
 import * as THREE from 'three';
 import { txt, measureT, fitSize, rr, clamp, smooth, easeOut, rng } from '../draw2d.js';
-import { C, flat, box, cyl, sphere, plane, shadow, stick, poseStick, stickFace, gridFloor, frameSubject } from './kit3d.js';
+import { C, flat, box, cyl, sphere, plane, shadow, stick, poseStick, stickFace, gridFloor, frameSubject, windUp } from './kit3d.js';
 
 const A = { bg: C.night, ink: '#e9eef8', dim: C.dim, lime: C.lime, mag: C.mag, cyan: C.cyan, red: '#ff4d4d' };
 
@@ -226,13 +226,22 @@ export default {
     const lines = world.userData.lines ?? [];
     const scroll = (p.speed ?? 1) * 1.1;
     lines.forEach((l, i) => { l.position.y = 20 - i * 1.55 - ((t * scroll * 1.4) % 1.55); });
-    if (world.userData.drill) world.userData.drill.position.y = -0.4 - (p.depth ?? 12) / 26 + Math.sin(t * 9) * 0.05;
+    if (world.userData.drill) {
+      // the drill lifts before it drives: a plunge with no wind-up is a slide, and a slide is not force
+      const plunge = windUp((t * 1.15) % 1, { wind: 0.45, back: 0.5, over: 0.12 });
+      world.userData.drill.position.y = -0.28 - (p.depth ?? 12) / 26 - 0.4 * plunge + Math.sin(t * 41) * 0.01;
+    }
     if (world.userData.ball) {
       const tt = clamp((t - c.shot.t0) / Math.max(0.4, c.dur));
       world.userData.ball.position.set(-4 + tt * 8, 0.5 + Math.abs(Math.sin(tt * Math.PI * 3)) * 2.4, 1.2 - tt * 2.4);
     }
     if (world.userData.bug) world.userData.bug.rotation.y = Math.sin(t * 2) * 0.2;
-    if (world.userData.x) world.userData.x.rotation.y = Math.sin(t * 3) * 0.1;
+    if (world.userData.x) {
+      // the X lands rather than appearing: it grows into place from the cut
+      const bang = clamp(windUp(clamp((t - c.shot.t0) / 0.45), { wind: 0.3, back: 0.4, over: 0.1 }), 0, 2);
+      world.userData.x.scale.setScalar(0.55 + 0.45 * bang);
+      world.userData.x.rotation.y = Math.sin(t * 3) * 0.1;
+    }
     (world.userData.conf ?? []).forEach((c2, i) => { c2.position.y -= 0.012; c2.rotation.x += 0.03; c2.rotation.y += 0.02; if (c2.position.y < 0) c2.position.y = 14; });
     if (world.userData.ring) { world.userData.ring.rotation.z = t * 0.6; world.userData.ring.scale.setScalar(1 + 0.04 * Math.sin(t * 3)); }
     if (world.userData.bike) {
@@ -286,7 +295,7 @@ export default {
     if (p.body) txt(ctx, p.body, 540, 960, { f: 'Inter', s: 34, c: A.dim, a: 'center', weight: '700' });
     if (c.S.script.cta) txt(ctx, c.S.script.cta, 540, c.LY.capTop + 182, { f: 'Inter', s: 28, c: 'rgba(233,238,248,0.45)', a: 'center', weight: '800' });
     txt(ctx, c.S.script.handle ?? '', 62, c.LY.foot, { f: 'Inter', s: 30, c: A.dim, weight: '800', track: 3 });
-    txt(ctx, c.S.script.ep ?? '', 1080 - 62, c.LY.foot, { f: 'Inter', s: 30, c: A.dim, a: 'right', weight: '800', track: 3 });
+    txt(ctx, c.S.script.run ?? c.S.script.ep ?? '', 1080 - 62, c.LY.foot, { f: 'Inter', s: 30, c: A.dim, a: 'right', weight: '800', track: 3 });
     ctx.restore();
   },
   frame(ctx) {

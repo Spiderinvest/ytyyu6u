@@ -381,7 +381,9 @@ window.FLAT.skins.paper = {
     ctx.strokeStyle = 'rgba(25,22,18,0.4)'; ctx.lineWidth = 2; rr(ctx, 36, 36, W - 72, H - 72, 4); ctx.stroke();
     ctx.fillStyle = P.ink; ctx.fillRect(70, LY.foot - 34, W - 140, 2);
     txt(ctx, (S.channel || 'HISTORYCAPS').toUpperCase(), 70, LY.foot + 2, { f: 'Bebas', s: 34, c: P.ink, track: 5 });
-    txt(ctx, S.script.handle ?? '', W - 70, LY.foot + 2, { f: 'Bebas', s: 34, c: P.grey, a: 'right', track: 4 });
+    // the run number rides with the handle, in the footer's right slot, on every skin
+    const run = S.script.run ?? S.script.ep ?? '';
+    txt(ctx, run ? `${S.script.handle ?? ''} · ${run}` : (S.script.handle ?? ''), W - 70, LY.foot + 2, { f: 'Bebas', s: run ? 28 : 34, c: P.grey, a: 'right', track: 4 });
     if (S.script.cta) txt(ctx, S.script.cta, W / 2, LY.capTop + 168, { f: 'Bebas', s: 30, c: 'rgba(25,22,18,0.5)', a: 'center', track: 3 });
     ctx.globalAlpha = 0.07; ctx.drawImage(TEX, 0, 0, W, H); ctx.globalAlpha = 1;
     const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.34, W / 2, H / 2, H * 0.78);

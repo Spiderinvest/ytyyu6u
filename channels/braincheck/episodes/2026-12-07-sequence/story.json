@@ -1,0 +1,126 @@
+{
+  "skin": "quiz",
+  "channel": "BRAIN CHECK",
+  "handle": "@braincheckpuzzles",
+  "ep": "PUZZLE 001",
+  "title": "2, 6, 12, 20, 30, ?",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.7,
+  "ringStart": 2.11,
+  "ringDur": 10,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural",
+    "speed": 1.5
+  },
+  "beats": [
+    {
+      "line": "You have ten seconds. What comes next?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "all": true,
+          "tag": "WHAT COMES NEXT",
+          "note": "TEN SECONDS"
+        }
+      ]
+    },
+    {
+      "line": "Two. Six. Twelve. Twenty. Thirty.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "tag": "THE BOARD",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "line": "There is a rule. Find it, and say it out loud.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "all": true,
+          "tag": "FIND THE RULE",
+          "note": "NO HINTS"
+        }
+      ]
+    },
+    {
+      "line": "The numbers are not the pattern. The gaps are.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "board",
+          "all": true,
+          "tag": "LOOK AT THE GAPS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "line": "Time. Now check the gap, not the number.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "time",
+          "note": "NO SECOND TRY"
+        }
+      ]
+    },
+    {
+      "line": "The gap starts at four, then six, then eight, then ten.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "steps",
+          "show": 4,
+          "tag": "THE GAPS"
+        }
+      ]
+    },
+    {
+      "line": "So the next gap is twelve. Thirty plus twelve.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "steps",
+          "show": 5,
+          "tag": "THE GAPS",
+          "note": "THE NEXT GAP IS 12"
+        }
+      ]
+    },
+    {
+      "line": "Forty two.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "answer",
+          "big": "42",
+          "small": "30 + 12",
+          "note": "THE RULE IS THE ANSWER"
+        }
+      ]
+    },
+    {
+      "line": "Did you get it? Answer in the comments.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "DID YOU GET IT?",
+          "line2": "THE ANSWER IS PINNED",
+          "line3": "NEW PUZZLE EVERY DAY"
+        }
+      ]
+    }
+  ]
+}

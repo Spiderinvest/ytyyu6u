@@ -2,6 +2,7 @@
   "channel": "Sticklabs",
   "handle": "@Sticklabsss",
   "url": "https://youtube.com/@sticklabsss",
+  "run": {"unit": "QUESTION", "onScreen": "footer, right", "endsAt": 50, "close": "question 50 is a recap of the five that got the most 'this is literally me'"},
   "engine": "flat:stick3d (3D: 3D stick figures in a white studio) — story3d.json; the 2D ink cut stays in story.json",
   "render": "node engines/flat/render.mjs video --channel channels/sticklabs --story story3d.json",
   "positioning": "One 'what if' or one 'why do you' question per day, answered out loud in 20 seconds by stick figures. The pleasure is recognition: the viewer has done the thing being described.",

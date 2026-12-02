@@ -4,7 +4,7 @@
 
 import * as THREE from 'three';
 import { txt, measure, measureT, fitSize, wrapText, rr, poly, clamp, smooth, easeOut, rng } from '../draw2d.js';
-import { C, flat, box, cyl, sphere, plane, shadow, frameSubject } from './kit3d.js';
+import { C, flat, box, cyl, sphere, plane, shadow, frameSubject, windUp, impact, pulseRing } from './kit3d.js';
 
 const P = { paper: '#e9dfc9', card: '#d9caa8', card2: '#c9b892', ink: '#241f19', red: '#a8342a', cream: '#f6efdd', water: '#9dbcc6', wood: '#8a5a3b', dark: '#3a3128' };
 
@@ -140,6 +140,10 @@ const arts = {
     const stem = cyl(0.32, 0.42, 1.6, 14, '#5b4d3d'); stem.position.y = 1.2; g.add(stem);
     const foot = cyl(0.95, 0.95, 0.16, 18, P.red); foot.position.y = 0.2; g.add(foot);
     world.userData.stamp = g;
+    // the wave the stamp leaves: a ring on the desk, invisible until the stamp lands
+    const ring = pulseRing(P.red, 1.6);
+    ring.rotation.x = -Math.PI / 2; ring.position.set(-0.4, 0.05, 0.2);
+    world.add(ring); world.userData.stampRing = ring;
   },
   // the cellar: a dark card box, two heads above the water
   cellar({ world, p, THREE }) {
@@ -160,6 +164,31 @@ const arts = {
     });
     // falling light from a grate
     const beam = box(1.6, 0.04, 4, '#000000', { transparent: true, opacity: 0.12 }); beam.position.set(0, 6.6, 0); room.add(beam);
+  },
+  // a brick tunnel: one arch repeated into the fog, a channel of water, one lamp. Built for the
+  // Great Stink, and the cheapest set in the file: the depth is the repetition, not the detail.
+  tunnel({ world, p, THREE }) {
+    const g = new THREE.Group(); world.add(g);
+    const R = 3.0;
+    for (let i = 0; i < 9; i++) {
+      const z = -i * 3.4;
+      const arch = new THREE.Mesh(new THREE.TorusGeometry(R, 0.36, 6, 22, Math.PI), flat(i % 2 ? '#6a5a45' : '#5d4f3d'));
+      arch.position.set(0, 2.6, z); g.add(arch);
+      for (const s of [-1, 1]) {
+        const wall = box(0.62, 3.2, 0.62, i % 2 ? '#5d4f3d' : '#665643');
+        wall.position.set(s * (R + 0.36), 1.5, z); g.add(wall);
+      }
+      if (i % 2 === 0) { const key = box(0.52, 0.44, 0.52, '#4a3d2e'); key.position.set(0, 2.6 + R, z); g.add(key); }
+    }
+    const floor = box(9, 0.2, 34, '#3f3428'); floor.position.set(0, -0.1, -13); g.add(floor);
+    const water = box(4.6, 0.06, 34, P.water, { transparent: true, opacity: 0.55 });
+    water.position.set(0, 0.06, -13); g.add(water);
+    world.userData.water = water;
+    const lamp = new THREE.PointLight(new THREE.Color('#ffd9a0'), 18, 18); lamp.position.set(0.4, 4.4, 1.2); g.add(lamp);
+    const bulb = sphere(0.16, '#ffe9b0', { emissive: '#ffd48a', emissiveIntensity: 1.6 }); bulb.position.set(0.4, 4.9, 1.2); g.add(bulb);
+    // one figure at the far arch: the tunnel has to be bigger than a person or it reads as a room
+    const man = personCard(THREE, { w: 0.9, h: 2.1, coat: P.ink });
+    man.position.set(-1.5, 0.1, -8.6); man.rotation.y = 0.35; g.add(man);
   },
 };
 
@@ -191,7 +220,7 @@ export default {
   update(c) {
     const { t, k, camera, world, p } = c;
     const push = 1 + 0.06 * smooth(k);
-    const s = { street: { h: 8.2, margin: 0.52, screenMid: 1010 }, wave: { h: 8.6, margin: 0.56, screenMid: 1010 }, barrel: { h: 3.4, margin: 0.32, screenMid: 700 }, fact: { h: 2.6, margin: 0.28, screenMid: 690 }, stamp: { h: 3.6, margin: 0.4, screenMid: 760 }, cellar: { h: 6.4, margin: 0.48, screenMid: 940 }, tower: { h: 10.6, margin: 0.5, screenMid: 1010 } }[c.shot.art] ?? { h: 8, margin: 0.52, screenMid: 1010 };
+    const s = { street: { h: 8.2, margin: 0.52, screenMid: 1010 }, wave: { h: 8.6, margin: 0.56, screenMid: 1010 }, barrel: { h: 3.4, margin: 0.32, screenMid: 700 }, fact: { h: 2.6, margin: 0.28, screenMid: 690 }, stamp: { h: 3.6, margin: 0.4, screenMid: 760 }, cellar: { h: 6.4, margin: 0.48, screenMid: 940 }, tower: { h: 10.6, margin: 0.5, screenMid: 1010 }, tunnel: { h: 7.6, margin: 0.5, screenMid: 1000 } }[c.shot.art] ?? { h: 8, margin: 0.52, screenMid: 1010 };
     frameSubject(camera, { h: s.h, margin: s.margin, screenMid: s.screenMid, zoom: p.zoom ?? 1, pushK: 0.06 * smooth(k), yaw: p.yaw ?? 0, eye: 1.2 });
     if (world.userData.sea) {
       const rise = Math.max(0.02, 0.2 + (p.rise ?? 2.2) * easeOut(clamp((t - c.shot.t0) / Math.max(0.8, c.dur * 0.85))));
@@ -210,10 +239,20 @@ export default {
     }
     if (world.userData.stamp) {
       const d = clamp((t - c.shot.t0) / Math.max(0.4, c.dur * 0.75));
-      world.userData.stamp.position.y = 3.4 * (1 - easeOut(d));
-      if (d >= 1) world.userData.stamp.position.y = 0.2 + Math.sin(t * 30) * 0.01;
+      // a stamp lifts before it lands: without the lift it slides down and reads like a fade
+      const land = windUp(d, { wind: 0.4, back: 0.3, over: 0.05 });
+      world.userData.stamp.position.y = Math.max(0.14, 3.4 * (1 - land));
+      const hit = clamp((d - 0.4) / 0.22);
+      world.userData.stamp.scale.y = 1 - 0.12 * Math.sin(Math.PI * hit);
+      if (world.userData.stampRing) {
+        const imp = impact(clamp((d - 0.4) / 0.55));
+        world.userData.stampRing.scale.setScalar(imp.scale);
+        world.userData.stampRing.material.opacity = d < 0.4 ? 0 : imp.alpha;
+      }
     }
-    world.traverse((o) => { if (o.userData?.at != null) o.scale.setScalar(clamp((t - c.shot.t0) / 0.14) * (o.userData.at === 0 ? 1 : 1)); });
+    if (world.userData.water) world.userData.water.position.x = Math.sin(t * 0.7) * 0.05;
+    // the counters pop in with a wind-up too, so a count reads as being placed on the table
+    world.traverse((o) => { if (o.userData?.at != null) o.scale.setScalar(Math.max(0.02, windUp(clamp((t - c.shot.t0 - o.userData.at * 0.05) / 0.34)))); });
   },
   overlay(ctx, c) {
     const p = c.p, S = c.S;
@@ -261,7 +300,10 @@ export default {
       txt(ctx, p.figure, 1020, 1150, { f: 'Anton', s, c: P.red, a: 'right', b: 'middle', track: -4 });
     }
     txt(ctx, S.script.handle ?? '', 56, c.LY.foot, { f: 'Oswald', s: 32, c: '#7a6c55', weight: '400', track: 3 });
-    txt(ctx, S.script.cta ?? '', 1024, c.LY.foot, { f: 'Oswald', s: 32, c: '#7a6c55', a: 'right', weight: '400' });
+    // the run number takes the footer's right slot; the CTA moves under the captions, where every
+    // other skin already keeps it
+    txt(ctx, S.script.run ?? S.script.ep ?? '', 1024, c.LY.foot, { f: 'Oswald', s: 32, c: '#7a6c55', a: 'right', weight: '400', track: 2 });
+    if (S.script.cta) txt(ctx, S.script.cta, 540, c.LY.capTop + 168, { f: 'Oswald', s: 30, c: 'rgba(122,108,85,0.62)', a: 'center', weight: '400', track: 2 });
     ctx.restore();
   },
   frame(ctx) {

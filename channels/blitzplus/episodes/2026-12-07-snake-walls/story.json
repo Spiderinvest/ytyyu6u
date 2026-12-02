@@ -1,0 +1,71 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 015",
+  "title": "How Do You Beat a Snake Game When the Walls Close In?",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "The walls close in every ten apples. You cannot outrun a wall.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "WALLS CLOSE AT 10 APPLES", "towers": [[120, 1180, 140], [380, 1120, 120], [660, 1160, 150], [900, 1120, 130]], "bugX": 700, "bugY": 700, "pause": "ONE APPLE PER MOVE" }
+      ]
+    },
+    {
+      "line": "So do not eat the tenth apple.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 9, "label": "STOP AT NINE", "pegs": [[240, 560], [420, 700], [600, 560], [780, 720], [900, 900], [700, 980], [460, 900], [300, 820], [200, 1000]] }
+      ]
+    },
+    {
+      "line": "The obvious run is eat everything, grow fast, die fast.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 12, "label": "THE OBVIOUS RUN", "pegs": [[200, 520], [420, 620], [660, 560], [860, 700], [900, 920], [640, 1000], [380, 940], [180, 800], [160, 1040], [420, 1120], [700, 1120], [880, 1180]] }
+      ]
+    },
+    {
+      "line": "The wall only moves when the apple count hits ten.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE RULE", "towers": [[140, 1200, 150], [420, 1200, 150], [700, 1200, 150]], "bugX": 660, "bugY": 780, "pause": "TEN APPPLES, ONE WALL" }
+      ]
+    },
+    {
+      "line": "Leave one apple on the outer lane. The counter stays at nine.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "LEAVE ONE OUTSIDE", "towers": [[120, 1160, 130], [360, 1120, 140]], "bugX": 760, "bugY": 760, "pause": "THE LANE STAYS OPEN" }
+      ]
+    },
+    {
+      "line": "Now you have a corridor the wall cannot enter.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE CORRIDOR", "towers": [[120, 1180, 140], [360, 1180, 140], [600, 1180, 140]], "bugX": 820, "bugY": 900, "pause": "LENGTH IS THE WALL" }
+      ]
+    },
+    {
+      "line": "Eat the tenth only when your body is already in the far corner.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "IN THE CORNER FIRST", "towers": [[180, 1140, 130], [420, 1100, 140], [680, 1140, 130]], "bugX": 860, "bugY": 620, "pause": "THEN TAKE THE TENTH" }
+      ]
+    },
+    {
+      "line": "You do not beat the wall. You make it arrive late.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "SURVIVED", "statLabel": "APPLES", "stat": "10 / 10", "label": "THE WALL MOVED. IT MISSED." }
+      ]
+    },
+    {
+      "line": "Could you reach twenty? Draw your run below.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "YOUR RUN?", "towers": [[160, 1180, 140], [420, 1120, 130]], "bugX": 720, "bugY": 780, "pause": "COMMENT YOUR LINE" }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   "channel": "Blitzstudios+",
   "handle": "@BLTZPLUS",
   "url": "https://youtube.com/@bltzplus",
+  "run": {"unit": "PUZZLE", "onScreen": "footer, right", "endsAt": null, "close": "every tenth puzzle is a recap of the ones nobody solved"},
   "engine": "flat:arena (puzzle)",
   "render": "node engines/flat/render.mjs video --channel channels/blitzplus",
   "positioning": "One solvable puzzle per video, on screen, with one constraint and no second try. The viewer is meant to pause and answer before the solution lands.",

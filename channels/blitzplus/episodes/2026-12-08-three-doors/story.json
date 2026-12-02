@@ -1,0 +1,71 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 016",
+  "title": "Two Guards. Three Doors. One of Them Lies.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "Two guards. Three doors. One of them lies about everything.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "2 GUARDS. 3 DOORS.", "towers": [[140, 1180, 160], [460, 1180, 160], [780, 1180, 160]], "bugX": 700, "bugY": 640, "path": false, "pause": "ONE GUARD ALWAYS LIES" }
+      ]
+    },
+    {
+      "line": "You get one question, to one guard, then you walk through.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "ONE QUESTION", "towers": [[160, 1160, 150], [480, 1160, 150], [800, 1160, 150]], "bugX": 640, "bugY": 700, "path": false, "pause": "THEN YOU WALK" }
+      ]
+    },
+    {
+      "line": "Ask which door is the exit and you have a coin flip with homework.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE OBVIOUS QUESTION", "towers": [[160, 1160, 150], [480, 1160, 150], [800, 1160, 150]], "bugX": 660, "bugY": 760, "path": false, "pause": "THAT EARNS YOU A 50/50" }
+      ]
+    },
+    {
+      "line": "Ask instead: which door would the other guard say?",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "ASK THE OTHER ONE", "towers": [[180, 1140, 160], [500, 1140, 160], [820, 1140, 160]], "bugX": 720, "bugY": 620, "path": false, "pause": "ONE QUESTION, BOTH GUARDS" }
+      ]
+    },
+    {
+      "line": "The honest guard points at a wrong door, and he is right to.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE HONEST POINT", "towers": [[200, 1160, 170], [560, 1160, 170]], "bugX": 300, "bugY": 700, "pause": "HE POINTS AT A LIE" }
+      ]
+    },
+    {
+      "line": "The liar points at the same wrong door, because the truth would be a lie.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "THE LIE CANCELS", "towers": [[560, 1160, 170], [880, 1160, 170]], "bugX": 300, "bugY": 700, "pause": "BOTH POINT AWAY" }
+      ]
+    },
+    {
+      "line": "Two hands, one door that is definitely not the exit.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "1", "label": "DOOR ELIMINATED", "body": "Two answers, one wrong door. The lie did the work for you." }
+      ]
+    },
+    {
+      "line": "So you take one of the other two. Still a coin, but a loaded one.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "OUT", "statLabel": "DOORS LEFT", "stat": "2 / 3", "label": "THE LIE POINTED THE WAY" }
+      ]
+    },
+    {
+      "line": "What would you have asked? Best answer gets pinned.",
+      "shots": [
+        { "on": 0, "art": "board", "prompt": "YOUR QUESTION?", "towers": [[180, 1160, 150], [500, 1160, 150], [820, 1160, 150]], "bugX": 700, "bugY": 720, "path": false, "pause": "COMMENT IT" }
+      ]
+    }
+  ]
+}

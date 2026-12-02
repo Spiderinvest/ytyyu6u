@@ -154,17 +154,31 @@ const arts = {
       ctx.save(); ctx.fillStyle = A.panel; ctx.strokeStyle = 'rgba(60,224,255,0.6)'; ctx.lineWidth = 4; glow(ctx, A.cyan, 14);
       ctx.beginPath(); ctx.arc(x, y, 28, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore();
     });
-    // the ball
+    // the solution, drawn: a continuous polyline through the board. The nine-dots puzzle is the first
+    // one whose answer is a line rather than a number, so the skin has to be able to draw it.
+    if (Array.isArray(p.lines) && p.lines.length > 1) {
+      ctx.save(); ctx.strokeStyle = A.lime; ctx.lineWidth = 9; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      glow(ctx, A.lime, 30); ctx.beginPath();
+      p.lines.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.stroke(); ctx.restore();
+      const [sx, sy] = p.lines[0];
+      ctx.save(); ctx.fillStyle = A.lime; glow(ctx, A.lime, 24); ctx.beginPath(); ctx.arc(sx, sy, 12, 0, 7); ctx.fill(); ctx.restore();
+    }
+    // the ball (a puzzle can drop it: the dots are the board, not a run)
     const n = p.combo ?? 7;
-    const t = clamp((c.t - c.shot.t0) / Math.max(0.4, c.dur));
-    const bx = 200 + t * 700, by = 600 + Math.sin(t * Math.PI * 3) * 220;
-    ctx.save(); ctx.fillStyle = A.lime; glow(ctx, A.lime, 34); ctx.beginPath(); ctx.arc(bx, by, 40, 0, 7); ctx.fill(); ctx.restore();
-    // combo counter: the number the beat is about, popping on the cut
+    if (p.ball !== false) {
+      const t = clamp((c.t - c.shot.t0) / Math.max(0.4, c.dur));
+      const bx = 200 + t * 700, by = 600 + Math.sin(t * Math.PI * 3) * 220;
+      ctx.save(); ctx.fillStyle = A.lime; glow(ctx, A.lime, 34); ctx.beginPath(); ctx.arc(bx, by, 40, 0, 7); ctx.fill(); ctx.restore();
+    }
+    // the counter: the number the beat is about, popping on the cut. `count`/`countLabel` let a board
+    // count lines instead of a combo.
+    const big = p.count != null ? String(p.count) : `x${n}`;
     const pop = 1 + 0.22 * (1 - clamp((c.t - c.shot.t0) / 0.16));
     ctx.save(); ctx.translate(W / 2, 1210); ctx.scale(pop, pop); glow(ctx, A.mag, 40);
-    txt(ctx, `x${n}`, 0, 0, { f: 'Inter', s: 200, c: A.mag, a: 'center', b: 'middle', weight: '900', track: -6 });
+    txt(ctx, big, 0, 0, { f: 'Inter', s: fitSize(ctx, big, 640, 200, 'Inter', '900'), c: A.mag, a: 'center', b: 'middle', weight: '900', track: -6 });
     ctx.restore();
-    txt(ctx, 'COMBO', W / 2, 1350, { f: 'Inter', s: 40, c: A.dim, a: 'center', weight: '800', track: 8 });
+    txt(ctx, p.countLabel ?? 'COMBO', W / 2, 1350, { f: 'Inter', s: 40, c: A.dim, a: 'center', weight: '800', track: 8 });
     if (p.label) txt(ctx, p.label, W / 2, 330, { f: 'Inter', s: 46, c: A.ink, a: 'center', weight: '900', track: 1 });
   },
 
@@ -255,7 +269,7 @@ window.FLAT.skins.arena = {
     g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     txt(ctx, S.script.handle ?? '', 62, LY.foot, { f: 'Inter', s: 30, c: A.dim, weight: '800', track: 3 });
-    txt(ctx, S.script.ep ?? '', W - 62, LY.foot, { f: 'Inter', s: 30, c: A.dim, a: 'right', weight: '800', track: 3 });
+    txt(ctx, S.script.run ?? S.script.ep ?? '', W - 62, LY.foot, { f: 'Inter', s: 30, c: A.dim, a: 'right', weight: '800', track: 3 });
     if (S.script.cta) txt(ctx, S.script.cta, W / 2, LY.capTop + 182, { f: 'Inter', s: 28, c: 'rgba(233,238,248,0.45)', a: 'center', weight: '800' });
     ctx.restore();
   },

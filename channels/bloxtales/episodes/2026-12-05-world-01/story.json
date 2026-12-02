@@ -1,0 +1,782 @@
+{
+  "kind": "comedy",
+  "title": "In This World, You Stand Up When Someone Says Your Name",
+  "premise": "In this world every time somebody says your real name you have to stand up, and one kid has a name people say by accident.",
+  "device": "stand",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.7
+  },
+  "keys": [
+    "name",
+    "stand",
+    "Milo",
+    "register",
+    "classroom",
+    "kitchen",
+    "town hall"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: every time his name is said he is on his feet"
+    },
+    {
+      "name": "teacher",
+      "preset": "teacher",
+      "why": "reads the register and says his name twice by accident"
+    },
+    {
+      "name": "mom",
+      "preset": "mom",
+      "why": "says his name when she is angry"
+    },
+    {
+      "name": "clerk",
+      "preset": "businessman",
+      "why": "the town hall clerk who writes the new name down"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        13,
+        14
+      ],
+      "build": "city:store"
+    },
+    {
+      "name": "the classroom",
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        12
+      ],
+      "build": "building:school:classroom"
+    },
+    {
+      "name": "the town hall",
+      "lines": [
+        10,
+        11
+      ],
+      "build": "building:town hall:office"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, every time somebody says your name, you have to stand up.",
+      "place": "the street",
+      "see": "A kid stands on the pavement in front of a shop and points at himself",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand on the street in front of the shop"
+        },
+        {
+          "on": "time",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me argues, arms waving"
+        },
+        {
+          "on": "name",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "point_accuse"
+              }
+            ]
+          },
+          "does": "I point at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Not a nickname. Your real name.",
+      "place": "the street",
+      "see": "The kid shakes his head at the camera",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            }
+          },
+          "does": "I shake my head at the camera"
+        },
+        {
+          "on": "your",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "My name is Milo. Do not say it.",
+      "place": "the street",
+      "see": "The kid holds both hands up like he is stopping traffic",
+      "how": [
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "hold_up"
+              }
+            ]
+          },
+          "does": "I hold my hands up and warn the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 1
+    },
+    {
+      "line": "At school, the teacher reads the register.",
+      "place": "the classroom",
+      "see": "The teacher stands at the whiteboard with a list while the kid stands by his desk",
+      "how": [
+        "establish"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "teacher"
+          ],
+          "face": {
+            "me": "worried",
+            "teacher": "neutral"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "teacher": {
+              "at": "whiteboard:front",
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "the teacher stands at the whiteboard holding a list and I stand by my desk"
+        },
+        {
+          "on": "reads",
+          "frame": "medium",
+          "who": [
+            "teacher",
+            "me"
+          ],
+          "does": "Teacher recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Milo.",
+      "place": "the classroom",
+      "see": "The teacher says his name and the kid shoots both arms up",
+      "how": [
+        "cause",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "teacher"
+          ],
+          "face": {
+            "me": "shock",
+            "teacher": "neutral"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            },
+            "teacher": {
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "arms_up",
+                "ease": "snap"
+              }
+            ]
+          },
+          "talk": "teacher",
+          "does": "the teacher says my name and I shoot up with my arms in the air"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Thirty kids saw me jump.",
+      "place": "the classroom",
+      "see": "The kid stands with his arms up while the class sits behind him",
+      "how": [
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            }
+          },
+          "does": "I stand with my arms up and the class looks at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Milo?",
+      "place": "the classroom",
+      "see": "The teacher says it again and the kid is still on his feet",
+      "how": [
+        "cause",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "teacher"
+          ],
+          "face": {
+            "me": "sad",
+            "teacher": "confused"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            },
+            "teacher": {
+              "facing": "camera"
+            }
+          },
+          "talk": "teacher",
+          "does": "she says it again and I am still standing"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "At home it was worse. My mum says my name when she is angry.",
+      "place": "the street",
+      "see": "Mum stands in the kitchen pointing at the kid",
+      "how": [
+        "establish",
+        "cause"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "nervous",
+            "mom": "mad"
+          },
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "talk": "mom",
+          "does": "Mum stands in the kitchen pointing at me"
+        },
+        {
+          "on": "mum",
+          "frame": "wide",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked",
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "face": {
+            "me": "nervous",
+            "mom": "mad"
+          }
+        },
+        {
+          "on": "when",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "does": "Me argues, arms waving",
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "face": {
+            "me": "nervous",
+            "mom": "mad"
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Milo. Milo. Milo.",
+      "place": "the street",
+      "see": "The kid stands with his hands up while his mum shouts at him",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "dizzy",
+            "mom": "angry"
+          },
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "arms_up"
+              }
+            ]
+          },
+          "talk": "mom",
+          "does": "I stand with my hands up while she says it three times"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 1
+    },
+    {
+      "line": "So I went to the town hall and changed it.",
+      "place": "the town hall",
+      "see": "The kid stands at an office desk while a clerk sits behind it",
+      "how": [
+        "establish"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "clerk"
+          ],
+          "face": {
+            "me": "determined",
+            "clerk": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": "officedesk:d",
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "clerk": {
+              "at": "officedesk:a",
+              "pose": "sit",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand at the desk and the clerk sits behind it"
+        },
+        {
+          "on": "hall",
+          "frame": "wide",
+          "who": [
+            "clerk"
+          ],
+          "face": {
+            "clerk": "shock"
+          },
+          "blocking": {
+            "clerk": {
+              "at": "officedesk:a",
+              "pose": "sit",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "My new name is a sound nobody can say.",
+      "place": "the town hall",
+      "see": "The clerk looks at the paper in her hands and frowns at the kid",
+      "how": [
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "clerk"
+          ],
+          "face": {
+            "me": "grin",
+            "clerk": "confused"
+          },
+          "blocking": {
+            "me": {
+              "facing": "camera"
+            },
+            "clerk": {
+              "facing": "camera"
+            }
+          },
+          "does": "the clerk stares at the paper and I grin at her"
+        },
+        {
+          "on": "nobody",
+          "frame": "wide",
+          "who": [
+            "clerk",
+            "me"
+          ],
+          "face": {
+            "clerk": "shock",
+            "me": "grin"
+          },
+          "blocking": {
+            "me": {
+              "at": "officedesk:c",
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "clerk": {
+              "at": "officedesk:a",
+              "pose": "sit",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The teacher tried it once and gave up.",
+      "place": "the classroom",
+      "see": "The teacher frowns at the register while the kid grins by his desk",
+      "how": [
+        "cause",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "teacher"
+          ],
+          "face": {
+            "me": "grin",
+            "teacher": "confused"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "teacher": {
+              "at": "whiteboard:front",
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "talk": "teacher",
+          "does": "the teacher tries to say my new name and stops"
+        },
+        {
+          "on": "once",
+          "frame": "medium",
+          "who": [
+            "teacher",
+            "me"
+          ],
+          "does": "Teacher recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Mum still calls me Milo, so I stand up on the walk home.",
+      "place": "the street",
+      "see": "The kid jumps to his feet on the pavement while his mum walks beside him",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "sad",
+            "mom": "smirk"
+          },
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "arms_up",
+                "ease": "snap"
+              }
+            ]
+          },
+          "talk": "mom",
+          "does": "Mum says it across the table and I stand up with my arms up"
+        },
+        {
+          "on": "stand",
+          "frame": "wide",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked",
+          "blocking": {
+            "me": {
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mom": {
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "face": {
+            "me": "nervous",
+            "mom": "mad"
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "What name would you never answer to?",
+      "place": "the street",
+      "see": "The kid points at the camera and grins",
+      "how": [
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "point_accuse"
+              }
+            ]
+          },
+          "does": "I point at the camera and grin"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

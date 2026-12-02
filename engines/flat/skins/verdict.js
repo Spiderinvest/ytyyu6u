@@ -250,10 +250,12 @@ window.FLAT.skins.verdict = {
     const s = fitSize(ctx, str, W - 170, 62, 'Inter', '900');
     const total = measureT(ctx, str, s, 'Inter', 1, '900');
     let x = W / 2 - total / 2;
+    // the exhibit shot is drawn on near-black, so the captions invert there or they vanish
+    const dark = c.shot && c.shot.art === 'object';
     ctx.save(); ctx.font = `900 ${s}px Inter`; ctx.textBaseline = 'middle'; ctx.letterSpacing = '1px';
     for (const w of words) {
       const on = w === c.group[c.active];
-      txt(ctx, w.word, x, y + 1, { f: 'Inter', s, c: on ? V.ink : 'rgba(42,33,26,0.42)', weight: '900', track: 1 });
+      txt(ctx, w.word, x, y + 1, { f: 'Inter', s, c: on ? (dark ? V.paper : V.ink) : dark ? 'rgba(251,245,233,0.6)' : 'rgba(42,33,26,0.42)', weight: '900', track: 1 });
       if (on) { ctx.fillStyle = 'rgba(208,73,47,0.9)'; ctx.fillRect(x, y + s * 0.5, ctx.measureText(w.word).width, 5); }
       x += ctx.measureText(w.word + ' ').width;
     }
@@ -265,9 +267,12 @@ window.FLAT.skins.verdict = {
     ctx.fillStyle = V.ink; ctx.fillRect(0, 0, W, 96);
     txt(ctx, (S.channel || 'WERE THEY WRONG?').toUpperCase(), W / 2, 50, { f: 'Inter', s: 34, c: V.paper, a: 'center', b: 'middle', weight: '900', track: 6 });
     ctx.fillStyle = V.accent; ctx.fillRect(0, 96, W, 8);
-    if (S.script.cta) txt(ctx, S.script.cta, W / 2, LY.capTop + 178, { f: 'Inter', s: 30, c: 'rgba(42,33,26,0.5)', a: 'center', weight: '800' });
+    // the exhibit shot is near-black, so the footer line has to invert there too
+    const dark = c.shot && c.shot.art === 'object';
+    if (S.script.cta) txt(ctx, S.script.cta, W / 2, LY.capTop + 178, { f: 'Inter', s: 30, c: dark ? 'rgba(251,245,233,0.42)' : 'rgba(42,33,26,0.5)', a: 'center', weight: '800' });
     txt(ctx, S.script.handle ?? '', 60, LY.foot, { f: 'Inter', s: 30, c: V.dim, weight: '800', track: 3 });
-    txt(ctx, 'NEW VERDICT DAILY', W - 60, LY.foot, { f: 'Inter', s: 28, c: V.dim, a: 'right', weight: '800', track: 3 });
+    // the run number, where the slogan used to be: the slogan stays only until a run starts
+    txt(ctx, S.script.run ?? S.script.ep ?? 'NEW VERDICT DAILY', W - 60, LY.foot, { f: 'Inter', s: 28, c: V.dim, a: 'right', weight: '800', track: 3 });
     const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.38, W / 2, H / 2, H * 0.8);
     g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(60,40,20,0.22)');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);

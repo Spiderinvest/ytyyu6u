@@ -1,0 +1,158 @@
+{
+  "skin": "quiz",
+  "channel": "BRAIN CHECK",
+  "handle": "@braincheckpuzzles",
+  "ep": "PUZZLE 003",
+  "title": "Two Squares, One Grey. Don't Trust Your Eyes.",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.7,
+  "ringStart": 2,
+  "ringDur": 9,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural",
+    "speed": 1.5
+  },
+  "beats": [
+    {
+      "line": "Two squares on this board. One looks dark. One looks light. You have ten seconds.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "illusion",
+          "squares": [
+            [
+              393,
+              567
+            ],
+            [
+              687,
+              959
+            ]
+          ],
+          "color": "#7d7d7d",
+          "tag": "SAME OR DIFFERENT",
+          "note": "TEN SECONDS"
+        }
+      ]
+    },
+    {
+      "line": "Do not trust the squares. Trust the shadow.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "illusion",
+          "squares": [
+            [
+              393,
+              567
+            ],
+            [
+              687,
+              959
+            ]
+          ],
+          "color": "#7d7d7d",
+          "tag": "TRUST THE SHADOW",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "line": "The dark one sits in the light. The bright one sits in a shadow.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "illusion",
+          "squares": [
+            [
+              393,
+              567
+            ],
+            [
+              687,
+              959
+            ]
+          ],
+          "color": "#7d7d7d",
+          "tag": "LIGHT VS SHADOW",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "line": "Time. Both squares are the same grey.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "time",
+          "note": "SAME GREY"
+        }
+      ]
+    },
+    {
+      "line": "Same pixel value. Identical.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "swatch",
+          "color": "#7d7d7d",
+          "value": "#7D7D7D",
+          "tag": "THE ANSWER",
+          "note": "SAME PIXEL"
+        }
+      ]
+    },
+    {
+      "line": "Your eye is subtracting a shadow it thinks is there. The picture is not doing it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "swatch",
+          "color": "#7d7d7d",
+          "value": "PAINTED SHADOW",
+          "tag": "WHY IT WORKS",
+          "note": "YOUR EYE IS DOING IT"
+        }
+      ]
+    },
+    {
+      "line": "Cover the middle strip with your finger and they snap together.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "illusion",
+          "squares": [
+            [
+              393,
+              567
+            ],
+            [
+              687,
+              959
+            ]
+          ],
+          "color": "#7d7d7d",
+          "tag": "COVER THE MIDDLE",
+          "note": "ONE FINGER"
+        }
+      ]
+    },
+    {
+      "line": "Did it work? Tell me in the comments.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "DID IT WORK?",
+          "line2": "THE ANSWER IS PINNED",
+          "line3": "NEW PUZZLE EVERY DAY"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "run": "PUZZLE 019",
+  "title": "A Star in Five Lines. Don't Lift the Pen.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.2,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural"
+  },
+  "beats": [
+    {
+      "line": "Five points. Draw a star through all of them in five lines. No lifting the pen.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 5,
+          "countLabel": "LINES",
+          "label": "FIVE POINTS. FIVE LINES.",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The star you are picturing is an outline: ten edges, ten corners.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 10,
+          "countLabel": "EDGES",
+          "label": "THE OUTLINE",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "A star is five points joined the long way round.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 5,
+          "countLabel": "LINES",
+          "label": "JOIN THE LONG WAY ROUND",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Start at the top. Skip the next point. Join the one after it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 1,
+          "countLabel": "LINE",
+          "label": "ONE: SKIP A POINT",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ],
+          "lines": [
+            [
+              540,
+              630
+            ],
+            [
+              687,
+              1082
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Keep skipping. Every line crosses the middle.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 2,
+          "countLabel": "LINES",
+          "label": "TWO: ACROSS THE MIDDLE",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ],
+          "lines": [
+            [
+              540,
+              630
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Skip, skip, and close it back at the top.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 5,
+          "countLabel": "LINES",
+          "label": "FIVE LINES. ONE STROKE.",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ],
+          "lines": [
+            [
+              540,
+              630
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              302,
+              803
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              540,
+              630
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Five lines. Every point used once. The pen never left the board.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "win",
+          "text": "5 LINES",
+          "statLabel": "POINTS",
+          "stat": "5",
+          "label": "ONE STROKE, NO RETRACING"
+        }
+      ]
+    },
+    {
+      "line": "Draw yours below. Did yours close?",
+      "shots": [
+        {
+          "on": 0,
+          "art": "combo",
+          "ball": false,
+          "count": 5,
+          "countLabel": "LINES",
+          "label": "YOUR STAR?",
+          "pegs": [
+            [
+              540,
+              630
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              302,
+              803
+            ]
+          ],
+          "lines": [
+            [
+              540,
+              630
+            ],
+            [
+              687,
+              1082
+            ],
+            [
+              302,
+              803
+            ],
+            [
+              778,
+              803
+            ],
+            [
+              393,
+              1082
+            ],
+            [
+              540,
+              630
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

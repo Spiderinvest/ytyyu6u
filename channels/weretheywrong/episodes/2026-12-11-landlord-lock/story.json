@@ -1,0 +1,76 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "run": "VERDICT 04",
+  "title": "My Landlord Walked In Mid-Exam. So I Changed the Locks.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "My landlord let himself into my flat while I was sitting a timed exam.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "10 AM, MID-EXAM", "people": [{ "n": "ME", "x": 320, "shirt": "#3b6b8f", "hair": "bun", "e": "mad" }, { "n": "MY LANDLORD", "x": 760, "shirt": "#4a5a3c", "hair": "short", "e": "smug" }] }
+      ]
+    },
+    {
+      "line": "He had emailed two days before to say he was coming. I had replied no.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "mad", "eB": "smug", "hairA": "bun", "hairB": "short", "left": "I SAID NO", "right": "TWO DAYS NOTICE" }
+      ]
+    },
+    {
+      "line": "The exam was three hours. He was inside for nine minutes.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "NINE MINUTES", "people": [{ "n": "ME", "x": 340, "shirt": "#3b6b8f", "hair": "bun", "e": "shock" }, { "n": "MY LANDLORD", "x": 780, "shirt": "#4a5a3c", "hair": "short", "e": "flat" }] }
+      ]
+    },
+    {
+      "line": "He took photos of the boiler and left. I lost the section I was on.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "mad", "hair": "bun", "shirt": "#3b6b8f", "say": "I WAS ON QUESTION NINE.", "label": "MY SIDE" }
+      ]
+    },
+    {
+      "line": "So I changed the locks that evening and did not give him a key.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THAT EVENING", "people": [{ "n": "ME", "x": 380, "shirt": "#3b6b8f", "hair": "bun", "e": "smug" }] }
+      ]
+    },
+    {
+      "line": "He says the lease gives him a key and a right to inspect.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "mad", "hair": "short", "shirt": "#4a5a3c", "say": "THAT IS MY KEY.", "label": "HIS SIDE" }
+      ]
+    },
+    {
+      "line": "I say a right to inspect is not a right to walk in during an exam.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "smug", "hair": "bun", "shirt": "#3b6b8f", "say": "INSPECT. NOT INTERRUPT.", "label": "MY ARGUMENT" }
+      ]
+    },
+    {
+      "line": "My friend says I should have let him in and re-sat the exam instead.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "flat", "eB": "mad", "hairA": "long", "hairB": "bun", "left": "LET HIM IN", "right": "CHANGED THE LOCK" }
+      ]
+    },
+    {
+      "line": "So, internet. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 61, "left": "TEAM ME", "right": "TEAM HIM", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "Vote below and I will read the best verdict out tomorrow.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 61, "left": "TEAM ME", "right": "TEAM HIM", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

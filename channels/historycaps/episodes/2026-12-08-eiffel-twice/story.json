@@ -1,0 +1,87 @@
+{
+  "skin": "paper",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "title": "The Man Who Sold the Eiffel Tower Twice",
+  "date": "PARIS, 1925",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.4,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "In 1925, a man sold the Eiffel Tower for scrap. It was not for sale.",
+      "shots": [
+        { "on": 0, "art": "headline", "kicker": "PARIS, 1925", "lines": ["THE EIFFEL TOWER", "WAS SOLD FOR SCRAP"], "underline": false }
+      ]
+    },
+    {
+      "line": "He read in a newspaper that the tower was expensive to repaint.",
+      "shots": [
+        { "on": 0, "art": "headline", "lines": ["AND IT WAS", "NOT FOR SALE"], "kicker": "ONE NEWSPAPER ARTICLE", "body": "Victor Lustig read that the city could not afford the upkeep, and saw a buyer." }
+      ]
+    },
+    {
+      "line": "So he had government stationery forged and became a deputy director.",
+      "shots": [
+        { "on": 0, "art": "figures", "label": "THE MINISTRY", "people": [{ "n": "DEPUTY DIRECTOR", "hat": "top", "say": "This stays confidential." }, { "n": "THE DEALER", "hat": "cap", "say": "Of course." }] }
+      ]
+    },
+    {
+      "line": "He invited the five biggest scrap dealers in Paris to a smart hotel.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE MEETING", "num": "5", "label": "SCRAP DEALERS INVITED", "body": "A private room at the Hotel de Crillon. Forged letterhead on the table." }
+      ]
+    },
+    {
+      "line": "The tower, he said, was coming down. Seven thousand three hundred tonnes of iron.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE OFFER", "num": "7,300", "label": "TONNES OF IRON", "body": "Yours, quietly, if the price is right." }
+      ]
+    },
+    {
+      "line": "One dealer, Andre Poisson, wanted to be a big man in Paris.",
+      "shots": [
+        { "on": 0, "art": "figures", "label": "THE BUYER", "people": [{ "n": "ANDRE POISSON", "hat": "top", "say": "I want the contract." }] }
+      ]
+    },
+    {
+      "line": "Poisson paid him seventy thousand francs, as a bribe to win a contract that did not exist.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE PAYMENT", "num": "70,000", "label": "FRANCS, AS A BRIBE", "body": "He thought he was bribing a civil servant. He was paying a con man." }
+      ]
+    },
+    {
+      "line": "He never told the police. He was too embarrassed to say he had paid.",
+      "shots": [
+        { "on": 0, "art": "stamp", "date": "NO CHARGES", "place": "ANDRE POISSON", "doc": "THE BUYER'S DECISION", "label": "HE SAID NOTHING" }
+      ]
+    },
+    {
+      "line": "A month later, Lustig tried it again on a second dealer.",
+      "shots": [
+        { "on": 0, "art": "stamp", "date": "AGAIN", "place": "THE SAME IDEA", "doc": "ONE MONTH LATER", "label": "IT WORKED ONCE" }
+      ]
+    },
+    {
+      "line": "That one went to the police, and Lustig ran for America.",
+      "shots": [
+        { "on": 0, "art": "headline", "lines": ["AND HE RAN", "FOR AMERICA"], "kicker": "THE SECOND BUYER", "underline": false }
+      ]
+    },
+    {
+      "line": "He was caught in 1935 for counterfeiting. He died in Alcatraz in 1947.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE END", "num": "1947", "label": "DIED IN ALCATRAZ", "body": "Twelve years after they caught him, in the prison on the rock." }
+      ]
+    },
+    {
+      "line": "Boldest con in history, or the buyers' fault? Comment below.",
+      "shots": [
+        { "on": 0, "art": "headline", "kicker": "YOUR VERDICT", "lines": ["BOLDEST CON", "IN HISTORY?"], "stamp": "COMMENT BELOW", "underline": false }
+      ]
+    }
+  ]
+}

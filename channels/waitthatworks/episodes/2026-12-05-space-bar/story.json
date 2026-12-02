@@ -1,0 +1,92 @@
+{
+  "skin": "demo",
+  "channel": "WAIT, THAT WORKS?!",
+  "handle": "@waitthatworkstv",
+  "run": "TIP 01",
+  "title": "Stop Tapping the Screen to Fix a Typo",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural",
+    "speed": 1.6
+  },
+  "beats": [
+    {
+      "line": "You tap between two letters to fix a typo, and you hit the wrong one.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "Stop tapping to fix a typo"
+        }
+      ]
+    },
+    {
+      "line": "Do not tap. Hold the space bar down.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "Hold the space bar"
+        }
+      ]
+    },
+    {
+      "line": "The whole keyboard becomes a trackpad, and the cursor follows your thumb.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "The keyboard is a trackpad"
+        }
+      ]
+    },
+    {
+      "line": "Lift your thumb. The cursor stays exactly where you left it.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "Lift, and it stays"
+        }
+      ]
+    },
+    {
+      "line": "On iPhone this is iOS twelve and later, on Apple's own keyboard.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "iPhone: iOS 12 and later"
+        }
+      ]
+    },
+    {
+      "line": "On Android it is Gboard, with glide typing switched on.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "slot",
+          "tip": "Gboard: glide typing on"
+        }
+      ]
+    },
+    {
+      "line": "A third-party keyboard probably does nothing. Tell me which phone you are on.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "cta",
+          "line1": "try it",
+          "line2": "then tell me it didn't work",
+          "line3": "which phone are you on?"
+        }
+      ]
+    }
+  ]
+}
