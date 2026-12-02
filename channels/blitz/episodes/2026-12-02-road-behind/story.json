@@ -1,0 +1,74 @@
+{
+  "view": "3d",
+  "skin": "arena3d",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "run": "PROTOTYPE 054",
+  "title": "The Road Builds Itself Behind Me. I Can't See the Corner.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "Prototype fifty four. The road is built one corner behind the bike.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 54, "counterLabel": "PROTOTYPE", "label": "THE ROAD IS BEHIND YOU", "speed": 0.8 }
+      ]
+    },
+    {
+      "line": "So every turn arrives before you can see it.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 54, "counterLabel": "PROTOTYPE", "label": "240 KM/H, NO LOOK AHEAD", "speed": 1.4, "lean": 0.8 }
+      ]
+    },
+    {
+      "line": "The game does not draw the next corner until you have committed to it.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "054", "label": "RENDER DISTANCE: 0 M", "body": "The road exists where you have already been. Nothing else is drawn." }
+      ]
+    },
+    {
+      "line": "Run one: a straight, then a blind left. It holds, and the road is still there when I look back.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 54, "counterLabel": "RUN", "label": "RUN 01: STRAIGHT", "speed": 1.1 },
+        { "on": "left", "art": "bike", "counter": 54, "counterLabel": "RUN", "label": "RUN 01: BLIND LEFT", "speed": 1.7, "lean": -0.9 },
+        { "on": "back", "art": "bike", "counter": 54, "counterLabel": "RUN", "label": "STILL THERE", "speed": 1.0, "lean": 0.35 }
+      ]
+    },
+    {
+      "line": "Run two: I take the corner on the throttle, before the road exists.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 54, "counterLabel": "RUN", "label": "RUN 02: COMMIT", "speed": 2.0, "lean": -1.1 }
+      ]
+    },
+    {
+      "line": "It holds. That is the problem.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "IT HELD", "statLabel": "BLIND CORNERS", "stat": "2", "label": "WHICH MEANS THE RULE IS A LIE" }
+      ]
+    },
+    {
+      "line": "Then the road builds a wall behind me, and the corner I already took is gone.",
+      "shots": [
+        { "on": 0, "art": "fail", "text": "ROAD DELETED", "label": "RUN 03", "retry": false },
+        { "on": "gone", "art": "hud", "num": "00", "label": "ROAD LEFT BEHIND YOU", "body": "The corner was real when I took it. It is not real now." }
+      ]
+    },
+    {
+      "line": "Fifty four prototypes in, the scariest thing in the game is looking back.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 54, "counterLabel": "PROTOTYPE", "label": "LOOKING BACK", "speed": 0.6 }
+      ]
+    },
+    {
+      "line": "Follow me if I come back with a mirror.",
+      "shots": [
+        { "on": 0, "art": "bike", "counter": 55, "counterLabel": "NEXT", "label": "NEXT BUILD: A MIRROR", "speed": 0.9 }
+      ]
+    }
+  ]
+}

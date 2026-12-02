@@ -1,0 +1,33 @@
+{
+  "skin": "demo",
+  "channel": "WAIT, THAT WORKS?!",
+  "handle": "@waitthatworks",
+  "ep": "",
+  "tagline": "Tips you did not know you needed.",
+  "title": "Wait, That Works?! - channel bumper",
+  "mood": "paper",
+  "bedLevel": 0.0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.55 },
+  "beats": [
+    {
+      "line": "Wait, that works?!",
+      "shots": [{ "on": 0, "art": "bumper" }]
+    },
+    {
+      "line": "One tip. One take. No cuts.",
+      "shots": [{ "on": 0, "art": "rules" }]
+    },
+    {
+      "line": "This is where the take goes. A real one, recorded once.",
+      "shots": [{ "on": 0, "art": "slot", "tip": "Cold drink in 15 minutes" }]
+    },
+    {
+      "line": "New tips every week. Tell me what to test next.",
+      "shots": [{ "on": 0, "art": "cta", "line1": "try it", "line2": "then tell me it didn't work", "line3": "new tips every week" }]
+    }
+  ]
+}

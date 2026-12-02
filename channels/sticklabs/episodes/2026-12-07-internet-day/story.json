@@ -1,0 +1,70 @@
+{
+  "skin": "stick",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "title": "What If the Internet Died for 24 Hours?",
+  "kicker": "ONE RULE. ONE DAY.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHAT-IF EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "What if the internet went down, everywhere, for one whole day?",
+      "shots": [
+        { "on": 0, "art": "title", "text": "What if the internet died for one day?", "size": 116, "face": "shock" }
+      ]
+    },
+    {
+      "line": "By nine in the morning everyone is outside, looking at each other.",
+      "shots": [
+        { "on": 0, "art": "crowd", "label": "9 AM", "n": 8, "cols": 4 }
+      ]
+    },
+    {
+      "line": "The group chat dies first. Nobody knows where anybody is.",
+      "shots": [
+        { "on": 0, "art": "phone", "label": "THE GROUP CHAT", "badge": "0", "chat": ["you there", "no signal", "where is everyone", "this is weird", "hello?"] }
+      ]
+    },
+    {
+      "line": "Then the maps go, and half the country is lost in its own town.",
+      "shots": [
+        { "on": 0, "art": "tower", "live": 0.05, "label": "NO SIGNAL" }
+      ]
+    },
+    {
+      "line": "Card machines become bricks. Nobody has cash.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "CASH ONLY", "size": 170, "sub": "and nobody has any" }
+      ]
+    },
+    {
+      "line": "By noon the rumour economy starts. Everyone is an expert.",
+      "shots": [
+        { "on": 0, "art": "crowd", "label": "12 PM", "n": 9, "cols": 5 }
+      ]
+    },
+    {
+      "line": "And then the strange part. People start knocking on doors again.",
+      "shots": [
+        { "on": 0, "art": "stage", "label": "THE STRANGE PART", "people": [{ "n": "NEIGHBOUR", "face": "happy", "say": "You alright in there?" }, { "n": "YOU", "face": "happy", "hair": "spikes", "say": "Yeah. Come in." }] }
+      ]
+    },
+    {
+      "line": "One day does not fix anything. It just makes everyone twitchy.",
+      "shots": [
+        { "on": 0, "art": "chart", "num": "24 h", "label": "ONE DAY", "bars": [92, 70, 44, 20, 8], "labels": ["9am", "12", "3pm", "6", "9pm"] }
+      ]
+    },
+    {
+      "line": "Would you survive it? Tell me below.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Would you survive one day offline?", "size": 112, "face": "smug" }
+      ]
+    }
+  ]
+}

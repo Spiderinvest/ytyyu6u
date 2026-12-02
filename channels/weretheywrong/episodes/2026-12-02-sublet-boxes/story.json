@@ -1,0 +1,78 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "run": "VERDICT 06",
+  "title": "He Sublet My Room While I Was Away. So I Boxed His Things.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "I came home from two weeks away and found a stranger asleep in my bed.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "TWO WEEKS AWAY", "people": [{ "n": "ME", "x": 320, "shirt": "#3b6b8f", "hair": "bun", "e": "shock" }, { "n": "THE SUBLET", "x": 760, "shirt": "#6a6a6a", "hair": "short", "e": "flat" }] }
+      ]
+    },
+    {
+      "line": "My roommate had sublet my room for the fortnight. Four hundred pounds, cash.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "smug", "eB": "shock", "hairA": "short", "hairB": "bun", "left": "HE NEEDED THE MONEY", "right": "IT WAS MY ROOM" }
+      ]
+    },
+    {
+      "line": "I said my name is on the lease. He said I was not there.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "mad", "hair": "bun", "shirt": "#3b6b8f", "say": "MY NAME IS ON THE LEASE.", "label": "MY SIDE" },
+        { "on": "there", "art": "closeup", "e": "smug", "hair": "short", "shirt": "#4a5a3c", "say": "YOU WERE GONE TWO WEEKS.", "label": "HIS SIDE" }
+      ]
+    },
+    {
+      "line": "So I put everything he owned into boxes and left them in the hall.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THAT NIGHT", "people": [{ "n": "ME", "x": 380, "shirt": "#3b6b8f", "hair": "bun", "e": "smug" }] },
+        { "on": "boxes", "art": "object", "item": "box", "size": 520, "label": "THE HALL", "exhibit": true }
+      ]
+    },
+    {
+      "line": "He says that is his stuff and I had no right to touch it.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "mad", "hair": "short", "shirt": "#4a5a3c", "say": "THAT IS MY STUFF.", "label": "HIS SIDE" }
+      ]
+    },
+    {
+      "line": "I say there was a stranger in my bed, so everything was going in the hall.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "smug", "hair": "bun", "shirt": "#3b6b8f", "say": "AND THAT WAS MY BED.", "label": "MY ARGUMENT" }
+      ]
+    },
+    {
+      "line": "My sister says I should have called the police instead of moving his things.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "flat", "eB": "mad", "hairA": "long", "hairB": "bun", "left": "CALL THE POLICE", "right": "MOVED HIS STUFF" }
+      ]
+    },
+    {
+      "line": "His four hundred pounds is still in an envelope on the boxes.",
+      "shots": [
+        { "on": 0, "art": "object", "item": "box", "size": 560, "label": "STILL UNOPENED", "exhibit": true }
+      ]
+    },
+    {
+      "line": "So, internet. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 58, "left": "TEAM ME", "right": "TEAM HIM", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "Vote below and I will read the best verdict out tomorrow.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 58, "left": "TEAM ME", "right": "TEAM HIM", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

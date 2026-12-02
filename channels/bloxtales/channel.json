@@ -2,6 +2,7 @@
   "channel": "BloxTales",
   "handle": "@BloxTales-w7m",
   "url": "https://youtube.com/@bloxtales-w7m",
+  "run": {"unit": "WORLD", "onScreen": "footer, right", "endsAt": null, "close": "a world that earns a part two keeps its number, so the parts sit together on the channel"},
   "engine": "roblox-shorts 3.8 (the 3D engine already in this repo)",
   "render": "cd roblox-shorts && source ../env.sh && node plan-scene.mjs story --force && node render.mjs video --res 720",
   "positioning": "'In this world, [one rule]' — a single absurd law of physics, played completely straight until it ruins someone's afternoon. Roblox-looking 3D, deadpan kid narrator.",

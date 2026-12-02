@@ -27,6 +27,106 @@ Fourteen shorts, two a day. Titles, descriptions, pinned comments and the measur
 
 The Tuesday Sticklabs slot reuses [sticklabs-truth-day-3d.mp4](sticklabs-truth-day-3d.mp4) rather than a new cut.
 
+## The 7 December batch (ten cuts, five channels)
+
+Two new cuts on each of five channels, with titles, descriptions, pinned comments and a release plan that keeps the
+cadence rule: [`channels/WEEK-2026-12-07.md`](../channels/WEEK-2026-12-07.md).
+
+| file | channel | length |
+|---|---|---|
+| [historycaps-emu-war.mp4](historycaps-emu-war.mp4) | HistoryCaps | 42.9 s |
+| [historycaps-eiffel-twice.mp4](historycaps-eiffel-twice.mp4) | HistoryCaps | 43.2 s |
+| [blitz-floor-404.mp4](blitz-floor-404.mp4) | Blitzstudios | 25.8 s |
+| [blitz-deep-dig.mp4](blitz-deep-dig.mp4) | Blitzstudios | 24.6 s |
+| [blitzplus-snake-walls.mp4](blitzplus-snake-walls.mp4) | Blitzstudios+ | 21.7 s |
+| [blitzplus-three-doors.mp4](blitzplus-three-doors.mp4) | Blitzstudios+ | 24.1 s |
+| [sticklabs-internet-day.mp4](sticklabs-internet-day.mp4) | Sticklabs | 25.3 s |
+| [sticklabs-group-chat.mp4](sticklabs-group-chat.mp4) | Sticklabs | 22.6 s |
+| [weretheywrong-fridge-lock.mp4](weretheywrong-fridge-lock.mp4) | Were They Wrong? | 30.0 s |
+| [weretheywrong-console-cake.mp4](weretheywrong-console-cake.mp4) | Were They Wrong? | 29.4 s |
+
+Each was written as one `story.json` in `channels/<name>/episodes/2026-12-0[78]-<slug>/`, voiced with the free Edge
+voice at that channel's speed, and rendered on the 2D engine. The two HistoryCaps cuts are the only ones carrying
+numbers a viewer could check; both are sourced in the slate.
+
+## The 11 December batch (four cuts)
+
+One new cut on each of four channels, rendered on 1 December 2026. Each episode's title, description, pinned
+comment and sources are in its own folder under `channels/<name>/episodes/2026-12-11-*`.
+
+| file | channel | length | title |
+|---|---|---|---|
+| [historycaps-molasses-flood.mp4](historycaps-molasses-flood.mp4) | HistoryCaps | 37.8 s | A Wave of Molasses Broke Boston |
+| [sticklabs-time-speeds-up.mp4](sticklabs-time-speeds-up.mp4) | Sticklabs | 28.5 s | Why Does Time Speed Up as You Get Older? |
+| [blitzplus-long-hop-combo.mp4](blitzplus-long-hop-combo.mp4) | Blitzstudios+ | 23.3 s | Every Peg Doubles the Combo. Hit Nine in One Line. |
+| [weretheywrong-landlord-lock.mp4](weretheywrong-landlord-lock.mp4) | Were They Wrong? | 28.0 s | My Landlord Walked In During My Exam. So I Changed the Locks. |
+
+The two 3D cuts are 720x1280, the two 2D cuts 1080x1920, all 30 fps H.264 + AAC. None of the four has been
+uploaded or scheduled: they exist as files only.
+
+## 12 December (one cut)
+
+Written and rendered the day after the teardown of the Etemes Short that did 25 M views
+([`channels/RESEARCH-ETEMES.md`](../channels/RESEARCH-ETEMES.md)). It takes four of that teardown's rules - a label on
+the cold open, the act inside three seconds, two defensible sides, a vote that starts close - and nothing else.
+
+| file | channel | length | title |
+|---|---|---|---|
+| [weretheywrong-dad-car-keys.mp4](weretheywrong-dad-car-keys.mp4) | Were They Wrong? | 29.2 s | My Dad Gave My Car To My Brother. So I Stopped Paying His Rent. |
+
+1080x1920, 30 fps H.264 + AAC. Packaging is in
+[`channels/weretheywrong/episodes/2026-12-12-dad-car-keys/`](../channels/weretheywrong/episodes/2026-12-12-dad-car-keys).
+Not uploaded, not scheduled.
+
+## The 2 December batch (five new cuts, three re-renders)
+
+Five new cuts, and the three earlier cuts that had been rendered before the `run` field existed, re-rendered so their
+footers carry the number. The packaging, the calendar and the 3 December scheduling collision they belong to are in
+[`channels/WEEK-2026-12-02.md`](../channels/WEEK-2026-12-02.md).
+
+| file | channel | length | title |
+|---|---|---|---|
+| [historycaps-great-stink.mp4](historycaps-great-stink.mp4) | HistoryCaps · DAY 05 | 41.7 s | The Smell So Bad Parliament Left the Building |
+| [sticklabs-rereading.mp4](sticklabs-rereading.mp4) | Sticklabs · QUESTION 05 | 28.4 s | Why Do You Read the Same Line Five Times? |
+| [blitz-road-behind.mp4](blitz-road-behind.mp4) | Blitzstudios · PROTOTYPE 054 | 28.3 s | The Road Builds Itself Behind Me. I Can't See the Corner. |
+| [blitzplus-nine-dots.mp4](blitzplus-nine-dots.mp4) | Blitzstudios+ · PUZZLE 018 | 24.6 s | Nine Dots. Four Lines. Don't Lift the Pen. |
+| [weretheywrong-sublet-boxes.mp4](weretheywrong-sublet-boxes.mp4) | Were They Wrong? · VERDICT 06 | 27.3 s | He Sublet My Room While I Was Away. So I Boxed His Things. |
+| [historycaps-molasses-flood.mp4](historycaps-molasses-flood.mp4) | HistoryCaps · DAY 04 | 37.8 s | A Wave of Molasses Broke Boston |
+| [sticklabs-time-speeds-up.mp4](sticklabs-time-speeds-up.mp4) | Sticklabs · QUESTION 04 | 28.5 s | Why Does Time Speed Up as You Get Older? |
+| [weretheywrong-landlord-lock.mp4](weretheywrong-landlord-lock.mp4) | Were They Wrong? · VERDICT 04 | 28.0 s | My Landlord Walked In Mid-Exam. So I Changed the Locks. |
+
+The last three are re-renders: the same stories, the same voices, with the run number now in the footer.
+
+**A delivery encode, on purpose.** The engine renders at crf 17 with grain that moves every frame, which is the
+house look but comes out at about 24 Mb/s for a 40-second 3D cut - a 128 MB file for something a phone shows at a
+third of that. The copies here are re-encoded at crf 22 (one generation from the render in the episode's `out/`),
+which keeps the picture and the audio and brings each cut to 4-7 MB. What it softens is the grain, which is also
+what made the file big. A re-render from `out/` still has all of it.
+
+The two 3D cuts of the five use the new `windUp`/`impact` motion in `kit3d.js` and, for HistoryCaps, a new `tunnel`
+set: an arch repeated into the fog with a water channel and one lamp.
+
+## BloxTales, 4 December
+
+| file | channel | length | what it is |
+|---|---|---|---|
+| [bloxtales-2026-12-04-ball-back.mp4](bloxtales-2026-12-04-ball-back.mp4) | BloxTales | 21.5 s | In This World, Every Ball You Throw Comes Back To You - 720x1280 3D, scheduled 4 Dec 2026 17:00Z (youtube.com/shorts/tt0kBpvX_eE) |
+
+The plan it was rendered from is in
+[`channels/bloxtales/episodes/2026-12-04-ball-back/`](../channels/bloxtales/episodes/2026-12-04-ball-back).
+
+## The two new channels (first cuts)
+
+| file | channel | length | what it is |
+|---|---|---|---|
+| [braincheck-sequence-42.mp4](braincheck-sequence-42.mp4) | Brain Check | 24.0 s | puzzle 001: 2, 6, 12, 20, 30, ? - answer 42 - public since 30 Nov 2026 (youtu.be/napW26LULPY) |
+| [braincheck-spot-it-36.mp4](braincheck-spot-it-36.mp4) | Brain Check | 17.5 s | puzzle 002: 36 triangles, one upside down - row 3, column 5 - scheduled 1 Dec 2026, 12:00 (youtube.com/shorts/j7tYc5CaI8Q) |
+| [wtw-brand-bumper.mp4](wtw-brand-bumper.mp4) | Wait, That Works?! | 10.3 s | the channel card - **not a tip, do not upload as one** |
+
+Both are 1080x1920 at 30 fps, drawn by two new skins in `engines/flat` (`quiz` and `demo`). The packs and the
+identity rules they are drawn from are in [`channels/braincheck`](../channels/braincheck) and
+[`channels/waitthatworks`](../channels/waitthatworks).
+
 ## 3D cuts (the current look of three channels)
 
 | file | channel | engine | length | hook |

@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>brand</title>
+<style>
+  @font-face { font-family: Archivo; src: url(fonts/ArchivoBlack-Regular.ttf); }
+  @font-face { font-family: Inter;   src: url(fonts/Inter.ttf); }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// The brand assets, drawn from channels/<name>/channel.json -> identity. Nothing here is a new
+// decision: the ground, the mark and the type are the pack's, this page is only the drawing.
+const q = new URLSearchParams(location.search);
+const W = Number(q.get('w') || 800), H = Number(q.get('h') || 800);
+const CH = q.get('channel') || 'braincheck';
+const KIND = q.get('kind') || 'avatar';
+const cv = document.getElementById('c');
+cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const BRAIN = { ground: '#FFE500', ink: '#0A0A0A', card: '#FFFFFF' };
+const WTW = { ground: '#FAFAF7', ink: '#111111', accent: '#FFE500' };
+
+function brainMark(x, y, size) {
+  ctx.save();
+  ctx.strokeStyle = BRAIN.ink; ctx.lineWidth = size * 0.07; ctx.lineCap = 'butt';
+  ctx.beginPath(); ctx.arc(x, y, size * 0.62, -Math.PI / 2, -Math.PI / 2 + Math.PI * 1.5); ctx.stroke();
+  ctx.fillStyle = BRAIN.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = size + 'px Archivo';
+  ctx.fillText('?', x, y + size * 0.03);
+  ctx.restore();
+}
+
+function wtwMark(x, y, size) {
+  ctx.save();
+  ctx.fillStyle = WTW.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = size + 'px Archivo';
+  ctx.fillText('?', x, y);
+  ctx.globalCompositeOperation = 'multiply';
+  ctx.strokeStyle = WTW.accent; ctx.lineWidth = size * 0.15; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(x - size * 0.52, y + size * 0.26); ctx.lineTo(x + size * 0.5, y + size * 0.13); ctx.stroke();
+  ctx.restore();
+}
+
+function T(str, x, y, o) {
+  const { f = 'Inter', s = 40, c = '#111', a = 'left', b = 'alphabetic', track = 0, weight = '900' } = o || {};
+  ctx.save(); ctx.fillStyle = c; ctx.textAlign = a; ctx.textBaseline = b;
+  ctx.font = weight + ' ' + s + 'px ' + f;
+  if (track) ctx.letterSpacing = track + 'px';
+  ctx.fillText(str, x, y); ctx.restore();
+}
+
+function fit(str, maxW, s, f, weight) {
+  let n = s;
+  while (n > 10) {
+    ctx.save(); ctx.font = (weight || '900') + ' ' + n + 'px ' + f;
+    const w = ctx.measureText(str).width; ctx.restore();
+    if (w <= maxW) return n;
+    n -= 2;
+  }
+  return n;
+}
+
+function draw() {
+  if (CH === 'braincheck') {
+    ctx.fillStyle = KIND === 'watermark' ? 'rgba(0,0,0,0)' : BRAIN.ground;
+    ctx.fillRect(0, 0, W, H);
+    if (KIND === 'avatar') { brainMark(W / 2, H / 2, W * 0.5); return; }
+    if (KIND === 'watermark') { brainMark(W / 2, H / 2, W * 0.62); return; }
+    if (KIND === 'banner') {
+      // the safe area on a YouTube banner is 1235x338, centred
+      const sx = (W - 1235) / 2, sy = (H - 338) / 2;
+      brainMark(sx + 175, sy + 169, 210);
+      T('BRAIN CHECK', sx + 400, sy + 150, { f: 'Archivo', s: 104, c: BRAIN.ink });
+      T('THINK. TEST. REVEAL.', sx + 404, sy + 215, { f: 'Inter', s: 34, c: BRAIN.ink, track: 6, weight: '900' });
+      T('One puzzle a day. Pause it, answer it, then see the answer.', sx + 404, sy + 268, { f: 'Inter', s: 28, c: 'rgba(10,10,10,0.65)', weight: '600' });
+      return;
+    }
+    // thumbnail: the board, cropped tight
+    ctx.fillStyle = BRAIN.card; ctx.strokeStyle = BRAIN.ink; ctx.lineWidth = 8;
+    ctx.fillRect(60, 70, W - 120, H - 140); ctx.strokeRect(60, 70, W - 120, H - 140);
+    const xs = [W * 0.27, W * 0.5, W * 0.73], ys = [H * 0.36, H * 0.62];
+    const terms = [2, 6, 12, 20, 30];
+    terms.forEach((n, i) => T(String(n), xs[i % 3], ys[Math.floor(i / 3)], { f: 'Archivo', s: 120, c: BRAIN.ink, a: 'center' }));
+    ctx.fillStyle = BRAIN.ink; ctx.fillRect(W * 0.73 - 78, H * 0.62 - 90, 156, 150);
+    T('?', W * 0.73, H * 0.62 + 6, { f: 'Archivo', s: 120, c: BRAIN.ground, a: 'center' });
+    T('TEN SECONDS', W / 2, H - 96, { f: 'Inter', s: 40, c: 'rgba(10,10,10,0.6)', a: 'center', track: 8 });
+    T('BRAIN CHECK', 92, 54, { f: 'Inter', s: 30, c: BRAIN.ink, track: 5 });
+    return;
+  }
+
+  // Wait, That Works?!
+  ctx.fillStyle = KIND === 'watermark' ? 'rgba(0,0,0,0)' : WTW.ground;
+  ctx.fillRect(0, 0, W, H);
+  if (KIND === 'avatar') { wtwMark(W / 2, H / 2, W * 0.56); return; }
+  if (KIND === 'watermark') { wtwMark(W / 2, H / 2, W * 0.6); return; }
+  if (KIND === 'banner') {
+    const sx = (W - 1235) / 2, sy = (H - 338) / 2;
+    wtwMark(sx + 170, sy + 150, 190);
+    T('WAIT, THAT WORKS?!', sx + 380, sy + 130, { f: 'Archivo', s: fit('WAIT, THAT WORKS?!', 820, 92, 'Archivo', '900'), c: WTW.ink });
+    T('ONE TIP. ONE TAKE. NO CUTS.', sx + 384, sy + 190, { f: 'Inter', s: 32, c: WTW.ink, track: 5 });
+    T('Tips that work, filmed once, shown working.', sx + 384, sy + 240, { f: 'Inter', s: 28, c: 'rgba(17,17,17,0.62)', weight: '600' });
+    return;
+  }
+  // thumbnail: the object, one word swiped
+  wtwMark(200, 250, 200);
+  T('ONE TAKE', 340, 268, { f: 'Inter', s: 34, c: WTW.ink, track: 6 });
+  const tip = 'Cold drink in 15 minutes';
+  T(tip, 80, 470, { f: 'Archivo', s: fit(tip, W - 160, 84, 'Archivo', '900'), c: WTW.ink });
+  ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = WTW.accent;
+  ctx.fillRect(72, 486, W * 0.42, 34); ctx.restore();
+  T('measured on camera', 82, 590, { f: 'Inter', s: 34, c: 'rgba(17,17,17,0.6)', weight: '600' });
+  T('WAIT, THAT WORKS?!', W - 80, H - 54, { f: 'Inter', s: 28, c: 'rgba(17,17,17,0.55)', a: 'right', track: 4 });
+}
+
+Promise.all([
+  document.fonts.load('100px Archivo'),
+  document.fonts.load('100px Inter'),
+]).then(() => document.fonts.ready).then(() => {
+  draw();
+  // the drift number from the packs: what share of the asset is #FFE500
+  const d = ctx.getImageData(0, 0, W, H).data;
+  let y = 0, n = 0;
+  for (let i = 0; i < d.length; i += 4) {
+    if (d[i + 3] < 32) continue;
+    n++;
+    if (Math.abs(d[i] - 255) <= 10 && Math.abs(d[i + 1] - 229) <= 10 && d[i + 2] <= 24) y++;
+  }
+  window.YELLOW_SHARE = n ? y / n : 0;
+  window.READY = true;
+});
+</script>
+</body>
+</html>

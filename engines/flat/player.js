@@ -172,17 +172,18 @@ function draw(t) {
   const ctx2 = { t, k, local, dur: sh.t1 - sh.t0, beat: b, shot: sh, p: sh.p, S, W, H, LY, said: (n) => t >= b.start + (b.said[n] ?? 0), after: (n) => t - (b.start + (b.said[n] ?? 0)), prog: (n) => clamp((t - (b.start + (b.said[n] ?? 0))) / 0.45) };
 
   ctx.save();
-  // camera: every shot pushes in slowly; a shot can ask for more (p.zoom) or a shake (p.shake)
-  const push = (sh.p.zoom ?? 1) * (1 + 0.035 * smooth(k));
-  const shk = sh.p.shake ?? 0;
-  const sx = shk ? Math.sin(t * 61) * shk : 0, sy = shk ? Math.cos(t * 47) * shk : 0;
-  ctx.translate(W / 2 + sx, (H * 0.52) + sy); ctx.scale(push, push); ctx.translate(-W / 2, -H * 0.52);
+  // camera: every shot gets the house move (push, drift, settle) from look.js; a shot can still
+  // ask for more (p.zoom) or a shake (p.shake)
+  if (window.LOOK) window.LOOK.camera(ctx, ctx2, W, H);
+  else { const push = sh.p.zoom ?? 1; ctx.translate(W / 2, H * 0.52); ctx.scale(push, push); ctx.translate(-W / 2, -H * 0.52); }
   skin.art(ctx, ctx2);
   ctx.restore();
 
   skin.over?.(ctx, ctx2);
   drawCaptions(ctx, ctx2);
   skin.frame?.(ctx, ctx2);
+  // the finish: grade, vignette and moving grain over everything, so every skin sits in one light
+  window.LOOK?.finish(ctx, ctx2);
   // cut flash (arena/verdict ask for it)
   const fl = (S.script.flash ?? 0) && local < 0.09 ? 1 - local / 0.09 : 0;
   if (fl) { ctx.fillStyle = `rgba(255,255,255,${fl * 0.55})`; ctx.fillRect(0, 0, W, H); }

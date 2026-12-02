@@ -1,0 +1,118 @@
+{
+  "_notes": {
+    "purpose": "The ten cuts of the 7 December batch, uploaded on 2026-12-01. One was published immediately, nine were scheduled in YouTube Studio two hours apart. Every status below was read back with YOUTUBE_GET_VIDEO_DETAILS_BATCH after the upload, so publishAt is what YouTube stored, not what was typed.",
+    "route": "Studio in the cloud browser (kildrippy@gmail.com). The API upload tools still cannot be used: they need a videoFilePath/videoFile {name,mimetype,s3key} and no tool stages a local file. Studio was reached with https://accounts.google.com/AccountChooser?continue=<studio url> - a plain studio.youtube.com/channel/<id> navigation intermittently returns 'Oops, you don't have permission' until the account chooser re-establishes the session.",
+    "scheduleMechanics": "Upload dialog: Details -> fill title/description, pick 'No, it's not made for kids', Show more -> Tags -> Next x3 -> Visibility -> 'Schedule' row -> date picker ('Enter date' field, MM/DD/YYYY) -> time field -> click the footer button twice (the first click commits the picker state, the second saves). A dialog closed early leaves the video in a draft state, which then needs 'Edit draft' on /video/<id>/edit to finish.",
+    "cadence": "Four a day maximum, two uploads per channel per day, two hours minimum between posts. 1 December was already carrying Blitzstudios 14:42Z, HistoryCaps 19:00Z and Sticklabs 21:00Z, so the chain runs 15:00-21:00 UTC on 2 and 3 December and 15:00 on 4 December. (This note said one upload per channel per day when it was written; the owner's rule is two, corrected 2026-12-01.)",
+    "knownCollision": "The immediate post went out at 14:46Z, four minutes after the Blitzstudios cut that was already scheduled for 14:42Z. Both were fixed in advance by other decisions; nothing was moved."
+  },
+  "published": [
+    {
+      "channel": "BlitzStudios+",
+      "account": "youtube_jorge-urite",
+      "channelId": "UCo_fyFsigoL_KF-T2tEBFIA",
+      "videoId": "7uz1EIziwlg",
+      "url": "https://youtube.com/shorts/7uz1EIziwlg",
+      "source": "shorts/blitzplus-snake-walls.mp4",
+      "title": "How Do You Beat a Snake Game When the Walls Close In?",
+      "publishAt": null,
+      "privacyStatus": "public",
+      "madeForKids": false,
+      "uploadStatus": "processed"
+    }
+  ],
+  "scheduled": [
+    {
+      "channel": "HistoryCaps",
+      "account": "youtube_fandom-obit",
+      "videoId": "hB-jSb_eYsY",
+      "url": "https://youtube.com/shorts/hB-jSb_eYsY",
+      "source": "shorts/historycaps-emu-war.mp4",
+      "title": "Australia Lost a War to 20,000 Birds",
+      "publishAt": "2026-12-02T15:00:00Z"
+    },
+    {
+      "channel": "Blitzstudios",
+      "account": "youtube_scaler-macron",
+      "videoId": "ALLKrZFgWnM",
+      "url": "https://youtube.com/shorts/ALLKrZFgWnM",
+      "source": "shorts/blitz-floor-404.mp4",
+      "title": "Floor 404 Is the Last Floor. The Void.",
+      "publishAt": "2026-12-02T17:00:00Z"
+    },
+    {
+      "channel": "Sticklabs",
+      "account": "youtube_none-smouch",
+      "videoId": "AWX2ATu-XqI",
+      "url": "https://youtube.com/shorts/AWX2ATu-XqI",
+      "source": "shorts/sticklabs-internet-day.mp4",
+      "title": "What If the Internet Died for 24 Hours?",
+      "publishAt": "2026-12-02T19:00:00Z"
+    },
+    {
+      "channel": "Were They Wrong?",
+      "account": "youtube_ewery-hasher",
+      "videoId": "03shWBlhxOM",
+      "url": "https://youtube.com/shorts/03shWBlhxOM",
+      "source": "shorts/weretheywrong-fridge-lock.mp4",
+      "title": "My roommate ate my food for a month. So I locked the fridge.",
+      "publishAt": "2026-12-02T21:00:00Z"
+    },
+    {
+      "channel": "HistoryCaps",
+      "account": "youtube_fandom-obit",
+      "videoId": "7irxIm83N4U",
+      "url": "https://youtube.com/shorts/7irxIm83N4U",
+      "source": "shorts/historycaps-eiffel-twice.mp4",
+      "title": "The Man Who Sold the Eiffel Tower Twice",
+      "publishAt": "2026-12-03T15:00:00Z"
+    },
+    {
+      "channel": "Blitzstudios",
+      "account": "youtube_scaler-macron",
+      "videoId": "RaKSWXHP7C8",
+      "url": "https://youtube.com/shorts/RaKSWXHP7C8",
+      "source": "shorts/blitz-deep-dig.mp4",
+      "title": "How Deep Can You Dig Before the Dark Pushes Back?",
+      "publishAt": "2026-12-03T17:00:00Z"
+    },
+    {
+      "channel": "BlitzStudios+",
+      "account": "youtube_jorge-urite",
+      "videoId": "d4tubGfowNY",
+      "url": "https://youtube.com/shorts/d4tubGfowNY",
+      "source": "shorts/blitzplus-three-doors.mp4",
+      "title": "Two Guards. Three Doors. One of Them Lies.",
+      "publishAt": "2026-12-03T19:00:00Z"
+    },
+    {
+      "channel": "Sticklabs",
+      "account": "youtube_none-smouch",
+      "videoId": "-GPmtmElF3A",
+      "url": "https://youtube.com/shorts/-GPmtmElF3A",
+      "source": "shorts/sticklabs-group-chat.mp4",
+      "title": "Every Group Chat Has These 5 People",
+      "publishAt": "2026-12-03T21:00:00Z"
+    },
+    {
+      "channel": "Were They Wrong?",
+      "account": "youtube_ewery-hasher",
+      "videoId": "6npGD-lhrz8",
+      "url": "https://youtube.com/shorts/6npGD-lhrz8",
+      "source": "shorts/weretheywrong-console-cake.mp4",
+      "title": "My Brother Sold My Console. So I Ate His Birthday Cake.",
+      "publishAt": "2026-12-04T15:00:00Z"
+    }
+  ],
+  "verified": {
+    "at": "2026-12-01T15:25Z",
+    "method": "YOUTUBE_GET_VIDEO_DETAILS_BATCH, parts=status, one call per channel",
+    "allMadeForKidsFalse": true,
+    "allScheduledPrivateWithPublishAt": true
+  },
+  "open": [
+    "Pinned comments are not posted: a comment can only be pinned once its video is visible. Snake walls is public now; the other nine get theirs at publish time.",
+    "Custom thumbnails need the owner's phone verification.",
+    "No audio has been listened to and no video has been watched on a phone."
+  ]
+}

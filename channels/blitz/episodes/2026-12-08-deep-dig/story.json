@@ -1,0 +1,79 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "PROTOTYPE 053",
+  "title": "How Deep Can You Dig Before the Dark Pushes Back?",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "This drill has one rule. Stop at one hundred metres.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 12, "label": "THE RULE: 100 M" }
+      ]
+    },
+    {
+      "line": "Every metre past sixty, the game takes something away.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 60, "label": "SIXTY METRES" }
+      ]
+    },
+    {
+      "line": "First the torch. Then the map. Then the depth counter.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 74, "label": "THE TORCH" },
+        { "on": "map", "art": "mine", "depth": 86, "label": "THE MAP" },
+        { "on": "counter", "art": "mine", "depth": 94, "label": "THE COUNTER" }
+      ]
+    },
+    {
+      "line": "At ninety nine the counter reads ninety nine and freezes.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 99, "label": "FROZEN" }
+      ]
+    },
+    {
+      "line": "One hundred. The drill is still going.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 100, "label": "THE LIMIT" }
+      ]
+    },
+    {
+      "line": "And then it hits a floor. A ceiling painted like a floor.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 100, "label": "IT HIT A FLOOR" }
+      ]
+    },
+    {
+      "line": "Somebody built this. From underneath.",
+      "shots": [
+        { "on": 0, "art": "fail", "text": "STRUCTURE FOUND", "label": "100 M BELOW THE SURFACE", "retry": false }
+      ]
+    },
+    {
+      "line": "The loading tip says: you are not the first to reach the bottom.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "TIP", "label": "LOADING SCREEN", "body": "You are not the first to reach the bottom. Be quiet down there." }
+      ]
+    },
+    {
+      "line": "So I keep digging. And something starts digging back.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "??", "label": "DEPTH: UNKNOWN", "body": "The counter is dead. The noise is not." }
+      ]
+    },
+    {
+      "line": "Follow me if I come back up.",
+      "shots": [
+        { "on": 0, "art": "mine", "depth": 100, "label": "STILL DIGGING" }
+      ]
+    }
+  ]
+}

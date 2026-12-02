@@ -4,7 +4,7 @@
 
 import * as THREE from 'three';
 import { txt, measure, measureT, fitSize, wrapText, rr, clamp, smooth, easeOut, rng } from '../draw2d.js';
-import { C, flat, box, cyl, sphere, shadow, stick, poseStick, stickFace, studioLight, cardFloor, frameSubject } from './kit3d.js';
+import { C, flat, box, cyl, sphere, shadow, stick, poseStick, stickFace, studioLight, cardFloor, frameSubject, windUp } from './kit3d.js';
 
 const K = { bg: C.white, ink: C.black, blue: C.blue, yellow: C.yellow, grey: '#8a8d95', paper: '#ffffff' };
 let floor = null;
@@ -157,7 +157,8 @@ export default {
     if (world.userData.fig && p.face === 'smug') world.userData.fig.rotation.z = Math.sin(t * 0.9) * 0.02;
     const bars = world.userData.bars ?? [];
     bars.forEach((b, i) => {
-      const hh = Math.max(0.04, (b.userData.v / 100) * 5.2 * easeOut(clamp((t - c.shot.t0 - i * 0.05) / 0.35)));
+      // a bar grows into place with a small wind-up and overshoot, so the chart reads as drawn
+      const hh = Math.max(0.04, (b.userData.v / 100) * 5.2 * Math.max(0.02, windUp(clamp((t - c.shot.t0 - i * 0.05) / 0.42))));
       b.scale.y = hh; b.position.y = hh / 2;
     });
     if (world.userData.phone) world.userData.phone.rotation.y = -0.5 + Math.sin(t * 0.8) * 0.03;
@@ -210,6 +211,7 @@ export default {
     });
     if (c.S.script.cta) txt(ctx, c.S.script.cta, 540, 1424, { f: 'Inter', s: 28, c: 'rgba(27,29,33,0.4)', a: 'center', weight: '800', track: 2 });
     txt(ctx, c.S.script.handle ?? '', 62, c.LY.foot, { f: 'Inter', s: 30, c: K.grey, weight: '800', track: 2 });
+    txt(ctx, c.S.script.run ?? c.S.script.ep ?? '', 1018, c.LY.foot, { f: 'Inter', s: 30, c: K.grey, a: 'right', weight: '800', track: 2 });
     ctx.restore();
   },
   frame(ctx) {

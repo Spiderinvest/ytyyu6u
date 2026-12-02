@@ -1,0 +1,38 @@
+{
+  "_notes": {
+    "purpose": "The BloxTales episode rendered and uploaded on 2026-12-01: In This World, Every Ball You Throw Comes Back To You.",
+    "engine": "roblox-shorts 3.8 (the channel's own 3D engine), 720x1280, 30 fps, H.264 + AAC, 21.5 s. Voice en-US-AnaNeural at speed 2.0 (the channel's narrator); the owner's own music bed at -14.",
+    "pipeline": "story.json -> node voice.mjs make --provider free --speed 2.0 -> node plan-scene.mjs story --force -> node render.mjs stills (gate) -> node render.mjs video --res 720. The render takes about 30-40 minutes on this machine (no graphics card); it resumed from 16 s after the runner restarted mid-render, because finished line pieces are reused.",
+    "route": "Studio in the cloud browser (kildrippy@gmail.com, the login that owns BloxTales). Reached with https://accounts.google.com/AccountChooser?continue=<encoded studio url>, then the kildrippy account link. This channel has no API account, so nothing here was read back from the YouTube Data API.",
+    "audience": "Not made for kids, read back on the video's Details tab (the 'No, it's not made for kids' radio is aria-checked=true).",
+    "cadence": "The four-a-day total cap is why this is scheduled rather than published today: 1 December already carried four posts (Blitzstudios 14:42Z, BlitzStudios+ 14:46Z, HistoryCaps 19:00Z, Sticklabs 21:00Z), and 2 and 3 December are full at four each. The per-channel rule is two uploads a day and BloxTales has none of today's four, so the per-channel limit is not what blocks it - the daily total is. 4 December carries one post (Were They Wrong? 15:00Z), so BloxTales goes out at 17:00Z - two hours after it, on a different channel.",
+    "knownGap": "Custom thumbnails and the pinned comment need the video to be public and the owner's phone verification; neither is set."
+  },
+  "video": {
+    "channel": "BloxTales",
+    "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+    "account": "kildrippy@gmail.com (browser only, no API account)",
+    "videoId": "tt0kBpvX_eE",
+    "url": "https://youtube.com/shorts/tt0kBpvX_eE",
+    "source": "shorts/bloxtales-2026-12-04-ball-back.mp4",
+    "plan": "channels/bloxtales/episodes/2026-12-04-ball-back/story.json",
+    "title": "In This World, Every Ball You Throw Comes Back To You",
+    "length": "0:22",
+    "privacyStatus": "private until publishAt",
+    "publishAt": "2026-12-04T17:00:00Z",
+    "publishAtLocal": "2026-12-04 12:00 PM GMT-0500",
+    "madeForKids": false,
+    "uploadStatus": "Upload complete, processing finished, checks complete (no issues found).",
+    "pinned": "Comment one thing you would never want back. Best answer gets pinned."
+  },
+  "renderNotes": [
+    "The built-in `ball` prop crashes this engine build when it is given a from/to flight (director.js placeThing dereferences a null group for prop things), so the ball is built from shapes: \"make\": { \"ball\": [{ \"shape\": \"ball\", \"color\": \"#d93b2e\", \"size\": 0.72 }] }.",
+    "The stills gate ends clean except for the split second the ball is at the far end of a throw, where the shot is framed on the kid rather than the ball.",
+    "The finished render lists two notes: line 11 has me and sister walking on the spot for 0.13 s, and line 12 has the ball passing in front of me's face for 0.03 s."
+  ],
+  "open": [
+    "The pinned comment is not posted: a comment can only be pinned once the video is visible.",
+    "No custom thumbnail (owner phone verification).",
+    "Nobody has listened to the audio or watched this on a phone."
+  ]
+}

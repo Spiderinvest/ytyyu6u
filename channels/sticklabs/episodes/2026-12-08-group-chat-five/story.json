@@ -1,0 +1,64 @@
+{
+  "skin": "stick",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "title": "Every Group Chat Has These 5 People",
+  "kicker": "THE FIVE-PERSON RULE",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHAT-IF EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "Every group chat has exactly five people. You are one of them.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Every group chat has 5 people", "size": 112, "face": "smug" }
+      ]
+    },
+    {
+      "line": "One sends voice notes. Forty seconds. Every time.",
+      "shots": [
+        { "on": 0, "art": "phone", "label": "THE VOICE NOTE PERSON", "badge": "0:47", "chat": ["voice note 0:47", "voice note 1:12", "voice note 0:38", "can you type"] }
+      ]
+    },
+    {
+      "line": "One replies haha to a funeral announcement.",
+      "shots": [
+        { "on": 0, "art": "phone", "label": "THE REPLY GUY", "chat": ["nan passed away last night", "haha", "dude", "what"] }
+      ]
+    },
+    {
+      "line": "One leaves the chat and comes back with no explanation.",
+      "shots": [
+        { "on": 0, "art": "stage", "label": "THE GHOSTER", "people": [{ "n": "", "face": "flat", "hair": "cap", "say": "left the chat" }, { "n": "", "face": "smug", "hair": "bun", "say": "anyway" }] }
+      ]
+    },
+    {
+      "line": "One screenshots everything and sends it to the person you mentioned.",
+      "shots": [
+        { "on": 0, "art": "phone", "label": "THE SCREENSHOTTER", "chat": ["look at this", "do not show him", "screenshot sent", "he knows"] }
+      ]
+    },
+    {
+      "line": "One never replies. Knows everything. Saw it at 3 AM.",
+      "shots": [
+        { "on": 0, "art": "stage", "label": "THE SILENT ONE", "people": [{ "n": "READ AT 3:04", "face": "dead", "hair": "spikes", "say": "" }] }
+      ]
+    },
+    {
+      "line": "That is four. The fifth is you, reading this and saying nothing.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "THE FIFTH IS YOU", "size": 150, "sub": "still typing" }
+      ]
+    },
+    {
+      "line": "Which one are you? Be honest.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Which one are you?", "size": 130, "face": "shock" }
+      ]
+    }
+  ]
+}

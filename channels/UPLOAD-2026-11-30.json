@@ -1,0 +1,221 @@
+{
+  "_notes": {
+    "purpose": "Six upload calls, one per channel, for the week of 30 November 2026. Each `call` object is the exact argument set for YOUTUBE_UPLOAD_VIDEO / YOUTUBE_MULTIPART_UPLOAD_VIDEO. Hand one `call` at a time.",
+    "privacyStatus": "private on upload, then flipped to public at the slot. Reason: neither upload tool exposes publishAt, so scheduling is done by uploading private and calling YOUTUBE_UPDATE_VIDEO with privacyStatus=public at the release time. Override to public in the call if you would rather it go live immediately.",
+    "videoFilePath": "s3key must be filled from whatever stages the file. Local repo paths are not accepted by the upload tools. name/mimetype are already correct.",
+    "encoding": "All strings are ASCII-only on purpose: non-ASCII metadata is a known cause of HTTP 400 on upload. Apostrophes are straight, dashes are hyphens.",
+    "categoryId": "Verified against YOUTUBE_LIST_VIDEO_CATEGORIES (regionCode US) on 2026-11-29: id 20 = Gaming, 24 = Entertainment, 27 = Education, all assignable. If the accounts upload from a different region, re-check once with regionCode set to it.",
+    "audience": "Neither API upload tool exposes madeForKids, so it must be set in Studio. Decision for the BloxTales upload on 2026-11-29: NOT made for kids (owner's call), which keeps comments and the pinned-comment loop alive. The remaining five uploads still need their audience declaration answered when they are run.",
+    "postUpload": "Pin the comment in `pinned` first thing after each upload. The pinned text is not part of the API call.",
+    "channelMapping": "Resolved 2026-11-29 by YOUTUBE_GET_CHANNEL_STATISTICS mine=true on each connected account. Five of six channels are wired to an API account: Blitzstudios=youtube_scaler-macron, Blitzstudios+=youtube_jorge-urite, HistoryCaps=youtube_fandom-obit, Sticklabs=youtube_none-smouch, Were They Wrong?=youtube_ewery-hasher. BloxTales (@bloxtales-w7m, UCUvoK_K5S-uxwfQD1JUfm5g) has NO API account: it belongs to the Google login kildrippy@gmail.com, which also owns Blitzstudios and a sixth channel, SlinderSlyerIRL (@SlinderSlyerIRLshorts), not part of this slate.",
+    "apiStaging": "Dead end, confirmed twice on 2026-11-29. Both YOUTUBE_UPLOAD_VIDEO and YOUTUBE_MULTIPART_UPLOAD_VIDEO need a videoFilePath/videoFile {name,mimetype,s3key} where s3key is a file the platform stored earlier; repo paths do not work, and passing the GitHub raw URL is rejected with 'HTTP 403 The file key does not belong to this project or session'. No tool is exposed that stages a local file, so the API cannot upload these renders at all.",
+    "browserAccess": "The cloud-browser Studio login is kildrippy@gmail.com. It CAN open Blitzstudios (UCokS2lTwrrUs-mKsJcwdS_Q), BloxTales (UCUvoK_K5S-uxwfQD1JUfm5g), Were They Wrong? (UCndUw04t2I94DYbYqN-KPzQ) and, after the owner signed in the account that owns it, Sticklabs (UC7EqGTc2-p5XXA45gt9ijZA) - all four uploaded this way. HistoryCaps (UCuiDvwdJjqnv_Fv4nRMejrw) and later BlitzStudios+ (UCo_fyFsigoL_KF-T2tEBFIA) were granted access the same day, so all six channels were uploaded through the browser on 2026-11-29. Access is still per-login and can be revoked or re-gated at any time; the 'Verify it's you' prompt reappears unpredictably on channel switches.",
+    "browserRoute": "Channels the browser login can reach upload through YouTube Studio, not the API. Studio puts a Google 'Verify it's you' device prompt in front of channel switches (kildrippy@gmail.com, Galaxy S24 Ultra), so the owner has to approve that prompt. Files attach with setInputFiles on the hidden input[name=Filedata]. Shorts are listed under /videos/short; the long-form Videos tab reads 'No content available' even when Shorts exist, so do not mistake it for a failed upload."
+  },
+  "publication": {
+    "at": "2026-11-30T12:37Z",
+    "route": "YOUTUBE_UPDATE_VIDEO privacy_status=public, one call per video",
+    "allPublished": true,
+    "videos": {
+      "MEpyfnr5RAY": "Blitzstudios",
+      "_mvAAS3Atno": "Blitzstudios",
+      "YWG-matgIxo": "Blitzstudios",
+      "K9k207gK_as": "BlitzStudios+",
+      "4hfgCTa6oDY": "BlitzStudios+",
+      "lKx4ZTBEq00": "Were They Wrong?",
+      "O96h33UyUQw": "Sticklabs",
+      "7qOc5PU6S3Q": "HistoryCaps"
+    },
+    "note": "Every update response came back with privacyStatus public and uploadStatus processed. BloxTales has no API account, so its two videos are handled in UPLOAD-PENDING-2026-11-30.json."
+  },
+  "uploads": [
+    {
+      "channel": "Blitzstudios",
+      "account": "youtube_scaler-macron",
+      "channelId": "UCokS2lTwrrUs-mKsJcwdS_Q",
+      "uploaded": {
+        "videoId": "MEpyfnr5RAY",
+        "url": "https://youtu.be/MEpyfnr5RAY",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:24",
+        "categoryId": "20",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-12-03 17:00",
+      "source": "shorts/blitz-rpm-bike.mp4",
+      "pinned": "It should not hold that corner. Should I fix it or keep it?",
+      "call": {
+        "title": "The Bike Has No Physics. I'm Riding It Anyway.",
+        "description": "Build 01 of RPM. One rule - lean, and it follows - and a road that builds itself ahead of the bike. 0-100 in 2.1 s, 240 km/h, and a corner the code did not expect.\n\n#gamedev #motorcycle #indiegame #shorts",
+        "tags": ["rpm", "motorcycle game", "gamedev", "indie game", "game prototype", "game physics", "devlog", "blitzstudios", "motorcycle", "racing game"],
+        "categoryId": "20",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "blitz-rpm-bike.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    },
+    {
+      "channel": "Blitzstudios+",
+      "account": "youtube_jorge-urite",
+      "channelId": "UCo_fyFsigoL_KF-T2tEBFIA",
+      "uploaded": {
+        "videoId": "K9k207gK_as",
+        "url": "https://youtu.be/K9k207gK_as",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:21",
+        "categoryId": "20",
+        "verifiedVia": "YOUTUBE_GET_VIDEO_DETAILS_BATCH: categoryId 20, 8 tags, privacyStatus private, madeForKids false, uploadStatus processed",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-12-04 21:00",
+      "source": "shorts/blitzplus-one-button.mp4",
+      "pinned": "What is your first press? Wrong answers welcome.",
+      "call": {
+        "title": "Can You Win a Game Using Only One Button?",
+        "description": "Five walls, one door, one button. The door is not a door - it is the sixth wall, and you have to swap into it, not through it.\n\n#puzzle #gaming #shorts",
+        "tags": ["puzzle game", "one button", "brain teaser", "gaming", "puzzle", "indie game", "game design", "blitzstudios plus"],
+        "categoryId": "20",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "blitzplus-one-button.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    },
+    {
+      "channel": "HistoryCaps",
+      "account": "youtube_fandom-obit",
+      "channelId": "UCuiDvwdJjqnv_Fv4nRMejrw",
+      "uploaded": {
+        "videoId": "7qOc5PU6S3Q",
+        "url": "https://youtu.be/7qOc5PU6S3Q",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:28",
+        "categoryId": "27",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-11-30 17:30",
+      "source": "shorts/historycaps-war38.mp4",
+      "pinned": "38 minutes. What is the shortest war you had heard of before this?",
+      "call": {
+        "title": "The War That Lasted 38 Minutes",
+        "description": "On 27 August 1896 the Royal Navy opened fire on the Sultan's palace at 09:02 and stopped at 09:40. Around 500 of the Sultan's men were killed or wounded; one British sailor was injured. The shortest war in recorded history. Sources: Britannica; South African History Online.\n\n#history #zanzibar #shorts",
+        "tags": ["history", "anglo zanzibar war", "shortest war", "1896", "zanzibar", "british empire", "history facts", "history shorts"],
+        "categoryId": "27",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "historycaps-war38.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    },
+    {
+      "channel": "Sticklabs",
+      "account": "youtube_none-smouch",
+      "channelId": "UC7EqGTc2-p5XXA45gt9ijZA",
+      "uploaded": {
+        "videoId": "O96h33UyUQw",
+        "url": "https://youtu.be/O96h33UyUQw",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:25",
+        "categoryId": "27",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-12-01 16:00",
+      "source": "shorts/sticklabs-cringe.mp4",
+      "pinned": "What is the line you still replay? Mine is from 2019.",
+      "call": {
+        "title": "Why Does Embarrassment Replay in Your Head?",
+        "description": "The spotlight effect (Gilovich, Medvec & Savitsky, 2000): students in an embarrassing T-shirt guessed 46% of a room would notice it. 23% did. The replay is your brain rehearsing how to stay in the group.\n\n#psychology #brain #shorts",
+        "tags": ["psychology", "spotlight effect", "embarrassment", "psychology facts", "brain", "social anxiety", "why do we", "sticklabs"],
+        "categoryId": "27",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "sticklabs-cringe.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    },
+    {
+      "channel": "Were They Wrong?",
+      "account": "youtube_ewery-hasher",
+      "channelId": "UCndUw04t2I94DYbYqN-KPzQ",
+      "uploaded": {
+        "videoId": "lKx4ZTBEq00",
+        "url": "https://youtu.be/lKx4ZTBEq00",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:22",
+        "categoryId": "24",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-12-05 14:00",
+      "source": "shorts/weretheywrong-abandoned.mp4",
+      "pinned": "Vote: TEAM ME or TEAM THE GROUP - and give me the reason in one line.",
+      "call": {
+        "title": "He Planned the Whole Trip. So We Left Him at the Museum.",
+        "description": "He booked everything, then spent twenty minutes in the gift shop and came out to 'we are getting lunch'. His mum says he was being a king about it.\n\n#aita #dilemma #shorts",
+        "tags": ["were they wrong", "aita", "dilemma", "storytime", "friendship", "group chat", "vote", "would you do it"],
+        "categoryId": "24",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "weretheywrong-abandoned.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    },
+    {
+      "channel": "BloxTales",
+      "account": null,
+      "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+      "blocked": "No YouTube OAuth account for this channel. Reachable only through the browser session signed in as kildrippy@gmail.com, so this one uploads via Studio in the cloud browser.",
+      "uploaded": {
+        "videoId": "Narqabuega8",
+        "url": "https://youtu.be/Narqabuega8",
+        "at": "2026-11-29",
+        "via": "cloud browser, YouTube Studio",
+        "privacyStatus": "private",
+        "audience": "not made for kids",
+        "duration": "0:24",
+        "categoryId": "20",
+        "pending": "Pinned comment cannot be posted while the video is private; pin it at publish time."
+      },
+      "slot": "2026-12-02 15:00",
+      "source": "shorts/bloxtales-2026-12-02-server-name.mp4",
+      "pinned": "What name should this server know next? Best one goes in the next episode.",
+      "call": {
+        "title": "In This World, Every Server Already Knows Your Name",
+        "description": "A new world rule: the server greets you by name before you type it. Then someone says a name you have not chosen yet.\n\n#roblox #story #shorts",
+        "tags": ["roblox", "roblox story", "in this world", "roblox animation", "roblox shorts", "story", "bloxtales", "roblox edit"],
+        "categoryId": "20",
+        "privacyStatus": "private",
+        "videoFilePath": {
+          "name": "bloxtales-2026-12-02-server-name.mp4",
+          "mimetype": "video/mp4",
+          "s3key": ""
+        }
+      }
+    }
+  ]
+}

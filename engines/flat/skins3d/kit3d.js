@@ -2,7 +2,7 @@
 // Everything is cheap geometry with flat colour, because the picture is drawn by a software renderer.
 
 import * as THREE from 'three';
-import { rng } from '../draw2d.js';
+import { clamp, easeOut, rng } from '../draw2d.js';
 
 export { THREE };
 
@@ -35,11 +35,25 @@ export function sphere(r, color, o = {}) {
 export function plane(w, h, color, o = {}) {
   return new THREE.Mesh(new THREE.PlaneGeometry(w, h), flat(color, { side: THREE.DoubleSide, ...o }));
 }
-// a soft contact shadow: a dark ellipse laid on the floor, so a figure reads as standing on it
+// a soft contact shadow: a feathered ellipse laid on the floor, so a figure reads as standing on it
+// and the set reads as lit by one lamp rather than as unlit geometry
 export function shadow(w, d, color = '#000', opacity = 0.16) {
-  const m = new THREE.Mesh(new THREE.CircleGeometry(1, 24), new THREE.MeshBasicMaterial({ color: new THREE.Color(color), transparent: true, opacity, depthWrite: false }));
+  const m = new THREE.Mesh(new THREE.CircleGeometry(1, 24), new THREE.MeshBasicMaterial({ map: shadowTexture(), color: new THREE.Color(color), transparent: true, opacity, depthWrite: false }));
   m.rotation.x = -Math.PI / 2; m.scale.set(w, d, 1); m.position.y = 0.01;
   return m;
+}
+let shadowTex = null;
+function shadowTexture() {
+  if (shadowTex) return shadowTex;
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128;
+  const x = cv.getContext('2d');
+  const g = x.createRadialGradient(64, 64, 2, 64, 64, 64);
+  g.addColorStop(0, 'rgba(0,0,0,0.95)');
+  g.addColorStop(0.45, 'rgba(0,0,0,0.5)');
+  g.addColorStop(1, 'rgba(0,0,0,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 128, 128);
+  shadowTex = new THREE.CanvasTexture(cv);
+  return shadowTex;
 }
 
 // ---------------------------------------------------------------- the 3D stick figure
@@ -141,12 +155,18 @@ export function studioLight(scene, o = {}) {
   k.position.set(...keyPos); scene.add(k);
   const f = new THREE.HemisphereLight(new THREE.Color(fill), new THREE.Color(bg), 0.9);
   scene.add(f);
-  return { k, f };
+  // a warm rim from behind, so an edge separates the subject from the backdrop instead of
+  // two flat tones meeting; every 3D set is lit with the same three lights
+  const r = new THREE.DirectionalLight(new THREE.Color(o.rim ?? '#ffe6c2'), o.rimIntensity ?? 0.55);
+  r.position.set(-6, 6, -9); scene.add(r);
+  return { k, f, r };
 }
 export function cardFloor(world, color = C.white, size = 120, seamless = false) {
   // seamless: an unlit floor the same colour as the backdrop, so the set reads as a white void that
   // still catches the contact shadows
-  const mat = seamless ? new THREE.MeshBasicMaterial({ color: new THREE.Color(color) }) : flat(color);
+  // seamless is untone-mapped on purpose: the backdrop is a plain colour and is not tone mapped, so a
+  // tone-mapped floor of the same colour would show its far edge as a horizon line across the studio
+  const mat = seamless ? new THREE.MeshBasicMaterial({ color: new THREE.Color(color), toneMapped: false }) : flat(color);
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(size, size), mat);
   floor.rotation.x = -Math.PI / 2; floor.position.y = -0.001;
   floor.userData.seamless = true;
@@ -178,4 +198,34 @@ export function frameSubject(camera, o = {}) {
   camera.position.set(cx + Math.sin(yaw) * d, targetY + eye, cz + Math.cos(yaw) * d);
   camera.lookAt(cx, targetY, cz);
   return { dist: d, targetY };
+}
+
+// ---------------------------------------------------------------- the hit
+// Ben c Studio's fourth tip, as code: "a moment before the attack matters so much" - the wind-up is
+// what gives an impact its weight, and the effect around it is a quick flash plus a wave outwards,
+// quiet enough that the thing you are looking at stays readable (1pT03q1Jfv8, 226-252 s).
+//
+// A stamp, a drill, a ball or a falling bar all read better thrown than faded: windUp() pulls the
+// object back first (negative), then lands it with a small overshoot and a settle. k is 0..1.
+export function windUp(k, o = {}) {
+  const w = clamp(o.wind ?? 0.34, 0.02, 0.9), back = o.back ?? 0.26, over = o.over ?? 0.07;
+  const kk = clamp(k, 0, 1);
+  if (kk < w) return -back * easeOut(kk / w);
+  const s = (kk - w) / (1 - w);
+  return easeOut(s) * (1 + over * (1 - s));
+}
+
+// The wave after the hit. k is progress since the object landed; lay the ring at the contact point
+// and let it run out. Nothing else is added: one flash, one ring.
+export function impact(k) {
+  const kk = clamp(k, 0, 1);
+  return { scale: 0.4 + easeOut(kk) * 2.2, alpha: (1 - kk) * (1 - kk) * 0.7 };
+}
+
+// the mesh impact() drives: a thin ring, flat or upright as the caller rotates it
+export function pulseRing(color, r = 1) {
+  return new THREE.Mesh(
+    new THREE.RingGeometry(r * 0.8, r, 44),
+    new THREE.MeshBasicMaterial({ color: new THREE.Color(color), transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false }),
+  );
 }

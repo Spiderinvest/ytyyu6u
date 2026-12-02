@@ -1,0 +1,91 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "DAY 05",
+  "edition": "THE DAILY RECORD",
+  "title": "The Smell So Bad Parliament Left the Building",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.5,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "In the summer of eighteen fifty eight, London's river turned into an open sewer.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "LONDON, JUNE 1858", "headline": "The river was a sewer", "wet": true, "lamp": true },
+        { "on": "river", "art": "wave", "kicker": "THE THAMES", "headline": "A sewer", "rise": 2.4, "people": [[-2.2, 1.8], [2.4, 1.4]] }
+      ]
+    },
+    {
+      "line": "The heat wave dropped the water and left the sewage baking on the shore.",
+      "shots": [
+        { "on": 0, "art": "wave", "kicker": "THE HEAT WAVE", "headline": "Baked on the shore", "rise": 1.1, "people": [[2.2, 2.0]] }
+      ]
+    },
+    {
+      "line": "Parliament sat right beside it. They hung the windows with curtains soaked in chloride of lime.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "WESTMINSTER", "headline": "Curtains soaked in lime", "wet": true },
+        { "on": "windows", "art": "street", "kicker": "THE FIX", "headline": "It did not work", "wet": true, "lamp": true }
+      ]
+    },
+    {
+      "line": "Members could not stay in the library or the committee rooms.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "11 JUNE 1858", "headline": "They left the building", "stampText": "EMPTY" }
+      ]
+    },
+    {
+      "line": "On the fifteenth of June, Disraeli called it a Stygian pool, reeking with intolerable horrors.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE SPEECH", "headline": "A Stygian pool" },
+        { "on": "intolerable", "art": "stamp", "kicker": "THE SPEECH", "headline": "Intolerable", "stampText": "STYGIAN" }
+      ]
+    },
+    {
+      "line": "The bill passed in eighteen days.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE BILL", "headline": "Eighteen days", "stampText": "PASSED" }
+      ]
+    },
+    {
+      "line": "Joseph Bazalgette had already drawn the answer: eighty two miles of intercepting sewers.",
+      "shots": [
+        { "on": 0, "art": "tunnel", "kicker": "THE PLAN", "headline": "Eighty two miles" },
+        { "on": "Bazalgette", "art": "tunnel", "kicker": "THE PLAN", "headline": "Catch it early" }
+      ]
+    },
+    {
+      "line": "Fed by eleven hundred miles of street sewers, and three hundred and eighteen million bricks.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE SCALE", "headline": "1,100 miles", "count": 11, "mark": 11 },
+        { "on": "street", "art": "fact", "kicker": "THE BRICKS", "headline": "318,000,000" }
+      ]
+    },
+    {
+      "line": "Built for four million people, and much of it still carries London's waste today.",
+      "shots": [
+        { "on": 0, "art": "tunnel", "kicker": "STILL IN USE", "headline": "Built for four million" },
+        { "on": "much", "art": "tunnel", "kicker": "STILL IN USE", "headline": "Still working" }
+      ]
+    },
+    {
+      "line": "They thought the smell carried the disease. The smell was the symptom. The water was the killer.",
+      "shots": [
+        { "on": 0, "art": "cellar", "kicker": "THE MISTAKE", "headline": "The smell was not the disease" },
+        { "on": "symptom", "art": "cellar", "kicker": "THE MISTAKE", "headline": "The water was" }
+      ]
+    },
+    {
+      "line": "So London rebuilt itself because it could not stand the smell. Dumbest reason to fix a city?",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest reason to fix a city?", "lamp": true },
+        { "on": "Dumbest", "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest reason?", "lamp": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "view": "3d",
+  "skin": "diorama3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "DAY 04",
+  "edition": "THE DAILY RECORD",
+  "title": "A Wave of Molasses Broke Boston",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.5,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "On January fifteenth, nineteen nineteen, Boston was hit by a wave.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "BOSTON, JANUARY 1919", "headline": "Boston was hit by a wave" },
+        { "on": "wave", "art": "wave", "headline": "A wave", "rise": 2.4, "people": [[-2, 2.0], [2.3, 1.6]] }
+      ]
+    },
+    {
+      "line": "Not water. Molasses. Two point three million gallons of it.",
+      "shots": [
+        { "on": 0, "art": "street", "headline": "NOT WATER." },
+        { "on": "Molasses", "art": "wave", "kicker": "2,300,000 GALLONS", "headline": "MOLASSES.", "rise": 3.2, "people": [[2.4, 1.8]] }
+      ]
+    },
+    {
+      "line": "The tank stood fifty feet tall and ninety feet across.",
+      "shots": [
+        { "on": 0, "art": "barrel", "kicker": "THE TANK", "headline": "Fifty feet tall" },
+        { "on": "ninety", "art": "barrel", "headline": "", "body": "Ninety feet across, and filled to the top.", "bodyAt": 1150 }
+      ]
+    },
+    {
+      "line": "It leaked from the day it was filled, and it hummed loud enough to complain about.",
+      "shots": [
+        { "on": 0, "art": "barrel", "kicker": "FROM DAY ONE", "headline": "It leaked" },
+        { "on": "hummed", "art": "barrel", "kicker": "THE NOISE", "headline": "It hummed", "body": "Neighbours complained. The company called it safe." }
+      ]
+    },
+    {
+      "line": "At about half past twelve, the tank burst.",
+      "shots": [
+        { "on": 0, "art": "barrel", "kicker": "12:30 PM", "headline": "The tank burst", "crack": true }
+      ]
+    },
+    {
+      "line": "A wave fifteen feet high, moving at thirty five miles an hour.",
+      "shots": [
+        { "on": 0, "art": "wave", "kicker": "15 FEET HIGH", "headline": "", "rise": 3.6, "yaw": 0.06 }
+      ]
+    },
+    {
+      "line": "It took an elevated train off its tracks and tore a fire station off its foundations.",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "COMMERCIAL STREET", "headline": "", "wet": true, "lamp": true }
+      ]
+    },
+    {
+      "line": "Twenty one people died. A hundred and fifty were hurt.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE TOLL", "headline": "Twenty one people", "count": 21, "mark": 21 },
+        { "on": "fifty", "art": "fact", "kicker": "THE TOLL", "headline": "", "body": "Another hundred and fifty were injured.", "count": 21, "mark": 21 }
+      ]
+    },
+    {
+      "line": "The company blamed a bomb. In nineteen twenty five, a judge blamed the tank.",
+      "shots": [
+        { "on": 0, "art": "stamp", "kicker": "THE DEFENCE", "headline": "A bomb" },
+        { "on": "judge", "art": "stamp", "kicker": "1925", "headline": "The tank" }
+      ]
+    },
+    {
+      "line": "It paid out six hundred and twenty eight thousand dollars.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE BILL", "headline": "$628,000", "body": "Paid to the victims and their families, six years after the flood." }
+      ]
+    },
+    {
+      "line": "So the deadliest thing on that street was a tank of syrup. Dumbest disaster in history?",
+      "shots": [
+        { "on": 0, "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest disaster in history?", "lamp": true },
+        { "on": "history", "art": "street", "kicker": "YOUR VERDICT", "headline": "Dumbest disaster?", "lamp": true }
+      ]
+    }
+  ]
+}
+

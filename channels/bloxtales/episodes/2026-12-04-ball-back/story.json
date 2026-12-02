@@ -1,0 +1,787 @@
+{
+  "kind": "comedy",
+  "title": "In This World, Every Ball You Throw Comes Back To You",
+  "premise": "In this world every ball you throw comes back to you, and one keeps coming back after it has been given away.",
+  "device": "ball",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 2
+  },
+  "keys": [
+    "ball",
+    "back",
+    "wall",
+    "cliff",
+    "Dex",
+    "dark",
+    "nine"
+  ],
+  "make": {
+    "ball": [
+      {
+        "shape": "ball",
+        "color": "#d93b2e",
+        "size": 0.72
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: throws one ball and finds out what the rule costs"
+    },
+    {
+      "name": "dex",
+      "preset": "bully",
+      "why": "the bigger kid down the street the ball is thrown at, who throws it back"
+    },
+    {
+      "name": "sister",
+      "preset": "sister",
+      "why": "the little sister who is given every ball and keeps none of them"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "build": "city:store"
+    },
+    {
+      "name": "the hills",
+      "lines": [
+        5,
+        6
+      ],
+      "build": "world:hills"
+    },
+    {
+      "name": "the meadow",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "build": "world:meadow"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, every ball you throw comes back to you.",
+      "place": "the street",
+      "see": "A kid stands on a street in front of a shop holding a ball up",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I stand on the street in front of the shop and hold a ball up"
+        },
+        {
+          "on": "every",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "does": "I look at the camera and shrug at the street around me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Not later. The same second.",
+      "place": "the street",
+      "see": "The kid throws the ball at the shop and it flies straight back into his chest",
+      "how": [
+        "cause",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                1.2,
+                0.4
+              ],
+              "speed": "throw",
+              "arc": 1
+            }
+          ],
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "throw_release"
+              }
+            ]
+          },
+          "does": "I throw the ball at the shop wall and the ball flies at the wall"
+        },
+        {
+          "on": "the",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                1.2,
+                0.4
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "speed": "throw",
+              "arc": 1
+            }
+          ],
+          "does": "the ball comes straight back and thumps me in the chest"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I threw one at the shop wall as hard as I could.",
+      "place": "the street",
+      "see": "The kid winds up and throws the ball at the shop wall with both hands",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I step back and wind up with the ball in both hands"
+        },
+        {
+          "on": "wall",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "angry"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                1.4,
+                0
+              ],
+              "speed": "throw"
+            }
+          ],
+          "act": {
+            "me": [
+              {
+                "on": "wall",
+                "pose": "throw_release"
+              }
+            ]
+          },
+          "does": "I throw it as hard as I can and the ball flies at the wall"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "It came back and knocked me over.",
+      "place": "the street",
+      "see": "The ball flies back off the wall, hits the kid in the chest and he falls on his back",
+      "how": [
+        "cause",
+        "result",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                1.4,
+                0
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "speed": "throw"
+            }
+          ],
+          "does": "the ball flies back off the wall straight at me"
+        },
+        {
+          "on": "over",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "dizzy"
+          },
+          "act": {
+            "me": [
+              {
+                "on": "over",
+                "seq": "knocked_back"
+              }
+            ]
+          },
+          "does": "I fall flat on my back on the street"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I threw one off the cliff behind my house.",
+      "place": "the hills",
+      "see": "The kid walks to the edge of a drop on a green hill and throws the ball out over it",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I stand on the green hill above the drop with the ball"
+        },
+        {
+          "on": "cliff",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                0,
+                4
+              ],
+              "speed": "throw",
+              "arc": 4
+            }
+          ],
+          "act": {
+            "me": [
+              {
+                "on": "cliff",
+                "pose": "throw_release"
+              }
+            ]
+          },
+          "does": "I throw the ball out over the edge of the drop"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "It came back from behind me.",
+      "place": "the hills",
+      "see": "The ball comes up over the hill behind the kid and lands at his feet, and he turns round",
+      "how": [
+        "reveal",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                4
+              ],
+              "to": [
+                0,
+                -1
+              ],
+              "speed": "throw",
+              "arc": 3
+            }
+          ],
+          "does": "the ball comes back over the hill behind me and lands at my feet"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I threw one at Dex.",
+      "place": "the street",
+      "see": "The kid throws the ball along the street at a bigger kid standing there",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dex"
+          ],
+          "face": {
+            "me": "determined",
+            "dex": "bored"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "Dex stands in the middle of the street and I hold the ball up"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "It came back twice as fast.",
+      "place": "the street",
+      "see": "The ball bounces off Dex and flies back at the kid much faster than it went out",
+      "how": [
+        "cause",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dex"
+          ],
+          "face": {
+            "me": "shock",
+            "dex": "angry"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                2.4,
+                0
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "speed": "throw"
+            }
+          ],
+          "does": "the ball bounces off Dex and comes back at me"
+        },
+        {
+          "on": "fast",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                0,
+                -1.6
+              ],
+              "speed": "throw"
+            }
+          ],
+          "does": "I duck and the ball flies past my head"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Dex threw one at me. It came back and hit him.",
+      "place": "the street",
+      "see": "Dex throws a ball at the kid, it bounces off the kid and hits Dex in the chest",
+      "how": [
+        "action",
+        "result",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "dex",
+            "me"
+          ],
+          "face": {
+            "dex": "angry",
+            "me": "nervous"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                2.4,
+                0
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "speed": "throw"
+            }
+          ],
+          "act": {
+            "dex": [
+              {
+                "on": 0,
+                "pose": "throw_release"
+              }
+            ]
+          },
+          "does": "Dex throws a ball at me across the street"
+        },
+        {
+          "on": "back",
+          "frame": "wide",
+          "who": [
+            "dex",
+            "me"
+          ],
+          "face": {
+            "dex": "shock",
+            "me": "blank"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2.4,
+                0
+              ],
+              "speed": "throw"
+            }
+          ],
+          "does": "the ball comes back off me and flies at Dex"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "At 3 AM, one found me in the dark.",
+      "place": "the street",
+      "time": "night",
+      "see": "The kid stands on the dark empty street and a ball flies straight at him out of the dark",
+      "how": [
+        "insert",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "from": [
+                0,
+                2.4
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "speed": "throw",
+              "arc": 2
+            }
+          ],
+          "does": "I stand on the empty street at night and a ball flies out of the dark straight at me"
+        },
+        {
+          "on": "dark",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "dead"
+          },
+          "does": "I flinch as the ball hits me in the dark"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I gave every ball to my sister.",
+      "place": "the meadow",
+      "time": "morning",
+      "see": "The kid hands the ball to his little sister on a green meadow and she takes it",
+      "how": [
+        "action",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "face": {
+            "me": "happy",
+            "sister": "cute"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I hold my ball out to my sister and she takes it"
+        },
+        {
+          "on": "sister",
+          "frame": "medium",
+          "who": [
+            "sister"
+          ],
+          "face": {
+            "sister": "grin"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "my sister holds the ball with both hands"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She has nine. I still have one.",
+      "place": "the meadow",
+      "see": "The sister stands holding her ball and the kid looks down at a ball back in his own hands",
+      "how": [
+        "whole",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "face": {
+            "me": "blank",
+            "sister": "happy"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "my sister stands next to me with her ball"
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I look down at a ball back in my own hands"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Comment one thing you would never want back.",
+      "place": "the meadow",
+      "see": "The kid points at the camera and his sister waves beside him",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I point at the camera"
+        },
+        {
+          "on": "never",
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "face": {
+            "me": "grin",
+            "sister": "happy"
+          },
+          "does": "my sister waves at the camera beside me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

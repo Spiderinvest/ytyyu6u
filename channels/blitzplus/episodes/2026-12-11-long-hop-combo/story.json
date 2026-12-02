@@ -1,0 +1,65 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "ep": "PUZZLE 017",
+  "title": "Every Peg Doubles the Combo. Hit Nine in One Line.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "One ball, nine pegs. Every peg doubles the combo.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 1, "label": "ONE BALL. NINE PEGS.", "pegs": [[220, 520], [400, 620], [620, 540], [820, 660], [300, 860], [560, 940], [860, 1000], [160, 720], [700, 820]] }
+      ]
+    },
+    {
+      "line": "The obvious line takes four pegs, then runs out of board.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 4, "label": "THE OBVIOUS LINE", "pegs": [[300, 560], [430, 620], [560, 560], [690, 620]] }
+      ]
+    },
+    {
+      "line": "x16, and the ball is curving back over its own line.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 16, "label": "AND IT STALLS", "pegs": [[260, 540], [420, 640], [600, 560], [760, 660], [520, 860]] }
+      ]
+    },
+    {
+      "line": "The combo only doubles when the next peg is further away.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 16, "label": "THE RULE", "pegs": [[220, 700], [420, 600], [640, 520], [840, 620]] }
+      ]
+    },
+    {
+      "line": "So you zigzag. Near, far, near, far. Every hop longer.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 32, "label": "NEAR, FAR, NEAR, FAR", "pegs": [[240, 620], [420, 700], [600, 540], [800, 720], [900, 520], [640, 940], [340, 900]] }
+      ]
+    },
+    {
+      "line": "Ninth peg, longest hop yet: five hundred and twelve.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 512, "label": "NINE PEGS, NINE HOPS", "pegs": [[200, 960], [860, 900], [240, 620], [880, 560], [560, 500], [300, 800], [760, 760], [520, 660], [600, 1000]] }
+      ]
+    },
+    {
+      "line": "You were never aiming at nine pegs. You were aiming at nine longer hops.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "x512", "statLabel": "PEGS HIT", "stat": "9", "label": "EVERY HOP LONGER THAN THE LAST" }
+      ]
+    },
+    {
+      "line": "What is your best chain? Comment the number.",
+      "shots": [
+        { "on": 0, "art": "combo", "combo": 512, "label": "YOUR BEST CHAIN?", "pegs": [[240, 620], [420, 700], [600, 540], [800, 720], [900, 520]] }
+      ]
+    }
+  ]
+}

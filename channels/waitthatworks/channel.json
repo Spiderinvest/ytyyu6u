@@ -1,0 +1,135 @@
+{
+  "channel": "Wait, That Works?!",
+  "handle": "@waitthatworkstv",
+  "url": "https://youtube.com/@waitthatworkstv",
+  "run": {"unit": "TIP", "onScreen": "footer, right", "endsAt": null, "close": "tip 10 is a recap of the four that got the most 'this actually worked'"},
+  "engine": "flat:demo (skin not built - the pack describes what it has to draw)",
+  "render": "node engines/flat/render.mjs video --channel channels/waitthatworks",
+  "positioning": "One tip per video, demonstrated on screen in one unbroken take, with the result visible. The viewer should be able to do it before the video ends. If the demo does not work, the video does not exist.",
+  "audience": "16-35, phone-first. They watch to fix something that annoyed them this week, and they share the ones that make them look clever to a friend.",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AriaNeural",
+    "speed": 1.6
+  },
+  "identity": {
+    "polarity": "white ground, black content, one yellow stroke - the channel is a page with a mark on it",
+    "palette": {
+      "ground": "#FAFAF7",
+      "ink": "#111111",
+      "accent": "#FFE500",
+      "rule": "#111111",
+      "noOtherHues": "one off-white, one near-black, one yellow stroke. No second colour, no gradients, no vignette, no coloured panels."
+    },
+    "type": {
+      "family": "one heavy grotesque - the same family Brain Check uses, so the two read as siblings",
+      "case": "sentence case; lowercase is allowed and preferred",
+      "weight": "bold for the tip name and the result; nothing lighter than regular, and regular never below 28 px",
+      "rule": "the tip is named in one line at the top left of the frame and stays there for the demo; it is never centred and never full width"
+    },
+    "mark": {
+      "construction": "a bold question mark with a highlighter slash through its lower half",
+      "slash": "18-22 px wide, rounded ends, drawn at minus 3 to minus 6 degrees, running 15% past the mark on each side",
+      "placement": "left-aligned at the cap height of the first line; never inside a ring, never centred, never on a yellow field",
+      "minimum": "the slash has to read as a pen stroke, not a highlight block, at 64 px"
+    },
+    "layout": "asymmetric: the object, hand or screen at 40% of the width, text block left-aligned, deliberate white space on the right. Nothing is centred.",
+    "motion": {
+      "signature": "the yellow swipe drawing itself once, in real time, under the one word that matters",
+      "easing": "real time - nothing is sped up, including a timer, and a timer is never faked",
+      "reveal": "the result is shown at the speed it happened, then held; no replay in slow motion"
+    },
+    "captions": "black text on white, no pill and no bar; the one word that matters is swiped in yellow",
+    "sound": {
+      "bed": "room tone, not music",
+      "signature": "one foley click, or the object's own sound, on the payoff",
+      "banned": "ticking, countdowns, a music bed loud enough to hide the real sound of the demo"
+    },
+    "thumbnail": "white ground, the hand or the screen at 40%, one word swiped in yellow. No face, no arrow, no red circle, no 'LIFE HACK'.",
+    "family": "same yellow, same near-black, same type family as Brain Check. The difference is polarity, layout and the job the yellow does.",
+    "driftTest": {
+      "squint": "at 10% size, a Wait, That Works?! frame reads as a white rectangle with a small yellow scribble",
+      "yellowShare": "less than 8% of the frame is yellow",
+      "ring": "no ring or arc anywhere in the frame",
+      "test": "run all three on a single frame before publishing an asset; a frame that fails is a Brain Check frame"
+    },
+    "never": [
+      "a yellow background, a yellow panel or a yellow card - yellow here is a stroke, never a field",
+      "a countdown ring, an arc or a tick - that belongs to Brain Check",
+      "ALL CAPS display type",
+      "a centred, symmetrical layout or a full-width caption bar",
+      "music under the demo, or a sped-up timer",
+      "a second hue, a gradient or a shadow"
+    ]
+  },
+  "format": {
+    "length": "18-28 s",
+    "words": "60-85",
+    "wpm": "240-265",
+    "beats": "6-8",
+    "look": "the white page, the one unbroken take, the single yellow swipe - see identity"
+  },
+  "pillars": [
+    { "series": "Everyday", "shape": "a physical task done better", "counts": "the result is measured on screen" },
+    { "series": "Technology", "shape": "a feature already on the device", "counts": "recorded on both platforms named in the video" },
+    { "series": "School", "shape": "study and organisation technique", "counts": "the claim has a named study, not a vibe" },
+    { "series": "Money", "shape": "a way to spend less or find a charge", "counts": "shown in a real account with the numbers blurred" },
+    { "series": "Cleaning", "shape": "an unexpected cleaning solution", "counts": "before and after in one take, no cuts" },
+    { "series": "Psychology", "shape": "a communication technique", "counts": "the named source is on screen with the claim" },
+    { "series": "Productivity", "shape": "a small change that saves time", "counts": "the time saved is counted, not asserted" }
+  ],
+  "structure": [
+    "0-2 s: the thing being done wrong, in one shot, with the cost of it ('you are retyping this for no reason')",
+    "2-5 s: the tip, named, with the exact keys or the exact object",
+    "5-18 s: the demo, one unbroken take, the screen or the hands never leaving frame",
+    "18-23 s: the result, measured - the timer, the count, the before/after side by side",
+    "23-26 s: the honest limit ('this is on iPhone 13 and later; on Android it is a long-press')",
+    "26-28 s: 'try it and tell me it did not work' - the loop is back to the first frame"
+  ],
+  "hook_formulas": [
+    "You have been doing [task] the slow way.",
+    "This is already on your phone. You have never opened it.",
+    "[Number] seconds, and you never [annoying thing] again.",
+    "This should not work. Watch.",
+    "The fix is not an app. It is one key."
+  ],
+  "title_rules": [
+    "name the annoyance, not the feature - 'stop retyping' beats 'clipboard history'",
+    "no number in the title unless the video counts it",
+    "never claim a time saving the demo does not show"
+  ],
+  "titles": [
+    "Stop Tapping the Screen to Fix a Typo",
+    "Your Photo Can Copy Text",
+    "The Tab You Closed Is Not Gone",
+    "Cold Drink in 15 Minutes, Measured",
+    "Screenshot One Corner, Not the Whole Screen",
+    "Your Phone Is a Spirit Level"
+  ],
+  "thumbnail": "white ground, the hand or the screen, one word swiped in yellow. No face, no arrow, no 'LIFE HACK'.",
+  "comment_bait": [
+    "'did it work on your phone?' - the only comment that matters, and the one that reveals a bad tip",
+    "'what should I test next?' for the bank of tips that are not scheduled yet",
+    "'this is the version that works on Android' - corrections are the channel's quality control"
+  ],
+  "posting": {
+    "cadence": "3 per week (Mon, Wed, Fri) for the first fortnight, then daily if the demo hit rate holds",
+    "best_slots": ["12:00-14:00", "19:00-21:00"],
+    "batch": "film six demos in one sitting; a demo that fails the take is not reshot with jump cuts, it is dropped"
+  },
+  "kpi": {
+    "firstTarget": "viewed vs swiped > 75%",
+    "retention": "> 85% at 10 s",
+    "comments": "> 0.5%, and the useful measure is how many say 'it worked'",
+    "shares": "the highest-value signal here: a tip nobody sends to a friend is not a tip"
+  },
+  "guardrails": [
+    "no tip ships without a recorded demo that works in one unbroken take",
+    "every number on screen was measured in that take - no 'up to 10x faster'",
+    "no claim about a phone, app or setting that was not tried on that phone, that app and that setting",
+    "no dangerous chemistry, no mixing cleaning products, nothing that needs ventilation",
+    "psychology and study claims name the study on screen or are cut",
+    "the honest limit gets said out loud: which model, which version, which platform it does not work on",
+    "every frame passes the identity drift test before it is uploaded"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "channel": "Brain Check",
+  "handle": "@braincheckpuzzles",
+  "url": "https://youtube.com/@braincheckpuzzles",
+  "run": {"unit": "PUZZLE", "onScreen": "footer, right", "endsAt": null, "close": "every 25th puzzle is a 'solved by nobody' recap, with the answer key read out"},
+  "engine": "flat:quiz (skin not built - the pack describes what it has to draw)",
+  "render": "node engines/flat/render.mjs video --channel channels/braincheck",
+  "positioning": "One puzzle per video, on screen, against a real clock. The viewer is the contestant, not the audience: pause, answer, then get scored by the reveal. Every answer is decided before the render and defended in one line.",
+  "audience": "13-30, puzzle and quiz watchers who pause and answer out loud. Comments are answers, arguments about answers, and 'got it in four seconds'. They come back for the harder board, not for the host.",
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural",
+    "speed": 1.5
+  },
+  "identity": {
+    "polarity": "yellow ground, black content - the channel is a field with a board standing on it",
+    "palette": {
+      "ground": "#FFE500",
+      "ink": "#0A0A0A",
+      "card": "#FFFFFF",
+      "rule": "#0A0A0A",
+      "noOtherHues": "one yellow, one black, one white. No second colour, no red, no gradients, no drop shadows, no photographic texture."
+    },
+    "type": {
+      "family": "one heavy grotesque - the same family Wait, That Works?! uses, so the two read as siblings",
+      "case": "ALL CAPS for every puzzle line, number and time limit",
+      "weight": "black or extra-bold only; nothing lighter than semibold ever appears on screen",
+      "rule": "the puzzle is set as a card and held still, never as karaoke captions - it has to be readable in one glance while the viewer is solving"
+    },
+    "mark": {
+      "construction": "a bold black question mark, centred, inside a countdown ring",
+      "ring": "270 degree arc, 8% of the mark height, square caps, gap at twelve o'clock, closes one step per second",
+      "placement": "dead centre, never left-aligned, never cropped, never used small in a corner",
+      "minimum": "mark and ring both readable at 64 px"
+    },
+    "layout": "symmetrical, centred on a twelve-column grid. The board is a white card with a 3 px black rule, square corners, no radius, no shadow.",
+    "motion": {
+      "signature": "the ring sweeping, and the hard cut",
+      "easing": "none - every transition lands on a tick; nothing slides, nothing bounces, nothing fades",
+      "reveal": "the answer stamps in on the same tick the ring stops, and holds for a full second before any explanation"
+    },
+    "captions": "white text in a full-width black pill, ALL CAPS, held for the whole solve window; no word-by-word colouring",
+    "sound": {
+      "bed": "silence during the solve window",
+      "signature": "one tick per second, one stamp on the reveal",
+      "banned": "music under the puzzle, ticking that runs faster than the ring, a voice that talks over the solve"
+    },
+    "thumbnail": "yellow ground, the white board card cropped tight, the number or the time limit in black at 12% of frame height",
+    "family": "same yellow, same black, same type family as Wait, That Works?!. The sibling is the polarity and the job the yellow does, not the palette.",
+    "driftTest": {
+      "squint": "at 10% size, a Brain Check frame reads as a yellow rectangle with a black centre",
+      "yellowShare": "more than 45% of the frame is yellow",
+      "countdown": "a ring is somewhere in the frame, or it is not this channel",
+      "test": "run all three on a single frame before publishing an asset; a frame that fails is a Wait, That Works?! frame"
+    },
+    "never": [
+      "a white, paper-white or grey ground, or yellow used as anything other than the full field",
+      "a highlighter stroke or a marker slash - that belongs to Wait, That Works?!",
+      "sentence case or lowercase display type",
+      "a countdown without a ring, or a ring without a countdown",
+      "music, faster ticking, or narration over the solve window",
+      "a symmetrical layout that is not centred, or a board that floats off the grid"
+    ]
+  },
+  "format": {
+    "length": "20-32 s",
+    "words": "65-90",
+    "wpm": "220-250 (the voice must not outrun the puzzle)",
+    "beats": "7-9",
+    "look": "the yellow field, the white board card, the closing ring - see identity"
+  },
+  "pillars": [
+    { "series": "Spot It", "shape": "find the one object that does not match", "counts": "generator diff list; exactly one difference" },
+    { "series": "Beat the Clock", "shape": "a task with a stated time limit", "counts": "the limit has to be achievable; one playtest before publish" },
+    { "series": "Logic Test", "shape": "sequence, deduction or constraint puzzle", "counts": "the rule is stated in the reveal, so the answer is not one of many" },
+    { "series": "Optical Illusions", "shape": "what do you actually see", "counts": "the answer is a measurement (same pixel value, same length), never an interpretation" },
+    { "series": "Memory Test", "shape": "a three-second flash, then one question about it", "counts": "answer read out of the story's sequence array, never retyped" },
+    { "series": "Tricky Questions", "shape": "a question whose obvious answer is wrong", "counts": "the arithmetic or the source is on screen with the answer" }
+  ],
+  "structure": [
+    "0-1.5 s: the puzzle itself in frame one, with the time limit ('36 triangles. One is upside down. 10 seconds.')",
+    "1.5-3 s: the rule in one line (what counts, what does not)",
+    "3-12 s: the board, the ring closing, no hints, no cut that hides the board",
+    "12-13 s: 'time' - freeze frame on the board, ring stopped where it stopped",
+    "13-22 s: the reveal: the answer on screen for a full second before it is explained",
+    "22-28 s: the one-line reason ('each step adds the next even number')",
+    "28-32 s: 'did you get it? answer in the comments' and a held frame of the solved board"
+  ],
+  "hook_formulas": [
+    "You have [n] seconds. [The exact puzzle].",
+    "[Number] [objects]. [One] is different. Find it.",
+    "Almost everyone answers [wrong number]. The answer is not [wrong number].",
+    "These two are the same. Can you see it?",
+    "One rule. [n] seconds. No second try."
+  ],
+  "title_rules": [
+    "the puzzle is the title - a number, a grid, an object, never the answer",
+    "put the time limit in the title when the video has one; it is the contract",
+    "never write 'most people fail' unless the failure rate comes from a source that is named on screen"
+  ],
+  "titles": [
+    "2, 6, 12, 20, 30, ?",
+    "You Have 10 Seconds to Find the Odd Triangle",
+    "These Two Squares Are the Same Colour",
+    "The Bat and Ball Problem Everyone Gets Wrong",
+    "How Many Squares Can You Count?",
+    "Get the Wolf, the Goat and the Cabbage Across",
+    "Find All Five Differences",
+    "A Snail Climbs 3 Metres a Day and Slips 2",
+    "One of These Shapes Has No Dot",
+    "What Was the Fourth Colour?"
+  ],
+  "thumbnail": "yellow ground, board cropped tight, number or time limit in black. No face, no arrow, no red circle.",
+  "comment_bait": [
+    "'answer, then read the pinned comment' - the key goes in the pinned comment as well as on screen",
+    "'which one did you count first?' for the counting puzzles",
+    "'what is the hardest one of these you have solved?' on the Sunday challenge"
+  ],
+  "posting": {
+    "cadence": "1 puzzle per day for the first fortnight; 2 only if the pause rate holds",
+    "best_slots": ["16:00-18:00", "20:00-21:00"],
+    "batch": "five boards a sitting; every answer keyed in ANSWER-KEY.md before the first render"
+  },
+  "kpi": {
+    "firstTarget": "viewed vs swiped > 70%",
+    "retention": "> 90% at 10 s (the format is built to be paused, so a 10 s dip means the puzzle is not readable)",
+    "comments": "> 1.0% (the answer is the comment)",
+    "rewatch": "the last frame is the first frame, so a rewatch is a re-solve"
+  },
+  "guardrails": [
+    "no puzzle ships without its answer, its reasoning and its check in ANSWER-KEY.md",
+    "one defensible answer, stated as a rule in the reveal - if a smart viewer can defend a different answer, the puzzle is not ready",
+    "the clock is real: the limit is playtested by one person before it is published",
+    "the answer is on screen for a full second, and again in the pinned comment",
+    "no 'most people get this wrong' unless the number is sourced on screen",
+    "every frame passes the identity drift test before it is uploaded"
+  ]
+}

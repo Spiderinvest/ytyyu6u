@@ -1,0 +1,76 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "run": "VERDICT 05",
+  "title": "My Dad Gave My Car Away. So I Stopped Paying His Rent.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "My dad handed my car keys to my brother on Friday. In front of me.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "POV: YOU PAID FOR IT", "people": [{ "n": "ME", "x": 320, "shirt": "#3b6b8f", "hair": "bun", "e": "mad" }, { "n": "MY DAD", "x": 760, "shirt": "#d0492f", "hair": "short", "e": "smug" }] }
+      ]
+    },
+    {
+      "line": "I bought that car at nineteen. It is in Dad's name because the insurance was cheaper.",
+      "shots": [
+        { "on": 0, "art": "flashback", "when": "WHEN I BOUGHT IT", "say": "His name. My money." }
+      ]
+    },
+    {
+      "line": "He said: here, take it. Like it was nothing.",
+      "shots": [
+        { "on": 0, "art": "flashback", "when": "FRIDAY", "say": "Here. Take it." }
+      ]
+    },
+    {
+      "line": "I have paid Dad's rent since March. Four hundred a month, on the first.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "SINCE MARCH", "say": "FOUR HUNDRED. EVERY MONTH.", "sayY": 560, "sayW": 740, "people": [{ "n": "ME", "x": 540, "shirt": "#3b6b8f", "hair": "bun", "e": "flat" }] }
+      ]
+    },
+    {
+      "line": "This month I paid nothing.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THIS MONTH", "people": [{ "n": "ME", "x": 540, "shirt": "#3b6b8f", "hair": "bun", "e": "smug" }] }
+      ]
+    },
+    {
+      "line": "Dad says the car is his on paper, so he can do what he likes with it.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "HIS SIDE", "say": "IT IS MINE ON PAPER.", "sayY": 560, "sayW": 700, "people": [{ "n": "MY DAD", "x": 540, "shirt": "#d0492f", "hair": "short", "e": "mad" }] }
+      ]
+    },
+    {
+      "line": "I say rent is not a subscription I owe a man who sells my things.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "smug", "hair": "bun", "shirt": "#3b6b8f", "say": "ON PAPER. NOT ON THE PAYMENTS." }
+      ]
+    },
+    {
+      "line": "My brother says I am punishing Dad over one car.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "flat", "eB": "mad", "hairA": "long", "hairB": "spike", "left": "KEEP PAYING", "right": "STOPPED PAYING" }
+      ]
+    },
+    {
+      "line": "So, internet. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 54, "left": "TEAM ME", "right": "TEAM DAD", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "Vote below and I will read the best verdict out tomorrow.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 54, "left": "TEAM ME", "right": "TEAM DAD", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

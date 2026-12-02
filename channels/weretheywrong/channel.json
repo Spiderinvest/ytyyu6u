@@ -2,6 +2,7 @@
   "channel": "Were They Wrong?",
   "handle": "@WereTheyWrongTV",
   "url": "https://youtube.com/@weretheywrongtv",
+  "run": {"unit": "VERDICT", "onScreen": "footer, right", "endsAt": 21, "close": "the most argued verdict of the run is read back in the last cut"},
   "engine": "flat:verdict",
   "render": "node engines/flat/render.mjs video --channel channels/weretheywrong",
   "positioning": "A messy thing somebody did, acted out in half a minute, then handed to the comments as a vote. The comment section is the show; the video is only the case file.",

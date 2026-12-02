@@ -2,6 +2,7 @@
   "channel": "HistoryCaps",
   "handle": "@HistoryCaps",
   "url": "https://youtube.com/@historycaps",
+  "run": {"unit": "DAY", "onScreen": "footer, right of the handle", "endsAt": 30, "close": "day 30 is a recap cut: the three stories that got the most comments, and nothing new"},
   "engine": "flat:diorama3d (3D: a paper diorama filmed with a long lens) — story3d.json; the 2D paper cut stays in story.json",
   "render": "node engines/flat/render.mjs video --channel channels/historycaps --story story3d.json",
   "positioning": "One weird true thing from history per day, told as a newspaper front page: a familiar object, an impossible-sounding event, and the institutional absurdity that follows.",

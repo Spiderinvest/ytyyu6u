@@ -1,0 +1,69 @@
+{
+  "skin": "verdict",
+  "channel": "WERE THEY WRONG?",
+  "handle": "@WereTheyWrongTV",
+  "title": "My Brother Sold My Console. So I Ate His Birthday Cake.",
+  "mood": "verdict",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.8,
+  "cta": "NEW VERDICT EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-JennyNeural" },
+  "beats": [
+    {
+      "line": "My brother sold my console to pay for his own birthday cake.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THE DEAL", "people": [{ "n": "ME", "x": 320, "shirt": "#3b6b8f", "hair": "long", "e": "shock" }, { "n": "MY BROTHER", "x": 780, "shirt": "#d0492f", "hair": "spike", "e": "smug" }], "item": "console" }
+      ]
+    },
+    {
+      "line": "Not a slice. He ordered the entire thing three weeks early.",
+      "shots": [
+        { "on": 0, "art": "object", "item": "console", "label": "WHAT HE SOLD", "size": 520, "say": "Four years of saves." }
+      ]
+    },
+    {
+      "line": "So when the cake arrived, I ate it. In front of him. With a fork.",
+      "shots": [
+        { "on": 0, "art": "object", "item": "cake", "label": "WHAT I ATE", "size": 560, "exhibit": true, "say": "All of it. Slowly." }
+      ]
+    },
+    {
+      "line": "He had invited nine people. They watched me finish it.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "cry", "hair": "spike", "shirt": "#d0492f", "say": "THAT WAS FOR NINE PEOPLE.", "label": "HIS SIDE" }
+      ]
+    },
+    {
+      "line": "My aunt filmed the whole thing. It has been in the family group chat ever since.",
+      "shots": [
+        { "on": 0, "art": "room", "label": "THE PARTY", "people": [{ "n": "ME", "x": 320, "shirt": "#3b6b8f", "hair": "long", "e": "smug" }, { "n": "MY BROTHER", "x": 780, "shirt": "#d0492f", "hair": "spike", "e": "sad" }] }
+      ]
+    },
+    {
+      "line": "I said: so was my console. It had two controllers.",
+      "shots": [
+        { "on": 0, "art": "closeup", "e": "smug", "hair": "long", "shirt": "#3b6b8f", "say": "Mine had two controllers.", "label": "MY SIDE" }
+      ]
+    },
+    {
+      "line": "Mum says I ruined the party. Dad says he started it.",
+      "shots": [
+        { "on": 0, "art": "split", "eA": "sad", "eB": "mad", "hairA": "bun", "hairB": "spike", "left": "MUM", "right": "DAD" }
+      ]
+    },
+    {
+      "line": "The cake cost less than the console. That is the part that stings.",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 41, "left": "TEAM ME", "right": "TEAM HIM", "ask": "VOTE IN THE COMMENTS" }
+      ]
+    },
+    {
+      "line": "So, internet. Was I wrong?",
+      "shots": [
+        { "on": 0, "art": "vote", "title": "WAS I WRONG?", "sub": "you decide", "a": 41, "left": "TEAM ME", "right": "TEAM HIM", "ask": "TELL ME WHY", "hint": "best comment gets the next episode" }
+      ]
+    }
+  ]
+}

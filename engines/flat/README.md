@@ -44,6 +44,7 @@ script is written once.
   "channel": "HISTORYCAPS", "handle": "@HistoryCaps", "date": "OCTOBER 1814",
   "mood": "paper", "fps": 30, "captions": "karaoke", "captionWords": 5,
   "cta": "NEW WEIRD HISTORY DAILY",
+  "run": "DAY 12",
   "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
   "beats": [
     { "line": "On October 17th, 1814, London was hit by a tsunami.",
@@ -60,8 +61,12 @@ script is written once.
   punctuation-blind). `"on": 0` or no `shots` at all means one picture for the line.
 - `art` names a picture the skin knows (`skins/<skin>.js`). Every other key on the shot is handed to that
   picture as `p`, so a skin can take any parameters it wants — this is the whole authoring surface.
-- `mood` picks the music bed (`bed.mjs`), `cta` is the one line under the captions, `tail` is how long the
-  last picture is held after the voice stops.
+- `mood` picks the music bed (`bed.mjs`), `cta` is the one line under the captions, `tail` is how long
+the last picture is held after the voice stops.
+- `run` is the series number this cut belongs to (`"DAY 12"`, `"PROTOTYPE 052"`, `"VERDICT 09"`). Every
+  skin prints it in the footer's right slot, in its own type, from the first frame to the last; the older
+  key `ep` is read as the same thing. `render.mjs check` names the run and says when a script has none.
+- `look` tunes the house look for this one episode (see below); leave it out and the defaults apply.
 
 ## The skins
 
@@ -71,6 +76,39 @@ script is written once.
 | `stick` | Sticklabs | ink doodles on warm white, one marker colour | `title` `stage` `phone` `crowd` `chart` `tower` `word` |
 | `arena` | Blitzstudios, Blitzstudios+ | game capture: dark UI, grid, neon HUD, scanlines | `elevator` `mine` `board` `combo` `fail` `win` `hud` |
 | `verdict` | Were They Wrong? | a warm room, two people, evidence, a vote bar | `room` `closeup` `object` `split` `vote` `flashback` |
+
+## The look
+
+Every cut, in every skin, is finished by `look.js` — the engine owns this, so a channel cannot render
+without it and a new skin gets it for free:
+
+- **Camera.** Four moves in rotation, one per shot: an eased push in, a sideways truck, a carried arc,
+  and a quick punch that arrives and holds. The move is picked from the shot itself, not the clock, so a
+  still stays reproducible; all of them ease out, so the move slows into the cut instead of running into
+  it, and the frame is scaled just enough that a truck never uncovers an edge. On top of the move: 1-2 px
+  of handheld drift and a hair of scale that settles in 0.2 s after each cut.
+  The reason is that a video where every cut pushes in by the same amount at the same speed reads as a
+  template even when each frame is good. `variety: 0` puts the single push back.
+- **Grade.** A warm top and a cool bottom at low opacity, putting every palette in the same light.
+- **Vignette and grain.** A soft vignette and film grain that is re-offset every frame, so it moves
+  rather than sitting on the picture as a texture. The grain tile is made once and tiled.
+- **Encode.** `render.mjs` scales with lanczos, tags the picture bt709 (a phone then shows the colour it
+  was graded in), encodes at crf 17 with `-tune animation` and 2-second keyframes.
+
+On the 3D side the same look adds `NeutralToneMapping` (a filmic highlight rolloff instead of clipped
+whites), a warm rim light in `studioLight`, and feathered contact shadows in `kit3d.js`. A 3D skin poses
+its own camera, so the look adds only what a camera operator adds after the setup — a hair of roll and a
+slow slide (`LOOK.lens`, called once per frame after the skin has placed the camera).
+
+The defaults are deliberately low, because a skin already has its own palette and usually its own
+vignette: the house look is there to put the seven skins in one light, never to re-light them. Any
+episode can tune or switch a part off:
+
+```json
+"look": { "push": 0.04, "drift": 1.2, "settle": 0.006, "grade": 0.07, "vignette": 0.12, "grain": 0.05, "variety": 1 }
+```
+
+`0` turns that part off. Everything else about the skin (palette, type, masthead, captions) is untouched.
 
 ## The 3D skins
 
@@ -136,8 +174,11 @@ wrapped in an IIFE because classic scripts share one global scope.
   beats that are too long for their word count are visible in `check`.
 - **Captions are karaoke.** The words on screen are the words being said, the spoken one is accented.
   This is the retention device, not decoration — a viewer who has sound off still reads the video.
-- **The footer never moves.** Channel, handle, CTA and safe area are the same in every frame of every
+- **The footer never moves.** Channel, handle, run and CTA are the same in every frame of every
   video, so the channel is recognisable without a logo.
+- **The run is on screen.** A cut in a numbered series prints its number in the footer's right slot,
+  under the skin's own type, so the series is visible in a screenshot with no caption and no sound. A
+  cut with no run number is a one-off, and one-offs do not build a channel.
 - **No picture is drawn outside the safe area.** Art lives in 262–1462 px, captions in 1502–1772, the
   footer at 1846; a skin that draws elsewhere will be covered by the caption band.
 - **Everything is a function of `t`.** No state accumulates between frames, so a still at 12.4 s is the

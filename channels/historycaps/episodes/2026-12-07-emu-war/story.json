@@ -1,0 +1,81 @@
+{
+  "skin": "paper",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "title": "Australia Lost a War to 20,000 Birds",
+  "date": "DECEMBER 1932",
+  "mood": "paper",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 5,
+  "tail": 1.4,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "In 1932, Australia sent machine guns to fight twenty thousand emus.",
+      "shots": [
+        { "on": 0, "art": "headline", "kicker": "WESTERN AUSTRALIA, 1932", "lines": ["AUSTRALIA DECLARED WAR", "ON TWENTY THOUSAND BIRDS"], "underline": false }
+      ]
+    },
+    {
+      "line": "No war was ever declared. A newspaper called it one, and the name stuck.",
+      "shots": [
+        { "on": 0, "art": "headline", "lines": ["NO WAR WAS", "EVER DECLARED"], "kicker": "A NICKNAME THAT STUCK", "body": "Parliament used it too, and asked whether medals would be struck." }
+      ]
+    },
+    {
+      "line": "The enemy was a bird that walks through wheat and flattens it.",
+      "shots": [
+        { "on": 0, "art": "street", "flood": 0, "label": "THE CAMPION DISTRICT" }
+      ]
+    },
+    {
+      "line": "Farmers asked for guns. The Defence Minister lent them three soldiers.",
+      "shots": [
+        { "on": 0, "art": "figures", "label": "THE DEAL", "people": [{ "n": "THE FARMERS", "hat": "cap" }, { "n": "THE ARMY", "hat": "top" }] }
+      ]
+    },
+    {
+      "line": "Two Lewis guns. Ten thousand rounds. The Commonwealth paid nothing.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "THE FORCE", "num": "2", "label": "MACHINE GUNS, THREE MEN", "body": "Major Meredith, a sergeant and a gunner. Ten thousand rounds." }
+      ]
+    },
+    {
+      "line": "On the second of November they fired at fifty birds. The birds scattered.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "FIRST ENGAGEMENT", "num": "50", "label": "EMUS IN THE OPEN", "body": "They broke into small groups and were almost impossible to hit." }
+      ]
+    },
+    {
+      "line": "The army pulled out on the eighth. It was sent back on the twelfth.",
+      "shots": [
+        { "on": 0, "art": "stamp", "date": "WITHDRAWN", "place": "THEN SENT BACK", "doc": "THE DEFENCE MINISTER'S ORDER", "label": "NOVEMBER 1932" }
+      ]
+    },
+    {
+      "line": "The final report claims nine hundred and eighty six birds, from nine thousand eight hundred and sixty rounds.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "HIS OWN REPORT", "num": "986", "label": "EMUS KILLED", "body": "From 9,860 rounds, at ten rounds for every bird." }
+      ]
+    },
+    {
+      "line": "Ten bullets for every bird. Historians do not believe the number.",
+      "shots": [
+        { "on": 0, "art": "stamp", "date": "DISPUTED", "place": "HIS OWN REPORT", "doc": "THE FINAL TALLY", "label": "TEN ROUNDS A BIRD" }
+      ]
+    },
+    {
+      "line": "What worked was the bounty: fifty seven thousand in six months of 1934.",
+      "shots": [
+        { "on": 0, "art": "fact", "kicker": "WHAT ACTUALLY WORKED", "num": "57,034", "label": "BOUNTIES, SIX MONTHS", "body": "Money and fences. Not machine guns." }
+      ]
+    },
+    {
+      "line": "So the army lost to birds and the farmers won with paperwork. Dumbest war ever?",
+      "shots": [
+        { "on": 0, "art": "headline", "kicker": "YOUR VERDICT", "lines": ["THE ARMY LOST", "TO BIRDS"], "stamp": "COMMENT BELOW", "underline": false }
+      ]
+    }
+  ]
+}

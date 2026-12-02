@@ -1,0 +1,61 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS+",
+  "handle": "@BLTZPLUS",
+  "run": "PUZZLE 018",
+  "title": "Nine Dots. Four Lines. Don't Lift the Pen.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.2,
+  "flash": 1,
+  "cta": "ONE PUZZLE. ONE SOLUTION.",
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural" },
+  "beats": [
+    {
+      "line": "Nine dots. Four straight lines. Do not lift the pen.",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "NINE DOTS. FOUR LINES.", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]] }
+      ]
+    },
+    {
+      "line": "Everyone keeps the lines inside the square. The puzzle never says you have to.",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "INSIDE THE SQUARE", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]] },
+        { "on": "never", "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "THE LINES CAN LEAVE", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]] }
+      ]
+    },
+    {
+      "line": "Start on a corner, cut the diagonal through the middle, and carry it past the last dot.",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "ONE: THROUGH THE MIDDLE", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]], "lines": [[300, 720], [780, 1040]] }
+      ]
+    },
+    {
+      "line": "Turn up the outside, past the top row.",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "TWO: UP AND OUT", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]], "lines": [[300, 720], [780, 1040], [780, 560]] }
+      ]
+    },
+    {
+      "line": "Then one long diagonal back down, and the last line along the bottom picks up the two you saved.",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "THREE: DOWN AND OUT", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]], "lines": [[300, 720], [780, 1040], [780, 560], [60, 1040]] },
+        { "on": "bottom", "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "FOUR: THE BOTTOM ROW", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]], "lines": [[300, 720], [780, 1040], [780, 560], [60, 1040], [780, 1040]] }
+      ]
+    },
+    {
+      "line": "Four lines. Nine dots. The first one had to leave the square.",
+      "shots": [
+        { "on": 0, "art": "win", "text": "9 DOTS", "statLabel": "LINES", "stat": "4", "label": "THE FIRST LINE LEAVES THE SQUARE" }
+      ]
+    },
+    {
+      "line": "Draw yours below. Did you get it in four?",
+      "shots": [
+        { "on": 0, "art": "combo", "ball": false, "count": 4, "countLabel": "LINES", "label": "YOUR LINE?", "pegs": [[300, 720], [540, 720], [780, 720], [300, 880], [540, 880], [780, 880], [300, 1040], [540, 1040], [780, 1040]], "lines": [[300, 720], [780, 1040], [780, 560], [60, 1040], [780, 1040]] }
+      ]
+    }
+  ]
+}

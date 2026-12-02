@@ -1,0 +1,79 @@
+{
+  "skin": "arena",
+  "channel": "BLITZSTUDIOS",
+  "handle": "@BLTZSTDIO",
+  "ep": "PROTOTYPE 052",
+  "title": "Floor 404 Is the Last Floor. The Void.",
+  "mood": "arena",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.6,
+  "flash": 1,
+  "cta": "NEW PROTOTYPE EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-GuyNeural" },
+  "beats": [
+    {
+      "line": "The game says floor four oh four does not exist.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 1, "counterLabel": "FLOOR", "objective": "RIDE IT DOWN", "label": "THE RULE" }
+      ]
+    },
+    {
+      "line": "So I ride the lift down. One. Fifty. Two hundred.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 1, "counterLabel": "FLOOR", "objective": "KEEP GOING DOWN" },
+        { "on": "Fifty", "art": "elevator", "counter": 50, "counterLabel": "FLOOR", "objective": "KEEP GOING DOWN", "speed": 1.6 },
+        { "on": "hundred", "art": "elevator", "counter": 200, "counterLabel": "FLOOR", "objective": "NO STOPS", "speed": 2.4 }
+      ]
+    },
+    {
+      "line": "At three hundred the counter stops counting and starts guessing.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 300, "counterLabel": "FLOOR", "objective": "COUNTER UNSTABLE", "speed": 2.8, "label": "FLOOR 300" }
+      ]
+    },
+    {
+      "line": "Three ninety nine. One more and the screen goes white.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 399, "counterLabel": "FLOOR", "objective": "ONE MORE", "speed": 3.2, "label": "FLOOR 399" }
+      ]
+    },
+    {
+      "line": "Four oh four. No movement. No lights. No sound.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 404, "counterLabel": "FLOOR", "objective": "NOT MOVING", "speed": 0.2, "label": "FLOOR 404" }
+      ]
+    },
+    {
+      "line": "Then the door opens on the title screen.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "404", "label": "THE DOOR OPENED ON", "body": "Same menu. Same music. My run still loading behind it." }
+      ]
+    },
+    {
+      "line": "The patch notes are printed on the wall.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "v0.4.4", "label": "THE PATCH NOTES", "body": "Six lines of fixes. One of them is about this floor." }
+      ]
+    },
+    {
+      "line": "Fixed: floor four oh four no longer exists.",
+      "shots": [
+        { "on": 0, "art": "hud", "num": "FIXED", "label": "LINE ONE", "body": "Floor 404 no longer exists. No further action required." }
+      ]
+    },
+    {
+      "line": "So it was deleted. While I was standing on it.",
+      "shots": [
+        { "on": 0, "art": "fail", "text": "DELETE PENDING", "label": "THE ROOM IS STILL HERE", "retry": false }
+      ]
+    },
+    {
+      "line": "I am riding it again. Follow me if my save survives.",
+      "shots": [
+        { "on": 0, "art": "elevator", "counter": 404, "counterLabel": "FLOOR", "objective": "RIDE IT AGAIN", "label": "AGAIN" }
+      ]
+    }
+  ]
+}

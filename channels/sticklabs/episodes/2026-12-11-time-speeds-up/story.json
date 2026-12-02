@@ -1,0 +1,76 @@
+{
+  "view": "3d",
+  "skin": "stick3d",
+  "channel": "STICKLABS",
+  "handle": "@Sticklabsss",
+  "run": "QUESTION 04",
+  "title": "Why Does Time Speed Up as You Get Older?",
+  "kicker": "ONE QUESTION. ONE ANSWER.",
+  "mood": "stick",
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.5,
+  "cta": "NEW WHY EVERY DAY",
+  "voice": { "provider": "free", "id": "en-US-AriaNeural" },
+  "beats": [
+    {
+      "line": "Why does one year feel enormous at seven, and almost nothing at forty?",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Why does time speed up?", "size": 132, "face": "shock" },
+        { "on": "forty", "art": "stage", "people": [{ "face": "flat", "say": "Already?" }] }
+      ]
+    },
+    {
+      "line": "In eighteen ninety seven, a philosopher called Paul Janet offered a theory.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "smug", "h": 3.6, "say": "A fraction." }, { "face": "flat", "h": 3.1, "turn": -0.24 }] }
+      ]
+    },
+    {
+      "line": "A year is only a fraction of everything you have already lived through.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "A fraction", "size": 150, "face": "flat" }
+      ]
+    },
+    {
+      "line": "At five, one year is a fifth of your whole life. Twenty percent.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "20% AT FIVE", "size": 150 }
+      ]
+    },
+    {
+      "line": "At fifty, that same year is two percent. You barely feel it pass.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "2% AT FIFTY", "size": 150 }
+      ]
+    },
+    {
+      "line": "Your brain does the other half. It stops filing anything it has already seen.",
+      "shots": [
+        { "on": 0, "art": "phone", "chat": ["same commute", "same lunch", "same apps", "what did i even do today"] }
+      ]
+    },
+    {
+      "line": "Same route, same food, same scroll. The year leaves nothing new to remember.",
+      "shots": [
+        { "on": 0, "art": "stage", "people": [{ "face": "flat", "say": "Same as yesterday." }] },
+        { "on": "nothing", "art": "word", "text": "NOTHING NEW", "size": 138 }
+      ]
+    },
+    {
+      "line": "So time is not faster. There is just less of it worth remembering.",
+      "shots": [
+        { "on": 0, "art": "word", "text": "NOT FASTER", "size": 150 },
+        { "on": "remembering", "art": "word", "text": "LESS MEMORY", "size": 138 }
+      ]
+    },
+    {
+      "line": "Which year still feels long to you? Tell me below.",
+      "shots": [
+        { "on": 0, "art": "title", "text": "Which year?", "size": 152, "face": "smug" },
+        { "on": "Tell", "art": "title", "text": "Which one?", "size": 152, "face": "smug" }
+      ]
+    }
+  ]
+}

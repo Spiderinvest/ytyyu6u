@@ -7,6 +7,7 @@
 //   story.json:  "view": "3d", "skin": "stick3d" | "arena3d" | "diorama3d"
 
 import * as THREE from 'three';
+import './look.js';
 import { txt, measureT, fitSize, clamp, smooth } from './draw2d.js';
 import stick3d from './skins3d/stick3d.js';
 import arena3d from './skins3d/arena3d.js';
@@ -24,6 +25,9 @@ const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserve
 renderer.setPixelRatio(1);
 renderer.setSize(W, H, false);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+// the house look, 3D side: a filmic highlight rolloff instead of clipped whites (same in every set)
+renderer.toneMapping = THREE.NeutralToneMapping ?? THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 400);
 camera.position.set(0, 1.6, 9);
@@ -95,9 +99,12 @@ function draw(t) {
     shotsBuilt++;
     skin.build(shotArg(a, t));
   }
-  skin.update(shotArg(a, t));
+  const ca = shotArg(a, t);
+  skin.update(ca);
+  // the look's camera layer goes on after the skin has posed the camera, so every set gets it
+  window.LOOK?.lens(camera, ca);
   renderer.render(scene, camera);
-  drawOverlay(shotArg(a, t));
+  drawOverlay(ca);
 }
 
 // one object shape for every skin: shot, beat, local clock, props, and the renderer's own bits
@@ -112,6 +119,7 @@ function drawOverlay(c) {
   skin.overlay?.(uctx, c);
   drawCaptions(uctx, c);
   skin.frame?.(uctx, c);
+  window.LOOK?.finish(uctx, c);
 }
 
 function drawCaptions(ctx, c) {

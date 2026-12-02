@@ -2,6 +2,7 @@
   "channel": "Blitzstudios",
   "handle": "@BLTZSTDIO",
   "url": "https://youtube.com/@bltzstdio",
+  "run": {"unit": "PROTOTYPE", "onScreen": "footer, right", "endsAt": null, "close": "the number never resets: a prototype that stops getting comments simply stops being numbered"},
   "engine": "flat:arena3d (3D: a lift shaft, neon floor markers, HUD) — story3d.json; the 2D capture cut stays in story.json",
   "render": "node engines/flat/render.mjs video --channel channels/blitz --story story3d.json",
   "positioning": "A new chaotic game prototype every day, broken on camera in 25 seconds: one impossible rule, one run, one thing the game does back.",
