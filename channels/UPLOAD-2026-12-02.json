@@ -10,12 +10,18 @@
   "published": [
     { "channel": "HistoryCaps", "run": "DAY 04", "source": "shorts/historycaps-molasses-flood.mp4", "url": "https://youtube.com/shorts/HsYK1yDLKPc", "title": "A Wave of Molasses Broke Boston", "via": "Studio upload, Public chosen in the dialog" },
     { "channel": "Sticklabs", "run": "QUESTION 04", "source": "shorts/sticklabs-time-speeds-up.mp4", "url": "https://youtube.com/shorts/G5XyLine9DI", "title": "Why Does Time Speed Up as You Get Older?", "via": "Studio upload, then YOUTUBE_UPDATE_VIDEO privacy_status=public" },
-    { "channel": "Blitzstudios", "run": "PROTOTYPE 054", "source": "shorts/blitz-road-behind.mp4", "videoId": "nBkE-hpdwC0", "url": "https://youtube.com/shorts/nBkE-hpdwC0", "title": "The Road Builds Itself Behind Me. I Can't See the Corner.", "via": "Studio upload, published in the dialog" },
+    { "channel": "Blitzstudios", "run": "PROTOTYPE 054", "source": "shorts/blitz-road-behind.mp4", "videoId": "nBkE-hpdwC0", "url": "https://youtube.com/shorts/nBkE-hpdwC0", "title": "The Road Builds Itself Behind Me. I Can't See the Corner.", "via": "Studio upload, then YOUTUBE_UPDATE_VIDEO privacy_status=public - the dialog said 'Published' but the video was still private until the API call" },
     { "channel": "Blitzstudios+", "run": "PUZZLE 017", "source": "shorts/blitzplus-long-hop-combo.mp4", "videoId": "Z7IaFvlroNI", "url": "https://youtube.com/shorts/Z7IaFvlroNI", "title": "Every Peg Doubles the Combo. Hit Nine in One Line.", "via": "Studio upload, then YOUTUBE_UPDATE_VIDEO privacy_status=public" },
     { "channel": "Were They Wrong?", "run": "VERDICT 04", "source": "shorts/weretheywrong-landlord-lock.mp4", "url": "https://youtube.com/shorts/9vVt3oGvHBk", "title": "My Landlord Walked In Mid-Exam. So I Changed the Locks.", "via": "Studio upload, Public chosen in the dialog" },
     { "channel": "Brain Check", "run": "PUZZLE 003", "source": "shorts/braincheck-checker-shadow.mp4", "url": "https://youtube.com/shorts/I331vwp_09w", "title": "Two Squares, One Grey. Don't Trust Your Eyes.", "via": "Studio upload, Public chosen in the dialog" },
     { "channel": "BloxTales", "run": "WORLD 01", "source": "shorts/bloxtales-2026-12-05-world-01.mp4", "url": "https://youtube.com/shorts/fcImw_UsWOI", "title": "In This World, You Stand Up When Someone Says Your Name", "via": "Studio upload, Public chosen in the dialog" }
   ],
+  "verified": {
+    "at": "2026-12-02T13:22Z",
+    "method": "anonymous oEmbed (https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>) from outside the account, plus YOUTUBE_GET_VIDEO_DETAILS_BATCH on the four channels that have an API account",
+    "result": "all seven published ids answer 200 with the right title; the private puzzle 018 answers 403; madeForKids false and selfDeclaredMadeForKids false on every API-checked video (molasses, time, road behind, long hop, nine dots)",
+    "correction": "Blitzstudios' PROTOTYPE 054 was reported public by the Studio dialog and was in fact private; it was corrected with YOUTUBE_UPDATE_VIDEO and re-checked. That is why the Studio dialog's own word is not treated as proof here."
+  },
   "drafts": [
     { "channel": "HistoryCaps", "run": "DAY 05", "source": "shorts/historycaps-great-stink.mp4", "videoId": null, "state": "uploaded, private", "title": "The Smell So Bad Parliament Left the Building", "slot": "2026-12-06T15:00:00Z" },
     { "channel": "Blitzstudios+", "run": "PUZZLE 018", "source": "shorts/blitzplus-nine-dots.mp4", "videoId": "_Hye5n7jotc", "state": "uploaded, private", "title": "Nine Dots. Four Lines. Don't Lift the Pen.", "slot": "2026-12-07T17:00:00Z" }
