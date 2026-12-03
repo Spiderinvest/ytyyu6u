@@ -1,0 +1,180 @@
+{
+  "_notes": {
+    "purpose": "What actually went up on 3 December 2026, one cut per channel, read back from YouTube after each call, and what did not go up.",
+    "route": "Cloud-browser YouTube Studio, because YOUTUBE_MULTIPART_UPLOAD_VIDEO / YOUTUBE_UPLOAD_VIDEO need a staged {name,mimetype,s3key} file and nothing in this workspace can produce a key the files API accepts. Per cut: open https://studio.youtube.com/channel/<id>/videos/upload?d=ud&authuser=<n>, setInputFiles on the hidden input[name=Filedata], type the title and description into the two div#textbox elements, click 'No, it's not made for kids', then close the dialog (the cut saves as a private draft). The draft is then finished with YOUTUBE_UPDATE_VIDEO on the channel's own API account, which sets tags, category, the final description and privacy_status=public, and returns the read-back used as proof below. BloxTales is the one channel here with no API account, so nothing could be finalised by API: it was uploaded, titled, described, tagged (nine tags, added one at a time with Enter so they land as chips), set not made for kids, set to category Entertainment on the edit page, and published with the dialog's own Publish button, then read back in Studio.",
+    "accountsInBrowser": "All seven channel dashboards open in the cloud browser, but not on one login: authuser=0 opens HistoryCaps, Sticklabs, Were They Wrong?, BlitzStudios+ and Wait, That Works?!; authuser=1 opens Blitzstudios and BloxTales. Without the authuser parameter five of the seven answer 'Oops, you don't have permission to view this page'.",
+    "cadence": "One cut per channel, which is inside the two-per-channel rule. It is NOT inside the four-a-day cap: 3 December already carried six scheduled posts from the 1-2 December batches (Eiffel 15:00, deep dig 17:00, rpm bike 17:00, three doors 19:00, rpm sound 20:00, group chat 21:00), so today holds twelve. This is the owner's explicit instruction ('publish them to all channels', then 'rebuild and publish BloxTales'), the same override recorded on 2 December. The two pre-existing Blitzstudios collisions (rpm bike and deep dig both at 17:00, plus rpm sound at 20:00) are still there: moving a scheduled video needs Studio's Schedule dialog, and the update tool does not expose publishAt.",
+    "tagsAndCategory": "Tags, category and description were all set explicitly, not left at Studio's defaults. Studio had pre-filled the HistoryCaps title with the file name ('great stink') and offered unrelated suggested hashtags (#animation, #sticklab, #rainbowfriends); both were replaced.",
+    "deliveryEncode": "shorts/weretheywrong-dad-car-keys.mp4 is 55.6 MB, above the 25 MB the browser upload tool will stage, so it was re-encoded once at crf 23 (1080x1920, 30 fps, AAC 128k mono, faststart) to downloads/deliver/weretheywrong-dad-car-keys.mp4, 3.7 MB, and that copy decodes clean with ffmpeg -f null -. The source in shorts/ is untouched."
+  },
+  "published": [
+    {
+      "channel": "HistoryCaps",
+      "run": "DAY 05",
+      "account": "youtube_fandom-obit",
+      "channelId": "UCuiDvwdJjqnv_Fv4nRMejrw",
+      "source": "shorts/historycaps-great-stink.mp4",
+      "videoId": "DdIJLcP_9bc",
+      "url": "https://youtube.com/shorts/DdIJLcP_9bc",
+      "title": "The Smell So Bad Parliament Left the Building",
+      "description": "In June 1858 the Thames was an open sewer and the heat baked it onto the shore. Parliament hung its windows with curtains soaked in chloride of lime, and members could not stay in the library or the committee rooms. Disraeli called the river a Stygian pool, reeking with intolerable horrors; the bill passed in eighteen days. Joseph Bazalgette's answer was 82 miles of intercepting sewers fed by 1,100 miles of street sewers and 318 million bricks - and much of it still carries London's waste. They thought the smell carried the disease. The smell was the symptom.\n\n#history #london #sewers",
+      "tags": [
+        "history",
+        "great stink",
+        "london",
+        "sewers",
+        "1858",
+        "bazalgette",
+        "thames",
+        "history facts"
+      ],
+      "categoryId": "27",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T10:25:04Z"
+    },
+    {
+      "channel": "Sticklabs",
+      "run": "QUESTION 05",
+      "account": "youtube_none-smouch",
+      "channelId": "UC7EqGTc2-p5XXA45gt9ijZA",
+      "source": "shorts/sticklabs-rereading.mp4",
+      "videoId": "lUJGxQp5aIg",
+      "url": "https://youtube.com/shorts/lUJGxQp5aIg",
+      "title": "Why Do You Read the Same Line Five Times?",
+      "description": "You reach the bottom of the page and nothing went in. Your eyes were moving the whole time; the reading researchers call it mindless reading, and the page keeps going while the storing stops. You notice at the end, because that is the first moment the words stop making sense, and the reread is the repair: back to the last sentence that landed, and rebuild from there. The fix is not reading slower. It is catching the drift one line earlier.\n\n#psychology #reading #shorts",
+      "tags": [
+        "psychology",
+        "reading",
+        "mindless reading",
+        "focus",
+        "attention",
+        "why do we",
+        "sticklabs"
+      ],
+      "categoryId": "27",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T10:25:30Z"
+    },
+    {
+      "channel": "Were They Wrong?",
+      "run": "VERDICT 05",
+      "account": "youtube_ewery-hasher",
+      "channelId": "UCndUw04t2I94DYbYqN-KPzQ",
+      "source": "shorts/weretheywrong-dad-car-keys.mp4",
+      "uploadedFrom": "downloads/deliver/weretheywrong-dad-car-keys.mp4 (crf 23 delivery copy, 3.7 MB)",
+      "videoId": "v1aBO1WUUAM",
+      "url": "https://youtube.com/shorts/v1aBO1WUUAM",
+      "title": "My Dad Gave My Car Away. So I Stopped Paying His Rent.",
+      "description": "I bought that car at nineteen and it went into Dad's name because the insurance was cheaper. On Friday he handed the keys to my brother in front of me. I have paid Dad's rent since March, four hundred a month, on the first. This month I paid nothing. Vote below.\n\n#family #drama #aita",
+      "tags": [
+        "aita",
+        "reddit stories",
+        "family drama",
+        "were they wrong",
+        "verdict",
+        "family argument",
+        "shorts"
+      ],
+      "categoryId": "24",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T10:27:46Z"
+    },
+    {
+      "channel": "Blitzstudios",
+      "run": "PROTOTYPE 055",
+      "account": "youtube_scaler-macron",
+      "channelId": "UCokS2lTwrrUs-mKsJcwdS_Q",
+      "source": "shorts/blitz-mirror.mp4",
+      "videoId": "VoKG6RdqLTo",
+      "url": "https://youtube.com/shorts/VoKG6RdqLTo",
+      "title": "The Whole Game Is a Mirror. Press Left and It Goes Right.",
+      "description": "Prototype fifty five. The game is mirrored: press left, the bike goes right. The road is mirrored too - the corner I can see is the one I am not taking. Run one: I hold left, it leans right. I hold right, it leans left. So the input is fine. The world is flipped. Run two: drive it backwards, with my eyes on the mirror. It holds, two corners, backwards. Then it draws the corner ahead of me, and I drive into the copy. There is no wall there. The mirror is the level. Fifty five prototypes in, I was the copy the whole time.\n\n#gamedev #indiegame #prototype #shorts",
+      "tags": [
+        "gamedev",
+        "indie game",
+        "prototype",
+        "mirror",
+        "game dev",
+        "blitzstudios",
+        "shorts"
+      ],
+      "categoryId": "20",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T10:28:26Z"
+    },
+    {
+      "channel": "BlitzStudios+",
+      "run": "PUZZLE 018",
+      "account": "youtube_jorge-urite",
+      "channelId": "UCo_fyFsigoL_KF-T2tEBFIA",
+      "source": "shorts/blitzplus-nine-dots.mp4",
+      "videoId": "_Hye5n7jotc",
+      "url": "https://youtube.com/shorts/_Hye5n7jotc",
+      "title": "Nine Dots. Four Lines. Don't Lift the Pen.",
+      "description": "Nine dots. Four straight lines, one unbroken stroke, every dot touched. Everyone keeps the lines inside the square, and that is the trap: the puzzle never says the lines have to stay inside. The first line leaves the board, and the other three fall out of it. Puzzle 018.\n\n#puzzle #gamedev #brainteaser #shorts",
+      "tags": [
+        "puzzle",
+        "nine dots",
+        "brain teaser",
+        "riddle",
+        "gaming",
+        "think outside the box",
+        "blitzplus"
+      ],
+      "categoryId": "20",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T10:26:45Z",
+      "note": "Uploaded private on 2 December waiting for its slot; published today by YOUTUBE_UPDATE_VIDEO rather than re-uploaded, so the file that shipped is the one already on the channel."
+    },
+    {
+      "channel": "BloxTales",
+      "run": "day 1 of the 90-day slate (no run number: the channel's cuts are numbered WORLD 01 onward and this is the new slate)",
+      "account": "none - BloxTales has no API account; published entirely in the browser",
+      "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+      "source": "channels/bloxtales/episodes/2026-12-03-every-step/out/video.mp4",
+      "deliveryCopy": "shorts/bloxtales-2026-12-03-every-step.mp4",
+      "videoId": "hdNdcQyDvFo",
+      "url": "https://youtube.com/shorts/hdNdcQyDvFo",
+      "title": "Every Step 👟",
+      "description": "#shorts #roblox #entertainment #viral #relatable",
+      "tags": [
+        "roblox",
+        "roblox story",
+        "in this world",
+        "roblox animation",
+        "roblox shorts",
+        "story",
+        "bloxtales",
+        "roblox edit",
+        "every step"
+      ],
+      "categoryId": "24",
+      "categoryName": "Entertainment",
+      "audience": "not made for kids",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-03T11:15Z (approximate: the Publish click, read back as an anonymous oEmbed 200 minutes later)",
+      "note": "Rebuilt today: the first render lived only in out/, which the workspace restore does not keep. Voice and scene plan came back from the cached takes, the 720p render took 38 minutes."
+    }
+  ],
+  "verified": {
+    "at": "2026-12-03T10:30Z",
+    "method": "YOUTUBE_GET_VIDEO_DETAILS_BATCH (snippet,status) on the channels that have an API account, plus anonymous oEmbed from outside any account",
+    "result": "all five answer oEmbed 200 with the right title and channel; status.privacyStatus=public, status.madeForKids=false, status.selfDeclaredMadeForKids=false, status.uploadStatus=processed; each carries the description, tag set and categoryId written above; BloxTales has no API account, so Every Step was checked by anonymous oEmbed (200, title 'Every Step shoe emoji', author BloxTales) plus a Studio edit-page read-back after saving: title, description, nine tags, category Entertainment, 'No, it's not made for kids', Public",
+    "limitsOfThatCheck": "oEmbed proves the video is publicly playable by an anonymous client; it proves nothing about whether the cut is good, whether anyone watches it, or that the audio was heard. No one has listened to these five with sound."
+  },
+  "notPublished": {
+    "Brain Check": "Its next board is PUZZLE 004 (the bat and ball), which has an answer-key entry but no story file, voice or render. Nothing to post without building it.",
+    "Wait, That Works?!": "Still no tip that can ship: TIP 01 is a scripted plate whose demo window says on screen that the take is missing, and the channel's guardrail forbids a tip without a recorded demonstration."
+  },
+  "open": [
+    "Pinned comments are not posted on any of the five: this integration has no comment tool, and a comment can only be pinned once the video is visible.",
+    "Custom thumbnails are still missing on all five (the channel needs the owner's phone verification).",
+    "BloxTales and Wait, That Works?! have no API account, so anything published there must go through the browser dialog's own Publish button, not this finalize step.",
+    "No cut was watched start to finish or played on a phone."
+  ]
+}

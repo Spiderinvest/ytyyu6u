@@ -1,0 +1,199 @@
+{
+  "kind": "comedy",
+  "title": "Two Shadows 🌗",
+  "premise": "In this world your shadow is a person who walks one second behind you, and whoever it follows gets the credit for everything you do.",
+  "device": "shadow",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": { "style": "low", "words": 2, "keyColors": ["#E8452C"], "keyCase": "upper", "y": 0.72 },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 1.6 },
+  "keys": ["shadow", "credit"],
+  "cast": [
+    { "name": "me", "preset": "kid", "why": "the narrator: his own shadow starts living his life" },
+    { "name": "shadow", "preset": "goth", "why": "the shadow, dressed dark, always one second behind him" }
+  ],
+  "places": [
+    { "name": "the street", "lines": [1, 2, 3, 4, 5], "build": "city:house" },
+    { "name": "the park", "lines": [6, 7, 8, 9, 10, 11, 12], "build": "world:park" }
+  ],
+  "beats": [
+    {
+      "line": "In this world your shadow is a person, and it walks one second behind you.",
+      "place": "the street",
+      "see": "A kid walks along the pavement with a dark figure trailing one step behind him",
+      "how": ["establish", "action"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "shadow"], "subject": "me", "camera": "front", "face": { "me": "bored", "shadow": "blank" },
+          "blocking": { "me": { "at": [0, -2.0], "pose": "stand", "facing": "camera" },
+                        "shadow": { "at": [0.9, -2.9], "pose": "stand", "facing": "camera" } },
+          "does": "I stop and the figure behind me stops a moment later" },
+        { "on": "behind", "frame": "medium", "who": ["shadow"], "subject": "shadow", "camera": "front", "face": { "shadow": "stare" },
+          "does": "it stands perfectly still and stares past me" }
+      ]
+    },
+    {
+      "line": "Mine copies everything I do, one second late.",
+      "place": "the street",
+      "see": "The kid raises an arm and the figure behind him raises its arm a beat later",
+      "how": ["action", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "smirk" },
+          "act": { "me": [{ "on": 0, "pose": "wave", "ease": "snap" }] },
+          "does": "I wave at the camera" },
+        { "on": "late", "frame": "medium", "who": ["shadow"], "subject": "shadow", "camera": "front", "face": { "shadow": "blank" },
+          "act": { "shadow": [{ "on": "late", "pose": "wave", "ease": "snap" }] },
+          "does": "the figure waves a second after me" }
+      ]
+    },
+    {
+      "line": "People talk to it instead of me.",
+      "place": "the street",
+      "see": "The kid says something and the figure behind him gets a nod from a passer-by",
+      "how": ["establish", "result"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "shadow"], "subject": "shadow", "camera": "wide", "face": { "me": "confused", "shadow": "cool" },
+          "does": "a neighbour nods at the figure and walks past me" },
+        { "on": "instead", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "sad" },
+          "does": "I turn to the camera with my mouth open" }
+      ]
+    },
+    {
+      "line": "A teacher asked my shadow for the answer.",
+      "place": "the street",
+      "see": "The kid stands with a hand up while the figure behind him gets the attention",
+      "how": ["action", "cause"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "happy" },
+          "act": { "me": [{ "on": 0, "pose": "hold_up", "ease": "snap" }] },
+          "does": "I put my hand up as high as I can" },
+        { "on": "answer", "frame": "wide", "who": ["me", "shadow"], "subject": "shadow", "camera": "wide", "face": { "shadow": "smirk", "me": "shock" },
+          "does": "the figure steps forward and takes the question" }
+      ]
+    },
+    {
+      "line": "It pointed at me. The teacher marked me wrong.",
+      "place": "the street",
+      "see": "The figure points back at the kid and the kid's face falls",
+      "how": ["result", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["shadow"], "subject": "shadow", "camera": "front", "face": { "shadow": "grin" },
+          "act": { "shadow": [{ "on": 0, "pose": "point_accuse", "ease": "snap" }] },
+          "does": "the figure turns and points straight at me" },
+        { "on": "wrong", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "dead" },
+          "does": "my face empties and I look at the ground" }
+      ]
+    },
+    {
+      "line": "At the park it sat down and would not get up.",
+      "place": "the park",
+      "see": "The figure sits on a park bench while the kid stands over it",
+      "how": ["establish", "result"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "shadow"], "subject": "me", "camera": "wide", "face": { "me": "confused", "shadow": "bored" },
+          "blocking": { "shadow": { "at": "bench:1", "pose": "sit", "facing": "camera" },
+                        "me": { "at": [0, -2.0], "pose": "stand", "facing": "camera" } },
+          "does": "it drops onto the bench and stays there" },
+        { "on": "up", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "mad" },
+          "act": { "me": [{ "on": "up", "pose": "hands_on_hips", "ease": "snap" }] },
+          "does": "I stand over it with my hands on my hips" }
+      ]
+    },
+    {
+      "line": "The whole playground saw it walk into the teacher.",
+      "place": "the park",
+      "see": "The figure walks straight toward the camera and the kid is left behind",
+      "how": ["whole", "action"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "shadow"], "subject": "shadow", "camera": "wide", "face": { "shadow": "determined", "me": "scared" },
+          "move": { "shadow": { "to": [0, -1.2], "speed": "walk" } },
+          "does": "the figure walks off toward the camera and everyone turns" },
+        { "on": "teacher", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "shock" },
+          "does": "I cover my mouth" }
+      ]
+    },
+    {
+      "line": "Then it started following my friend instead.",
+      "place": "the park",
+      "see": "The figure stands beside the kid's friend and copies her instead",
+      "how": ["result", "sightline"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["shadow", "me"], "subject": "shadow", "camera": "front", "face": { "shadow": "blank", "me": "confused" },
+          "blocking": { "shadow": { "at": [1.6, -2.6], "pose": "stand", "facing": "camera" },
+                        "me": { "at": [-1.2, -2.2], "pose": "stand", "facing": "camera" } },
+          "does": "the figure steps over and stands behind someone else" },
+        { "on": "instead", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "sad" },
+          "does": "I watch it from the other side of the path" }
+      ]
+    },
+    {
+      "line": "Everything I did, she got the credit for.",
+      "place": "the park",
+      "see": "The kid kicks a ball and the figure beside the friend gets the cheer",
+      "how": ["cause", "result"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "right", "face": { "me": "determined" },
+          "act": { "me": [{ "on": 0, "pose": "shove", "ease": "snap" }] },
+          "does": "I kick the ball as hard as I can" },
+        { "on": "credit", "frame": "wide", "who": ["shadow", "me"], "subject": "shadow", "camera": "wide", "face": { "shadow": "grin", "me": "dead" },
+          "does": "everyone turns to the figure and claps" }
+      ]
+    },
+    {
+      "line": "The goal. The good grade. The apology.",
+      "place": "the park",
+      "see": "Three quick pictures of the kid being ignored while the figure is thanked",
+      "how": ["reaction", "hold"],
+      "shots": [
+        { "on": 0, "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "bored" },
+          "does": "I stand still and listen to the clapping behind me" },
+        { "on": "apology", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "sad" },
+          "act": { "me": [{ "on": "apology", "pose": "slump" }] },
+          "does": "I let my arms hang and look at the ground" }
+      ]
+    },
+    {
+      "line": "So I stood still until it caught up with me.",
+      "place": "the park",
+      "see": "The kid stands completely still and the figure slowly turns back to him",
+      "how": ["action", "result"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "stare" },
+          "does": "I plant my feet and do not move at all" },
+        { "on": "caught", "frame": "wide", "who": ["me", "shadow"], "subject": "shadow", "camera": "wide", "face": { "shadow": "confused", "me": "determined" },
+          "move": { "shadow": { "to": [-1.0, -2.4], "speed": "walk" } },
+          "does": "the figure turns and walks back to me" }
+      ]
+    },
+    {
+      "line": "Now it stands in front of me and everyone talks to it.",
+      "place": "the park",
+      "see": "The figure stands between the kid and the camera, and the kid looks past it",
+      "how": ["whole", "sign"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["shadow", "me"], "subject": "shadow", "camera": "front", "face": { "shadow": "cool", "me": "bored" },
+          "blocking": { "shadow": { "at": [-0.4, -1.3], "pose": "stand", "facing": "camera" },
+                        "me": { "at": [0.2, -3.0], "pose": "stand", "facing": "camera" } },
+          "does": "it stands in front of me and takes the whole picture" },
+        { "on": "talks", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "mad" },
+          "does": "I glare at the back of its head and say nothing" }
+      ]
+    },
+    {
+      "line": "Would you want a second you?",
+      "place": "the park",
+      "see": "The kid steps out from behind the figure and points at the camera",
+      "how": ["sign", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me", "shadow"], "subject": "me", "camera": "front", "face": { "me": "determined", "shadow": "blank" },
+          "act": { "me": [{ "on": "you", "pose": "point_accuse", "ease": "snap" }] },
+          "blocking": { "me": { "at": [-0.9, -1.6], "pose": "stand", "facing": "camera" },
+                        "shadow": { "at": [1.7, -2.4], "pose": "stand", "facing": "camera" } },
+          "does": "I step out and point at the camera while it stays behind" }
+      ]
+    }
+  ],
+  "sound": { "bed": "none", "music": -14 }
+}

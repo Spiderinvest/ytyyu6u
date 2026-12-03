@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel screening room</title>
+<style>
+  :root { --ink: #e9e7e4; --dim: #8b8b93; --line: #24242b; --bg: #0b0b0e; --card: #131318; --red: #e8452c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 22px 26px 14px; border-bottom: 1px solid var(--line); display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 19px; letter-spacing: .01em; }
+  header p { margin: 0; color: var(--dim); font-size: 13px; }
+  main { display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 26px; padding: 22px 26px 40px; }
+  @media (max-width: 860px) { main { grid-template-columns: minmax(0, 1fr); } }
+  .rail { display: flex; flex-direction: column; gap: 8px; }
+  .chan { display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left;
+          background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 10px;
+          padding: 11px 13px; font: inherit; cursor: pointer; }
+  .chan:hover { border-color: #35353f; }
+  .chan[aria-current="true"] { border-color: var(--red); box-shadow: inset 2px 0 0 var(--red); }
+  .chan .n { font-weight: 600; }
+  .chan .c { color: var(--dim); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .stage { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 24px; align-items: start; }
+  @media (max-width: 1080px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+  video { width: 100%; max-width: 300px; aspect-ratio: 9 / 16; background: #000; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  .meta h2 { margin: 0 0 4px; font-size: 17px; }
+  .meta .sub { color: var(--dim); font-size: 13px; margin-bottom: 16px; }
+  .cuts { display: flex; flex-direction: column; gap: 7px; }
+  .cut { text-align: left; background: transparent; border: 1px solid var(--line); color: var(--ink); border-radius: 9px;
+         padding: 9px 12px; font: inherit; font-size: 13.5px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; }
+  .cut:hover { border-color: #35353f; }
+  .cut[aria-current="true"] { background: #1b1b22; border-color: #3a3a45; }
+  .cut .len { color: var(--dim); font-variant-numeric: tabular-nums; font-size: 12px; }
+  footer { border-top: 1px solid var(--line); padding: 14px 26px 30px; color: var(--dim); font-size: 12.5px; }
+  code { color: #c9c6c2; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Channel screening room</h1>
+  <p>Every channel in the house, its cuts staged from this repo. Pick a channel, pick a cut, press play.</p>
+</header>
+<main>
+  <div class="rail" id="rail" role="tablist" aria-label="Channels"></div>
+  <div class="stage">
+    <video id="player" controls playsinline preload="metadata"></video>
+    <div class="meta">
+      <h2 id="clip">-</h2>
+      <div class="sub" id="sub">-</div>
+      <div class="cuts" id="cuts"></div>
+    </div>
+  </div>
+</main>
+<footer>
+  Files play from <code>shorts/</code> and the episodes' <code>out/</code> folders through <code>screen/server.mjs</code>.
+  Labels are file names, not published titles - no title was invented for a cut that has not been uploaded.
+</footer>
+<script>
+  const CHANNELS = [
+    { name: 'BloxTales', note: '3D shorts, one rule a day', cuts: [
+      ['2026-12-09-fine', "I'm Fine - captioned re-cut (24.9 s)", 'media/bloxtales-fine.mp4'],
+      ['2026-12-05-world-01', 'world-01', 'media/bloxtales-world-01.mp4'],
+      ['2026-12-05-save-cost', 'save-cost', 'media/bloxtales-save-cost.mp4'],
+      ['2026-12-04-ball-back', 'ball-back', 'media/bloxtales-ball-back.mp4'],
+      ['2026-12-02-server-list', 'server-list', 'media/bloxtales-server-list.mp4'],
+    ] },
+    { name: 'Blitzstudios', cuts: [
+      ['floor-404', 'blitz-floor-404', 'media/blitz-floor-404.mp4'],
+      ['deep-dig', 'blitz-deep-dig', 'media/blitz-deep-dig.mp4'],
+      ['mirror', 'blitz-mirror', 'media/blitz-mirror.mp4'],
+      ['rpm-sound', 'blitz-rpm-sound', 'media/blitz-rpm-sound.mp4'],
+    ] },
+    { name: 'Blitzstudios+', cuts: [
+      ['snake-walls', 'blitzplus-snake-walls', 'media/blitzplus-snake-walls.mp4'],
+      ['three-doors', 'blitzplus-three-doors', 'media/blitzplus-three-doors.mp4'],
+      ['nine-dots', 'blitzplus-nine-dots', 'media/blitzplus-nine-dots.mp4'],
+      ['no-jump', 'blitzplus-no-jump', 'media/blitzplus-no-jump.mp4'],
+    ] },
+    { name: 'Brain Check', cuts: [
+      ['spot-it-36', 'braincheck-spot-it-36', 'media/braincheck-spot-it-36.mp4'],
+      ['sequence-42', 'braincheck-sequence-42', 'media/braincheck-sequence-42.mp4'],
+      ['checker-shadow', 'braincheck-checker-shadow', 'media/braincheck-checker-shadow.mp4'],
+    ] },
+    { name: 'HistoryCaps', cuts: [
+      ['emu-war', 'historycaps-emu-war', 'media/historycaps-emu-war.mp4'],
+      ['eiffel-twice', 'historycaps-eiffel-twice', 'media/historycaps-eiffel-twice.mp4'],
+      ['tunnel-29', 'historycaps-tunnel-29', 'media/historycaps-tunnel-29.mp4'],
+      ['molasses-flood', 'historycaps-molasses-flood', 'media/historycaps-molasses-flood.mp4'],
+    ] },
+    { name: 'Sticklabs', cuts: [
+      ['internet-day', 'sticklabs-internet-day', 'media/sticklabs-internet-day.mp4'],
+      ['group-chat', 'sticklabs-group-chat', 'media/sticklabs-group-chat.mp4'],
+      ['rereading', 'sticklabs-rereading', 'media/sticklabs-rereading.mp4'],
+      ['procrastination', 'sticklabs-procrastination', 'media/sticklabs-procrastination.mp4'],
+    ] },
+    { name: 'Wait, That Works?!', cuts: [
+      ['space-bar', 'wtw-tip01-space-bar (placeholder)', 'media/wtw-tip01-space-bar-PLACEHOLDER.mp4'],
+      ['bumper', 'wtw-brand-bumper', 'media/wtw-brand-bumper.mp4'],
+    ] },
+    { name: 'Were They Wrong?', cuts: [
+      ['fridge-lock', 'weretheywrong-fridge-lock', 'media/weretheywrong-fridge-lock.mp4'],
+      ['console-cake', 'weretheywrong-console-cake', 'media/weretheywrong-console-cake.mp4'],
+      ['nephew-save', 'weretheywrong-nephew-save', 'media/weretheywrong-nephew-save.mp4'],
+      ['dad-car-keys', 'weretheywrong-dad-car-keys', 'media/weretheywrong-dad-car-keys.mp4'],
+    ] },
+  ];
+
+  const player = document.getElementById('player');
+  const clipEl = document.getElementById('clip');
+  const subEl = document.getElementById('sub');
+  const cutsEl = document.getElementById('cuts');
+  const rail = document.getElementById('rail');
+  let ch = 0, cut = 0;
+
+  const len = (el) => (Number.isFinite(el.duration) ? `${el.duration.toFixed(1)} s` : '');
+
+  function play() {
+    const c = CHANNELS[ch], k = c.cuts[cut];
+    player.src = k[2];
+    player.play().catch(() => {});
+    clipEl.textContent = k[1];
+    subEl.textContent = `${c.name}${c.note ? ' - ' + c.note : ''} - ${k[2].split('/').pop()}`;
+    [...cutsEl.children].forEach((b, i) => b.setAttribute('aria-current', String(i === cut)));
+    [...rail.children].forEach((b, i) => b.setAttribute('aria-current', String(i === ch)));
+  }
+
+  player.addEventListener('loadedmetadata', () => {
+    const buttons = [...cutsEl.children];
+    if (buttons[cut]) buttons[cut].querySelector('.len').textContent = len(player);
+  });
+
+  CHANNELS.forEach((c, i) => {
+    const b = document.createElement('button');
+    b.className = 'chan';
+    b.innerHTML = `<span class="n">${c.name}</span><span class="c">${c.cuts.length} cut${c.cuts.length === 1 ? '' : 's'}</span>`;
+    b.onclick = () => { ch = i; cut = 0; render(); };
+    rail.appendChild(b);
+  });
+
+  function render() {
+    cutsEl.innerHTML = '';
+    CHANNELS[ch].cuts.forEach((k, i) => {
+      const b = document.createElement('button');
+      b.className = 'cut';
+      b.innerHTML = `<span>${k[1]}</span><span class="len"></span>`;
+      b.onclick = () => { cut = i; play(); };
+      cutsEl.appendChild(b);
+    });
+    play();
+  }
+
+  render();
+</script>
+</body>
+</html>

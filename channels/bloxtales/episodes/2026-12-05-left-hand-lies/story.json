@@ -1,0 +1,181 @@
+{
+  "kind": "comedy",
+  "title": "Left Hand Lies 🖐️",
+  "premise": "In this world your left hand answers every question honestly, out loud, so one kid tapes it shut and finds out the other hand lies.",
+  "device": "hand",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": { "style": "low", "words": 2, "keyColors": ["#E8452C"], "keyCase": "upper", "y": 0.72 },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 1.6 },
+  "keys": ["hand", "truth"],
+  "cast": [
+    { "name": "me", "preset": "kid", "why": "the narrator: his left hand will not stop telling the truth" },
+    { "name": "friend", "preset": "brother", "why": "the friend who gets named by the lying hand" }
+  ],
+  "places": [
+    { "name": "the living room", "lines": [1, 2, 3, 4, 5], "build": "building:house:living" },
+    { "name": "the street", "lines": [6, 7, 8, 9, 10, 11, 12], "build": "city:house" }
+  ],
+  "beats": [
+    {
+      "line": "In this world your left hand answers every question honestly. Out loud.",
+      "place": "the living room",
+      "see": "A kid holds his left hand up in front of his face and stares at it",
+      "how": ["establish", "sign"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "bored" },
+          "blocking": { "me": { "at": [0, -2.2], "pose": "stand", "facing": "camera" } },
+          "act": { "me": [{ "on": 0, "pose": "hold_up" }] },
+          "does": "I hold my left hand up and look at it" },
+        { "on": "honestly", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "oh" },
+          "does": "the hand moves on its own and my eyes follow it" }
+      ]
+    },
+    {
+      "line": "I asked mine if I was in trouble. It said yes.",
+      "place": "the living room",
+      "see": "The kid leans in and asks his hand, and the hand lifts one finger",
+      "how": ["action", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "nervous" },
+          "act": { "me": [{ "on": "asked", "pose": "think" }] },
+          "does": "I lean toward my own hand and whisper a question" },
+        { "on": "yes", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "shock" },
+          "does": "my face drops as the hand answers" }
+      ]
+    },
+    {
+      "line": "I asked if my friend liked my new shoes. It said no.",
+      "place": "the living room",
+      "see": "The kid sticks one foot out and looks at his hand, then at the door",
+      "how": ["action", "cause"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "happy" },
+          "act": { "me": [{ "on": 0, "pose": "shrug" }] },
+          "does": "I stick a foot out and show off the shoe" },
+        { "on": "no", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "sad" },
+          "does": "I look down at the shoe and my shoulders drop" }
+      ]
+    },
+    {
+      "line": "So I taped my left hand shut.",
+      "place": "the living room",
+      "see": "The kid wraps tape around his own fist while his other hand helps",
+      "how": ["action", "result"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "determined" },
+          "act": { "me": [{ "on": 0, "pose": "clutch", "ease": "snap" }] },
+          "does": "I pull tape around my fist with my teeth" },
+        { "on": "shut", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "smirk" },
+          "does": "I hold up the taped fist and smile" }
+      ]
+    },
+    {
+      "line": "Then my right hand started answering.",
+      "place": "the living room",
+      "see": "The kid's right hand rises on its own and points at the camera",
+      "how": ["result", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "confused" },
+          "does": "my right hand lifts itself into the air" },
+        { "on": "answering", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "scared" },
+          "does": "I grab my own wrist with the taped hand" }
+      ]
+    },
+    {
+      "line": "It told the teacher that my friend drew on the wall.",
+      "place": "the street",
+      "see": "The kid walks past a wall with a drawing on it, hand held out in front of him",
+      "how": ["establish", "result"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "nervous" },
+          "blocking": { "me": { "at": [0, -2.2], "pose": "stand", "facing": "camera" } },
+          "act": { "me": [{ "on": 0, "pose": "shove" }] },
+          "does": "I push my right hand down at my side" },
+        { "on": "friend", "frame": "medium", "who": ["me"], "subject": "me", "camera": "profile-left", "face": { "me": "shock" },
+          "does": "my hand shoots up and points down the street" }
+      ]
+    },
+    {
+      "line": "It told my mum that I had already done my homework.",
+      "place": "the street",
+      "see": "The kid's hand points at the front door of his house and he pulls it back",
+      "how": ["cause", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "determined" },
+          "act": { "me": [{ "on": 0, "pose": "salute", "ease": "snap" }] },
+          "does": "my hand snaps up into a salute at nothing" },
+        { "on": "homework", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "dead" },
+          "does": "I slap my own hand down with the taped one" }
+      ]
+    },
+    {
+      "line": "So I taped that one too. Then my mouth started.",
+      "place": "the street",
+      "see": "The kid stands with both fists taped and his mouth moving on its own",
+      "how": ["action", "result"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "determined" },
+          "does": "I wrap the second hand and hold both fists out" },
+        { "on": "mouth", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "scream" },
+          "does": "my mouth opens and words come out that I did not say" }
+      ]
+    },
+    {
+      "line": "Now I keep both hands down and say nothing.",
+      "place": "the street",
+      "see": "The kid walks along the pavement with both arms straight down, lips pressed shut",
+      "how": ["action", "hold"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "stare" },
+          "move": { "me": { "to": [0, -1.2], "speed": "walk" } },
+          "does": "I walk with both arms pinned to my sides" },
+        { "on": "nothing", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "frown" },
+          "does": "I press my lips together and hold them" }
+      ]
+    },
+    {
+      "line": "My friend asked if I was okay.",
+      "place": "the street",
+      "see": "The friend walks up beside the kid and looks at his taped hands",
+      "how": ["establish", "sightline"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["friend", "me"], "subject": "friend", "camera": "wide", "face": { "friend": "confused", "me": "nervous" },
+          "blocking": { "friend": { "at": [-1.8, -2.6], "pose": "stand", "facing": "me" },
+                        "me": { "at": [0.6, -2.2], "pose": "stand", "facing": "friend" } },
+          "does": "he stops beside me and looks down at my hands" },
+        { "on": "okay", "frame": "medium", "who": ["friend"], "subject": "friend", "camera": "front", "face": { "friend": "worried" },
+          "does": "he asks again with his eyebrows up" }
+      ]
+    },
+    {
+      "line": "My hands stayed quiet. My face gave it away.",
+      "place": "the street",
+      "see": "The kid's taped fists hang still while his face crumples",
+      "how": ["reaction", "result"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "frown" },
+          "does": "I keep both fists still at my sides" },
+        { "on": "face", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "cry" },
+          "does": "my chin goes and my eyes fill" }
+      ]
+    },
+    {
+      "line": "Would you tape your hands, or your face?",
+      "place": "the street",
+      "see": "The kid lifts one taped fist toward the camera and his friend stands behind him",
+      "how": ["sign", "whole"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "friend"], "subject": "me", "camera": "front", "face": { "me": "determined", "friend": "sad" },
+          "act": { "me": [{ "on": "hands", "pose": "hold_up", "ease": "snap" }] },
+          "blocking": { "me": { "at": [-0.8, -1.6], "pose": "stand", "facing": "camera" },
+                        "friend": { "at": [1.9, -2.5], "pose": "stand", "facing": "camera" } },
+          "does": "I raise my taped fist at the camera" }
+      ]
+    }
+  ],
+  "sound": { "bed": "none", "music": -14 }
+}

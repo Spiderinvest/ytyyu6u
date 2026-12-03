@@ -1,0 +1,906 @@
+{
+  "channel": "BloxTales",
+  "start": "2026-12-03",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-03",
+      "title": "Every Step",
+      "emoji": "👟",
+      "rule": "you hear a step counted out loud for every step anyone takes",
+      "twist": "the count only stops when the room is silent, so everyone freezes at once",
+      "question": "What rule should this world have next?",
+      "status": "done"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-04",
+      "title": "Borrowed Face",
+      "emoji": "🎭",
+      "rule": "you can wear any face you have seen for one hour",
+      "twist": "the face you wear keeps the memory of the last person who made it",
+      "question": "What rule should this world have next?",
+      "status": "queued"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-05",
+      "title": "Left Hand Lies",
+      "emoji": "🖐",
+      "rule": "your left hand always answers honestly, out loud",
+      "twist": "you can tape your left hand shut, and then the other hand starts lying",
+      "question": "What rule should this world have next?",
+      "status": "queued"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-06",
+      "title": "Two Shadows",
+      "emoji": "🌗",
+      "rule": "your shadow moves one second behind you",
+      "twist": "whoever your shadow is following gets the credit for everything you do",
+      "question": "What rule should this world have next?",
+      "status": "queued"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-07",
+      "title": "Too Tall",
+      "emoji": "📏",
+      "rule": "you grow a centimetre every time someone lies to you",
+      "twist": "the only thing that shrinks you is someone telling you the truth",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-08",
+      "title": "The Itch",
+      "emoji": "🐜",
+      "rule": "nobody can scratch an itch until someone else says the word",
+      "twist": "one scratch at a time passes between people, so the whole town owes each other a scratch",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-09",
+      "title": "No Blinking",
+      "emoji": "👁",
+      "rule": "if you blink, everyone in the room sees what you were thinking",
+      "twist": "you can think in pictures, and a picture of a rainbow takes a whole minute",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-10",
+      "title": "Free Rewind",
+      "emoji": "⏪",
+      "rule": "you can rewind one minute, but you keep the memory of it",
+      "twist": "the second minute is theirs, and they spend it telling everyone what you did",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-11",
+      "title": "One Minute Late",
+      "emoji": "⏱",
+      "rule": "being late makes the clock late instead of you",
+      "twist": "the clock blames the street, and the street blames you back",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-12",
+      "title": "Paused Crowd",
+      "emoji": "⏸",
+      "rule": "you stop time for everyone except one person",
+      "twist": "the one person still moving can change anything, but nobody remembers it after",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-13",
+      "title": "Same Tuesday",
+      "emoji": "🔁",
+      "rule": "every Tuesday repeats until you fix one thing in it",
+      "twist": "you fix the small thing every time and the big thing never gets a Tuesday",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-14",
+      "title": "Early Bird",
+      "emoji": "🌅",
+      "rule": "you wake up one hour before every alarm, forever",
+      "twist": "the hour is not yours: you have to spend it on something, and the town is watching",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-15",
+      "title": "Slow Sunday",
+      "emoji": "🐌",
+      "rule": "Sunday lasts twice as long for whoever is bored",
+      "twist": "the bored person is the only one who can end it, and they are stuck in a queue",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-16",
+      "title": "Fast Forward",
+      "emoji": "⏩",
+      "rule": "you can skip any day, and the day still spends you",
+      "twist": "the day still happens to you, and it happens to someone else too",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-17",
+      "title": "Free Coins",
+      "emoji": "🪙",
+      "rule": "any coin you find on the floor is yours and worth exactly what you need",
+      "twist": "the coin is worth what you need, so everyone finds out what you need",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 16,
+      "date": "2026-12-18",
+      "title": "Price Tag Eyes",
+      "emoji": "🏷",
+      "rule": "you see the price of everything above people's heads",
+      "twist": "you see what people will pay, not what they are worth, and you start charging friends",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-19",
+      "title": "Loud Wallet",
+      "emoji": "🔊",
+      "rule": "your money makes a sound only thieves can hear",
+      "twist": "thieves can hear it, and so can everyone you owe",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 18,
+      "date": "2026-12-20",
+      "title": "The Receipt",
+      "emoji": "🧾",
+      "rule": "every favour you do prints a receipt the other person can read",
+      "twist": "the receipt lists what you wanted back, in front of the person who owes it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 19,
+      "date": "2026-12-21",
+      "title": "Sold Out",
+      "emoji": "🚫",
+      "rule": "anything you say you want becomes unavailable to you",
+      "twist": "you get it back by telling everyone you never wanted it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 20,
+      "date": "2026-12-22",
+      "title": "Tip Jar",
+      "emoji": "🫙",
+      "rule": "being kind pays out in coins, and the coins expire at midnight",
+      "twist": "the coins expire, so the kindness has to happen right before midnight",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 21,
+      "date": "2026-12-23",
+      "title": "Change Counter",
+      "emoji": "🧮",
+      "rule": "you can hear how much change anyone is carrying",
+      "twist": "you can hear a purse from a street away, and so can a bad friend",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 22,
+      "date": "2026-12-24",
+      "title": "Homework Eats",
+      "emoji": "🍽",
+      "rule": "homework has to be fed, and it eats memories",
+      "twist": "you feed it with the memory of the test instead, and the test comes back",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 23,
+      "date": "2026-12-25",
+      "title": "Wrong Answer Bell",
+      "emoji": "🔔",
+      "rule": "a bell rings in your head before you say something wrong",
+      "twist": "you can say the wrong thing on purpose and the bell only rings after",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 24,
+      "date": "2026-12-26",
+      "title": "The Back Row",
+      "emoji": "🪑",
+      "rule": "the back row of any room is a different place with different rules",
+      "twist": "the back row keeps its own time, and the teacher cannot see it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 25,
+      "date": "2026-12-27",
+      "title": "Late Pass",
+      "emoji": "🎫",
+      "rule": "a late pass lets you be late, but it takes the time from somewhere",
+      "twist": "you take the time from the lesson, so the class ends early and nobody knows the answer",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 26,
+      "date": "2026-12-28",
+      "title": "Copy Eyes",
+      "emoji": "👀",
+      "rule": "you can copy any skill by watching it for ten seconds",
+      "twist": "you can only copy what the person does badly, and that is what you learn",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 27,
+      "date": "2026-12-29",
+      "title": "Exam Whistle",
+      "emoji": "📣",
+      "rule": "everyone can hear your heartbeat during a test",
+      "twist": "you can hear everyone else's too, and one of them is terrified",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 28,
+      "date": "2026-12-30",
+      "title": "Empty Desk",
+      "emoji": "🗄",
+      "rule": "the empty desk in every classroom belongs to someone nobody remembers",
+      "twist": "you can sit in it, and the classroom forgets you were ever there",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 29,
+      "date": "2026-12-31",
+      "title": "High Five",
+      "emoji": "🤝",
+      "rule": "a high five swaps one thing between the two of you",
+      "twist": "you can swap a bad grade for a bad haircut and no one can tell which",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-01",
+      "title": "One Lie A Day",
+      "emoji": "🤥",
+      "rule": "you get one lie a day and everyone believes it",
+      "twist": "everyone believes it, so you can only lie about something boring",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-02",
+      "title": "Loud Thoughts",
+      "emoji": "💭",
+      "rule": "your thoughts play out loud, three seconds delayed",
+      "twist": "you learn to think in silence and the delay gets shorter",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 32,
+      "date": "2027-01-03",
+      "title": "The Group Chat",
+      "emoji": "📱",
+      "rule": "every group chat you are in can see your room",
+      "twist": "you have to redecorate the room, and the chat votes",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 33,
+      "date": "2027-01-04",
+      "title": "Best Friend Timer",
+      "emoji": "⏳",
+      "rule": "a countdown shows how long each friendship will last",
+      "twist": "you end it early, and the friendship ends the way you ended it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 34,
+      "date": "2027-01-05",
+      "title": "Goodbye Handshake",
+      "emoji": "👋",
+      "rule": "a handshake decides who forgets who",
+      "twist": "you can shake and pretend, and the forgetting goes both ways",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 35,
+      "date": "2027-01-06",
+      "title": "Third Wheel",
+      "emoji": "🛞",
+      "rule": "two people standing together become invisible to a third",
+      "twist": "the invisible third person can take something and nobody sees who",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 36,
+      "date": "2027-01-07",
+      "title": "Lag Real Life",
+      "emoji": "🐢",
+      "rule": "your body lags one second behind your brain",
+      "twist": "you learn to move first and the lag becomes a plan",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 37,
+      "date": "2027-01-08",
+      "title": "Respawn Point",
+      "emoji": "💀",
+      "rule": "you come back at the last place you felt safe",
+      "twist": "someone moves your safe place and you come back to the wrong house",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 38,
+      "date": "2027-01-09",
+      "title": "Health Bar",
+      "emoji": "❤",
+      "rule": "everyone can see your health bar, and it drops when you are embarrassed",
+      "twist": "you can wear a jacket that covers it, and the bar drops anyway",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 39,
+      "date": "2027-01-10",
+      "title": "Muted Voice",
+      "emoji": "🔇",
+      "rule": "you can mute one person in real life, and no one notices",
+      "twist": "the muted person can still write, and they write to everyone",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 40,
+      "date": "2027-01-11",
+      "title": "Save Point",
+      "emoji": "💾",
+      "rule": "you can save one moment and reload it once",
+      "twist": "you reload and lose the thing you saved it for",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 41,
+      "date": "2027-01-12",
+      "title": "Skin Shop",
+      "emoji": "🧢",
+      "rule": "outfits you buy change what people believe about you",
+      "twist": "the cheapest outfit makes people agree with you, and they agree about everything",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 42,
+      "date": "2027-01-13",
+      "title": "Boss Music",
+      "emoji": "🎵",
+      "rule": "music plays when a fight starts, and everyone hears yours",
+      "twist": "you can turn yours off, and then everyone hears the town's",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 43,
+      "date": "2027-01-14",
+      "title": "Dad's Rules",
+      "emoji": "📜",
+      "rule": "every house rule your parents ever said becomes law for everyone",
+      "twist": "the parent deletes a rule and the house changes shape",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 44,
+      "date": "2027-01-15",
+      "title": "Borrowed Age",
+      "emoji": "🎂",
+      "rule": "you can borrow one year from a family member",
+      "twist": "you have to give the year back before anything good happens in it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 45,
+      "date": "2027-01-16",
+      "title": "Sibling Echo",
+      "emoji": "🗣",
+      "rule": "whatever your sibling says happens to you a week later",
+      "twist": "you can say the opposite for a week and it arrives as the truth",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 46,
+      "date": "2027-01-17",
+      "title": "Mom Knows",
+      "emoji": "👩",
+      "rule": "your mother can see one true thing about you per day",
+      "twist": "she sees the one thing you were hiding, and she was the one you hid it from",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 47,
+      "date": "2027-01-18",
+      "title": "Family Photo",
+      "emoji": "📸",
+      "rule": "photos show how everyone actually felt in that moment",
+      "twist": "the photo shows the person holding the camera, and nobody will admit who it was",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 48,
+      "date": "2027-01-19",
+      "title": "The Spare Key",
+      "emoji": "🔑",
+      "rule": "a spare key opens the last place you were happy",
+      "twist": "you can move the happy place and carry the key everywhere",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 49,
+      "date": "2027-01-20",
+      "title": "Dinner Table Law",
+      "emoji": "🍲",
+      "rule": "nobody can leave the table until every secret is said",
+      "twist": "one person tells a secret and the doors lock again; the meal can outlast the family",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 50,
+      "date": "2027-01-21",
+      "title": "Rain Follows",
+      "emoji": "🧍",
+      "rule": "the rain follows whoever is saddest",
+      "twist": "you can stand where it is not raining and it follows you, like a pet",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 51,
+      "date": "2027-01-22",
+      "title": "No Shadows",
+      "emoji": "☀",
+      "rule": "the sun only shines where someone is being honest",
+      "twist": "you can be honest for an afternoon and the whole town gets a tan",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 52,
+      "date": "2027-01-23",
+      "title": "Gravity Off",
+      "emoji": "🎈",
+      "rule": "you can turn gravity off for one object at a time",
+      "twist": "you turn it off under something heavy and it comes back twice as strong",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 53,
+      "date": "2027-01-24",
+      "title": "Sky Floor",
+      "emoji": "⛅",
+      "rule": "the sky is a floor you can walk on if you stop being afraid",
+      "twist": "you walk up there once, and everything you left below gets heavier",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 54,
+      "date": "2027-01-25",
+      "title": "Cold Hands",
+      "emoji": "❄",
+      "rule": "your hands get colder the longer you hold something back",
+      "twist": "you hold something big enough to warm them, and it is never the right thing",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 55,
+      "date": "2027-01-26",
+      "title": "Wednesday Wind",
+      "emoji": "🌬",
+      "rule": "a wind every Wednesday takes one thing off everyone",
+      "twist": "you can tie one thing down, and the wind takes the rope",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 56,
+      "date": "2027-01-27",
+      "title": "The Sun's Shift",
+      "emoji": "🌞",
+      "rule": "the sun only works eight hours, and it takes a day off",
+      "twist": "it takes a day off and the town pays for the light it missed",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 57,
+      "date": "2027-01-28",
+      "title": "Dream Replay",
+      "emoji": "💤",
+      "rule": "you can watch last night's dream again, but so can everyone else",
+      "twist": "you can sell the replay to the person who was in it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 58,
+      "date": "2027-01-29",
+      "title": "Sleep Debt",
+      "emoji": "🛏",
+      "rule": "every hour you miss is owed to someone else",
+      "twist": "you sleep and someone wakes up tired in your place",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 59,
+      "date": "2027-01-30",
+      "title": "Alarm Truth",
+      "emoji": "⏰",
+      "rule": "your alarm tells the room why you set it",
+      "twist": "you can set it for someone else's reason and it is worse",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 60,
+      "date": "2027-01-31",
+      "title": "Nap Shop",
+      "emoji": "😴",
+      "rule": "sleep can be bought, and sold, and stolen",
+      "twist": "you buy a night from someone who needs it more, and you both dream it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 61,
+      "date": "2027-02-01",
+      "title": "Night Shift",
+      "emoji": "🌙",
+      "rule": "between 2 and 3 AM a second town runs beside this one",
+      "twist": "you can get there, and the second town is the one where nobody missed you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 62,
+      "date": "2027-02-02",
+      "title": "Snore Meter",
+      "emoji": "📢",
+      "rule": "your snoring is broadcast to everyone who knows you",
+      "twist": "you can sleep somewhere nobody knows you and the broadcast goes quiet",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 63,
+      "date": "2027-02-03",
+      "title": "Bed Gravity",
+      "emoji": "🛌",
+      "rule": "beds are harder to leave the more you need to leave them",
+      "twist": "you make it harder for yourself and the bed wins",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 64,
+      "date": "2027-02-04",
+      "title": "Name Tags",
+      "emoji": "🪪",
+      "rule": "everyone sees your worst nickname floating above your head",
+      "twist": "you change it and people see the name you gave yourself, and they laugh",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 65,
+      "date": "2027-02-05",
+      "title": "Whisper Louder",
+      "emoji": "🤫",
+      "rule": "whispering is the only way to be heard",
+      "twist": "you can shout, and the whisperers hear it as a whisper anyway",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 66,
+      "date": "2027-02-06",
+      "title": "Last Word",
+      "emoji": "🗨",
+      "rule": "whoever speaks last controls what happened",
+      "twist": "you let someone else speak last and they take the day from you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 67,
+      "date": "2027-02-07",
+      "title": "Compliment Tax",
+      "emoji": "🎀",
+      "rule": "every compliment you give costs you something real",
+      "twist": "you compliment a stranger and pay with your voice for a day",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 68,
+      "date": "2027-02-08",
+      "title": "Swear Jar",
+      "emoji": "🪣",
+      "rule": "swearing puts coins in a jar that judges you",
+      "twist": "the jar is the only thing that will tell you who you are",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 69,
+      "date": "2027-02-09",
+      "title": "Promise Glue",
+      "emoji": "🧴",
+      "rule": "a promise physically sticks your hand to the person",
+      "twist": "you keep every promise and end up tied to a fence",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 70,
+      "date": "2027-02-10",
+      "title": "Sorry Counter",
+      "emoji": "🙇",
+      "rule": "everyone can see how many times you have said sorry",
+      "twist": "you stop saying it and the counter freezes high, and everyone can see it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 71,
+      "date": "2027-02-11",
+      "title": "The Loyal Chair",
+      "emoji": "🛋",
+      "rule": "furniture remembers who sat on it and follows them home",
+      "twist": "you sit somewhere else and the chair brings the old place to you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 72,
+      "date": "2027-02-12",
+      "title": "Lost Sock Kingdom",
+      "emoji": "🧦",
+      "rule": "the missing socks built a town and they want you back",
+      "twist": "you go back for one sock and the town makes you its king",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 73,
+      "date": "2027-02-13",
+      "title": "Umbrella Tax",
+      "emoji": "☂",
+      "rule": "shelter costs one memory per minute",
+      "twist": "you share it and the memory is split in half between you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 74,
+      "date": "2027-02-14",
+      "title": "Charger Thief",
+      "emoji": "🔌",
+      "rule": "chargers move to whoever needs them most",
+      "twist": "you unplug everything and the charger takes the power from the street",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 75,
+      "date": "2027-02-15",
+      "title": "The Pen Knows",
+      "emoji": "✏",
+      "rule": "whatever you write with a borrowed pen becomes true for the owner",
+      "twist": "you write something kind and it happens to the person who lent it, in your hand",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 76,
+      "date": "2027-02-16",
+      "title": "Broken Mirror",
+      "emoji": "🪞",
+      "rule": "a broken mirror shows the room seven years from now",
+      "twist": "you cover the mirror and the room still changes",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 77,
+      "date": "2027-02-17",
+      "title": "Backpack Portal",
+      "emoji": "🎒",
+      "rule": "your bag holds exactly one door to somewhere you have been",
+      "twist": "you step through and the door stays where you left it, open",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 78,
+      "date": "2027-02-18",
+      "title": "Street Signs",
+      "emoji": "🪧",
+      "rule": "street signs say what really happened there",
+      "twist": "you paint one over and the town argues about what happened",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 79,
+      "date": "2027-02-19",
+      "title": "The Shortcut",
+      "emoji": "🛣",
+      "rule": "a shortcut appears when you are late, and it takes something",
+      "twist": "you take the shortcut and arrive with less than you left with",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 80,
+      "date": "2027-02-20",
+      "title": "Bus 404",
+      "emoji": "🚌",
+      "rule": "a bus arrives only for people who have nowhere to be",
+      "twist": "you get on and it takes you where you were needed, not where you asked",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 81,
+      "date": "2027-02-21",
+      "title": "Corner Shop",
+      "emoji": "🏪",
+      "rule": "the corner shop sells anything you have lost, at cost",
+      "twist": "you buy back a lost thing and the shop keeps the reason you lost it",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 82,
+      "date": "2027-02-22",
+      "title": "Puddle World",
+      "emoji": "💧",
+      "rule": "every puddle is a door to the same street, one hour earlier",
+      "twist": "you go through one and meet yourself, and one of you has to leave",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 83,
+      "date": "2027-02-23",
+      "title": "The Bench",
+      "emoji": "🌳",
+      "rule": "anyone who sits on the bench tells the truth for an hour",
+      "twist": "you sit on it to hide and the truth comes out sideways",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 84,
+      "date": "2027-02-24",
+      "title": "Lamp Post Curfew",
+      "emoji": "🔦",
+      "rule": "the streetlights go out one by one behind you",
+      "twist": "you walk faster than the dark and the last lamp stays on for you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 85,
+      "date": "2027-02-25",
+      "title": "The Loophole",
+      "emoji": "🕳",
+      "rule": "every rule has one hole and the town keeps it locked",
+      "twist": "the hole is only big enough for the rule you hate most",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 86,
+      "date": "2027-02-26",
+      "title": "Everyone Knows",
+      "emoji": "🤐",
+      "rule": "everyone already knows the thing you are about to say",
+      "twist": "you say it first and everyone finds out you knew",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 87,
+      "date": "2027-02-27",
+      "title": "Your Own Rule",
+      "emoji": "📖",
+      "rule": "you can write one rule, and it applies to you first",
+      "twist": "the rule applies to you first, so you write it for someone else and it still hits you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 88,
+      "date": "2027-02-28",
+      "title": "The Last Person",
+      "emoji": "👤",
+      "rule": "the last person awake becomes the town's memory",
+      "twist": "you have to give the day to someone, and you pick the person who hates you",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 89,
+      "date": "2027-03-01",
+      "title": "World Reset",
+      "emoji": "🔄",
+      "rule": "the town restarts at midnight, and one person keeps the day",
+      "twist": "you are the one who keeps the day, and it is the worst day in the town",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    },
+    {
+      "day": 90,
+      "date": "2027-03-02",
+      "title": "Part Two",
+      "emoji": "🎬",
+      "rule": "the world ends on a Tuesday, and someone has already seen it",
+      "twist": "you can watch the ending and the town knows you did",
+      "question": "What rule should this world have next?",
+      "status": "planned"
+    }
+  ]
+}

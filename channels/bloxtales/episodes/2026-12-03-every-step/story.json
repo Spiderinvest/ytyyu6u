@@ -1,0 +1,732 @@
+{
+  "kind": "comedy",
+  "title": "Every Step 👟",
+  "premise": "In this world every step anyone takes is counted out loud, so nobody can sneak anywhere. One kid finds out the count stops when the room goes silent.",
+  "device": "step",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "step",
+    "still"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: tries to sneak, then tries to stand still"
+    },
+    {
+      "name": "friend",
+      "preset": "brother",
+      "why": "the friend who takes one step and restarts the count"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2
+      ],
+      "build": "city:house"
+    },
+    {
+      "name": "the house",
+      "lines": [
+        3,
+        4
+      ],
+      "build": "building:house:living"
+    },
+    {
+      "name": "the hall",
+      "lines": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "build": "building:school:cafeteria"
+    },
+    {
+      "name": "the porch",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "build": "city:house"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, every step anyone takes gets counted out loud.",
+      "place": "the street",
+      "see": "A kid stands on the pavement in front of his house, one foot in the air, listening",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand on the pavement with one foot lifted"
+        },
+        {
+          "on": "step",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "counted",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "confused"
+          },
+          "does": "I look up at the number I can hear"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "One. Two. Three. Everyone hears it.",
+      "place": "the street",
+      "see": "The kid walks three steps along the pavement and stops",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "right",
+          "face": {
+            "me": "nervous"
+          },
+          "move": {
+            "me": {
+              "to": [
+                0,
+                -1.2
+              ],
+              "speed": "walk"
+            }
+          },
+          "does": "I take three steps along the pavement"
+        },
+        {
+          "on": "two",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "Everyone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "shock"
+          },
+          "does": "my face drops as the number lands"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I tried to sneak past my mum at two in the morning.",
+      "place": "the house",
+      "see": "The kid creeps across the living room in the dark with his shoes in one hand",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I creep across the living room holding my shoes"
+        },
+        {
+          "on": "mum",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The house counted me the whole way down the stairs.",
+      "place": "the house",
+      "see": "The kid stands frozen in the middle of the room with his shoes still in his hand",
+      "how": [
+        "result",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "wide",
+          "face": {
+            "me": "dead"
+          },
+          "does": "I stop dead in the middle of the room"
+        },
+        {
+          "on": "way",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "At school I walked slower. It counted slower.",
+      "place": "the hall",
+      "see": "The kid walks down a school hallway, hunched, while other kids stand still against the lockers",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I walk into the hallway bent forward"
+        },
+        {
+          "on": "slower",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "right",
+          "face": {
+            "me": "confused"
+          },
+          "move": {
+            "me": {
+              "to": [
+                0,
+                -1.4
+              ],
+              "speed": "walk"
+            }
+          },
+          "does": "I take a tiny step and hear the number"
+        },
+        {
+          "on": "counted",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "bored"
+          },
+          "does": "I stop mid-step and listen to the number fade"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I stopped moving. Right there in the hallway.",
+      "place": "the hall",
+      "see": "The kid plants both feet and locks his arms at his sides",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "determined"
+          },
+          "act": {
+            "me": [
+              {
+                "on": "moving",
+                "pose": "hands_on_hips",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "I stop and lock my arms down"
+        },
+        {
+          "on": "hallway",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "low",
+          "face": {
+            "me": "determined"
+          },
+          "does": "I stand alone in the middle of the long room"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The counting stopped. So did the hallway.",
+      "place": "the hall",
+      "see": "Every other kid in the hallway is standing completely still facing the camera",
+      "how": [
+        "result",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "shock"
+          },
+          "does": "I turn my head to the room and nobody is moving"
+        },
+        {
+          "on": "hallway",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "wide",
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the whole room holds still behind me, every kid frozen"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Everyone froze, waiting for the next number.",
+      "place": "the hall",
+      "see": "The kid stares at the camera while the silent hallway waits behind him",
+      "how": [
+        "reaction",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous"
+          },
+          "does": "my eyes go wide and I do not move"
+        },
+        {
+          "on": "number",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead"
+          },
+          "does": "I hold my breath"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "My friend blinked at me from the door.",
+      "place": "the hall",
+      "see": "The friend stands in the doorway at the end of the hall, staring at the kid",
+      "how": [
+        "establish",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "subject": "friend",
+          "camera": "wide",
+          "face": {
+            "friend": "confused",
+            "me": "nervous"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                -1.6,
+                -3.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "my friend appears in the doorway and looks at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 1
+    },
+    {
+      "line": "He took one step, and the count started again.",
+      "place": "the hall",
+      "see": "The friend lifts one foot and puts it down, and the kid winces",
+      "how": [
+        "action",
+        "cause",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "subject": "friend",
+          "camera": "wide",
+          "face": {
+            "friend": "happy",
+            "me": "shock"
+          },
+          "move": {
+            "friend": {
+              "to": [
+                -1.2,
+                -3
+              ],
+              "speed": "walk"
+            }
+          },
+          "does": "he takes one step into the hall"
+        },
+        {
+          "on": "again",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead"
+          },
+          "does": "my face gives up"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Now we stand still in the same spot every lunch.",
+      "place": "the porch",
+      "see": "The two kids stand side by side outside the school building, arms down, not moving",
+      "how": [
+        "establish",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "bored",
+            "friend": "bored"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -1.75,
+                -1.5
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                1.75,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "we stand side by side and do not move"
+        },
+        {
+          "on": "lunch",
+          "frame": "medium",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "subject": "friend",
+          "camera": "two",
+          "face": {
+            "friend": "bored",
+            "me": "bored"
+          },
+          "does": "we stare at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The room goes quiet, and the whole school stops with us.",
+      "place": "the porch",
+      "see": "The two kids stand perfectly still while the playground behind them holds its breath",
+      "how": [
+        "whole",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "subject": "me",
+          "camera": "wide",
+          "face": {
+            "me": "determined",
+            "friend": "determined"
+          },
+          "does": "we hold the silence and the yard behind us freezes"
+        },
+        {
+          "on": "whole",
+          "frame": "medium",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "does": "Friend recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Would you take the step, or keep the silence?",
+      "place": "the porch",
+      "see": "The kid points at the camera with one hand while his feet stay planted",
+      "how": [
+        "sign",
+        "cause"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "determined",
+            "friend": "nervous"
+          },
+          "act": {
+            "me": [
+              {
+                "on": "step",
+                "pose": "point_accuse"
+              }
+            ]
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -0.9,
+                -1.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "friend": {
+              "at": [
+                2.3,
+                -2.3
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I point at the camera without lifting a foot"
+        },
+        {
+          "on": "keep",
+          "frame": "medium",
+          "who": [
+            "friend",
+            "me"
+          ],
+          "does": "Friend recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

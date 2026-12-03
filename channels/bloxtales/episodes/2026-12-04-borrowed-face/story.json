@@ -1,0 +1,183 @@
+{
+  "kind": "comedy",
+  "title": "Borrowed Face 🎭",
+  "premise": "In this world you can wear any face you have seen for one hour, and the face keeps the memory of the person who made it.",
+  "device": "face",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": { "style": "low", "words": 2, "keyColors": ["#E8452C"], "keyCase": "upper", "y": 0.72 },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 1.6 },
+  "keys": ["face", "memory"],
+  "cast": [
+    { "name": "me", "preset": "kid", "why": "the narrator: borrows faces to get out of trouble" },
+    { "name": "sister", "preset": "sister", "why": "her smile is the first face he borrows, and the last" }
+  ],
+  "places": [
+    { "name": "the street", "lines": [1, 2, 3, 9], "build": "city:house" },
+    { "name": "the living room", "lines": [4, 5, 6, 7, 8, 10, 11, 12], "build": "building:house:living" }
+  ],
+  "beats": [
+    {
+      "line": "In this world you can wear any face you have seen. For one hour.",
+      "place": "the street",
+      "see": "A kid stands on the pavement holding a hand over his own face",
+      "how": ["establish", "sign"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "bored" },
+          "blocking": { "me": { "at": [0, -2.2], "pose": "stand", "facing": "camera" } },
+          "does": "I stand on the pavement with one hand over my face" },
+        { "on": "any", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "smirk" },
+          "act": { "me": [{ "on": "any", "pose": "peek", "ease": "snap" }] },
+          "does": "I drop the hand and grin at the camera" }
+      ]
+    },
+    {
+      "line": "I picked my sister's smile to get out of trouble.",
+      "place": "the street",
+      "see": "The kid pulls a wide smile and his sister's expression lands on his face",
+      "how": ["action", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "grin" },
+          "does": "I stretch my mouth into my sister's smile" },
+        { "on": "trouble", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "cute" },
+          "does": "the smile sits on my face and does not move" }
+      ]
+    },
+    {
+      "line": "Mum looked straight at it and let me go.",
+      "place": "the street",
+      "see": "The kid stands on the pavement beaming, and his mother turns away",
+      "how": ["action", "result"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "sister"], "subject": "me", "camera": "wide", "face": { "me": "grin", "sister": "confused" },
+          "blocking": { "me": { "at": [0, -2.2], "pose": "stand", "facing": "camera" },
+                        "sister": { "at": [-1.8, -2.6], "pose": "stand", "facing": "camera" } },
+          "does": "I beam at the pavement while my sister stares at me" },
+        { "on": "go", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "grin" },
+          "act": { "me": [{ "on": "go", "pose": "shrug", "ease": "snap" }] },
+          "does": "I shrug, still wearing her smile" }
+      ]
+    },
+    {
+      "line": "So I wore my teacher's face for the whole test.",
+      "place": "the living room",
+      "see": "The kid sits on the sofa with a strict face, holding a pencil like a teacher",
+      "how": ["action", "hold"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "stare" },
+          "blocking": { "me": { "at": "sofa:1", "pose": "sit", "facing": "camera" } },
+          "does": "I sit up straight on the sofa with the teacher's flat stare" },
+        { "on": "test", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "determined" },
+          "does": "I look down at the paper and start writing" }
+      ]
+    },
+    {
+      "line": "She gave me her memory of the answers. All of it.",
+      "place": "the living room",
+      "see": "The kid's hand races across the paper while his face stays flat",
+      "how": ["action", "cause"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "right", "face": { "me": "shock" },
+          "act": { "me": [{ "on": 0, "pose": "write_lap" }] },
+          "does": "my hand fills in answers faster than I can read them" },
+        { "on": "memory", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "oh" },
+          "does": "my eyes go wide at the answer I just wrote" }
+      ]
+    },
+    {
+      "line": "It came with the day she got the job. And the day she lost it.",
+      "place": "the living room",
+      "see": "The kid sits stunned on the sofa while two feelings cross his face at once",
+      "how": ["reaction", "result"],
+      "shots": [
+        { "on": 0, "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "happy" },
+          "does": "I laugh with a laugh that is not mine" },
+        { "on": "lost", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "cry" },
+          "does": "I put both hands over my face and cry" }
+      ]
+    },
+    {
+      "line": "At dinner I used my dad's tired face.",
+      "place": "the living room",
+      "see": "The kid sits at the table with heavy eyes and his sister watches him",
+      "how": ["establish", "action"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "sister"], "subject": "me", "camera": "wide", "face": { "me": "dead", "sister": "worried" },
+          "blocking": { "me": { "at": "dining:a", "pose": "sit", "facing": "sister" },
+                        "sister": { "at": "dining:b", "pose": "sit", "facing": "me" } },
+          "does": "I sit at the table with my dad's tired eyes" },
+        { "on": "tired", "frame": "medium", "who": ["sister"], "subject": "sister", "camera": "front", "face": { "sister": "worried" },
+          "does": "my sister leans in and looks at me" }
+      ]
+    },
+    {
+      "line": "By seven I could feel his back ache.",
+      "place": "the living room",
+      "see": "The kid slumps forward over the table and puts a hand on his back",
+      "how": ["result", "reaction"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "sweat" },
+          "act": { "me": [{ "on": 0, "pose": "slump", "ease": "snap" }] },
+          "does": "I fold forward and grab my lower back" },
+        { "on": "seven", "frame": "face", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "frown" },
+          "does": "my face tightens and I try to sit up straight" }
+      ]
+    },
+    {
+      "line": "The hour ends and the face goes. The memory stays.",
+      "place": "the street",
+      "see": "The kid's face snaps back to his own and he stares at his hands",
+      "how": ["result", "hold"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "blank" },
+          "does": "my own face comes back on the street and it looks wrong" },
+        { "on": "memory", "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "bored" },
+          "does": "I hold my hands out and look at them" }
+      ]
+    },
+    {
+      "line": "My sister asked me to wear her smile again.",
+      "place": "the living room",
+      "see": "The sister stands in front of the sofa and points at her own smile",
+      "how": ["establish", "action"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["sister", "me"], "subject": "sister", "camera": "front", "face": { "sister": "sad", "me": "nervous" },
+          "blocking": { "me": { "at": "sofa:1", "pose": "sit", "facing": "sister" },
+                        "sister": { "at": [0, -2.0], "pose": "stand", "facing": "me" } },
+          "does": "she stands over me and taps her own cheek" },
+        { "on": "again", "frame": "face", "who": ["sister"], "subject": "sister", "camera": "front", "face": { "sister": "sad" },
+          "does": "she holds a small smile that does not reach her eyes" }
+      ]
+    },
+    {
+      "line": "I did. She forgot why she was sad.",
+      "place": "the living room",
+      "see": "The kid wears her smile and the sister's face empties",
+      "how": ["cause", "result"],
+      "shots": [
+        { "on": 0, "frame": "medium", "who": ["me"], "subject": "me", "camera": "front", "face": { "me": "grin" },
+          "act": { "me": [{ "on": "did", "pose": "wave", "ease": "snap" }] },
+          "does": "I put her smile on and wave at her" },
+        { "on": "sad", "frame": "face", "who": ["sister"], "subject": "sister", "camera": "front", "face": { "sister": "blank" },
+          "does": "her face goes empty and she looks around the room" }
+      ]
+    },
+    {
+      "line": "Whose face would you borrow for an hour?",
+      "place": "the living room",
+      "see": "The kid points at the camera with his sister standing behind him",
+      "how": ["sign", "whole"],
+      "shots": [
+        { "on": 0, "frame": "wide", "who": ["me", "sister"], "subject": "me", "camera": "front", "face": { "me": "determined", "sister": "bored" },
+          "act": { "me": [{ "on": "face", "pose": "point_accuse", "ease": "snap" }] },
+          "blocking": { "me": { "at": [-0.8, -1.6], "pose": "stand", "facing": "camera" },
+                        "sister": { "at": [1.8, -2.4], "pose": "stand", "facing": "camera" } },
+          "does": "I point at the camera while she stands behind me" }
+      ]
+    }
+  ],
+  "sound": { "bed": "none", "music": -14 }
+}
