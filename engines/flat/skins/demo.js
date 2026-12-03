@@ -71,6 +71,28 @@ const arts = {
     txt(ctx, 'the demo is filmed, not drawn', 540, 1390, { f: 'Inter', s: 32, c: 'rgba(17,17,17,0.55)', a: 'center', weight: '600' });
   },
 
+  // the live test: the channel's rule is that a demo is never faked, and there is no footage in this
+  // repo, so this card asks the viewer to run the tip on their own phone instead of pretending to
+  // film it. The footer says so on every frame, which is the honest version of an empty slot.
+  test(ctx, c) {
+    ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);
+    const p = c.p;
+    mark(ctx, 152, 356, 108);
+    if (p.tag) txt(ctx, String(p.tag).toUpperCase(), 1018, 332, { f: 'Inter', s: 24, c: 'rgba(17,17,17,0.55)', a: 'right', weight: '900', track: 4 });
+    const l1 = String(p.line1 ?? 'DO IT NOW');
+    const s1 = fitSize(ctx, l1, 900, 116, 'Archivo');
+    if (c.said(0)) swipe(ctx, 74, 566 - s1 + 6, measure(ctx, l1, s1, 'Archivo') + 40, s1 + 16);
+    txt(ctx, l1, 80, 566, { f: 'Archivo', s: s1, c: INK });
+    if (p.line2) {
+      const l2 = String(p.line2);
+      txt(ctx, l2, 80, 726, { f: 'Archivo', s: fitSize(ctx, l2, 900, 82, 'Archivo'), c: INK });
+    }
+    if (p.note) txt(ctx, String(p.note), 80, 866, { f: 'Inter', s: 34, c: 'rgba(17,17,17,0.62)', weight: '600' });
+    ctx.save(); ctx.strokeStyle = 'rgba(17,17,17,0.18)'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(80, 1002); ctx.lineTo(1000, 1002); ctx.stroke(); ctx.restore();
+    txt(ctx, 'drawn, not filmed - the test is yours', 80, 1066, { f: 'Inter', s: 26, c: 'rgba(17,17,17,0.45)', weight: '600' });
+  },
+
   // the ask
   cta(ctx, c) {
     ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);

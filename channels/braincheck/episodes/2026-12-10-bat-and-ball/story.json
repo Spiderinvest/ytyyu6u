@@ -1,0 +1,60 @@
+{
+  "skin": "quiz",
+  "channel": "BRAIN CHECK",
+  "handle": "@braincheckpuzzles",
+  "ep": "PUZZLE 004",
+  "title": "A Bat and a Ball Cost 1.10. How Much Is the Ball?",
+  "mood": "paper",
+  "bedLevel": 0,
+  "fps": 30,
+  "captions": "karaoke",
+  "captionWords": 4,
+  "tail": 1.7,
+  "ringStart": 2,
+  "ringDur": 10,
+  "voice": { "provider": "free", "id": "en-US-ChristopherNeural", "speed": 1.5 },
+  "beats": [
+    {
+      "line": "A bat and a ball cost one pound ten together.",
+      "shots": [
+        { "on": 0, "art": "problem", "tag": "TRICKY QUESTION", "lines": ["A bat and a ball", "cost 1.10 together"], "note": "ONE PUZZLE. ONE CLOCK." }
+      ]
+    },
+    {
+      "line": "The bat costs one pound more than the ball. So how much is the ball?",
+      "shots": [
+        { "on": 0, "art": "problem", "tag": "THE QUESTION", "lines": ["The bat costs 1.00 more", "than the ball", "How much is the ball?"], "note": "TEN SECONDS" }
+      ]
+    },
+    {
+      "line": "Most people say ten pence. Take the deal.",
+      "shots": [
+        { "on": 0, "art": "problem", "tag": "THE TRAP", "lines": ["Most people say", "0.10"], "note": "IS IT 0.10?" }
+      ]
+    },
+    {
+      "line": "Time. If the ball were ten pence, the bat would be one pound ten.",
+      "shots": [
+        { "on": 0, "art": "working", "tag": "CHECK THAT", "rows": ["ball 0.10", "bat 0.10 + 1.00 = 1.10"], "note": "NOW ADD THEM" }
+      ]
+    },
+    {
+      "line": "Add them: one pound twenty. But the pair costs one pound ten.",
+      "shots": [
+        { "on": 0, "art": "working", "tag": "THAT DOES NOT FIT", "rows": ["ball 0.10", "bat 1.10", "total 1.20"], "note": "BUT THE PAIR COSTS 1.10" }
+      ]
+    },
+    {
+      "line": "Two balls and one pound make one pound ten. So two balls are ten pence.",
+      "shots": [
+        { "on": 0, "art": "working", "tag": "THE ACTUAL SUM", "rows": ["ball + ball + 1.00 = 1.10", "two balls = 0.10"], "note": "HALVE IT" }
+      ]
+    },
+    {
+      "line": "The ball is five pence. Did you get it? Tell me in the comments.",
+      "shots": [
+        { "on": "five", "art": "answer", "tag": "THE ANSWER", "small": "THE BALL", "big": "0.05", "note": "THE BAT IS 1.05" }
+      ]
+    }
+  ]
+}

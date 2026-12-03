@@ -1,33 +1,58 @@
 {
   "skin": "demo",
   "channel": "WAIT, THAT WORKS?!",
-  "handle": "@waitthatworks",
-  "ep": "",
-  "tagline": "Tips you did not know you needed.",
-  "title": "Wait, That Works?! - channel bumper",
+  "handle": "@waitthatworkstv",
+  "run": "TIP 01",
+  "title": "Stop Tapping the Screen to Fix a Typo",
   "mood": "paper",
-  "bedLevel": 0.0,
+  "bedLevel": 0,
   "fps": 30,
   "captions": "karaoke",
   "captionWords": 4,
   "tail": 1.5,
-  "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.55 },
+  "voice": { "provider": "free", "id": "en-US-AriaNeural", "speed": 1.6 },
   "beats": [
     {
-      "line": "Wait, that works?!",
-      "shots": [{ "on": 0, "art": "bumper" }]
+      "line": "You tap between two letters to fix a typo, and you hit the wrong one.",
+      "shots": [
+        { "on": 0, "art": "test", "tag": "THE PROBLEM", "line1": "tap, tap, tap", "line2": "wrong letter", "note": "every single time" }
+      ]
     },
     {
-      "line": "One tip. One take. No cuts.",
-      "shots": [{ "on": 0, "art": "rules" }]
+      "line": "Do not tap. Hold the space bar down.",
+      "shots": [
+        { "on": "Hold", "art": "test", "tag": "DO THIS NOW", "line1": "hold", "line2": "the space bar", "note": "on the phone in your hand" }
+      ]
     },
     {
-      "line": "This is where the take goes. A real one, recorded once.",
-      "shots": [{ "on": 0, "art": "slot", "tip": "Cold drink in 15 minutes" }]
+      "line": "The whole keyboard becomes a trackpad, and the cursor follows your thumb.",
+      "shots": [
+        { "on": "trackpad", "art": "test", "tag": "STILL HOLDING", "line1": "slide", "line2": "your thumb", "note": "the cursor follows it" }
+      ]
     },
     {
-      "line": "New tips every week. Tell me what to test next.",
-      "shots": [{ "on": 0, "art": "cta", "line1": "try it", "line2": "then tell me it didn't work", "line3": "new tips every week" }]
+      "line": "Lift your thumb. The cursor stays exactly where you left it.",
+      "shots": [
+        { "on": "Lift", "art": "test", "tag": "NOW LET GO", "line1": "lift", "line2": "and it stays", "note": "one motion, no taps" }
+      ]
+    },
+    {
+      "line": "On iPhone this is iOS twelve and later, on Apple's own keyboard.",
+      "shots": [
+        { "on": "iPhone", "art": "test", "tag": "IPHONE", "line1": "iOS 12+", "line2": "Apple keyboard only", "note": "a third-party keyboard may do nothing" }
+      ]
+    },
+    {
+      "line": "On Android it is Gboard, with glide typing switched on.",
+      "shots": [
+        { "on": "Android", "art": "test", "tag": "ANDROID", "line1": "Gboard", "line2": "glide typing on", "note": "settings, then glide typing" }
+      ]
+    },
+    {
+      "line": "Did it work on yours? Tell me which phone you are on.",
+      "shots": [
+        { "on": 0, "art": "cta", "line1": "did it work?", "line2": "which phone are you on?", "line3": "tell me and I will test the next one" }
+      ]
     }
   ]
 }

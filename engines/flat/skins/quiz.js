@@ -226,6 +226,45 @@ const arts = {
     note(ctx, c.p.note ?? 'NO SECOND TRY');
   },
 
+  // a written puzzle: the question on the card, one line at a time. The lines are data in the shot,
+  // so the question on screen is the question the answer key checked.
+  problem(ctx, c) {
+    ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
+    board(ctx);
+    const p = c.p;
+    tag(ctx, p.tag ?? 'THE QUESTION', 382);
+    const lines = p.lines ?? [];
+    let y = lines.length > 2 ? 570 : 620;
+    lines.forEach((l, i) => {
+      const last = i === lines.length - 1;
+      const s = fitSize(ctx, String(l), 840, last ? 78 : 60, 'Archivo');
+      txt(ctx, String(l), 540, y, { f: 'Archivo', s, c: INK, a: 'center', b: 'middle' });
+      y += Math.round(s * 1.5);
+    });
+    note(ctx, p.note);
+  },
+
+  // the arithmetic, one row per said word. The last row is the one the answer comes from,
+  // so it is the only row that gets the rule under it.
+  working(ctx, c) {
+    ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
+    board(ctx);
+    const p = c.p;
+    tag(ctx, p.tag ?? 'THE SUM', 382);
+    const rows = p.rows ?? [];
+    const y0 = 700 - rows.length * 62;
+    rows.forEach((r, i) => {
+      const on = !!(p.all || c.said(i) || i === rows.length - 1 && c.beat.said.length <= i + 1);
+      if (!on) return;
+      const s = fitSize(ctx, String(r), 840, 64, 'Archivo');
+      const y = y0 + i * 150;
+      const last = i === rows.length - 1;
+      txt(ctx, String(r), 540, y, { f: 'Archivo', s, c: last ? INK : 'rgba(10,10,10,0.55)', a: 'center', b: 'middle' });
+      if (last) { ctx.save(); ctx.fillStyle = YEL; ctx.fillRect(540 - 190, y + 54, 380, 12); ctx.restore(); }
+    });
+    note(ctx, p.note);
+  },
+
   // the ask
   cta(ctx, c) {
     ctx.fillStyle = YEL; ctx.fillRect(0, 0, W, H);
