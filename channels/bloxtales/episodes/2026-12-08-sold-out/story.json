@@ -1,0 +1,919 @@
+{
+  "kind": "comedy",
+  "title": "Sold Out 🚫",
+  "premise": "In this world anything you say you want disappears on the spot, so one kid's mum works out she can use it to get the chores done.",
+  "device": "want",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "want",
+    "went",
+    "gone",
+    "disappear"
+  ],
+  "cast": [
+    {
+      "name": "blox",
+      "preset": "kid",
+      "why": "the narrator and the channel's mascot: everything he wants vanishes",
+      "look": {
+        "preset": "kid",
+        "skin": "#e3b489",
+        "body": "normal",
+        "top": {
+          "kind": "jacket",
+          "color": "#1b1d24",
+          "inner": "#e8452c"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2a2e3a",
+          "shoes": "sneakers",
+          "sole": "#1b1d24"
+        },
+        "hair": {
+          "style": "none"
+        },
+        "wear": [
+          [
+            "motohelmet",
+            "#2a2a31",
+            "#c9a464"
+          ]
+        ],
+        "face": "cool"
+      }
+    },
+    {
+      "name": "rip",
+      "preset": "brother",
+      "why": "the friend who loses the trophy and then helps test the trick",
+      "look": {
+        "preset": "brother",
+        "skin": "#b97850",
+        "body": "normal",
+        "top": {
+          "kind": "jacket",
+          "color": "#e8452c",
+          "inner": "#1b1d24"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#2b2f3c",
+          "shoes": "sneakers",
+          "sole": "#f4f4f4"
+        },
+        "hair": {
+          "style": "buzz",
+          "color": "#231d1c"
+        },
+        "wear": [
+          [
+            "cap",
+            "#c9a464"
+          ]
+        ],
+        "face": "grin"
+      }
+    },
+    {
+      "name": "mum",
+      "preset": "mom",
+      "why": "the mum who works out the rule is the best cleaner in town"
+    }
+  ],
+  "places": [
+    {
+      "name": "the shop",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "build": "building:store:shop"
+    },
+    {
+      "name": "the street",
+      "lines": [
+        5
+      ],
+      "build": "city:store"
+    },
+    {
+      "name": "the kitchen",
+      "lines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "build": "building:house:kitchen"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, anything you say you want disappears. Anything at all.",
+      "place": "the shop",
+      "see": "A kid in a helmet holds a cake up in a shop and it vanishes out of his hands",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin"
+          },
+          "blocking": {
+            "blox": {
+              "at": [
+                0,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "has": [
+            {
+              "thing": "cake",
+              "hold": true
+            }
+          ],
+          "does": "I hold the cake up and grin at it"
+        },
+        {
+          "on": "anything",
+          "frame": "low",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox points, sure of it"
+        },
+        {
+          "on": "disappears",
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "shock"
+          },
+          "has": [
+            {
+              "thing": "cake",
+              "gone": true
+            }
+          ],
+          "does": "my hands are suddenly empty"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Not later. Not tomorrow. The second you say it.",
+      "place": "the shop",
+      "see": "The kid turns his empty hands over in front of his visor",
+      "how": [
+        "insert",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "dead"
+          },
+          "does": "I stare at my empty hands"
+        },
+        {
+          "on": "tomorrow",
+          "frame": "low",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox points, sure of it"
+        },
+        {
+          "on": "second",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "blank"
+          },
+          "does": "I turn both hands over, looking for the cake"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I wanted the pizza. It went before I could even hold it.",
+      "place": "the shop",
+      "see": "The kid picks up a pizza, says he wants it, and his hands close on nothing",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "happy"
+          },
+          "has": [
+            {
+              "thing": "pizza",
+              "hold": true
+            }
+          ],
+          "does": "I pick up the pizza and hold it with both hands"
+        },
+        {
+          "on": "went",
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "shock"
+          },
+          "has": [
+            {
+              "thing": "pizza",
+              "gone": true
+            }
+          ],
+          "does": "the pizza is gone and my hands are still open"
+        },
+        {
+          "on": "even",
+          "frame": "low",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox walks in and looks around"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Rip wanted the trophy. It was gone before he looked.",
+      "place": "the shop",
+      "see": "Rip lifts a gold trophy off a shelf and it disappears before he can look at it",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "rip",
+            "blox"
+          ],
+          "subject": "rip",
+          "camera": "front",
+          "face": {
+            "rip": "grin",
+            "blox": "worried"
+          },
+          "blocking": {
+            "rip": {
+              "at": [
+                1.2,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "blox": {
+              "at": [
+                -1.6,
+                -2.1
+              ],
+              "pose": "stand",
+              "facing": "rip"
+            }
+          },
+          "has": [
+            {
+              "thing": "trophy",
+              "hold": true
+            }
+          ],
+          "does": "he lifts the trophy up with both hands"
+        },
+        {
+          "on": "trophy",
+          "frame": "medium",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "does": "Blox recoils, shocked"
+        },
+        {
+          "on": "gone",
+          "frame": "medium",
+          "who": [
+            "rip"
+          ],
+          "subject": "rip",
+          "camera": "front",
+          "face": {
+            "rip": "cry"
+          },
+          "has": [
+            {
+              "thing": "trophy",
+              "gone": true
+            }
+          ],
+          "does": "it vanishes and his hands drop"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So we stopped saying what we wanted, ever.",
+      "place": "the street",
+      "see": "The two kids stand in the shop with their mouths shut and their hands behind their backs",
+      "how": [
+        "whole",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "nervous",
+            "rip": "nervous"
+          },
+          "blocking": {
+            "blox": {
+              "at": [
+                -1.1,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "rip"
+            },
+            "rip": {
+              "at": [
+                1.4,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "blox"
+            }
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "pose": "arms_crossed"
+              }
+            ],
+            "rip": [
+              {
+                "on": 0,
+                "pose": "arms_crossed"
+              }
+            ]
+          },
+          "does": "we stand there with our arms folded and say nothing"
+        },
+        {
+          "on": "what",
+          "frame": "medium",
+          "who": [
+            "rip",
+            "blox"
+          ],
+          "does": "Rip recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Mum worked it out before I did.",
+      "place": "the kitchen",
+      "see": "Mum stands at the kitchen counter with her arms crossed and a smile she is trying to hide",
+      "how": [
+        "establish",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum",
+            "blox"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "smirk",
+            "blox": "nervous"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                0.6,
+                -1.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "blox": {
+              "at": [
+                -1.4,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "mum"
+            }
+          },
+          "does": "Mum looks at me, then at the empty counter, then smiles"
+        },
+        {
+          "on": "did",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "smirk"
+          },
+          "does": "she raises one eyebrow at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She said she wanted my homework done. My homework went.",
+      "place": "the kitchen",
+      "see": "Mum points at the kid's homework book on the table and it disappears",
+      "how": [
+        "cause",
+        "result",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum",
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "mum": "smirk",
+            "blox": "bored"
+          },
+          "has": [
+            {
+              "thing": "book",
+              "hold": true
+            }
+          ],
+          "does": "I hold my homework book up while Mum points at it"
+        },
+        {
+          "on": "done",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "does": "Mum argues, arms waving"
+        },
+        {
+          "on": "went",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "oh"
+          },
+          "has": [
+            {
+              "thing": "book",
+              "gone": true
+            }
+          ],
+          "does": "the book is gone and my hands are empty"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She said she wanted the bins out. The bins went.",
+      "place": "the kitchen",
+      "see": "A trash bag stands by the kitchen door, and then the floor is empty",
+      "how": [
+        "insert",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "smirk"
+          },
+          "has": [
+            {
+              "thing": "trash bag",
+              "at": [
+                1.6,
+                -1.2
+              ]
+            }
+          ],
+          "does": "the trash bag sits by the door and Mum points at it"
+        },
+        {
+          "on": "out",
+          "frame": "low",
+          "who": [
+            "mum"
+          ],
+          "does": "Mum argues, arms waving"
+        },
+        {
+          "on": "went",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "grin"
+          },
+          "has": [
+            {
+              "thing": "trash bag",
+              "gone": true
+            }
+          ],
+          "does": "the bag is gone and she dusts off her hands"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She said she wanted a quiet house. We went quiet.",
+      "place": "the kitchen",
+      "see": "Mum and the kid stand frozen in the kitchen with their mouths closed",
+      "how": [
+        "whole",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum",
+            "blox"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "oh",
+            "blox": "blank"
+          },
+          "does": "we both stop dead and press our lips together"
+        },
+        {
+          "on": "quiet",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "shock"
+          },
+          "act": {
+            "mum": [
+              {
+                "on": "quiet",
+                "pose": "facepalm",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "she claps a hand over her own mouth"
+        },
+        {
+          "on": "went",
+          "frame": "medium",
+          "who": [
+            "blox",
+            "mum"
+          ],
+          "does": "Blox recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I said I did not want my ball. It stayed right there.",
+      "place": "the kitchen",
+      "see": "The kid holds his ball and says the opposite, and the ball is still in his hands",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "determined"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I hold the ball up and say I do not want it"
+        },
+        {
+          "on": "ball",
+          "frame": "low",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox argues, arms waving"
+        },
+        {
+          "on": "stayed",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "the ball is still there and I squeeze it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "That is the whole trick. Say the exact opposite.",
+      "place": "the kitchen",
+      "see": "The kid taps his visor with one finger and smirks at the camera",
+      "how": [
+        "sign",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "smirk"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "trick",
+                "pose": "think",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "I tap the side of my helmet and nod"
+        },
+        {
+          "on": "say",
+          "frame": "low",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox points, sure of it"
+        },
+        {
+          "on": "opposite",
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin"
+          },
+          "does": "I point at the camera and grin"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Now Mum says she wants me to have a good day. Every day.",
+      "place": "the kitchen",
+      "see": "Mum smiles sweetly from the counter while the kid stands very still",
+      "how": [
+        "reaction",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "smile"
+          },
+          "does": "Mum smiles at me and says it slowly"
+        },
+        {
+          "on": "wants",
+          "frame": "low",
+          "who": [
+            "mum"
+          ],
+          "does": "Mum argues, arms waving"
+        },
+        {
+          "on": "day",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "scared"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "day",
+                "loop": "shake"
+              }
+            ]
+          },
+          "does": "I stand there shaking and looking around me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "What would you make disappear?",
+      "place": "the kitchen",
+      "see": "The kid and his friend stand side by side and wave at the camera",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin",
+            "rip": "grin"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "you",
+                "pose": "wave"
+              }
+            ],
+            "rip": [
+              {
+                "on": "you",
+                "pose": "wave"
+              }
+            ]
+          },
+          "does": "we both wave at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

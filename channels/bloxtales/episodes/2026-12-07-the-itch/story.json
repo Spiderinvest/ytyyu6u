@@ -1,0 +1,993 @@
+{
+  "kind": "comedy",
+  "title": "The Itch 🐜",
+  "premise": "In this world nobody can scratch an itch until somebody else says the word, and the word only works once per person, so the whole town ends up trading scratches.",
+  "device": "scratch",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "itch",
+    "scratch",
+    "word"
+  ],
+  "cast": [
+    {
+      "name": "blox",
+      "preset": "kid",
+      "why": "the narrator and the channel's mascot: the one who cannot scratch",
+      "look": {
+        "preset": "kid",
+        "skin": "#e3b489",
+        "body": "normal",
+        "top": {
+          "kind": "jacket",
+          "color": "#1b1d24",
+          "inner": "#e8452c"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2a2e3a",
+          "shoes": "sneakers",
+          "sole": "#1b1d24"
+        },
+        "hair": {
+          "style": "none"
+        },
+        "wear": [
+          [
+            "motohelmet",
+            "#2a2a31",
+            "#c9a464"
+          ]
+        ],
+        "face": "cool"
+      }
+    },
+    {
+      "name": "rip",
+      "preset": "brother",
+      "why": "the friend who refuses to say the word, then works out it can be traded",
+      "look": {
+        "preset": "brother",
+        "skin": "#b97850",
+        "body": "normal",
+        "top": {
+          "kind": "jacket",
+          "color": "#e8452c",
+          "inner": "#1b1d24"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#2b2f3c",
+          "shoes": "sneakers",
+          "sole": "#f4f4f4"
+        },
+        "hair": {
+          "style": "buzz",
+          "color": "#231d1c"
+        },
+        "wear": [
+          [
+            "cap",
+            "#c9a464"
+          ]
+        ],
+        "face": "grin"
+      }
+    },
+    {
+      "name": "teach",
+      "preset": "teacher",
+      "why": "the teacher who bans the word in class and pays for it"
+    },
+    {
+      "name": "kid",
+      "preset": "kid",
+      "personality": "shy",
+      "why": "the quiet kid at the back who says the word by accident"
+    }
+  ],
+  "places": [
+    {
+      "name": "the street",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "build": "city:house"
+    },
+    {
+      "name": "the classroom",
+      "lines": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "build": "building:school:classroom"
+    },
+    {
+      "name": "the park",
+      "lines": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "build": "world:park"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, nobody can scratch an itch. Not once, not ever.",
+      "place": "the street",
+      "see": "A kid in a helmet stands on the pavement with one arm held out and very still",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "cool"
+          },
+          "blocking": {
+            "blox": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand on the pavement and hold one arm out"
+        },
+        {
+          "on": "itch",
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "sweat"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "itch",
+                "pose": "clutch",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "my whole body locks up as the itch hits"
+        },
+        {
+          "on": "once",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Not until somebody else says the word out loud, standing right next to you.",
+      "place": "the street",
+      "see": "The helmet kid turns to his friend and points at his own arm, and the friend shakes his head",
+      "how": [
+        "establish",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "nervous",
+            "rip": "smirk"
+          },
+          "blocking": {
+            "blox": {
+              "at": [
+                -1.1,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "rip"
+            },
+            "rip": {
+              "at": [
+                1.5,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "blox"
+            }
+          },
+          "does": "I point at my own arm and my friend just looks at me"
+        },
+        {
+          "on": "word",
+          "frame": "medium",
+          "who": [
+            "rip"
+          ],
+          "subject": "rip",
+          "camera": "front",
+          "face": {
+            "rip": "smirk"
+          },
+          "act": {
+            "rip": [
+              {
+                "on": "word",
+                "pose": "arms_crossed"
+              }
+            ]
+          },
+          "does": "he crosses his arms and shakes his head no"
+        },
+        {
+          "on": "right",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox argues, arms waving"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Mine started on my nose, right in the middle of the street.",
+      "place": "the street",
+      "see": "Close on the helmet kid's face while the itch crawls down his nose and he goes cross-eyed",
+      "how": [
+        "insert",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "crazy"
+          },
+          "does": "my eyes cross as the itch moves down my nose"
+        },
+        {
+          "on": "nose",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "squint"
+          },
+          "does": "I hold my breath and stare at nothing"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I held it for ten whole seconds, counting them in my head.",
+      "place": "the street",
+      "see": "The kid stands rigid with both fists clenched, counting under his breath",
+      "how": [
+        "action",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "determined"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "pose": "clutch",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "I clench both fists and do not move"
+        },
+        {
+          "on": "seconds",
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "teeth"
+          },
+          "does": "my jaw tightens and a drop of sweat runs down"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then my whole body joined in at once.",
+      "place": "the street",
+      "see": "The kid jitters all over the pavement, arms flapping at his sides",
+      "how": [
+        "action",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "scream"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "loop": "jitter"
+              }
+            ]
+          },
+          "does": "my arms flap and my knees knock together"
+        },
+        {
+          "on": "joined",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "does": "Blox points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I asked my friend to say it. He said no.",
+      "place": "the street",
+      "see": "The kid grabs his friend by the shoulders and begs while the friend smirks",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "cry",
+            "rip": "smirk"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "asked",
+                "pose": "reach_down"
+              }
+            ]
+          },
+          "does": "I grab his shoulders and beg him to say it"
+        },
+        {
+          "on": "no",
+          "frame": "medium",
+          "who": [
+            "rip"
+          ],
+          "subject": "rip",
+          "camera": "front",
+          "face": {
+            "rip": "smirk"
+          },
+          "act": {
+            "rip": [
+              {
+                "on": "no",
+                "pose": "arms_crossed"
+              }
+            ]
+          },
+          "does": "he crosses his arms again and grins"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The teacher said the word was banned in class, for everyone.",
+      "place": "the classroom",
+      "see": "A teacher stands at the front of the classroom with her arms crossed while the helmet kid squirms at a desk",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "teach",
+            "blox"
+          ],
+          "subject": "teach",
+          "camera": "front",
+          "face": {
+            "teach": "mad",
+            "blox": "nervous"
+          },
+          "blocking": {
+            "teach": {
+              "at": [
+                0,
+                1.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "blox": {
+              "at": [
+                1.7,
+                -0.9
+              ],
+              "pose": "stand",
+              "facing": "teach"
+            }
+          },
+          "does": "the teacher stands at the front and points at the class rules"
+        },
+        {
+          "on": "banned",
+          "frame": "medium",
+          "who": [
+            "teach"
+          ],
+          "subject": "teach",
+          "camera": "front",
+          "face": {
+            "teach": "mad"
+          },
+          "act": {
+            "teach": [
+              {
+                "on": "banned",
+                "pose": "arms_crossed",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "she puts her finger to her lips"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So thirty kids sat there, twitching at their desks.",
+      "place": "the classroom",
+      "see": "The whole class sits at their desks and every one of them is shaking",
+      "how": [
+        "whole",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "kid"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "scream",
+            "kid": "nervous"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "loop": "jitter"
+              }
+            ],
+            "kid": [
+              {
+                "on": 0,
+                "loop": "jitter"
+              }
+            ]
+          },
+          "does": "the whole class shakes at their desks"
+        },
+        {
+          "on": "twitching",
+          "frame": "medium",
+          "who": [
+            "kid"
+          ],
+          "subject": "kid",
+          "camera": "front",
+          "face": {
+            "kid": "nervous"
+          },
+          "act": {
+            "kid": [
+              {
+                "on": 0,
+                "loop": "jitter"
+              }
+            ]
+          },
+          "does": "a kid at the back grips the edge of his desk"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then the quiet kid at the back said it by accident.",
+      "place": "the classroom",
+      "see": "A small kid claps both hands over his own mouth while every head in the room turns",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "kid"
+          ],
+          "subject": "kid",
+          "camera": "front",
+          "face": {
+            "kid": "oh"
+          },
+          "act": {
+            "kid": [
+              {
+                "on": 0,
+                "pose": "clutch",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "he freezes with both hands over his mouth"
+        },
+        {
+          "on": "accident",
+          "frame": "wide",
+          "who": [
+            "blox",
+            "kid",
+            "teach"
+          ],
+          "subject": "kid",
+          "camera": "front",
+          "face": {
+            "blox": "oh",
+            "kid": "scared",
+            "teach": "shock"
+          },
+          "does": "every head in the room turns to him"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Everyone scratched at once. Best sound ever.",
+      "place": "the classroom",
+      "see": "The whole class scratches with both arms up and their heads tipped back",
+      "how": [
+        "whole",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "kid",
+            "teach"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "happy",
+            "kid": "happy",
+            "teach": "shock"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "pose": "arms_up",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "everyone in the room scratches at once"
+        },
+        {
+          "on": "once",
+          "frame": "medium",
+          "who": [
+            "kid",
+            "blox"
+          ],
+          "does": "Kid recoils, shocked"
+        },
+        {
+          "on": "ever",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "happy"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "pose": "arms_up"
+              }
+            ]
+          },
+          "does": "I tip my head back and scratch with both hands"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "But the word only works once on each person, ever.",
+      "place": "the classroom",
+      "see": "The kid freezes mid-scratch as the itch comes straight back",
+      "how": [
+        "result",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "dead"
+          },
+          "does": "my hands stop dead in the air"
+        },
+        {
+          "on": "person",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "scream"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "person",
+                "pose": "clutch",
+                "ease": "snap"
+              }
+            ]
+          },
+          "does": "the itch lands on my back and I fold over"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So we started trading, one word for one word.",
+      "place": "the park",
+      "see": "In the park the helmet kid points at his friend and his friend points back, both nodding",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin",
+            "rip": "grin"
+          },
+          "blocking": {
+            "blox": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "rip"
+            },
+            "rip": {
+              "at": [
+                1.9,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "blox"
+            }
+          },
+          "does": "I point at him and he points back"
+        },
+        {
+          "on": "trading",
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "rip",
+          "camera": "front",
+          "face": {
+            "blox": "grin",
+            "rip": "laugh"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "trading",
+                "pose": "point_accuse"
+              }
+            ],
+            "rip": [
+              {
+                "on": "trading",
+                "pose": "point_accuse"
+              }
+            ]
+          },
+          "does": "we both say the word at the same time"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Now the whole town owes each other exactly one scratch.",
+      "place": "the park",
+      "see": "A line of kids in the park each scratch the back of the kid in front of them",
+      "how": [
+        "whole",
+        "metaphor"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip",
+            "kid"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "happy",
+            "rip": "happy",
+            "kid": "happy"
+          },
+          "does": "a line of us stands there scratching each other's backs"
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "profile-left",
+          "face": {
+            "blox": "grin",
+            "rip": "grin"
+          },
+          "does": "I scratch his back while he scratches mine"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I have been saving mine for three whole days.",
+      "place": "the park",
+      "see": "The helmet kid holds one finger up in front of his visor, shaking with the effort",
+      "how": [
+        "insert",
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "determined"
+          },
+          "does": "I hold one finger up in front of my face"
+        },
+        {
+          "on": "days",
+          "frame": "medium",
+          "who": [
+            "blox"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "sweat"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": 0,
+                "loop": "shake"
+              }
+            ]
+          },
+          "does": "my whole arm shakes with the effort"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "What would you save your only scratch for?",
+      "place": "the park",
+      "see": "The helmet kid and his friend stand side by side and wave at the camera",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "blox",
+            "rip"
+          ],
+          "subject": "blox",
+          "camera": "front",
+          "face": {
+            "blox": "grin",
+            "rip": "grin"
+          },
+          "act": {
+            "blox": [
+              {
+                "on": "you",
+                "pose": "wave"
+              }
+            ],
+            "rip": [
+              {
+                "on": "you",
+                "pose": "wave"
+              }
+            ]
+          },
+          "does": "we both wave at the camera"
+        },
+        {
+          "on": "only",
+          "frame": "medium",
+          "who": [
+            "rip",
+            "blox"
+          ],
+          "does": "Rip recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}
