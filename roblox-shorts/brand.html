@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BloxTales brand</title>
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #0b0b0e }
+  canvas { position: fixed; inset: 0; display: block; width: 100%; height: 100% }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/engines/flat/node_modules/three/build/three.module.js", "three/addons/": "/engines/flat/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="art"></canvas>
+<script type="module">
+// The BloxTales channel art: the mascot (a classic 3D avatar in the reference motorcycle helmet) drawn by
+// the engine, then the identity's wordmark drawn on top. The look comes from
+// channels/bloxtales/brand/mascot.json (passed in as ?look=); nothing is decided here.
+import * as T from 'three'
+import { setThree } from './lib/blocky/core.js'
+import { Classic } from './lib/blocky/classic.js'
+
+setThree(T)   // the blocky look shares one three.js (core.js); the engine does this in a scene's create()
+
+// the type first: the wordmark must not be drawn with a fallback face
+const ttf = async (name, file) => { const f = new FontFace(name, `url(./fonts/${file})`); await f.load(); document.fonts.add(f) }
+await ttf('Lilita', 'LilitaOne-Regular.ttf')
+await ttf('Montserrat', 'Montserrat-SemiBold.ttf')
+
+const q = new URLSearchParams(location.search)
+const W = +q.get('w') || 800, H = +q.get('h') || 800, kind = q.get('kind') || 'avatar'
+const LOOK = JSON.parse(q.get('look') || '{}'), CH = LOOK.character ?? {}, BR = LOOK.brand ?? {}
+
+const renderer = new T.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, alpha: true, preserveDrawingBuffer: true })
+renderer.setPixelRatio(1); renderer.setSize(W, H, false)
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap
+renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12
+renderer.setClearColor(0x000000, 0)
+
+const scene = new T.Scene()
+// the room the gold mirrors: without an environment a metal renders black, not gold
+scene.environment = surface(); scene.environmentIntensity = 0.9
+
+// A dark studio to reflect: a soft warm light strip above, a cool one at the side, a black floor. Smooth
+// gradients, because the panels of a real room (RoomEnvironment) reflected in the visor as taped-on windows.
+function surface() {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 512
+  const g = c.getContext('2d'), sky = g.createLinearGradient(0, 0, 0, 512)
+  sky.addColorStop(0, '#4a5166'); sky.addColorStop(0.45, '#20232c'); sky.addColorStop(1, '#0a0a0c')
+  g.fillStyle = sky; g.fillRect(0, 0, 1024, 512)
+  const strip = (x, y, w, h, col) => { const gr = g.createRadialGradient(x + w / 2, y + h / 2, 0, x + w / 2, y + h / 2, w / 2); gr.addColorStop(0, col); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(x, y, w, h) }
+  strip(240, 60, 540, 160, 'rgba(255,244,220,0.8)')
+  strip(700, 120, 260, 200, 'rgba(255,196,110,0.35)')
+  strip(60, 180, 300, 240, 'rgba(120,150,255,0.22)')
+  const tex = new T.CanvasTexture(c); tex.mapping = T.EquirectangularReflectionMapping; tex.colorSpace = T.SRGBColorSpace
+  return new T.PMREMGenerator(renderer).fromEquirectangular(tex).texture
+}
+
+// the room: a warm key light, a gold rim from behind, a cool fill, a dark floor for the shadow
+document.body.style.background = kind === 'avatar'
+  ? 'radial-gradient(70% 70% at 50% 40%, #2b2c35 0%, #15151b 55%, #08080a 100%)'
+  : 'radial-gradient(60% 60% at 66% 38%, #2d2e38 0%, #16161c 55%, #08080a 100%)'
+
+const cam = new T.PerspectiveCamera(LOOK.frames?.[kind]?.fov ?? 26, W / H, 0.1, 100)
+scene.add(new T.HemisphereLight(0x9fb4d8, 0x120f0c, 0.5))
+const key = new T.DirectionalLight(0xfff2e2, 3.1); key.position.set(-4, 8, 7); key.castShadow = true
+key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0006
+Object.assign(key.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 1, far: 30 }); scene.add(key)
+const rim = new T.DirectionalLight(0xffc76a, 4.2); rim.position.set(6, 5, -7); scene.add(rim)
+const fill = new T.DirectionalLight(0x86a8ff, 0.8); fill.position.set(8, 2.5, 5); scene.add(fill)
+const floor = new T.Mesh(new T.PlaneGeometry(60, 60), new T.ShadowMaterial({ opacity: 0.5 }))
+floor.rotation.x = -Math.PI / 2; floor.position.y = 0.005; floor.receiveShadow = true; scene.add(floor)
+
+// the mascot, from the saved look
+const mascot = Classic({ ...CH })
+mascot.root.rotation.y = LOOK.turn ?? 0
+mascot.pose(LOOK.pose ?? {})
+mascot.root.traverse((o) => { if (o.isMesh) { o.castShadow = true } })
+scene.add(mascot.root)
+
+const F = LOOK.frames?.[kind] ?? { y: 2.6, d: 12, fov: 26, x: 0 }
+cam.fov = F.fov; cam.updateProjectionMatrix()
+mascot.root.position.x = F.x ?? 0
+cam.position.set(0, F.y, F.d)
+cam.lookAt(0, F.y, 0)
+renderer.render(scene, cam)
+
+// ---- the identity, drawn over the picture
+const cv = document.getElementById('art'), g = cv.getContext('2d')
+cv.width = W; cv.height = H
+const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
+const GOLD = hex(BR.gold ?? '#c9a464')
+const goldFill = (y0, y1) => { const gr = g.createLinearGradient(0, y0, 0, y1); gr.addColorStop(0, 'rgb(248,228,182)'); gr.addColorStop(0.45, 'rgb(201,164,100)'); gr.addColorStop(1, 'rgb(140,104,52)'); return gr }
+const text = (s, x, y, size, font, fill, { track = 0, weight = 400, align = 'left' } = {}) => {
+  g.save(); g.font = `${weight} ${size}px ${font}`; g.textAlign = align; g.textBaseline = 'alphabetic'
+  g.letterSpacing = `${track}px`; g.fillStyle = fill; g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = size * 0.22; g.shadowOffsetY = size * 0.05
+  g.fillText(s, x, y); g.restore()
+}
+const wordmark = (x, y, size, align = 'left') => {
+  g.save(); g.font = `${size}px Lilita`; g.letterSpacing = `${-size * 0.02}px`
+  const [a, b] = BR.word ?? ['BLOX', 'TALES'], wa = g.measureText(a + ' ').width, tot = wa + g.measureText(b).width
+  let left = align === 'center' ? x - tot / 2 : x
+  g.textAlign = 'left'; g.textBaseline = 'alphabetic'
+  g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = size * 0.3; g.shadowOffsetY = size * 0.06
+  g.fillStyle = '#f6f6f8'; g.fillText(a, left, y)
+  g.fillStyle = goldFill(y - size * 0.78, y + size * 0.1); g.fillText(b, left + wa, y)
+  g.restore(); return tot
+}
+const rule = (x, y, w) => { const gr = g.createLinearGradient(x, 0, x + w, 0); gr.addColorStop(0, 'rgb(201,164,100)'); gr.addColorStop(1, 'rgba(201,164,100,0)'); g.fillStyle = gr; g.fillRect(x, y, w, Math.max(2, w * 0.012)) }
+
+const WHITE = 'rgba(246,246,250,0.72)'
+if (kind === 'avatar') {
+  // a channel avatar is cropped to a circle: the helmet alone, so nothing important sits in the corners
+  const r = W * 0.5, gr = g.createRadialGradient(W / 2, H * 0.52, r * 0.25, W / 2, H * 0.52, r * 1.15)
+  gr.addColorStop(0, 'rgba(201,164,100,0.14)'); gr.addColorStop(1, 'rgba(201,164,100,0)')
+  g.fillStyle = gr; g.fillRect(0, 0, W, H)
+} else if (kind === 'banner') {
+  // the text has to stay inside YouTube's 1546 x 423 safe band (banner.json: "safe area")
+  const x = 560, mid = H / 2
+  rule(x, mid - 176, 190)
+  wordmark(x, mid + 46, 132)
+  text(BR.tagline ?? 'IN THIS WORLD…', x + 6, mid + 118, 40, 'Montserrat', WHITE, { track: 7, weight: 600 })
+  text("A RULE, PLAYED STRAIGHT", x + 6, mid + 160, 19, 'Montserrat', 'rgba(246,246,250,0.4)', { track: 6, weight: 600 })
+} else if (kind === 'thumbnail') {
+  rule(70, H - 176, 150)
+  wordmark(70, H - 92, 104)
+  text(BR.tagline ?? 'IN THIS WORLD…', 76, H - 44, 30, 'Montserrat', WHITE, { track: 5, weight: 600 })
+} else if (kind === 'watermark') {
+  // a 150 px corner mark: a badge, because the helmet would be a blob at this size; stays inside a circle crop
+  g.fillStyle = 'rgba(12,12,15,0.92)'; g.beginPath(); g.roundRect(9, 9, W - 18, H - 18, W * 0.22); g.fill()
+  g.strokeStyle = goldFill(4, H - 4); g.lineWidth = Math.max(3, W * 0.027); g.stroke()
+  g.font = `${W * 0.42}px Lilita`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = goldFill(0, H)
+  g.fillText('BT', W / 2, H * 0.54)
+}
+
+window.READY = true
+</script>
+</body>
+</html>

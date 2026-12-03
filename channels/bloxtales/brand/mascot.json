@@ -1,0 +1,72 @@
+{
+  "name": "BloxTales mascot",
+  "engine": "roblox-shorts 3.8 (the 3D engine already in this repo), classic avatar",
+  "character": {
+    "name": "BloxTales",
+    "skin": "#e3b489",
+    "body": "normal",
+    "top": {
+      "kind": "jacket",
+      "color": "#1b1d24",
+      "inner": "#e8452c",
+      "print": "none"
+    },
+    "pants": {
+      "kind": "plain",
+      "color": "#2a2e3a",
+      "shoes": "sneakers",
+      "sole": "#1b1d24"
+    },
+    "hair": {
+      "style": "none"
+    },
+    "wear": [
+      [
+        "motohelmet",
+        "#141416",
+        "#c9a464"
+      ]
+    ],
+    "face": "cool"
+  },
+  "turn": 0.45,
+  "pose": {
+    "armL": [
+      4,
+      7
+    ],
+    "armR": [
+      4,
+      7
+    ]
+  },
+  "frames": {
+    "avatar": {
+      "y": 4.5,
+      "d": 6.2,
+      "fov": 26,
+      "x": 0
+    },
+    "banner": {
+      "y": 3.7,
+      "d": 12,
+      "fov": 26,
+      "x": 2.2
+    },
+    "thumbnail": {
+      "y": 3.7,
+      "d": 10.4,
+      "fov": 26,
+      "x": 1.7
+    }
+  },
+  "brand": {
+    "word": [
+      "BLOX",
+      "TALES"
+    ],
+    "tagline": "IN THIS WORLD…",
+    "gold": "#c9a464",
+    "ground": "#0b0b0e"
+  }
+}
