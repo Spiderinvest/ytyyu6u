@@ -495,3 +495,630 @@ FLICKER: 4 blinking frame(s), at 29.97-30s, 30.4s, 31.53s (out/flicker.json). Lo
 The video is here: /workspace/chats/9d85714d2b58edf48d9c6c30/roblox-shorts/out/video.mp4
 [2026-12-03T11:09:48Z] DONE 2026-12-03-every-step -> /workspace/chats/9d85714d2b58edf48d9c6c30/channels/bloxtales/episodes/2026-12-03-every-step/out/video.mp4 (12M)
 [2026-12-03T11:09:48Z] queue finished
+[2026-12-03T20:58:05Z] START 2026-12-07-the-itch
+[2026-12-03T20:58:05Z] voice 2026-12-07-the-itch
+cached  1/15: In this world, nobody can scratch an itch. Not once, not eve
+cached  2/15: Not until somebody else says the word out loud, standing rig
+cached  3/15: Mine started on my nose, right in the middle of the street.
+cached  4/15: I held it for ten whole seconds, counting them in my head.
+cached  5/15: Then my whole body joined in at once.
+cached  6/15: I asked my friend to say it. He said no.
+cached  7/15: The teacher said the word was banned in class, for everyone.
+cached  8/15: So thirty kids sat there, twitching at their desks.
+cached  9/15: Then the quiet kid at the back said it by accident.
+cached  10/15: Everyone scratched at once. Best sound ever.
+cached  11/15: But the word only works once on each person, ever.
+cached  12/15: So we started trading, one word for one word.
+cached  13/15: Now the whole town owes each other exactly one scratch.
+cached  14/15: I have been saving mine for three whole days.
+cached  15/15: What would you save your only scratch for?
+Done: voice/voice.mp3 (38.8s, 235 words a minute) voice/timing.json (15 lines) and voice/mouth.json (lip-sync). Provider: free, voice: en-US-AnaNeural.
+[2026-12-03T20:58:06Z] plan 2026-12-07-the-itch
+fitted the shots to the voice (story.json updated):
+  line 1: added a shot of blox on "once" (the line is 3.8 s: about one cut a second)
+  line 2: added a shot of blox on "right" (the line is 3.4 s: about one cut a second)
+  line 5: dropped the shot on "body" (too close to the cut before it or the end of the line)
+  line 5: added a shot of blox on "joined" (the line is 1.9 s: about one cut a second)
+  line 10: added a shot of blox on "once" (the line is 2.8 s: about one cut a second)
+  line 15: added a shot of blox on "only" (the line is 1.9 s: about one cut a second)
+faces: blox = squint-teeth (casual); rip = brow (casual); teach = dots-cute (casual); kid = wonder-plain (casual, shy)
+wrote scenes/story.js from the plan (15 lines, 33 shots, 4 people, 3 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.
+[2026-12-03T20:58:06Z] render 2026-12-07-the-itch at 720p
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+MOVED: walker8 was inside a prop in line 1; moved to a clear spot (-13.8, -20.9)
+MOVED: walker12 was inside a prop in line 1; moved to a clear spot (60.5, -19.6)
+places: first video in the history
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checking every frame before drawing (nothing is drawn yet; usually under 2 minutes)...
+MOVED: walker10 was inside a prop in line 1; moved to a clear spot (-16.2, -23.6)
+MOVED: walker8 was inside a prop in line 2; moved to a clear spot (-7.2, -19.1)
+MOVED: walker12 was inside a prop in line 2; moved to a clear spot (42.8, -20.4)
+MOVED: walker4 was inside a prop in line 2; moved to a clear spot (-68.5, -20.4)
+MOVED: walker5 was inside a prop in line 2; moved to a clear spot (-116.3, 20.9)
+MOVED: walker14 was inside a prop in line 2; moved to a clear spot (3.4, -22.6)
+MOVED: walker10 was inside a prop in line 2; moved to a clear spot (-7.8, -23.5)
+MOVED: walker10 was inside a prop in line 3; moved to a clear spot (-12.5, -23.5)
+MOVED: walker18 was inside a prop in line 3; moved to a clear spot (80.8, -22.6)
+MOVED: walker12 was inside a prop in line 3; moved to a clear spot (25.8, -20.4)
+MOVED: walker8 was inside a prop in line 3; moved to a clear spot (-27.4, -20.4)
+MOVED: walker8 was inside a prop in line 4; moved to a clear spot (-27.4, -20.9)
+MOVED: walker12 was inside a prop in line 4; moved to a clear spot (20.5, -20.9)
+checking 26%MOVED: walker14 was inside a prop in line 4; moved to a clear spot (17.4, -24.0)
+MOVED: walker10 was inside a prop in line 4; moved to a clear spot (-27.5, -22.6)
+MOVED: walker6 was inside a prop in line 4; moved to a clear spot (-96.7, -24.1)
+MOVED: walker5 was inside a prop in line 4; moved to a clear spot (-115.7, 20.7)
+MOVED: walker0 was inside a prop in line 5; moved to a clear spot (-137.5, -21.4)
+MOVED: walker8 was inside a prop in line 5; moved to a clear spot (-13.7, -20.4)
+MOVED: walker14 was inside a prop in line 5; moved to a clear spot (32.4, -22.6)
+MOVED: walker8 was inside a prop in line 6; moved to a clear spot (-13.8, -20.9)
+MOVED: walker14 was inside a prop in line 6; moved to a clear spot (32.3, -23.7)
+MOVED: walker18 was inside a prop in line 6; moved to a clear spot (77.2, -23.6)
+MOVED: walker12 was inside a prop in line 6; moved to a clear spot (3.5, -20.4)
+MOVED: walker10 was inside a prop in line 6; moved to a clear spot (-16.2, -23.6)
+MOVED: walker9 was inside a prop in line 6; moved to a clear spot (-56.1, 21.4)
+MOVED: walker0 was inside a prop in line 6; moved to a clear spot (-134.0, -19.1)
+MOVED: blox was inside a prop in line 7; moved to a clear spot (-7048.7, -19.5)
+MOVED: walker8 was inside a prop in line 7; moved to a clear spot (-7.2, -20.4)
+MOVED: walker9 was inside a prop in line 7; moved to a clear spot (-59.5, 20.4)
+MOVED: walker6 was inside a prop in line 7; moved to a clear spot (-68.3, -22.6)
+MOVED: walker10 was inside a prop in line 7; moved to a clear spot (-7.7, -23.5)
+MOVED: walker14 was inside a prop in line 7; moved to a clear spot (52.2, -23.6)
+MOVED: walker12 was inside a prop in line 7; moved to a clear spot (13.7, -21.4)
+MOVED: walker13 was inside a prop in line 7; moved to a clear spot (1.3, 21.3)
+MOVED: walker10 was inside a prop in line 8; moved to a clear spot (-10.3, -23.5)
+MOVED: walker12 was inside a prop in line 8; moved to a clear spot (13.7, -21.7)
+MOVED: walker13 was inside a prop in line 8; moved to a clear spot (1.5, 21.5)
+MOVED: walker14 was inside a prop in line 8; moved to a clear spot (52.2, -24.2)
+checking 52%MOVED: walker7 was inside a prop in line 8; moved to a clear spot (-113.0, 23.6)
+MOVED: blox was inside a prop in line 9; moved to a clear spot (-7048.7, -20.1)
+MOVED: walker12 was inside a prop in line 9; moved to a clear spot (25.9, -20.9)
+MOVED: walker8 was inside a prop in line 9; moved to a clear spot (-27.4, -20.9)
+MOVED: walker10 was inside a prop in line 9; moved to a clear spot (-27.4, -23.8)
+MOVED: walker10 was inside a prop in line 10; moved to a clear spot (-27.3, -23.1)
+MOVED: walker12 was inside a prop in line 10; moved to a clear spot (32.3, -21.5)
+MOVED: blox was inside a prop in line 10; moved to a clear spot (-7048.8, -19.0)
+MOVED: walker6 was inside a prop in line 10; moved to a clear spot (-93.6, -22.6)
+MOVED: walker14 was inside a prop in line 10; moved to a clear spot (42.8, -22.6)
+MOVED: walker14 was inside a prop in line 11; moved to a clear spot (32.2, -23.1)
+MOVED: walker7 was inside a prop in line 11; moved to a clear spot (-116.3, 22.6)
+MOVED: walker10 was inside a prop in line 11; moved to a clear spot (-16.3, -24.7)
+MOVED: walker8 was inside a prop in line 11; moved to a clear spot (-13.7, -20.2)
+MOVED: walker15 was inside a prop in line 11; moved to a clear spot (1.3, 23.5)
+MOVED: walker12 was inside a prop in line 11; moved to a clear spot (52.1, -21.4)
+MOVED: walker8 was inside a prop in line 12; moved to a clear spot (-6.9, -19.8)
+MOVED: walker12 was inside a prop in line 12; moved to a clear spot (51.9, -21.5)
+checking 77%MOVED: walker8 was inside a prop in line 13; moved to a clear spot (-7.2, -19.3)
+MOVED: walker12 was inside a prop in line 13; moved to a clear spot (60.4, -20.4)
+MOVED: walker10 was inside a prop in line 13; moved to a clear spot (-12.6, -24.7)
+MOVED: walker14 was inside a prop in line 14; moved to a clear spot (3.4, -22.6)
+MOVED: walker14 was inside a prop in line 15; moved to a clear spot (3.3, -23.1)
+MOVED: walker12 was inside a prop in line 15; moved to a clear spot (42.8, -20.4)
+MOVED: walker10 was inside a prop in line 15; moved to a clear spot (-27.5, -23.6)
+MOVED: walker4 was inside a prop in line 15; moved to a clear spot (-68.5, -20.5)
+MOVED: walker18 was inside a prop in line 15; moved to a clear spot (80.8, -22.6)
+MOVED: walker5 was inside a prop in line 15; moved to a clear spot (-113.6, 20.7)
+MOVED: walker8 was inside a prop in line 15; moved to a clear spot (-27.4, -19.3)
+checking 100%checked 1163 frames in 262 s: 373 frame(s) with notes (listed at the end)
+
+PACE NOTES (the video is still made; --strict refuses):
+PLAN: line 8 shot 1 plans "blox" in the picture ("the whole class shakes at their desks"), but blox is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 9 shot 2 plans "blox" in the picture ("every head in the room turns to him"), but blox is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 9 shot 2 plans "teach" in the picture ("every head in the room turns to him"), but teach is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+[page] STAB 3.90s shot 1:0:: POP: vehicle icecream vanished mid-shot
+[page] STAB 3.90s shot 1:0:: POP: vehicle icecream vanished mid-shot
+[page] STAB 3.90s shot 1:0:: POP: vehicle sedan vanished mid-shot
+[page] STAB 3.90s shot 1:0:: POP: vehicle icecream vanished mid-shot
+[page] STAB 11.63s shot 3:1:: POP: vehicle suv vanished mid-shot
+[page] STAB 11.63s shot 3:1:: POP: vehicle pickup vanished mid-shot
+[page] STAB 11.63s shot 3:1:: POP: vehicle pickup vanished mid-shot
+[page] STAB 11.63s shot 3:1:: POP: vehicle ev vanished mid-shot
+[page] STAB 19.40s shot 6:1:: POP: vehicle sedan vanished mid-shot
+[page] STAB 19.40s shot 6:1:: JUMP: person npc2 (crowd) moved 7080.63 studs in one frame
+[page] STAB 19.40s shot 6:1:: JUMP: person npc4 (crowd) moved 7025.39 studs in one frame
+[page] STAB 19.40s shot 6:1:: JUMP: person npc6 (crowd) moved 7040.53 studs in one frame
+[page] STAB 27.17s shot 10:0:: JUMP: person npc4 (crowd) moved 7025.39 studs in one frame
+[page] STAB 27.17s shot 10:0:: JUMP: person npc6 (crowd) moved 7040.53 studs in one frame
+ESTIMATE (first guess): about 1.8 hours from now to finish this 39 s video on this computer (3.0 s a frame, no graphics card). For a quick look first: node render.mjs video --draft (half the frames, half the time).
+brightness: 95 of 255 (the playbook's daylight is about 110+)
+rendering 0%  (0s of 39s)   [page] STAB 0.10s shot 0:0:: JUMP: person npc8s1 turned 132 degrees in one frame
+[page] STAB 0.60s shot 0:0:: POP: person npc7s2 vanished mid-shot
+rendering 3%  (1s of 39s)   rendering 5%  (2s of 39s, about 64 min left)   
+ESTIMATE: about 62 minutes from now to finish (measured on the first 3 s drawn: 0.3 frames a second).
+rendering 8%  (3s of 39s, about 71 min left)   [page] STAB 3.23s shot 0:2:: POP: person npc7s2 vanished mid-shot
+[page] STAB 3.77s shot 0:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 3.77s shot 0:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 3.87s shot 1:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 3.87s shot 1:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 3.97s shot 1:0:: POP: person walker10 (crowd) vanished mid-shot
+[page] STAB 3.97s shot 1:0:: POP: scenery House_Stone vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 10%  (4s of 39s, about 70 min left)   rendering 13%  (5s of 39s, about 71 min left)   [page] STAB 5.10s shot 1:1:: POP: scenery House_Stone vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 15%  (6s of 39s, about 71 min left)   rendering 18%  (7s of 39s, about 67 min left)   [page] STAB 7.33s shot 2:0:: POP: scenery House_Stone vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 7.33s shot 2:0:: POP: scenery House_Trim vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 21%  (8s of 39s, about 63 min left)   rendering 23%  (9s of 39s, about 59 min left)   rendering 26%  (10s of 39s, about 56 min left)   [page] STAB 10.80s shot 3:1:: POP: person walker14 (crowd) vanished mid-shot
+[page] STAB 11.00s shot 3:1:: POP: person npc7s2 vanished mid-shot
+rendering 28%  (11s of 39s, about 55 min left)   rendering 31%  (12s of 39s, about 55 min left)   [page] STAB 12.53s shot 4:0:: POP: scenery House_Trim vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 12.63s shot 4:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 12.83s shot 4:0:: POP: scenery Mesh vanished mid-shot
+rendering 34%  (13s of 39s, about 52 min left)   [page] STAB 13.47s shot 4:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 13.60s shot 4:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 13.60s shot 4:1:: POP: scenery Mesh vanished mid-shot
+rendering 36%  (14s of 39s, about 49 min left)   [page] STAB 14.10s shot 4:1:: POP: person npc7s2 vanished mid-shot
+[page] STAB 14.37s shot 5:0:: POP: person npc0s0 vanished mid-shot
+[page] STAB 14.40s shot 5:0:: POP: scenery House_Stone vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 14.57s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.57s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.60s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.60s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.70s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.93s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.93s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.93s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 14.93s shot 5:0:: POP: scenery Mesh vanished mid-shot
+rendering 39%  (15s of 39s, about 46 min left)   [page] STAB 15.03s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 15.10s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 15.37s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 15.63s shot 5:0:: POP: scenery Mesh vanished mid-shot
+rendering 41%  (16s of 39s, about 42 min left)   [page] STAB 16.80s shot 6:0:: JUMP: person npc2 (crowd) moved 7080.61 studs in one frame
+[page] STAB 16.80s shot 6:0:: JUMP: person npc4 (crowd) moved 7025.36 studs in one frame
+[page] STAB 16.80s shot 6:0:: JUMP: person npc6 (crowd) moved 7040.54 studs in one frame
+rendering 44%  (17s of 39s, about 40 min left)   [page] STAB 17.17s shot 6:0:: JUMP: person blox moved 2.11 studs in one frame
+[page] STAB 17.17s shot 6:0:: JUMP: person blox turned 129 degrees in one frame
+[page] STAB 17.17s shot 6:0:: JUMP: person teach moved 1.69 studs in one frame
+[page] STAB 17.23s shot 6:0:: JUMP: person blox moved 0.86 studs in one frame
+[page] STAB 17.47s shot 6:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 17.80s shot 6:1:: JUMP: person blox moved 1.21 studs in one frame
+[page] STAB 17.80s shot 6:1:: JUMP: person npc2 (crowd) moved 7080.63 studs in one frame
+[page] STAB 17.80s shot 6:1:: JUMP: person npc4 (crowd) moved 7025.37 studs in one frame
+[page] STAB 17.80s shot 6:1:: JUMP: person npc6 (crowd) moved 7040.54 studs in one frame
+[page] STAB 17.87s shot 6:1:: JUMP: person blox moved 1.19 studs in one frame
+rendering 46%  (18s of 39s, about 39 min left)   [page] STAB 18.07s shot 6:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 18.07s shot 6:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 18.10s shot 6:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 18.80s shot 6:1:: POP: person npc7s2 vanished mid-shot
+[page] STAB 18.97s shot 6:1:: POP: scenery Mesh vanished mid-shot
+rendering 49%  (19s of 39s, about 36 min left)   [page] STAB 19.50s shot 7:0:: JUMP: person walker14 (crowd) moved 1.15 studs in one frame
+[page] STAB 19.53s shot 7:0:: JUMP: person npc2 (crowd) moved 7080.63 studs in one frame
+[page] STAB 19.53s shot 7:0:: JUMP: person npc4 (crowd) moved 7025.39 studs in one frame
+[page] STAB 19.53s shot 7:0:: JUMP: person npc6 (crowd) moved 7040.53 studs in one frame
+rendering 52%  (20s of 39s, about 34 min left)   [page] STAB 20.17s shot 7:0:: JUMP: the camera moved 1.01 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 20.80s shot 7:1:: JUMP: person npc6 (crowd) moved 7040.52 studs in one frame
+rendering 54%  (21s of 39s, about 31 min left)   [page] STAB 21.43s shot 7:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 21.43s shot 7:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 57%  (22s of 39s, about 28 min left)   [page] STAB 22.03s shot 8:0:: JUMP: person blox moved 1.54 studs in one frame
+[page] STAB 22.03s shot 8:0:: JUMP: person npc6 (crowd) moved 7040.51 studs in one frame
+[page] STAB 22.10s shot 8:0:: JUMP: person blox moved 0.86 studs in one frame
+[page] STAB 22.20s shot 8:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 22.23s shot 8:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 22.30s shot 8:0:: JUMP: person npc9s1 turned 36 degrees in one frame
+[page] STAB 22.33s shot 8:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 22.53s shot 8:0:: JUMP: person walker19 (crowd) moved 1.41 studs in one frame
+rendering 59%  (23s of 39s, about 25 min left)   [page] STAB 23.60s shot 8:1:: JUMP: person npc2 (crowd) moved 7080.57 studs in one frame
+[page] STAB 23.60s shot 8:1:: JUMP: person npc4 (crowd) moved 7025.43 studs in one frame
+[page] STAB 23.60s shot 8:1:: JUMP: person npc6 (crowd) moved 7040.51 studs in one frame
+[page] STAB 23.70s shot 8:1:: JUMP: person walker8 (crowd) moved 1.15 studs in one frame
+rendering 62%  (24s of 39s, about 25 min left)   [page] STAB 24.40s shot 9:0:: JUMP: person npc2 (crowd) moved 7080.57 studs in one frame
+[page] STAB 24.40s shot 9:0:: JUMP: person npc4 (crowd) moved 7025.42 studs in one frame
+[page] STAB 24.40s shot 9:0:: JUMP: person npc6 (crowd) moved 7040.52 studs in one frame
+[page] STAB 24.73s shot 9:0:: JUMP: person blox moved 1.33 studs in one frame
+[page] STAB 24.73s shot 9:0:: JUMP: the camera moved 1.31 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 64%  (25s of 39s, about 26 min left)   [page] STAB 25.03s shot 9:0:: JUMP: person blox moved 1.68 studs in one frame
+[page] STAB 25.03s shot 9:0:: JUMP: the camera moved 1.28 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 25.07s shot 9:0:: JUMP: person blox moved 1.20 studs in one frame
+[page] STAB 25.07s shot 9:0:: JUMP: the camera moved 1.41 studs in one frame (inside a shot: everyone on screen seems to jump)
+[2026-12-03T21:48:00Z] START 2026-12-07-the-itch
+[2026-12-03T21:48:00Z] voice 2026-12-07-the-itch
+cached  1/15: In this world, nobody can scratch an itch. Not once, not eve
+cached  2/15: Not until somebody else says the word out loud, standing rig
+cached  3/15: Mine started on my nose, right in the middle of the street.
+cached  4/15: I held it for ten whole seconds, counting them in my head.
+cached  5/15: Then my whole body joined in at once.
+cached  6/15: I asked my friend to say it. He said no.
+cached  7/15: The teacher said the word was banned in class, for everyone.
+cached  8/15: So thirty kids sat there, twitching at their desks.
+cached  9/15: Then the quiet kid at the back said it by accident.
+cached  10/15: Everyone scratched at once. Best sound ever.
+cached  11/15: But the word only works once on each person, ever.
+cached  12/15: So we started trading, one word for one word.
+cached  13/15: Now the whole town owes each other exactly one scratch.
+cached  14/15: I have been saving mine for three whole days.
+cached  15/15: What would you save your only scratch for?
+Done: voice/voice.mp3 (38.8s, 235 words a minute) voice/timing.json (15 lines) and voice/mouth.json (lip-sync). Provider: free, voice: en-US-AnaNeural.
+[2026-12-03T21:48:00Z] plan 2026-12-07-the-itch
+fitted the shots to the voice (story.json updated):
+  line 1: added a shot of blox on "once" (the line is 3.8 s: about one cut a second)
+  line 2: added a shot of blox on "right" (the line is 3.4 s: about one cut a second)
+  line 5: dropped the shot on "body" (too close to the cut before it or the end of the line)
+  line 5: added a shot of blox on "joined" (the line is 1.9 s: about one cut a second)
+  line 10: added a shot of blox on "once" (the line is 2.8 s: about one cut a second)
+  line 15: added a shot of blox on "only" (the line is 1.9 s: about one cut a second)
+faces: blox = squint-teeth (casual); rip = brow (casual); teach = dots-cute (casual); kid = wonder-plain (casual, shy)
+wrote scenes/story.js from the plan (15 lines, 33 shots, 4 people, 3 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.
+[2026-12-03T21:48:01Z] render 2026-12-07-the-itch at 720p
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+MOVED: walker8 was inside a prop in line 1; moved to a clear spot (-13.8, -20.9)
+MOVED: walker12 was inside a prop in line 1; moved to a clear spot (60.5, -19.6)
+places: first video in the history
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checked: nothing the check depends on changed since the last clean check, so it is skipped
+carrying on from 24s (the earlier part is already drawn)        
+MOVED: walker10 was inside a prop in line 10; moved to a clear spot (-27.3, -23.1)
+MOVED: walker12 was inside a prop in line 10; moved to a clear spot (32.3, -21.5)
+[page] STAB 24.40s shot 9:0:: JUMP: person npc2 (crowd) moved 7080.57 studs in one frame
+[page] STAB 24.40s shot 9:0:: JUMP: person npc4 (crowd) moved 7025.42 studs in one frame
+[page] STAB 24.40s shot 9:0:: JUMP: person npc6 (crowd) moved 7040.52 studs in one frame
+MOVED: blox was inside a prop in line 10; moved to a clear spot (-7048.8, -19.0)
+[page] STAB 24.57s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.57s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.70s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.70s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.73s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.73s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.73s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.73s shot 9:0:: JUMP: person blox moved 1.33 studs in one frame
+[page] STAB 24.73s shot 9:0:: JUMP: the camera moved 1.31 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 24.77s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.77s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.77s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.77s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 24.77s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.00s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 64%  (25s of 39s)   [page] STAB 25.03s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.03s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.03s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.03s shot 9:0:: JUMP: person blox moved 1.68 studs in one frame
+[page] STAB 25.03s shot 9:0:: JUMP: the camera moved 1.28 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 25.07s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.07s shot 9:0:: JUMP: person blox moved 1.20 studs in one frame
+[page] STAB 25.07s shot 9:0:: JUMP: the camera moved 1.41 studs in one frame (inside a shot: everyone on screen seems to jump)
+MOVED: walker6 was inside a prop in line 10; moved to a clear spot (-93.6, -22.6)
+[page] STAB 25.13s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.13s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.13s shot 9:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 25.23s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.23s shot 9:1:: JUMP: person blox moved 1.56 studs in one frame
+[page] STAB 25.23s shot 9:1:: JUMP: person npc2 (crowd) moved 7080.56 studs in one frame
+[page] STAB 25.23s shot 9:1:: JUMP: person npc4 (crowd) moved 7025.41 studs in one frame
+[page] STAB 25.23s shot 9:1:: JUMP: person npc6 (crowd) moved 7040.52 studs in one frame
+[page] STAB 25.27s shot 9:1:: JUMP: person blox moved 1.51 studs in one frame
+[page] STAB 25.43s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.53s shot 9:1:: POP: scenery Mesh vanished mid-shot
+MOVED: walker14 was inside a prop in line 10; moved to a clear spot (42.8, -22.6)
+[page] STAB 25.57s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.60s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.60s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.67s shot 9:1:: POP: person walker14 (crowd) vanished mid-shot
+[page] STAB 25.67s shot 9:1:: POP: scenery House_Stone vanished mid-shot
+[page] STAB 25.77s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 25.83s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 26.00s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 26.00s shot 9:1:: JUMP: the camera moved 0.70 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 67%  (26s of 39s)   [page] STAB 26.03s shot 9:1:: JUMP: person npc8s1 moved 2.39 studs in one frame
+[page] STAB 26.10s shot 9:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 26.50s shot 9:1:: JUMP: person npc8s0 turned 96 degrees in one frame
+[page] STAB 26.57s shot 9:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 26.60s shot 9:2:: POP: person npc7s2 vanished mid-shot
+[page] STAB 26.60s shot 9:2:: JUMP: person blox moved 1.28 studs in one frame
+[page] STAB 26.60s shot 9:2:: JUMP: person npc4 (crowd) moved 7025.39 studs in one frame
+[page] STAB 26.60s shot 9:2:: JUMP: person npc6 (crowd) moved 7040.53 studs in one frame
+[page] STAB 26.60s shot 9:2:: JUMP: the camera moved 1.19 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 26.63s shot 9:2:: JUMP: person blox moved 1.31 studs in one frame
+[page] STAB 26.63s shot 9:2:: JUMP: the camera moved 1.79 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 26.93s shot 9:2:: JUMP: person npc9s2 turned 142 degrees in one frame
+rendering 70%  (27s of 39s, about 31 min left)   MOVED: walker14 was inside a prop in line 11; moved to a clear spot (32.2, -23.1)
+[page] STAB 27.17s shot 10:0:: JUMP: person npc4 (crowd) moved 7025.39 studs in one frame
+[page] STAB 27.17s shot 10:0:: JUMP: person npc6 (crowd) moved 7040.53 studs in one frame
+MOVED: walker7 was inside a prop in line 11; moved to a clear spot (-116.3, 22.6)
+[page] STAB 27.50s shot 10:0:: POP: person npc0s0 vanished mid-shot
+MOVED: walker10 was inside a prop in line 11; moved to a clear spot (-16.3, -24.7)
+MOVED: walker8 was inside a prop in line 11; moved to a clear spot (-13.7, -20.2)
+rendering 72%  (28s of 39s, about 25 min left)   MOVED: walker15 was inside a prop in line 11; moved to a clear spot (1.3, 23.5)
+[page] STAB 28.20s shot 10:0:: POP: person walker10 (crowd) vanished mid-shot
+[page] STAB 28.57s shot 10:1:: JUMP: person walker1 (crowd) moved 1.30 studs in one frame
+[page] STAB 28.57s shot 10:1:: JUMP: person walker3 (crowd) moved 1.30 studs in one frame
+[page] STAB 28.60s shot 10:1:: JUMP: person npc2 (crowd) moved 7080.60 studs in one frame
+[page] STAB 28.60s shot 10:1:: JUMP: person npc4 (crowd) moved 7025.37 studs in one frame
+[page] STAB 28.83s shot 10:1:: POP: person npc5s0 vanished mid-shot
+[page] STAB 28.83s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.83s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.83s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.83s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.90s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.90s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.97s shot 10:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 28.97s shot 10:1:: POP: scenery Mesh vanished mid-shot
+rendering 75%  (29s of 39s, about 22 min left)   MOVED: walker12 was inside a prop in line 11; moved to a clear spot (52.1, -21.4)
+MOVED: walker8 was inside a prop in line 12; moved to a clear spot (-6.9, -19.8)
+MOVED: walker12 was inside a prop in line 12; moved to a clear spot (51.9, -21.5)
+[page] STAB 29.63s shot 11:0:: JUMP: person blox moved 1.90 studs in one frame
+[page] STAB 29.63s shot 11:0:: JUMP: person rip moved 1.74 studs in one frame
+rendering 77%  (30s of 39s, about 18 min left)   rendering 80%  (31s of 39s, about 15 min left)   MOVED: walker8 was inside a prop in line 13; moved to a clear spot (-7.2, -19.3)
+rendering 83%  (32s of 39s, about 13 min left)   MOVED: walker12 was inside a prop in line 13; moved to a clear spot (60.4, -20.4)
+rendering 85%  (33s of 39s, about 10 min left)   MOVED: walker10 was inside a prop in line 13; moved to a clear spot (-12.6, -24.7)
+[page] STAB 33.73s shot 12:1:: JUMP: person rip moved 1.20 studs in one frame
+[page] STAB 33.73s shot 12:1:: JUMP: person kid moved 1.20 studs in one frame
+[page] STAB 33.87s shot 12:1:: JUMP: person rip moved 1.22 studs in one frame
+[page] STAB 33.87s shot 12:1:: JUMP: person kid moved 1.22 studs in one frame
+[page] STAB 33.90s shot 12:1:: JUMP: person rip moved 1.08 studs in one frame
+[page] STAB 33.90s shot 12:1:: JUMP: person kid moved 1.08 studs in one frame
+rendering 88%  (34s of 39s, about 8 min left)   rendering 90%  (35s of 39s, about 6 min left)   MOVED: walker14 was inside a prop in line 14; moved to a clear spot (3.4, -22.6)
+rendering 93%  (36s of 39s, about 4 min left)   MOVED: walker14 was inside a prop in line 15; moved to a clear spot (3.3, -23.1)
+MOVED: walker12 was inside a prop in line 15; moved to a clear spot (42.8, -20.4)
+MOVED: walker10 was inside a prop in line 15; moved to a clear spot (-27.5, -23.6)
+MOVED: walker4 was inside a prop in line 15; moved to a clear spot (-68.5, -20.5)
+rendering 95%  (37s of 39s, about 3 min left)   MOVED: walker18 was inside a prop in line 15; moved to a clear spot (80.8, -22.6)
+MOVED: walker5 was inside a prop in line 15; moved to a clear spot (-113.6, 20.7)
+MOVED: walker8 was inside a prop in line 15; moved to a clear spot (-27.4, -19.3)
+rendering 98%  (38s of 39s, about 1 min left)   
+NOTES (7): the video was made; these moments may not read well (out/problems.txt). Fix the ones that matter in one pass, check each with: node render.mjs line <n>
+  line 10, 24.40-24.70 s: SEAT: npc2 sits beside the seat, not on it; SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it
+  line 10, 24.70-24.73 s: SEAT: npc2 sits beside the seat, not on it; SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it; CLIP: blox stands inside the world (the pupil-table-1eebd1 at x -7046.0, z -20.7): in story.json, use another place or frame for this shot
+  line 10, 24.73-26.53 s: SEAT: npc2 sits beside the seat, not on it; SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it
+  line 10, 26.60-26.63 s: READ: blox's face can't be read: the camera sees their back; SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it
+  line 10, 26.63-27.13 s: SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it
+  line 11, 27.17-28.53 s: SEAT: npc4 sits beside the seat, not on it; SEAT: npc6 sits beside the seat, not on it
+  line 11, 28.60-29.57 s: SEAT: npc2 sits beside the seat, not on it; SEAT: npc4 sits beside the seat, not on it
+
+sfx: 32 sounds (out/sfx-plan.json)
+
+FLICKER: 1 blinking frame(s), at 24.93s (out/flicker.json). Look at those moments; it is an engine problem to report, not the story's.
+Done: out/video.mp4 (38.8s)            
+The video is here: /workspace/chats/9d85714d2b58edf48d9c6c30/roblox-shorts/out/video.mp4
+[2026-12-03T22:08:21Z] DONE 2026-12-07-the-itch -> /workspace/chats/9d85714d2b58edf48d9c6c30/channels/bloxtales/episodes/2026-12-07-the-itch/out/video.mp4 (18M)
+[2026-12-03T22:08:21Z] queue finished
+[2026-12-03T22:08:21Z] START 2026-12-08-sold-out
+[2026-12-03T22:08:21Z] voice 2026-12-08-sold-out
+cached  1/13: In this world, anything you say you want disappears. Anythin
+cached  2/13: Not later. Not tomorrow. The second you say it.
+cached  3/13: I wanted the pizza. It went before I could even hold it.
+cached  4/13: Rip wanted the trophy. It was gone before he looked.
+cached  5/13: So we stopped saying what we wanted, ever.
+cached  6/13: Mum worked it out before I did.
+cached  7/13: She said she wanted my homework done. My homework went.
+cached  8/13: She said she wanted the bins out. The bins went.
+cached  9/13: She said she wanted a quiet house. We went quiet.
+cached  10/13: So I said I did not want my ball. It stayed right there.
+cached  11/13: That is the whole trick. Say the exact opposite.
+cached  12/13: Now Mum says she wants me to have a good day. Every day.
+cached  13/13: What would you make disappear?
+Done: voice/voice.mp3 (35.7s, 215 words a minute) voice/timing.json (13 lines) and voice/mouth.json (lip-sync). Provider: free, voice: en-US-AnaNeural.
+[2026-12-03T22:08:21Z] plan 2026-12-08-sold-out
+fitted the shots to the voice (story.json updated):
+  line 1: added a shot of blox on "anything" (the line is 3.6 s: about one cut a second)
+  line 2: added a shot of blox on "tomorrow" (the line is 3.3 s: about one cut a second)
+  line 3: added a shot of blox on "even" (the line is 2.9 s: about one cut a second)
+  line 4: added a shot of rip on "trophy" (the line is 2.9 s: about one cut a second)
+  line 5: added a shot of blox on "what" (the line is 2.1 s: about one cut a second)
+  line 7: added a shot of mum on "done" (the line is 3.1 s: about one cut a second)
+  line 8: added a shot of mum on "out" (the line is 2.8 s: about one cut a second)
+  line 9: added a shot of mum on "went" (the line is 2.9 s: about one cut a second)
+  line 10: added a shot of blox on "ball" (the line is 3.0 s: about one cut a second)
+  line 11: added a shot of blox on "say" (the line is 2.8 s: about one cut a second)
+  line 12: added a shot of mum on "wants" (the line is 3.0 s: about one cut a second)
+faces: blox = squint-half (casual); rip = focused-teeth (casual); mum = side-teeth (casual)
+wrote scenes/story.js from the plan (13 lines, 35 shots, 3 people, 3 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.
+[2026-12-03T22:08:22Z] render 2026-12-08-sold-out at 720p
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+places: first video in the history
+PLAN: line 13 is 1.7 s but plans 1 shot(s): the playbook cuts about once a second, plan at least 2
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checking every frame before drawing (nothing is drawn yet; usually under 2 minutes)...
+checking 28%MOVED: blox was inside a prop in line 5; moved to a clear spot (-4104.9, -30.4)
+checking 56%checking 84%checking 100%checked 1070 frames in 166 s: 27 frame(s) with notes (listed at the end)
+[page] STAB 3.60s shot 0:2:: POP: vehicle garbage vanished mid-shot
+[page] STAB 3.60s shot 0:2:: POP: vehicle limo vanished mid-shot
+[page] STAB 3.60s shot 0:2:: POP: vehicle pickup vanished mid-shot
+[page] STAB 3.60s shot 0:2:: POP: vehicle minivan vanished mid-shot
+[page] STAB 3.60s shot 0:2:: POP: vehicle limo vanished mid-shot
+[page] STAB 3.60s shot 0:2:: POP: vehicle pickup vanished mid-shot
+[page] STAB 10.73s shot 3:1:: POP: vehicle ev vanished mid-shot
+[page] STAB 25.00s shot 8:2:: POP: vehicle ev vanished mid-shot
+[page] STAB 25.00s shot 8:2:: POP: vehicle sports vanished mid-shot
+[page] STAB 32.13s shot 11:1:: POP: vehicle ev vanished mid-shot
+ESTIMATE (first guess): about 60 minutes from now to finish this 36 s video on this computer (1.8 s a frame, no graphics card). For a quick look first: node render.mjs video --draft (half the frames, half the time).
+brightness: 124 of 255 (the playbook's daylight is about 110+)
+rendering 0%  (0s of 36s)   [page] STAB 0.30s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.33s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.33s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.33s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.33s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.43s shot 0:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 0.67s shot 0:0:: POP: person walker6 (crowd) vanished mid-shot
+rendering 3%  (1s of 36s)   [page] STAB 1.07s shot 0:1:: JUMP: person walker15 (crowd) moved 1.20 studs in one frame
+[page] STAB 1.07s shot 0:1:: JUMP: person npc1s2 turned 156 degrees in one frame
+[page] STAB 1.40s shot 0:1:: JUMP: person npc1s2 turned 48 degrees in one frame
+[page] STAB 1.57s shot 0:1:: JUMP: person npc1s2 turned 156 degrees in one frame
+rendering 6%  (2s of 36s, about 37 min left)   
+ESTIMATE: about 34 minutes from now to finish (measured on the first 3 s drawn: 0.5 frames a second).
+rendering 8%  (3s of 36s, about 37 min left)   [page] STAB 3.80s shot 1:0:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 3.93s shot 1:0:: POP: scenery Mesh vanished mid-shot
+rendering 11%  (4s of 36s, about 36 min left)   [page] STAB 4.27s shot 1:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 4.43s shot 1:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 4.93s shot 1:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 4.93s shot 1:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 4.93s shot 1:1:: POP: scenery Mesh vanished mid-shot
+rendering 14%  (5s of 36s, about 33 min left)   [page] STAB 5.13s shot 1:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 5.17s shot 1:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 5.97s shot 1:2:: JUMP: person walker0 (crowd) moved 1.03 studs in one frame
+[page] STAB 5.97s shot 1:2:: JUMP: person walker2 (crowd) moved 1.03 studs in one frame
+rendering 17%  (6s of 36s, about 34 min left)   [page] STAB 6.13s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.17s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.17s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.77s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.77s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.77s shot 1:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 6.80s shot 1:2:: POP: scenery Mesh vanished mid-shot
+rendering 20%  (7s of 36s, about 41 min left)   [page] STAB 7.63s shot 2:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 7.63s shot 2:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 7.67s shot 2:0:: POP: scenery Mesh vanished mid-shot
+rendering 22%  (8s of 36s, about 39 min left)   [page] STAB 8.73s shot 2:1:: JUMP: person npc7s2 turned 149 degrees in one frame
+[page] STAB 8.83s shot 2:1:: JUMP: person walker13 (crowd) turned 113 degrees in one frame
+[page] STAB 8.87s shot 2:1:: JUMP: person npc1s2 turned 156 degrees in one frame
+[page] STAB 8.90s shot 2:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 8.90s shot 2:1:: JUMP: person npc7s2 turned 101 degrees in one frame
+[page] STAB 8.97s shot 2:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 8.97s shot 2:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 8.97s shot 2:1:: POP: scenery Mesh vanished mid-shot
+rendering 25%  (9s of 36s, about 38 min left)   [page] STAB 9.17s shot 2:2:: JUMP: person walker6 (crowd) turned 80 degrees in one frame
+[page] STAB 9.23s shot 2:2:: POP: person npc0s1 vanished mid-shot
+[page] STAB 9.27s shot 2:2:: JUMP: person walker6 (crowd) turned 156 degrees in one frame
+[page] STAB 9.43s shot 2:2:: JUMP: person npc1s2 turned 144 degrees in one frame
+[page] STAB 9.77s shot 2:2:: JUMP: person npc1s2 turned 48 degrees in one frame
+rendering 28%  (10s of 36s, about 38 min left)   rendering 31%  (11s of 36s, about 37 min left)   [page] STAB 11.43s shot 3:1:: POP: person npc1s2 vanished mid-shot
+[page] STAB 11.57s shot 3:1:: POP: person walker3 (crowd) vanished mid-shot
+[page] STAB 11.83s shot 3:2:: JUMP: person npc1s0 moved 1.81 studs in one frame
+[page] STAB 11.83s shot 3:2:: JUMP: person npc1s2 moved 2.74 studs in one frame
+rendering 34%  (12s of 36s, about 34 min left)   rendering 36%  (13s of 36s, about 34 min left)   [page] STAB 13.13s shot 4:0:: JUMP: person blox moved 1.07 studs in one frame
+[page] STAB 13.13s shot 4:0:: JUMP: the camera moved 0.99 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 13.23s shot 4:0:: JUMP: person blox moved 0.94 studs in one frame
+[page] STAB 13.23s shot 4:0:: JUMP: the camera moved 0.86 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 13.27s shot 4:0:: JUMP: person blox moved 0.90 studs in one frame
+[page] STAB 13.27s shot 4:0:: JUMP: the camera moved 0.83 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 13.30s shot 4:0:: JUMP: person blox moved 0.89 studs in one frame
+[page] STAB 13.30s shot 4:0:: JUMP: the camera moved 1.01 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 13.57s shot 4:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 13.97s shot 4:1:: POP: person npc1s2 vanished mid-shot
+rendering 39%  (14s of 36s, about 32 min left)   [page] STAB 14.33s shot 4:1:: JUMP: person walker19 (crowd) moved 2.02 studs in one frame
+[page] STAB 14.33s shot 4:1:: JUMP: person npc1s0 moved 2.34 studs in one frame
+[page] STAB 14.43s shot 4:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 14.43s shot 4:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 14.67s shot 4:1:: POP: scenery Mesh vanished mid-shot
+rendering 42%  (15s of 36s, about 29 min left)   [page] STAB 15.07s shot 5:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 15.17s shot 5:0:: JUMP: person blox turned 130 degrees in one frame
+[page] STAB 15.30s shot 5:0:: JUMP: person walker19 (crowd) moved 1.20 studs in one frame
+[page] STAB 15.53s shot 5:0:: JUMP: person blox turned 118 degrees in one frame
+rendering 45%  (16s of 36s, about 26 min left)   [page] STAB 16.97s shot 6:0:: POP: person npc1s2 vanished mid-shot
+rendering 48%  (17s of 36s, about 26 min left)   [page] STAB 17.43s shot 6:0:: JUMP: person npc7s2 turned 149 degrees in one frame
+[page] STAB 17.77s shot 6:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 50%  (18s of 36s, about 25 min left)   rendering 53%  (19s of 36s, about 23 min left)   [page] STAB 19.30s shot 6:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 19.47s shot 6:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 19.60s shot 7:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 19.67s shot 7:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 19.97s shot 7:0:: POP: scenery Mesh vanished mid-shot
+rendering 56%  (20s of 36s, about 22 min left)   [page] STAB 20.23s shot 7:0:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 20.70s shot 7:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 59%  (21s of 36s, about 21 min left)   [page] STAB 21.50s shot 7:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 62%  (22s of 36s, about 19 min left)   rendering 64%  (23s of 36s, about 17 min left)   rendering 67%  (24s of 36s, about 15 min left)   [page] STAB 24.37s shot 8:2:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 24.37s shot 8:2:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 24.47s shot 8:2:: JUMP: person npc1s2 turned 156 degrees in one frame
+[page] STAB 24.63s shot 8:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 24.63s shot 8:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 24.67s shot 8:2:: POP: scenery Mesh vanished mid-shot
+[page] STAB 24.77s shot 8:2:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 24.80s shot 8:2:: JUMP: person npc1s2 turned 48 degrees in one frame
+rendering 70%  (25s of 36s, about 13 min left)   [page] STAB 25.07s shot 8:2:: JUMP: the camera moved 0.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 25.33s shot 9:0:: POP: person walker3 (crowd) vanished mid-shot
+[page] STAB 25.80s shot 9:0:: POP: scenery Mesh vanished mid-shot
+rendering 73%  (26s of 36s, about 12 min left)   rendering 76%  (27s of 36s, about 11 min left)   [page] STAB 27.60s shot 9:2:: JUMP: person walker6 (crowd) turned 94 degrees in one frame
+[page] STAB 27.67s shot 9:2:: POP: person npc0s1 vanished mid-shot
+[page] STAB 27.70s shot 9:2:: JUMP: person walker6 (crowd) turned 158 degrees in one frame
+rendering 79%  (28s of 36s, about 10 min left)   [page] STAB 28.83s shot 10:0:: POP: person npc0s0 vanished mid-shot
+rendering 81%  (29s of 36s, about 8 min left)   [page] STAB 29.13s shot 10:0:: JUMP: person walker6 (crowd) moved 1.44 studs in one frame
+[page] STAB 30.00s shot 10:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 84%  (30s of 36s, about 7 min left)   [page] STAB 30.80s shot 10:2:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 87%  (31s of 36s, about 6 min left)   rendering 90%  (32s of 36s, about 5 min left)   [page] STAB 32.27s shot 11:1:: JUMP: person npc1s2 turned 156 degrees in one frame
+[page] STAB 32.53s shot 11:2:: JUMP: person walker21 (crowd) turned 94 degrees in one frame
+[page] STAB 32.77s shot 11:2:: JUMP: person npc1s2 turned 156 degrees in one frame
+rendering 93%  (33s of 36s, about 3 min left)   [page] STAB 33.10s shot 11:2:: JUMP: person npc1s2 turned 48 degrees in one frame
+rendering 95%  (34s of 36s, about 2 min left)   [page] STAB 34.03s shot 12:0:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 34.57s shot 12:0:: POP: scenery Mesh vanished mid-shot
+rendering 98%  (35s of 36s, about under a minute left)   
+NOTES (1): the video was made; these moments may not read well (out/problems.txt). Fix the ones that matter in one pass, check each with: node render.mjs line <n>
+  line 10, 26.30-27.20 s: READ: something blocks blox's face from the camera
+
+sfx: 34 sounds (out/sfx-plan.json)
+
+FLICKER: 4 blinking frame(s), at 9.63s, 13.23s, 15.93-16.03s (out/flicker.json). Look at those moments; it is an engine problem to report, not the story's.
+Done: out/video.mp4 (35.7s)            
+The video is here: /workspace/chats/9d85714d2b58edf48d9c6c30/roblox-shorts/out/video.mp4
+[2026-12-03T22:54:44Z] DONE 2026-12-08-sold-out -> /workspace/chats/9d85714d2b58edf48d9c6c30/channels/bloxtales/episodes/2026-12-08-sold-out/out/video.mp4 (11M)
+[2026-12-03T22:54:44Z] queue finished
+[2026-12-04T13:43:19Z] START 2026-12-04-borrowed-face
+[2026-12-04T13:43:19Z] voice 2026-12-04-borrowed-face
+cached  1/12: I took my sister's face for an hour.
+cached  2/12: I picked her smile to get out of trouble.
+cached  3/12: Mum looked straight at it and let me go.
+cached  4/12: So I wore my teacher's face for the whole test.
+cached  5/12: She gave me her memory of the answers. All of it.
+cached  6/12: It came with the day she got the job. And the day she lost i
+cached  7/12: At dinner I used my dad's tired face.
+cached  8/12: By seven I could feel his back ache.
+cached  9/12: The hour ends and the face goes. The memory stays.
+cached  10/12: My sister asked me to wear her smile again.
+cached  11/12: I did. She forgot why she was sad.
+cached  12/12: Whose face would you borrow for an hour?
+Done: voice/voice.mp3 (26.9s, 252 words a minute) voice/timing.json (12 lines) and voice/mouth.json (lip-sync). Provider: free, voice: en-US-AnaNeural.
+[2026-12-04T13:43:20Z] plan 2026-12-04-borrowed-face
+hook: line 1 runs 1.8 s, under the 2.5 s cap (story.json "hookMax")
+faces: me = side-teeth (casual); sister = wonder-teeth (casual)
+wrote scenes/story.js from the plan (12 lines, 26 shots, 2 people, 2 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.
+[2026-12-04T13:43:20Z] render 2026-12-04-borrowed-face at 720p
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+MOVED: me was inside a prop in line 1; moved to a clear spot (-4114.1, -28.2)
+MOVED: sister was inside a prop in line 1; moved to a clear spot (-4110.6, -28.1)
+places: first video in the history
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checking every frame before drawing (nothing is drawn yet; usually under 2 minutes)...
+MOVED: me was inside a prop in line 2; moved to a clear spot (-4112.5, -28.2)
+MOVED: me was inside a prop in line 3; moved to a clear spot (-4111.6, -28.2)
+MOVED: sister was inside a prop in line 3; moved to a clear spot (-4115.1, -28.1)
+checking 37%MOVED: me was inside a prop in line 9; moved to a clear spot (-4112.5, -28.2)
+checking 74%checking 100%checked 808 frames in 62 s: 113 frame(s) with notes (listed at the end)
+
+PACE NOTES (the video is still made; --strict refuses):
+PLAN: line 7 shot 1 plans "me" in the picture ("I sit at the table with my dad's tired eyes"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 7 shot 1 plans "sister" in the picture ("I sit at the table with my dad's tired eyes"), but sister is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 7 shot 2 plans "sister" in the picture ("my sister leans in and looks at me"), but sister is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 8 shot 1 plans "me" in the picture ("I fold forward and grab my lower back"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 8 shot 2 plans "me" in the picture ("Me points, sure of it"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 10 shot 1 plans "me" in the picture ("she stands over me and taps her own cheek"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+[page] STAB 2.70s shot 1:0:: POP: vehicle suv vanished mid-shot
+[page] STAB 2.70s shot 1:0:: POP: vehicle ev vanished mid-shot
+[page] STAB 8.10s shot 4:0:: POP: vehicle convertible vanished mid-shot
+[page] STAB 24.27s shot 10:1:: POP: vehicle convertible vanished mid-shot
+ESTIMATE (first guess): about 34 minutes from now to finish this 27 s video on this computer (1.3 s a frame, no graphics card). For a quick look first: node render.mjs video --draft (half the frames, half the time).
+brightness: 134 of 255 (the playbook's daylight is about 110+)
+rendering 0%  (0s of 27s)   [page] STAB 0.60s shot 0:0:: POP: person npc1s2 vanished mid-shot
+rendering 4%  (1s of 27s)   rendering 7%  (2s of 27s, about 25 min left)   
+ESTIMATE: about 22 minutes from now to finish (measured on the first 3 s drawn: 0.6 frames a second).
+rendering 11%  (3s of 27s, about 25 min left)   rendering 15%  (4s of 27s, about 24 min left)   rendering 19%  (5s of 27s, about 23 min left)   [page] STAB 5.83s shot 3:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 5.83s shot 3:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 5.83s shot 3:0:: POP: scenery Mesh vanished mid-shot
+[page] STAB 5.87s shot 3:0:: POP: scenery Mesh vanished mid-shot
+rendering 22%  (6s of 27s, about 21 min left)   [page] STAB 6.37s shot 3:0:: POP: person npc1s2 vanished mid-shot
+rendering 26%  (7s of 27s, about 18 min left)   [page] STAB 7.07s shot 3:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 7.07s shot 3:1:: POP: scenery Mesh vanished mid-shot
+[page] STAB 7.07s shot 3:1:: POP: scenery Mesh vanished mid-shot
+rendering 30%  (8s of 27s, about 17 min left)   rendering 33%  (9s of 27s, about 15 min left)   rendering 37%  (10s of 27s, about 14 min left)   rendering 41%  (11s of 27s, about 13 min left)   [page] STAB 11.77s shot 5:1:: JUMP: person npc1s2 turned 136 degrees in one frame
+rendering 45%  (12s of 27s, about 12 min left)   rendering 48%  (13s of 27s, about 11 min left)   [page] STAB 13.70s shot 6:0:: JUMP: the camera moved 35.23 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 52%  (14s of 27s, about 10 min left)   [page] STAB 14.30s shot 6:0:: JUMP: the camera moved 35.54 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 14.70s shot 6:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 56%  (15s of 27s, about 9 min left)   rendering 59%  (16s of 27s, about 7 min left)   [page] STAB 16.20s shot 7:1:: POP: person npc1s2 vanished mid-shot
+rendering 63%  (17s of 27s, about 7 min left)   rendering 67%  (18s of 27s, about 6 min left)   rendering 71%  (19s of 27s, about 6 min left)   [page] STAB 19.33s shot 8:2:: POP: person npc1s2 vanished mid-shot
+rendering 74%  (20s of 27s, about 5 min left)   rendering 78%  (21s of 27s, about 4 min left)   rendering 82%  (22s of 27s, about 4 min left)   [page] STAB 22.17s shot 9:1:: JUMP: person npc1s2 turned 136 degrees in one frame
+rendering 85%  (23s of 27s, about 3 min left)   rendering 89%  (24s of 27s, about 2 min left)   [page] STAB 24.83s shot 11:0:: JUMP: person me moved 1.48 studs in one frame
+[page] STAB 24.83s shot 11:0:: JUMP: person sister moved 1.32 studs in one frame
+rendering 93%  (25s of 27s, about 1 min left)   rendering 97%  (26s of 27s, about under a minute left)   
+NOTES (3): the video was made; these moments may not read well (out/problems.txt). Fix the ones that matter in one pass, check each with: node render.mjs line <n>
+  line 7, 13.47-14.57 s: DIRECT: me: no "dining" at the living room (it has: sofa, tv, trash, bookshelf, plant, armchair, lamp); DIRECT: sister: no "dining" at the living room (it has: sofa, tv, trash, bookshelf, plant, armchair, lamp); FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+  line 7, 14.57-15.50 s: DIRECT: me: no "dining" at the living room (it has: sofa, tv, trash, bookshelf, plant, armchair, lamp); DIRECT: sister: no "dining" at the living room (it has: sofa, tv, trash, bookshelf, plant, armchair, lamp)
+  line 8, 15.50-17.23 s: DIRECT: me: no "dining" at the living room (it has: sofa, tv, trash, bookshelf, plant, armchair, lamp); FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+
+sfx: 25 sounds (out/sfx-plan.json)
+
+flicker check: no blinking frames
+Done: out/video.mp4 (26.9s)            
+The video is here: /workspace/chats/9d85714d2b58edf48d9c6c30/roblox-shorts/out/video.mp4
+[2026-12-04T14:03:20Z] DONE 2026-12-04-borrowed-face -> /workspace/chats/9d85714d2b58edf48d9c6c30/channels/bloxtales/episodes/2026-12-04-borrowed-face/out/video.mp4 (8.2M)
+[2026-12-04T14:03:20Z] queue finished

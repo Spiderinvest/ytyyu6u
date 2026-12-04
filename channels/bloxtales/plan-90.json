@@ -9,8 +9,32 @@
       "emoji": "👟",
       "rule": "you hear a step counted out loud for every step anyone takes",
       "twist": "the count only stops when the room is silent, so everyone freezes at once",
+      "twist2": "you stop moving for a day, and the count keeps going for the steps you did not take",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "done"
+      "status": "done",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Every Step",
+          "emoji": "👟",
+          "rule": "you hear a step counted out loud for every step anyone takes",
+          "twist": "the count only stops when the room is silent, so everyone freezes at once",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Every Step Again",
+          "emoji": "👟",
+          "rule": "you hear a step counted out loud for every step anyone takes",
+          "twist": "you stop moving for a day, and the count keeps going for the steps you did not take",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 2,
@@ -19,8 +43,32 @@
       "emoji": "🎭",
       "rule": "you can wear any face you have seen for one hour",
       "twist": "the face you wear keeps the memory of the last person who made it",
+      "twist2": "you give the face back and it keeps a memory of you, so they remember a day they never had",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "queued"
+      "status": "queued",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Borrowed Face",
+          "emoji": "🎭",
+          "rule": "you can wear any face you have seen for one hour",
+          "twist": "the face you wear keeps the memory of the last person who made it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Borrowed Face Again",
+          "emoji": "🎭",
+          "rule": "you can wear any face you have seen for one hour",
+          "twist": "you give the face back and it keeps a memory of you, so they remember a day they never had",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 3,
@@ -29,8 +77,32 @@
       "emoji": "🖐",
       "rule": "your left hand always answers honestly, out loud",
       "twist": "you can tape your left hand shut, and then the other hand starts lying",
+      "twist2": "you tape both hands shut and the truth comes out of your handwriting",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "queued"
+      "status": "queued",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Left Hand Lies",
+          "emoji": "🖐",
+          "rule": "your left hand always answers honestly, out loud",
+          "twist": "you can tape your left hand shut, and then the other hand starts lying",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Left Hand Lies Again",
+          "emoji": "🖐",
+          "rule": "your left hand always answers honestly, out loud",
+          "twist": "you tape both hands shut and the truth comes out of your handwriting",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 4,
@@ -39,8 +111,32 @@
       "emoji": "🌗",
       "rule": "your shadow moves one second behind you",
       "twist": "whoever your shadow is following gets the credit for everything you do",
+      "twist2": "your shadow picks someone who hates you, and they get the credit for your best day",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "queued"
+      "status": "queued",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Two Shadows",
+          "emoji": "🌗",
+          "rule": "your shadow moves one second behind you",
+          "twist": "whoever your shadow is following gets the credit for everything you do",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Two Shadows Again",
+          "emoji": "🌗",
+          "rule": "your shadow moves one second behind you",
+          "twist": "your shadow picks someone who hates you, and they get the credit for your best day",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 5,
@@ -49,8 +145,32 @@
       "emoji": "📏",
       "rule": "you grow a centimetre every time someone lies to you",
       "twist": "the only thing that shrinks you is someone telling you the truth",
+      "twist2": "everyone works out that the truth shrinks you, so they queue up to tell you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Too Tall",
+          "emoji": "📏",
+          "rule": "you grow a centimetre every time someone lies to you",
+          "twist": "the only thing that shrinks you is someone telling you the truth",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Too Tall Again",
+          "emoji": "📏",
+          "rule": "you grow a centimetre every time someone lies to you",
+          "twist": "everyone works out that the truth shrinks you, so they queue up to tell you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 6,
@@ -59,8 +179,32 @@
       "emoji": "🐜",
       "rule": "nobody can scratch an itch until someone else says the word",
       "twist": "one scratch at a time passes between people, so the whole town owes each other a scratch",
+      "twist2": "the word only works once per person, so the town starts inventing new words to get round it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Itch",
+          "emoji": "🐜",
+          "rule": "nobody can scratch an itch until someone else says the word",
+          "twist": "one scratch at a time passes between people, so the whole town owes each other a scratch",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Itch Again",
+          "emoji": "🐜",
+          "rule": "nobody can scratch an itch until someone else says the word",
+          "twist": "the word only works once per person, so the town starts inventing new words to get round it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 7,
@@ -69,8 +213,32 @@
       "emoji": "👁",
       "rule": "if you blink, everyone in the room sees what you were thinking",
       "twist": "you can think in pictures, and a picture of a rainbow takes a whole minute",
+      "twist2": "someone photographs the picture in your head and the whole school sees it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "No Blinking",
+          "emoji": "👁",
+          "rule": "if you blink, everyone in the room sees what you were thinking",
+          "twist": "you can think in pictures, and a picture of a rainbow takes a whole minute",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "No Blinking Again",
+          "emoji": "👁",
+          "rule": "if you blink, everyone in the room sees what you were thinking",
+          "twist": "someone photographs the picture in your head and the whole school sees it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 8,
@@ -79,8 +247,32 @@
       "emoji": "⏪",
       "rule": "you can rewind one minute, but you keep the memory of it",
       "twist": "the second minute is theirs, and they spend it telling everyone what you did",
+      "twist2": "you rewind their minute too, and they remember it as yours",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Free Rewind",
+          "emoji": "⏪",
+          "rule": "you can rewind one minute, but you keep the memory of it",
+          "twist": "the second minute is theirs, and they spend it telling everyone what you did",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Free Rewind Again",
+          "emoji": "⏪",
+          "rule": "you can rewind one minute, but you keep the memory of it",
+          "twist": "you rewind their minute too, and they remember it as yours",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 9,
@@ -89,8 +281,32 @@
       "emoji": "⏱",
       "rule": "being late makes the clock late instead of you",
       "twist": "the clock blames the street, and the street blames you back",
+      "twist2": "you are never late again, so the clock starts taking minutes off the people you were meeting",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "One Minute Late",
+          "emoji": "⏱",
+          "rule": "being late makes the clock late instead of you",
+          "twist": "the clock blames the street, and the street blames you back",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "One Minute Late Again",
+          "emoji": "⏱",
+          "rule": "being late makes the clock late instead of you",
+          "twist": "you are never late again, so the clock starts taking minutes off the people you were meeting",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 10,
@@ -99,8 +315,32 @@
       "emoji": "⏸",
       "rule": "you stop time for everyone except one person",
       "twist": "the one person still moving can change anything, but nobody remembers it after",
+      "twist2": "he changes one thing in every pause, so the town wakes up in a life it did not live",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Paused Crowd",
+          "emoji": "⏸",
+          "rule": "you stop time for everyone except one person",
+          "twist": "the one person still moving can change anything, but nobody remembers it after",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Paused Crowd Again",
+          "emoji": "⏸",
+          "rule": "you stop time for everyone except one person",
+          "twist": "he changes one thing in every pause, so the town wakes up in a life it did not live",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 11,
@@ -109,8 +349,32 @@
       "emoji": "🔁",
       "rule": "every Tuesday repeats until you fix one thing in it",
       "twist": "you fix the small thing every time and the big thing never gets a Tuesday",
+      "twist2": "the Tuesday you finally fix everything is the one the town skips",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Same Tuesday",
+          "emoji": "🔁",
+          "rule": "every Tuesday repeats until you fix one thing in it",
+          "twist": "you fix the small thing every time and the big thing never gets a Tuesday",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Same Tuesday Again",
+          "emoji": "🔁",
+          "rule": "every Tuesday repeats until you fix one thing in it",
+          "twist": "the Tuesday you finally fix everything is the one the town skips",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 12,
@@ -119,8 +383,32 @@
       "emoji": "🌅",
       "rule": "you wake up one hour before every alarm, forever",
       "twist": "the hour is not yours: you have to spend it on something, and the town is watching",
+      "twist2": "the whole town starts setting its alarms earlier, just to watch you spend the hour",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Early Bird",
+          "emoji": "🌅",
+          "rule": "you wake up one hour before every alarm, forever",
+          "twist": "the hour is not yours: you have to spend it on something, and the town is watching",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Early Bird Again",
+          "emoji": "🌅",
+          "rule": "you wake up one hour before every alarm, forever",
+          "twist": "the whole town starts setting its alarms earlier, just to watch you spend the hour",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 13,
@@ -129,8 +417,32 @@
       "emoji": "🐌",
       "rule": "Sunday lasts twice as long for whoever is bored",
       "twist": "the bored person is the only one who can end it, and they are stuck in a queue",
+      "twist2": "the queue is the only place nobody is bored, so Sunday never ends there",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Slow Sunday",
+          "emoji": "🐌",
+          "rule": "Sunday lasts twice as long for whoever is bored",
+          "twist": "the bored person is the only one who can end it, and they are stuck in a queue",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Slow Sunday Again",
+          "emoji": "🐌",
+          "rule": "Sunday lasts twice as long for whoever is bored",
+          "twist": "the queue is the only place nobody is bored, so Sunday never ends there",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 14,
@@ -139,8 +451,32 @@
       "emoji": "⏩",
       "rule": "you can skip any day, and the day still spends you",
       "twist": "the day still happens to you, and it happens to someone else too",
+      "twist2": "the person who inherits your skipped days builds a life out of them, and you have to live in it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Fast Forward",
+          "emoji": "⏩",
+          "rule": "you can skip any day, and the day still spends you",
+          "twist": "the day still happens to you, and it happens to someone else too",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Fast Forward Again",
+          "emoji": "⏩",
+          "rule": "you can skip any day, and the day still spends you",
+          "twist": "the person who inherits your skipped days builds a life out of them, and you have to live in it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 15,
@@ -149,8 +485,32 @@
       "emoji": "🪙",
       "rule": "any coin you find on the floor is yours and worth exactly what you need",
       "twist": "the coin is worth what you need, so everyone finds out what you need",
+      "twist2": "what you need gets smaller every time they say it out loud",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Free Coins",
+          "emoji": "🪙",
+          "rule": "any coin you find on the floor is yours and worth exactly what you need",
+          "twist": "the coin is worth what you need, so everyone finds out what you need",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Free Coins Again",
+          "emoji": "🪙",
+          "rule": "any coin you find on the floor is yours and worth exactly what you need",
+          "twist": "what you need gets smaller every time they say it out loud",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 16,
@@ -159,8 +519,32 @@
       "emoji": "🏷",
       "rule": "you see the price of everything above people's heads",
       "twist": "you see what people will pay, not what they are worth, and you start charging friends",
+      "twist2": "the first friend who pays you can no longer see your price, and you cannot see hers",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Price Tag Eyes",
+          "emoji": "🏷",
+          "rule": "you see the price of everything above people's heads",
+          "twist": "you see what people will pay, not what they are worth, and you start charging friends",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Price Tag Eyes Again",
+          "emoji": "🏷",
+          "rule": "you see the price of everything above people's heads",
+          "twist": "the first friend who pays you can no longer see your price, and you cannot see hers",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 17,
@@ -169,8 +553,32 @@
       "emoji": "🔊",
       "rule": "your money makes a sound only thieves can hear",
       "twist": "thieves can hear it, and so can everyone you owe",
+      "twist2": "you pay everyone back and the sound gets louder, because now it is only yours",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Loud Wallet",
+          "emoji": "🔊",
+          "rule": "your money makes a sound only thieves can hear",
+          "twist": "thieves can hear it, and so can everyone you owe",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Loud Wallet Again",
+          "emoji": "🔊",
+          "rule": "your money makes a sound only thieves can hear",
+          "twist": "you pay everyone back and the sound gets louder, because now it is only yours",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 18,
@@ -179,8 +587,32 @@
       "emoji": "🧾",
       "rule": "every favour you do prints a receipt the other person can read",
       "twist": "the receipt lists what you wanted back, in front of the person who owes it",
+      "twist2": "the person who owes you starts collecting receipts to prove you never meant it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Receipt",
+          "emoji": "🧾",
+          "rule": "every favour you do prints a receipt the other person can read",
+          "twist": "the receipt lists what you wanted back, in front of the person who owes it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Receipt Again",
+          "emoji": "🧾",
+          "rule": "every favour you do prints a receipt the other person can read",
+          "twist": "the person who owes you starts collecting receipts to prove you never meant it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 19,
@@ -189,8 +621,32 @@
       "emoji": "🚫",
       "rule": "anything you say you want becomes unavailable to you",
       "twist": "you get it back by telling everyone you never wanted it",
+      "twist2": "you say you never wanted anything, and the town believes you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Sold Out",
+          "emoji": "🚫",
+          "rule": "anything you say you want becomes unavailable to you",
+          "twist": "you get it back by telling everyone you never wanted it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Sold Out Again",
+          "emoji": "🚫",
+          "rule": "anything you say you want becomes unavailable to you",
+          "twist": "you say you never wanted anything, and the town believes you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 20,
@@ -199,8 +655,32 @@
       "emoji": "🫙",
       "rule": "being kind pays out in coins, and the coins expire at midnight",
       "twist": "the coins expire, so the kindness has to happen right before midnight",
+      "twist2": "everyone saves their kindness for 11:59, and the town is unbearable all day",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Tip Jar",
+          "emoji": "🫙",
+          "rule": "being kind pays out in coins, and the coins expire at midnight",
+          "twist": "the coins expire, so the kindness has to happen right before midnight",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Tip Jar Again",
+          "emoji": "🫙",
+          "rule": "being kind pays out in coins, and the coins expire at midnight",
+          "twist": "everyone saves their kindness for 11:59, and the town is unbearable all day",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 21,
@@ -209,8 +689,32 @@
       "emoji": "🧮",
       "rule": "you can hear how much change anyone is carrying",
       "twist": "you can hear a purse from a street away, and so can a bad friend",
+      "twist2": "the bad friend starts carrying your change home for you, and you hear him all the way",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Change Counter",
+          "emoji": "🧮",
+          "rule": "you can hear how much change anyone is carrying",
+          "twist": "you can hear a purse from a street away, and so can a bad friend",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Change Counter Again",
+          "emoji": "🧮",
+          "rule": "you can hear how much change anyone is carrying",
+          "twist": "the bad friend starts carrying your change home for you, and you hear him all the way",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 22,
@@ -219,8 +723,32 @@
       "emoji": "🍽",
       "rule": "homework has to be fed, and it eats memories",
       "twist": "you feed it with the memory of the test instead, and the test comes back",
+      "twist2": "the test comes back and it remembers the answers you fed it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Homework Eats",
+          "emoji": "🍽",
+          "rule": "homework has to be fed, and it eats memories",
+          "twist": "you feed it with the memory of the test instead, and the test comes back",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Homework Eats Again",
+          "emoji": "🍽",
+          "rule": "homework has to be fed, and it eats memories",
+          "twist": "the test comes back and it remembers the answers you fed it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 23,
@@ -229,8 +757,32 @@
       "emoji": "🔔",
       "rule": "a bell rings in your head before you say something wrong",
       "twist": "you can say the wrong thing on purpose and the bell only rings after",
+      "twist2": "the bell stops ringing, and now you cannot tell which of your answers were right",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Wrong Answer Bell",
+          "emoji": "🔔",
+          "rule": "a bell rings in your head before you say something wrong",
+          "twist": "you can say the wrong thing on purpose and the bell only rings after",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Wrong Answer Bell Again",
+          "emoji": "🔔",
+          "rule": "a bell rings in your head before you say something wrong",
+          "twist": "the bell stops ringing, and now you cannot tell which of your answers were right",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 24,
@@ -239,8 +791,32 @@
       "emoji": "🪑",
       "rule": "the back row of any room is a different place with different rules",
       "twist": "the back row keeps its own time, and the teacher cannot see it",
+      "twist2": "the back row graduates a year before the rest of the class, and nobody can explain it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Back Row",
+          "emoji": "🪑",
+          "rule": "the back row of any room is a different place with different rules",
+          "twist": "the back row keeps its own time, and the teacher cannot see it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Back Row Again",
+          "emoji": "🪑",
+          "rule": "the back row of any room is a different place with different rules",
+          "twist": "the back row graduates a year before the rest of the class, and nobody can explain it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 25,
@@ -249,8 +825,32 @@
       "emoji": "🎫",
       "rule": "a late pass lets you be late, but it takes the time from somewhere",
       "twist": "you take the time from the lesson, so the class ends early and nobody knows the answer",
+      "twist2": "the class never learns the thing, so the late pass is the only way anyone passes",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Late Pass",
+          "emoji": "🎫",
+          "rule": "a late pass lets you be late, but it takes the time from somewhere",
+          "twist": "you take the time from the lesson, so the class ends early and nobody knows the answer",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Late Pass Again",
+          "emoji": "🎫",
+          "rule": "a late pass lets you be late, but it takes the time from somewhere",
+          "twist": "the class never learns the thing, so the late pass is the only way anyone passes",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 26,
@@ -259,8 +859,32 @@
       "emoji": "👀",
       "rule": "you can copy any skill by watching it for ten seconds",
       "twist": "you can only copy what the person does badly, and that is what you learn",
+      "twist2": "you watch yourself in a mirror and copy your own worst habit perfectly",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Copy Eyes",
+          "emoji": "👀",
+          "rule": "you can copy any skill by watching it for ten seconds",
+          "twist": "you can only copy what the person does badly, and that is what you learn",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Copy Eyes Again",
+          "emoji": "👀",
+          "rule": "you can copy any skill by watching it for ten seconds",
+          "twist": "you watch yourself in a mirror and copy your own worst habit perfectly",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 27,
@@ -269,8 +893,32 @@
       "emoji": "📣",
       "rule": "everyone can hear your heartbeat during a test",
       "twist": "you can hear everyone else's too, and one of them is terrified",
+      "twist2": "the terrified one is the teacher, and the test is about you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Exam Whistle",
+          "emoji": "📣",
+          "rule": "everyone can hear your heartbeat during a test",
+          "twist": "you can hear everyone else's too, and one of them is terrified",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Exam Whistle Again",
+          "emoji": "📣",
+          "rule": "everyone can hear your heartbeat during a test",
+          "twist": "the terrified one is the teacher, and the test is about you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 28,
@@ -279,8 +927,32 @@
       "emoji": "🗄",
       "rule": "the empty desk in every classroom belongs to someone nobody remembers",
       "twist": "you can sit in it, and the classroom forgets you were ever there",
+      "twist2": "you sit in it every day, and the desk starts remembering you instead",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Empty Desk",
+          "emoji": "🗄",
+          "rule": "the empty desk in every classroom belongs to someone nobody remembers",
+          "twist": "you can sit in it, and the classroom forgets you were ever there",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Empty Desk Again",
+          "emoji": "🗄",
+          "rule": "the empty desk in every classroom belongs to someone nobody remembers",
+          "twist": "you sit in it every day, and the desk starts remembering you instead",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 29,
@@ -289,8 +961,32 @@
       "emoji": "🤝",
       "rule": "a high five swaps one thing between the two of you",
       "twist": "you can swap a bad grade for a bad haircut and no one can tell which",
+      "twist2": "you high-five yourself to swap nothing, and it works",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "High Five",
+          "emoji": "🤝",
+          "rule": "a high five swaps one thing between the two of you",
+          "twist": "you can swap a bad grade for a bad haircut and no one can tell which",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "High Five Again",
+          "emoji": "🤝",
+          "rule": "a high five swaps one thing between the two of you",
+          "twist": "you high-five yourself to swap nothing, and it works",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 30,
@@ -299,8 +995,32 @@
       "emoji": "🤥",
       "rule": "you get one lie a day and everyone believes it",
       "twist": "everyone believes it, so you can only lie about something boring",
+      "twist2": "you tell the truth for a whole day, and the town treats it as the lie",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "One Lie A Day",
+          "emoji": "🤥",
+          "rule": "you get one lie a day and everyone believes it",
+          "twist": "everyone believes it, so you can only lie about something boring",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "One Lie Twice",
+          "emoji": "🤥",
+          "rule": "you get one lie a day and everyone believes it",
+          "twist": "you tell the truth for a whole day, and the town treats it as the lie",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 31,
@@ -309,8 +1029,32 @@
       "emoji": "💭",
       "rule": "your thoughts play out loud, three seconds delayed",
       "twist": "you learn to think in silence and the delay gets shorter",
+      "twist2": "the delay disappears, and everyone hears you decide to lie before you do it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Loud Thoughts",
+          "emoji": "💭",
+          "rule": "your thoughts play out loud, three seconds delayed",
+          "twist": "you learn to think in silence and the delay gets shorter",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Loud Thoughts Again",
+          "emoji": "💭",
+          "rule": "your thoughts play out loud, three seconds delayed",
+          "twist": "the delay disappears, and everyone hears you decide to lie before you do it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 32,
@@ -319,8 +1063,32 @@
       "emoji": "📱",
       "rule": "every group chat you are in can see your room",
       "twist": "you have to redecorate the room, and the chat votes",
+      "twist2": "the chat votes on one thing you are not allowed to see, and the room changes anyway",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Group Chat",
+          "emoji": "📱",
+          "rule": "every group chat you are in can see your room",
+          "twist": "you have to redecorate the room, and the chat votes",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Group Chat Again",
+          "emoji": "📱",
+          "rule": "every group chat you are in can see your room",
+          "twist": "the chat votes on one thing you are not allowed to see, and the room changes anyway",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 33,
@@ -329,8 +1097,32 @@
       "emoji": "⏳",
       "rule": "a countdown shows how long each friendship will last",
       "twist": "you end it early, and the friendship ends the way you ended it",
+      "twist2": "the timer never starts for your best friend, and you spend the year waiting for it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Best Friend Timer",
+          "emoji": "⏳",
+          "rule": "a countdown shows how long each friendship will last",
+          "twist": "you end it early, and the friendship ends the way you ended it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Best Friend Timer Again",
+          "emoji": "⏳",
+          "rule": "a countdown shows how long each friendship will last",
+          "twist": "the timer never starts for your best friend, and you spend the year waiting for it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 34,
@@ -339,8 +1131,32 @@
       "emoji": "👋",
       "rule": "a handshake decides who forgets who",
       "twist": "you can shake and pretend, and the forgetting goes both ways",
+      "twist2": "you shake your own hand in a mirror and half of you forgets",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Goodbye Handshake",
+          "emoji": "👋",
+          "rule": "a handshake decides who forgets who",
+          "twist": "you can shake and pretend, and the forgetting goes both ways",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Goodbye Handshake Again",
+          "emoji": "👋",
+          "rule": "a handshake decides who forgets who",
+          "twist": "you shake your own hand in a mirror and half of you forgets",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 35,
@@ -349,8 +1165,32 @@
       "emoji": "🛞",
       "rule": "two people standing together become invisible to a third",
       "twist": "the invisible third person can take something and nobody sees who",
+      "twist2": "the invisible one takes the credit for the friendship, and it sticks",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Third Wheel",
+          "emoji": "🛞",
+          "rule": "two people standing together become invisible to a third",
+          "twist": "the invisible third person can take something and nobody sees who",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Third Wheel Again",
+          "emoji": "🛞",
+          "rule": "two people standing together become invisible to a third",
+          "twist": "the invisible one takes the credit for the friendship, and it sticks",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 36,
@@ -359,8 +1199,32 @@
       "emoji": "🐢",
       "rule": "your body lags one second behind your brain",
       "twist": "you learn to move first and the lag becomes a plan",
+      "twist2": "you plan so far ahead that your body arrives before you have decided",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Lag Real Life",
+          "emoji": "🐢",
+          "rule": "your body lags one second behind your brain",
+          "twist": "you learn to move first and the lag becomes a plan",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Lag Real Life Again",
+          "emoji": "🐢",
+          "rule": "your body lags one second behind your brain",
+          "twist": "you plan so far ahead that your body arrives before you have decided",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 37,
@@ -369,8 +1233,32 @@
       "emoji": "💀",
       "rule": "you come back at the last place you felt safe",
       "twist": "someone moves your safe place and you come back to the wrong house",
+      "twist2": "you come back to the wrong house, and the family inside already knows you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Respawn Point",
+          "emoji": "💀",
+          "rule": "you come back at the last place you felt safe",
+          "twist": "someone moves your safe place and you come back to the wrong house",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Respawn Point Again",
+          "emoji": "💀",
+          "rule": "you come back at the last place you felt safe",
+          "twist": "you come back to the wrong house, and the family inside already knows you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 38,
@@ -379,8 +1267,32 @@
       "emoji": "❤",
       "rule": "everyone can see your health bar, and it drops when you are embarrassed",
       "twist": "you can wear a jacket that covers it, and the bar drops anyway",
+      "twist2": "the bar is the only thing they believe, so you keep it full and lose everything else",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Health Bar",
+          "emoji": "❤",
+          "rule": "everyone can see your health bar, and it drops when you are embarrassed",
+          "twist": "you can wear a jacket that covers it, and the bar drops anyway",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Health Bar Again",
+          "emoji": "❤",
+          "rule": "everyone can see your health bar, and it drops when you are embarrassed",
+          "twist": "the bar is the only thing they believe, so you keep it full and lose everything else",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 39,
@@ -389,8 +1301,32 @@
       "emoji": "🔇",
       "rule": "you can mute one person in real life, and no one notices",
       "twist": "the muted person can still write, and they write to everyone",
+      "twist2": "everyone writes back to them, and you are the only one who cannot hear the reply",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Muted Voice",
+          "emoji": "🔇",
+          "rule": "you can mute one person in real life, and no one notices",
+          "twist": "the muted person can still write, and they write to everyone",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Muted Voice Again",
+          "emoji": "🔇",
+          "rule": "you can mute one person in real life, and no one notices",
+          "twist": "everyone writes back to them, and you are the only one who cannot hear the reply",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 40,
@@ -399,8 +1335,32 @@
       "emoji": "💾",
       "rule": "you can save one moment and reload it once",
       "twist": "you reload and lose the thing you saved it for",
+      "twist2": "the thing you saved it for reloads too, and it remembers being lost",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Save Point",
+          "emoji": "💾",
+          "rule": "you can save one moment and reload it once",
+          "twist": "you reload and lose the thing you saved it for",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Save Point Again",
+          "emoji": "💾",
+          "rule": "you can save one moment and reload it once",
+          "twist": "the thing you saved it for reloads too, and it remembers being lost",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 41,
@@ -409,8 +1369,32 @@
       "emoji": "🧢",
       "rule": "outfits you buy change what people believe about you",
       "twist": "the cheapest outfit makes people agree with you, and they agree about everything",
+      "twist2": "you take the outfit off and they agree with whoever is standing there",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Skin Shop",
+          "emoji": "🧢",
+          "rule": "outfits you buy change what people believe about you",
+          "twist": "the cheapest outfit makes people agree with you, and they agree about everything",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Skin Shop Again",
+          "emoji": "🧢",
+          "rule": "outfits you buy change what people believe about you",
+          "twist": "you take the outfit off and they agree with whoever is standing there",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 42,
@@ -419,8 +1403,32 @@
       "emoji": "🎵",
       "rule": "music plays when a fight starts, and everyone hears yours",
       "twist": "you can turn yours off, and then everyone hears the town's",
+      "twist2": "the town's music is your music, and it has been playing since you were born",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Boss Music",
+          "emoji": "🎵",
+          "rule": "music plays when a fight starts, and everyone hears yours",
+          "twist": "you can turn yours off, and then everyone hears the town's",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Boss Music Again",
+          "emoji": "🎵",
+          "rule": "music plays when a fight starts, and everyone hears yours",
+          "twist": "the town's music is your music, and it has been playing since you were born",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 43,
@@ -429,8 +1437,32 @@
       "emoji": "📜",
       "rule": "every house rule your parents ever said becomes law for everyone",
       "twist": "the parent deletes a rule and the house changes shape",
+      "twist2": "he deletes the rule that keeps you in the house, and you cannot find the door",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Dad's Rules",
+          "emoji": "📜",
+          "rule": "every house rule your parents ever said becomes law for everyone",
+          "twist": "the parent deletes a rule and the house changes shape",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Dad's Rules Again",
+          "emoji": "📜",
+          "rule": "every house rule your parents ever said becomes law for everyone",
+          "twist": "he deletes the rule that keeps you in the house, and you cannot find the door",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 44,
@@ -439,8 +1471,32 @@
       "emoji": "🎂",
       "rule": "you can borrow one year from a family member",
       "twist": "you have to give the year back before anything good happens in it",
+      "twist2": "you borrow from someone younger and spend it on a year they will never have",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Borrowed Age",
+          "emoji": "🎂",
+          "rule": "you can borrow one year from a family member",
+          "twist": "you have to give the year back before anything good happens in it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Borrowed Age Again",
+          "emoji": "🎂",
+          "rule": "you can borrow one year from a family member",
+          "twist": "you borrow from someone younger and spend it on a year they will never have",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 45,
@@ -449,8 +1505,32 @@
       "emoji": "🗣",
       "rule": "whatever your sibling says happens to you a week later",
       "twist": "you can say the opposite for a week and it arrives as the truth",
+      "twist2": "they work out the week, and start saying things that were already true",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Sibling Echo",
+          "emoji": "🗣",
+          "rule": "whatever your sibling says happens to you a week later",
+          "twist": "you can say the opposite for a week and it arrives as the truth",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Sibling Echo Again",
+          "emoji": "🗣",
+          "rule": "whatever your sibling says happens to you a week later",
+          "twist": "they work out the week, and start saying things that were already true",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 46,
@@ -459,8 +1539,32 @@
       "emoji": "👩",
       "rule": "your mother can see one true thing about you per day",
       "twist": "she sees the one thing you were hiding, and she was the one you hid it from",
+      "twist2": "she spends her one true thing on something you already told her, for a year",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Mom Knows",
+          "emoji": "👩",
+          "rule": "your mother can see one true thing about you per day",
+          "twist": "she sees the one thing you were hiding, and she was the one you hid it from",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Mom Knows Again",
+          "emoji": "👩",
+          "rule": "your mother can see one true thing about you per day",
+          "twist": "she spends her one true thing on something you already told her, for a year",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 47,
@@ -469,8 +1573,32 @@
       "emoji": "📸",
       "rule": "photos show how everyone actually felt in that moment",
       "twist": "the photo shows the person holding the camera, and nobody will admit who it was",
+      "twist2": "the person holding the camera is in every photo since you were born",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Family Photo",
+          "emoji": "📸",
+          "rule": "photos show how everyone actually felt in that moment",
+          "twist": "the photo shows the person holding the camera, and nobody will admit who it was",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Family Photo Again",
+          "emoji": "📸",
+          "rule": "photos show how everyone actually felt in that moment",
+          "twist": "the person holding the camera is in every photo since you were born",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 48,
@@ -479,8 +1607,32 @@
       "emoji": "🔑",
       "rule": "a spare key opens the last place you were happy",
       "twist": "you can move the happy place and carry the key everywhere",
+      "twist2": "the key starts opening the place you are happiest now, and it is never a place you can stay",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Spare Key",
+          "emoji": "🔑",
+          "rule": "a spare key opens the last place you were happy",
+          "twist": "you can move the happy place and carry the key everywhere",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Spare Key Again",
+          "emoji": "🔑",
+          "rule": "a spare key opens the last place you were happy",
+          "twist": "the key starts opening the place you are happiest now, and it is never a place you can stay",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 49,
@@ -489,8 +1641,32 @@
       "emoji": "🍲",
       "rule": "nobody can leave the table until every secret is said",
       "twist": "one person tells a secret and the doors lock again; the meal can outlast the family",
+      "twist2": "the last secret at the table is the one the table already knew",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Dinner Table Law",
+          "emoji": "🍲",
+          "rule": "nobody can leave the table until every secret is said",
+          "twist": "one person tells a secret and the doors lock again; the meal can outlast the family",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Dinner Table Law Again",
+          "emoji": "🍲",
+          "rule": "nobody can leave the table until every secret is said",
+          "twist": "the last secret at the table is the one the table already knew",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 50,
@@ -499,8 +1675,32 @@
       "emoji": "🧍",
       "rule": "the rain follows whoever is saddest",
       "twist": "you can stand where it is not raining and it follows you, like a pet",
+      "twist2": "the town works out that a dry person is a sad person, and starts watching for dry shoes",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Rain Follows",
+          "emoji": "🧍",
+          "rule": "the rain follows whoever is saddest",
+          "twist": "you can stand where it is not raining and it follows you, like a pet",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Rain Follows Again",
+          "emoji": "🧍",
+          "rule": "the rain follows whoever is saddest",
+          "twist": "the town works out that a dry person is a sad person, and starts watching for dry shoes",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 51,
@@ -509,8 +1709,32 @@
       "emoji": "☀",
       "rule": "the sun only shines where someone is being honest",
       "twist": "you can be honest for an afternoon and the whole town gets a tan",
+      "twist2": "the town books its honesty in ten-minute slots, and nobody's shadow is where they left it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "No Shadows",
+          "emoji": "☀",
+          "rule": "the sun only shines where someone is being honest",
+          "twist": "you can be honest for an afternoon and the whole town gets a tan",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "No Shadows Again",
+          "emoji": "☀",
+          "rule": "the sun only shines where someone is being honest",
+          "twist": "the town books its honesty in ten-minute slots, and nobody's shadow is where they left it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 52,
@@ -519,8 +1743,32 @@
       "emoji": "🎈",
       "rule": "you can turn gravity off for one object at a time",
       "twist": "you turn it off under something heavy and it comes back twice as strong",
+      "twist2": "the thing you dropped comes back twice as heavy and lands where you were standing",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Gravity Off",
+          "emoji": "🎈",
+          "rule": "you can turn gravity off for one object at a time",
+          "twist": "you turn it off under something heavy and it comes back twice as strong",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Gravity Off Again",
+          "emoji": "🎈",
+          "rule": "you can turn gravity off for one object at a time",
+          "twist": "the thing you dropped comes back twice as heavy and lands where you were standing",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 53,
@@ -529,8 +1777,32 @@
       "emoji": "⛅",
       "rule": "the sky is a floor you can walk on if you stop being afraid",
       "twist": "you walk up there once, and everything you left below gets heavier",
+      "twist2": "you come back down and the sky keeps the weight of everything you left up there",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Sky Floor",
+          "emoji": "⛅",
+          "rule": "the sky is a floor you can walk on if you stop being afraid",
+          "twist": "you walk up there once, and everything you left below gets heavier",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Sky Floor Again",
+          "emoji": "⛅",
+          "rule": "the sky is a floor you can walk on if you stop being afraid",
+          "twist": "you come back down and the sky keeps the weight of everything you left up there",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 54,
@@ -539,8 +1811,32 @@
       "emoji": "❄",
       "rule": "your hands get colder the longer you hold something back",
       "twist": "you hold something big enough to warm them, and it is never the right thing",
+      "twist2": "your hands warm up the moment you let go, and only then",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Cold Hands",
+          "emoji": "❄",
+          "rule": "your hands get colder the longer you hold something back",
+          "twist": "you hold something big enough to warm them, and it is never the right thing",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Cold Hands Again",
+          "emoji": "❄",
+          "rule": "your hands get colder the longer you hold something back",
+          "twist": "your hands warm up the moment you let go, and only then",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 55,
@@ -549,8 +1845,32 @@
       "emoji": "🌬",
       "rule": "a wind every Wednesday takes one thing off everyone",
       "twist": "you can tie one thing down, and the wind takes the rope",
+      "twist2": "the wind takes the rope and gives it back tied round something you need",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Wednesday Wind",
+          "emoji": "🌬",
+          "rule": "a wind every Wednesday takes one thing off everyone",
+          "twist": "you can tie one thing down, and the wind takes the rope",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Wednesday Wind Again",
+          "emoji": "🌬",
+          "rule": "a wind every Wednesday takes one thing off everyone",
+          "twist": "the wind takes the rope and gives it back tied round something you need",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 56,
@@ -559,8 +1879,32 @@
       "emoji": "🌞",
       "rule": "the sun only works eight hours, and it takes a day off",
       "twist": "it takes a day off and the town pays for the light it missed",
+      "twist2": "the town works out the sun takes its days off when nobody is looking, so somebody starts looking",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Sun's Shift",
+          "emoji": "🌞",
+          "rule": "the sun only works eight hours, and it takes a day off",
+          "twist": "it takes a day off and the town pays for the light it missed",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Sun's Shift Again",
+          "emoji": "🌞",
+          "rule": "the sun only works eight hours, and it takes a day off",
+          "twist": "the town works out the sun takes its days off when nobody is looking, so somebody starts looking",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 57,
@@ -569,8 +1913,32 @@
       "emoji": "💤",
       "rule": "you can watch last night's dream again, but so can everyone else",
       "twist": "you can sell the replay to the person who was in it",
+      "twist2": "they buy it, watch it, and now they remember your dream as theirs",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Dream Replay",
+          "emoji": "💤",
+          "rule": "you can watch last night's dream again, but so can everyone else",
+          "twist": "you can sell the replay to the person who was in it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Dream Replay Again",
+          "emoji": "💤",
+          "rule": "you can watch last night's dream again, but so can everyone else",
+          "twist": "they buy it, watch it, and now they remember your dream as theirs",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 58,
@@ -579,8 +1947,32 @@
       "emoji": "🛏",
       "rule": "every hour you miss is owed to someone else",
       "twist": "you sleep and someone wakes up tired in your place",
+      "twist2": "the person waking up tired in your place starts living your day better than you do",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Sleep Debt",
+          "emoji": "🛏",
+          "rule": "every hour you miss is owed to someone else",
+          "twist": "you sleep and someone wakes up tired in your place",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Sleep Debt Again",
+          "emoji": "🛏",
+          "rule": "every hour you miss is owed to someone else",
+          "twist": "the person waking up tired in your place starts living your day better than you do",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 59,
@@ -589,8 +1981,32 @@
       "emoji": "⏰",
       "rule": "your alarm tells the room why you set it",
       "twist": "you can set it for someone else's reason and it is worse",
+      "twist2": "they set yours for a reason you have not worked out yet, and it rings all day",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Alarm Truth",
+          "emoji": "⏰",
+          "rule": "your alarm tells the room why you set it",
+          "twist": "you can set it for someone else's reason and it is worse",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Alarm Truth Again",
+          "emoji": "⏰",
+          "rule": "your alarm tells the room why you set it",
+          "twist": "they set yours for a reason you have not worked out yet, and it rings all day",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 60,
@@ -599,8 +2015,32 @@
       "emoji": "😴",
       "rule": "sleep can be bought, and sold, and stolen",
       "twist": "you buy a night from someone who needs it more, and you both dream it",
+      "twist2": "the dreams are the ones you sold, and now you cannot tell whose night you are in",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Nap Shop",
+          "emoji": "😴",
+          "rule": "sleep can be bought, and sold, and stolen",
+          "twist": "you buy a night from someone who needs it more, and you both dream it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Nap Shop Again",
+          "emoji": "😴",
+          "rule": "sleep can be bought, and sold, and stolen",
+          "twist": "the dreams are the ones you sold, and now you cannot tell whose night you are in",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 61,
@@ -609,8 +2049,32 @@
       "emoji": "🌙",
       "rule": "between 2 and 3 AM a second town runs beside this one",
       "twist": "you can get there, and the second town is the one where nobody missed you",
+      "twist2": "you stay too long, and this town starts missing you instead",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Night Shift",
+          "emoji": "🌙",
+          "rule": "between 2 and 3 AM a second town runs beside this one",
+          "twist": "you can get there, and the second town is the one where nobody missed you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Night Shift Again",
+          "emoji": "🌙",
+          "rule": "between 2 and 3 AM a second town runs beside this one",
+          "twist": "you stay too long, and this town starts missing you instead",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 62,
@@ -619,8 +2083,32 @@
       "emoji": "📢",
       "rule": "your snoring is broadcast to everyone who knows you",
       "twist": "you can sleep somewhere nobody knows you and the broadcast goes quiet",
+      "twist2": "the quiet is the thing everyone notices, and they come and find you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Snore Meter",
+          "emoji": "📢",
+          "rule": "your snoring is broadcast to everyone who knows you",
+          "twist": "you can sleep somewhere nobody knows you and the broadcast goes quiet",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Snore Meter Again",
+          "emoji": "📢",
+          "rule": "your snoring is broadcast to everyone who knows you",
+          "twist": "the quiet is the thing everyone notices, and they come and find you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 63,
@@ -629,8 +2117,32 @@
       "emoji": "🛌",
       "rule": "beds are harder to leave the more you need to leave them",
       "twist": "you make it harder for yourself and the bed wins",
+      "twist2": "you stay in bed so long that the bed starts choosing the day for you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Bed Gravity",
+          "emoji": "🛌",
+          "rule": "beds are harder to leave the more you need to leave them",
+          "twist": "you make it harder for yourself and the bed wins",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Bed Gravity Again",
+          "emoji": "🛌",
+          "rule": "beds are harder to leave the more you need to leave them",
+          "twist": "you stay in bed so long that the bed starts choosing the day for you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 64,
@@ -639,8 +2151,32 @@
       "emoji": "🪪",
       "rule": "everyone sees your worst nickname floating above your head",
       "twist": "you change it and people see the name you gave yourself, and they laugh",
+      "twist2": "you pick a name nobody laughs at, and nobody can remember you at all",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Name Tags",
+          "emoji": "🪪",
+          "rule": "everyone sees your worst nickname floating above your head",
+          "twist": "you change it and people see the name you gave yourself, and they laugh",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Name Tags Again",
+          "emoji": "🪪",
+          "rule": "everyone sees your worst nickname floating above your head",
+          "twist": "you pick a name nobody laughs at, and nobody can remember you at all",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 65,
@@ -649,8 +2185,32 @@
       "emoji": "🤫",
       "rule": "whispering is the only way to be heard",
       "twist": "you can shout, and the whisperers hear it as a whisper anyway",
+      "twist2": "everyone starts shouting in a whisper, and the town goes quiet out loud",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Whisper Louder",
+          "emoji": "🤫",
+          "rule": "whispering is the only way to be heard",
+          "twist": "you can shout, and the whisperers hear it as a whisper anyway",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Whisper Louder Again",
+          "emoji": "🤫",
+          "rule": "whispering is the only way to be heard",
+          "twist": "everyone starts shouting in a whisper, and the town goes quiet out loud",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 66,
@@ -659,8 +2219,32 @@
       "emoji": "🗨",
       "rule": "whoever speaks last controls what happened",
       "twist": "you let someone else speak last and they take the day from you",
+      "twist2": "they spend the day saying the thing you were saving",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Last Word",
+          "emoji": "🗨",
+          "rule": "whoever speaks last controls what happened",
+          "twist": "you let someone else speak last and they take the day from you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Last Word Again",
+          "emoji": "🗨",
+          "rule": "whoever speaks last controls what happened",
+          "twist": "they spend the day saying the thing you were saving",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 67,
@@ -669,8 +2253,32 @@
       "emoji": "🎀",
       "rule": "every compliment you give costs you something real",
       "twist": "you compliment a stranger and pay with your voice for a day",
+      "twist2": "you save your voice, and nobody hears a compliment all week",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Compliment Tax",
+          "emoji": "🎀",
+          "rule": "every compliment you give costs you something real",
+          "twist": "you compliment a stranger and pay with your voice for a day",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Compliment Tax Again",
+          "emoji": "🎀",
+          "rule": "every compliment you give costs you something real",
+          "twist": "you save your voice, and nobody hears a compliment all week",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 68,
@@ -679,8 +2287,32 @@
       "emoji": "🪣",
       "rule": "swearing puts coins in a jar that judges you",
       "twist": "the jar is the only thing that will tell you who you are",
+      "twist2": "you empty the jar to see who you are without it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Swear Jar",
+          "emoji": "🪣",
+          "rule": "swearing puts coins in a jar that judges you",
+          "twist": "the jar is the only thing that will tell you who you are",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Swear Jar Again",
+          "emoji": "🪣",
+          "rule": "swearing puts coins in a jar that judges you",
+          "twist": "you empty the jar to see who you are without it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 69,
@@ -689,8 +2321,32 @@
       "emoji": "🧴",
       "rule": "a promise physically sticks your hand to the person",
       "twist": "you keep every promise and end up tied to a fence",
+      "twist2": "the person on the other end of the promise starts walking, and you go with them",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Promise Glue",
+          "emoji": "🧴",
+          "rule": "a promise physically sticks your hand to the person",
+          "twist": "you keep every promise and end up tied to a fence",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Promise Glue Again",
+          "emoji": "🧴",
+          "rule": "a promise physically sticks your hand to the person",
+          "twist": "the person on the other end of the promise starts walking, and you go with them",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 70,
@@ -699,8 +2355,32 @@
       "emoji": "🙇",
       "rule": "everyone can see how many times you have said sorry",
       "twist": "you stop saying it and the counter freezes high, and everyone can see it",
+      "twist2": "you mean it once, and the counter goes up anyway",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Sorry Counter",
+          "emoji": "🙇",
+          "rule": "everyone can see how many times you have said sorry",
+          "twist": "you stop saying it and the counter freezes high, and everyone can see it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Sorry Counter Again",
+          "emoji": "🙇",
+          "rule": "everyone can see how many times you have said sorry",
+          "twist": "you mean it once, and the counter goes up anyway",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 71,
@@ -709,8 +2389,32 @@
       "emoji": "🛋",
       "rule": "furniture remembers who sat on it and follows them home",
       "twist": "you sit somewhere else and the chair brings the old place to you",
+      "twist2": "the chair follows you home and brings the whole room with it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Loyal Chair",
+          "emoji": "🛋",
+          "rule": "furniture remembers who sat on it and follows them home",
+          "twist": "you sit somewhere else and the chair brings the old place to you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Loyal Chair Again",
+          "emoji": "🛋",
+          "rule": "furniture remembers who sat on it and follows them home",
+          "twist": "the chair follows you home and brings the whole room with it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 72,
@@ -719,8 +2423,32 @@
       "emoji": "🧦",
       "rule": "the missing socks built a town and they want you back",
       "twist": "you go back for one sock and the town makes you its king",
+      "twist2": "the crown is made of the socks and you can never take it off",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Lost Sock Kingdom",
+          "emoji": "🧦",
+          "rule": "the missing socks built a town and they want you back",
+          "twist": "you go back for one sock and the town makes you its king",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Lost Sock Kingdom Again",
+          "emoji": "🧦",
+          "rule": "the missing socks built a town and they want you back",
+          "twist": "the crown is made of the socks and you can never take it off",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 73,
@@ -729,8 +2457,32 @@
       "emoji": "☂",
       "rule": "shelter costs one memory per minute",
       "twist": "you share it and the memory is split in half between you",
+      "twist2": "you share it with someone who has no memories, and they take half your best one",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Umbrella Tax",
+          "emoji": "☂",
+          "rule": "shelter costs one memory per minute",
+          "twist": "you share it and the memory is split in half between you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Umbrella Tax Again",
+          "emoji": "☂",
+          "rule": "shelter costs one memory per minute",
+          "twist": "you share it with someone who has no memories, and they take half your best one",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 74,
@@ -739,8 +2491,32 @@
       "emoji": "🔌",
       "rule": "chargers move to whoever needs them most",
       "twist": "you unplug everything and the charger takes the power from the street",
+      "twist2": "the street starts charging you back, one plug at a time",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Charger Thief",
+          "emoji": "🔌",
+          "rule": "chargers move to whoever needs them most",
+          "twist": "you unplug everything and the charger takes the power from the street",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Charger Thief Again",
+          "emoji": "🔌",
+          "rule": "chargers move to whoever needs them most",
+          "twist": "the street starts charging you back, one plug at a time",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 75,
@@ -749,8 +2525,32 @@
       "emoji": "✏",
       "rule": "whatever you write with a borrowed pen becomes true for the owner",
       "twist": "you write something kind and it happens to the person who lent it, in your hand",
+      "twist2": "you write something true and it happens to you instead",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Pen Knows",
+          "emoji": "✏",
+          "rule": "whatever you write with a borrowed pen becomes true for the owner",
+          "twist": "you write something kind and it happens to the person who lent it, in your hand",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Pen Knows Again",
+          "emoji": "✏",
+          "rule": "whatever you write with a borrowed pen becomes true for the owner",
+          "twist": "you write something true and it happens to you instead",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 76,
@@ -759,8 +2559,32 @@
       "emoji": "🪞",
       "rule": "a broken mirror shows the room seven years from now",
       "twist": "you cover the mirror and the room still changes",
+      "twist2": "the room changes into the one in the mirror, and you are standing in it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Broken Mirror",
+          "emoji": "🪞",
+          "rule": "a broken mirror shows the room seven years from now",
+          "twist": "you cover the mirror and the room still changes",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Broken Mirror Again",
+          "emoji": "🪞",
+          "rule": "a broken mirror shows the room seven years from now",
+          "twist": "the room changes into the one in the mirror, and you are standing in it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 77,
@@ -769,8 +2593,32 @@
       "emoji": "🎒",
       "rule": "your bag holds exactly one door to somewhere you have been",
       "twist": "you step through and the door stays where you left it, open",
+      "twist2": "something comes through the door while you are asleep in the other place",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Backpack Portal",
+          "emoji": "🎒",
+          "rule": "your bag holds exactly one door to somewhere you have been",
+          "twist": "you step through and the door stays where you left it, open",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Backpack Portal Again",
+          "emoji": "🎒",
+          "rule": "your bag holds exactly one door to somewhere you have been",
+          "twist": "something comes through the door while you are asleep in the other place",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 78,
@@ -779,8 +2627,32 @@
       "emoji": "🪧",
       "rule": "street signs say what really happened there",
       "twist": "you paint one over and the town argues about what happened",
+      "twist2": "the sign goes back to what it said, and the town agrees with it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Street Signs",
+          "emoji": "🪧",
+          "rule": "street signs say what really happened there",
+          "twist": "you paint one over and the town argues about what happened",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Street Signs Again",
+          "emoji": "🪧",
+          "rule": "street signs say what really happened there",
+          "twist": "the sign goes back to what it said, and the town agrees with it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 79,
@@ -789,8 +2661,32 @@
       "emoji": "🛣",
       "rule": "a shortcut appears when you are late, and it takes something",
       "twist": "you take the shortcut and arrive with less than you left with",
+      "twist2": "you arrive with less, and the thing you lost is already there waiting for you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Shortcut",
+          "emoji": "🛣",
+          "rule": "a shortcut appears when you are late, and it takes something",
+          "twist": "you take the shortcut and arrive with less than you left with",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Shortcut Again",
+          "emoji": "🛣",
+          "rule": "a shortcut appears when you are late, and it takes something",
+          "twist": "you arrive with less, and the thing you lost is already there waiting for you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 80,
@@ -799,8 +2695,32 @@
       "emoji": "🚌",
       "rule": "a bus arrives only for people who have nowhere to be",
       "twist": "you get on and it takes you where you were needed, not where you asked",
+      "twist2": "you are needed somewhere you swore you would never go back to",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Bus 404",
+          "emoji": "🚌",
+          "rule": "a bus arrives only for people who have nowhere to be",
+          "twist": "you get on and it takes you where you were needed, not where you asked",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Bus 404 Again",
+          "emoji": "🚌",
+          "rule": "a bus arrives only for people who have nowhere to be",
+          "twist": "you are needed somewhere you swore you would never go back to",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 81,
@@ -809,8 +2729,32 @@
       "emoji": "🏪",
       "rule": "the corner shop sells anything you have lost, at cost",
       "twist": "you buy back a lost thing and the shop keeps the reason you lost it",
+      "twist2": "you buy the reason back and lose the thing again",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Corner Shop",
+          "emoji": "🏪",
+          "rule": "the corner shop sells anything you have lost, at cost",
+          "twist": "you buy back a lost thing and the shop keeps the reason you lost it",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Corner Shop Again",
+          "emoji": "🏪",
+          "rule": "the corner shop sells anything you have lost, at cost",
+          "twist": "you buy the reason back and lose the thing again",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 82,
@@ -819,8 +2763,32 @@
       "emoji": "💧",
       "rule": "every puddle is a door to the same street, one hour earlier",
       "twist": "you go through one and meet yourself, and one of you has to leave",
+      "twist2": "the one who leaves is the one who had the better day",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Puddle World",
+          "emoji": "💧",
+          "rule": "every puddle is a door to the same street, one hour earlier",
+          "twist": "you go through one and meet yourself, and one of you has to leave",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Puddle World Again",
+          "emoji": "💧",
+          "rule": "every puddle is a door to the same street, one hour earlier",
+          "twist": "the one who leaves is the one who had the better day",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 83,
@@ -829,8 +2797,32 @@
       "emoji": "🌳",
       "rule": "anyone who sits on the bench tells the truth for an hour",
       "twist": "you sit on it to hide and the truth comes out sideways",
+      "twist2": "everyone starts sitting on it to hide something, and the bench gets full",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Bench",
+          "emoji": "🌳",
+          "rule": "anyone who sits on the bench tells the truth for an hour",
+          "twist": "you sit on it to hide and the truth comes out sideways",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Bench Again",
+          "emoji": "🌳",
+          "rule": "anyone who sits on the bench tells the truth for an hour",
+          "twist": "everyone starts sitting on it to hide something, and the bench gets full",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 84,
@@ -839,8 +2831,32 @@
       "emoji": "🔦",
       "rule": "the streetlights go out one by one behind you",
       "twist": "you walk faster than the dark and the last lamp stays on for you",
+      "twist2": "the lamp that stays on is the one over your house, and the street can see in",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Lamp Post Curfew",
+          "emoji": "🔦",
+          "rule": "the streetlights go out one by one behind you",
+          "twist": "you walk faster than the dark and the last lamp stays on for you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Lamp Post Curfew Again",
+          "emoji": "🔦",
+          "rule": "the streetlights go out one by one behind you",
+          "twist": "the lamp that stays on is the one over your house, and the street can see in",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 85,
@@ -849,8 +2865,32 @@
       "emoji": "🕳",
       "rule": "every rule has one hole and the town keeps it locked",
       "twist": "the hole is only big enough for the rule you hate most",
+      "twist2": "you go through it, and the town locks the hole behind you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Loophole",
+          "emoji": "🕳",
+          "rule": "every rule has one hole and the town keeps it locked",
+          "twist": "the hole is only big enough for the rule you hate most",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Loophole Again",
+          "emoji": "🕳",
+          "rule": "every rule has one hole and the town keeps it locked",
+          "twist": "you go through it, and the town locks the hole behind you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 86,
@@ -859,8 +2899,32 @@
       "emoji": "🤐",
       "rule": "everyone already knows the thing you are about to say",
       "twist": "you say it first and everyone finds out you knew",
+      "twist2": "you say it before you know it, and everyone finds out you were guessing",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Everyone Knows",
+          "emoji": "🤐",
+          "rule": "everyone already knows the thing you are about to say",
+          "twist": "you say it first and everyone finds out you knew",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Everyone Knows Again",
+          "emoji": "🤐",
+          "rule": "everyone already knows the thing you are about to say",
+          "twist": "you say it before you know it, and everyone finds out you were guessing",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 87,
@@ -869,8 +2933,32 @@
       "emoji": "📖",
       "rule": "you can write one rule, and it applies to you first",
       "twist": "the rule applies to you first, so you write it for someone else and it still hits you",
+      "twist2": "you write one that protects you, and it protects everyone you are hiding from",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Your Own Rule",
+          "emoji": "📖",
+          "rule": "you can write one rule, and it applies to you first",
+          "twist": "the rule applies to you first, so you write it for someone else and it still hits you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Your Own Rule Again",
+          "emoji": "📖",
+          "rule": "you can write one rule, and it applies to you first",
+          "twist": "you write one that protects you, and it protects everyone you are hiding from",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 88,
@@ -879,8 +2967,32 @@
       "emoji": "👤",
       "rule": "the last person awake becomes the town's memory",
       "twist": "you have to give the day to someone, and you pick the person who hates you",
+      "twist2": "they give it back, and the day is worse the second time",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "The Last Person",
+          "emoji": "👤",
+          "rule": "the last person awake becomes the town's memory",
+          "twist": "you have to give the day to someone, and you pick the person who hates you",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "The Last Person Again",
+          "emoji": "👤",
+          "rule": "the last person awake becomes the town's memory",
+          "twist": "they give it back, and the day is worse the second time",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 89,
@@ -889,8 +3001,32 @@
       "emoji": "🔄",
       "rule": "the town restarts at midnight, and one person keeps the day",
       "twist": "you are the one who keeps the day, and it is the worst day in the town",
+      "twist2": "you keep it for a week and the town starts asking what happened to you",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "World Reset",
+          "emoji": "🔄",
+          "rule": "the town restarts at midnight, and one person keeps the day",
+          "twist": "you are the one who keeps the day, and it is the worst day in the town",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "World Reset Again",
+          "emoji": "🔄",
+          "rule": "the town restarts at midnight, and one person keeps the day",
+          "twist": "you keep it for a week and the town starts asking what happened to you",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     },
     {
       "day": 90,
@@ -899,8 +3035,32 @@
       "emoji": "🎬",
       "rule": "the world ends on a Tuesday, and someone has already seen it",
       "twist": "you can watch the ending and the town knows you did",
+      "twist2": "the ending you watched is the one that happens, and you are in it",
+      "twistSfx": "boom",
       "question": "What rule should this world have next?",
-      "status": "planned"
+      "status": "planned",
+      "slots": [
+        {
+          "slot": "regular",
+          "title": "Part Two",
+          "emoji": "🎬",
+          "rule": "the world ends on a Tuesday, and someone has already seen it",
+          "twist": "you can watch the ending and the town knows you did",
+          "question": "What rule should this world have next?",
+          "sfx": null,
+          "publishLocal": "10:00"
+        },
+        {
+          "slot": "twist",
+          "title": "Part Two Again",
+          "emoji": "🎬",
+          "rule": "the world ends on a Tuesday, and someone has already seen it",
+          "twist": "the ending you watched is the one that happens, and you are in it",
+          "question": "What rule should this world have next?",
+          "sfx": "boom",
+          "publishLocal": "14:00"
+        }
+      ]
     }
   ]
 }

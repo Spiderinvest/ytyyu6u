@@ -211,7 +211,108 @@ const TWISTS = [
   'you can watch the ending and the town knows you did',
 ]
 
+// Twist for twist: the reversal that lands ON TOP of TWISTS[i] - the second twist, whose only job is to twist.
+// The 40 days from 11 December 2026 (day 9) carry one; every one of them also sets "twistSfx": "boom", the
+// vine-boom sting the owner asked for, which the story writer puts on that line as "sfx": ["boom"].
+const TWIST_TITLE = { 30: 'One Lie Twice' }   // the only day whose name plus "Again" would run to five words
+
+const TWIST2 = {
+  9: 'you are never late again, so the clock starts taking minutes off the people you were meeting',
+  10: 'he changes one thing in every pause, so the town wakes up in a life it did not live',
+  11: 'the Tuesday you finally fix everything is the one the town skips',
+  12: 'the whole town starts setting its alarms earlier, just to watch you spend the hour',
+  13: 'the queue is the only place nobody is bored, so Sunday never ends there',
+  14: 'the person who inherits your skipped days builds a life out of them, and you have to live in it',
+  15: 'what you need gets smaller every time they say it out loud',
+  16: 'the first friend who pays you can no longer see your price, and you cannot see hers',
+  17: 'you pay everyone back and the sound gets louder, because now it is only yours',
+  18: 'the person who owes you starts collecting receipts to prove you never meant it',
+  19: 'you say you never wanted anything, and the town believes you',
+  20: 'everyone saves their kindness for 11:59, and the town is unbearable all day',
+  21: 'the bad friend starts carrying your change home for you, and you hear him all the way',
+  22: 'the test comes back and it remembers the answers you fed it',
+  23: 'the bell stops ringing, and now you cannot tell which of your answers were right',
+  24: 'the back row graduates a year before the rest of the class, and nobody can explain it',
+  25: 'the class never learns the thing, so the late pass is the only way anyone passes',
+  26: 'you watch yourself in a mirror and copy your own worst habit perfectly',
+  27: 'the terrified one is the teacher, and the test is about you',
+  28: 'you sit in it every day, and the desk starts remembering you instead',
+  29: 'you high-five yourself to swap nothing, and it works',
+  30: 'you tell the truth for a whole day, and the town treats it as the lie',
+  31: 'the delay disappears, and everyone hears you decide to lie before you do it',
+  32: 'the chat votes on one thing you are not allowed to see, and the room changes anyway',
+  33: 'the timer never starts for your best friend, and you spend the year waiting for it',
+  34: 'you shake your own hand in a mirror and half of you forgets',
+  35: 'the invisible one takes the credit for the friendship, and it sticks',
+  36: 'you plan so far ahead that your body arrives before you have decided',
+  37: 'you come back to the wrong house, and the family inside already knows you',
+  38: 'the bar is the only thing they believe, so you keep it full and lose everything else',
+  39: 'everyone writes back to them, and you are the only one who cannot hear the reply',
+  40: 'the thing you saved it for reloads too, and it remembers being lost',
+  41: 'you take the outfit off and they agree with whoever is standing there',
+  42: 'the town\'s music is your music, and it has been playing since you were born',
+  43: 'he deletes the rule that keeps you in the house, and you cannot find the door',
+  44: 'you borrow from someone younger and spend it on a year they will never have',
+  45: 'they work out the week, and start saying things that were already true',
+  46: 'she spends her one true thing on something you already told her, for a year',
+  47: 'the person holding the camera is in every photo since you were born',
+  48: 'the key starts opening the place you are happiest now, and it is never a place you can stay',
+  49: 'the last secret at the table is the one the table already knew',
+  50: 'the town works out that a dry person is a sad person, and starts watching for dry shoes',
+  51: 'the town books its honesty in ten-minute slots, and nobody\'s shadow is where they left it',
+  52: 'the thing you dropped comes back twice as heavy and lands where you were standing',
+  53: 'you come back down and the sky keeps the weight of everything you left up there',
+  54: 'your hands warm up the moment you let go, and only then',
+  55: 'the wind takes the rope and gives it back tied round something you need',
+  56: 'the town works out the sun takes its days off when nobody is looking, so somebody starts looking',
+  57: 'they buy it, watch it, and now they remember your dream as theirs',
+  58: 'the person waking up tired in your place starts living your day better than you do',
+  59: 'they set yours for a reason you have not worked out yet, and it rings all day',
+  60: 'the dreams are the ones you sold, and now you cannot tell whose night you are in',
+  61: 'you stay too long, and this town starts missing you instead',
+  62: 'the quiet is the thing everyone notices, and they come and find you',
+  63: 'you stay in bed so long that the bed starts choosing the day for you',
+  64: 'you pick a name nobody laughs at, and nobody can remember you at all',
+  65: 'everyone starts shouting in a whisper, and the town goes quiet out loud',
+  66: 'they spend the day saying the thing you were saving',
+  67: 'you save your voice, and nobody hears a compliment all week',
+  68: 'you empty the jar to see who you are without it',
+  69: 'the person on the other end of the promise starts walking, and you go with them',
+  70: 'you mean it once, and the counter goes up anyway',
+  71: 'the chair follows you home and brings the whole room with it',
+  72: 'the crown is made of the socks and you can never take it off',
+  73: 'you share it with someone who has no memories, and they take half your best one',
+  74: 'the street starts charging you back, one plug at a time',
+  75: 'you write something true and it happens to you instead',
+  76: 'the room changes into the one in the mirror, and you are standing in it',
+  77: 'something comes through the door while you are asleep in the other place',
+  78: 'the sign goes back to what it said, and the town agrees with it',
+  79: 'you arrive with less, and the thing you lost is already there waiting for you',
+  80: 'you are needed somewhere you swore you would never go back to',
+  81: 'you buy the reason back and lose the thing again',
+  82: 'the one who leaves is the one who had the better day',
+  83: 'everyone starts sitting on it to hide something, and the bench gets full',
+  84: 'the lamp that stays on is the one over your house, and the street can see in',
+  85: 'you go through it, and the town locks the hole behind you',
+  86: 'you say it before you know it, and everyone finds out you were guessing',
+  87: 'you write one that protects you, and it protects everyone you are hiding from',
+  88: 'they give it back, and the day is worse the second time',
+  89: 'you keep it for a week and the town starts asking what happened to you',
+  90: 'the ending you watched is the one that happens, and you are in it',
+  1: 'you stop moving for a day, and the count keeps going for the steps you did not take',
+  2: 'you give the face back and it keeps a memory of you, so they remember a day they never had',
+  3: 'you tape both hands shut and the truth comes out of your handwriting',
+  4: 'your shadow picks someone who hates you, and they get the credit for your best day',
+  5: 'everyone works out that the truth shrinks you, so they queue up to tell you',
+  6: 'the word only works once per person, so the town starts inventing new words to get round it',
+  7: 'someone photographs the picture in your head and the whole school sees it',
+  8: 'you rewind their minute too, and they remember it as yours',
+}
+
 if (SLATE.length !== DAYS) { console.error(`SLATE has ${SLATE.length} entries, expected ${DAYS}`); process.exit(1) }
+{ const missing = []
+  for (let i = 0; i < DAYS; i++) if (!TWIST2[i + 1]) missing.push(i + 1)
+  if (missing.length) console.log(`${missing.length} of ${DAYS} days have no second twist yet, so their 14:00 twist edition is a slot with no brief: ${missing.join(', ')}`) }
 if (TWISTS.length !== DAYS) { console.error(`TWISTS has ${TWISTS.length} entries, expected ${DAYS}`); process.exit(1) }
 
 const emoji = /(\p{Extended_Pictographic})/u
@@ -219,16 +320,27 @@ const titleOf = (t) => t.replace(/\s*[\p{Extended_Pictographic}].*$/u, '').trim(
 const emojiOf = (t) => (t.match(/\p{Extended_Pictographic}/u) ?? [''])[0]
 const days = []
 const problems = []
+const prev = {}   // the statuses already on disk (done, queued) survive a rebuild
+{ try { for (const d of JSON.parse(fs.readFileSync(new URL('./plan-90.json', import.meta.url), 'utf8')).days) prev[d.day] = d.status } catch {} }
 for (let i = 0; i < SLATE.length; i++) {
   const [raw, rule] = SLATE[i]
-  const twist = TWISTS[i]
+  const twist = TWISTS[i], tw2 = TWIST2[i + 1] ?? null
   const question = 'What rule should this world have next?'
   const title = titleOf(raw), em = emojiOf(raw)
   const date = new Date(Date.UTC(2026, 11, 3 + i)).toISOString().slice(0, 10)
   const words = title.split(/\s+/).filter(Boolean).length
   if (words < 2 || words > 4) problems.push(`day ${i + 1} "${title}" has ${words} words`)
   if (!em) problems.push(`day ${i + 1} "${title}" has no emoji`)
-  days.push({ day: i + 1, date, title, emoji: em, rule, twist, question: question ?? 'What rule should this world have next?', status: 'planned' })
+  // Two cuts a day: one regular (the rule, the loophole as its payoff) and one twist edition (the same world told
+  // from the second twist, with the boom). Four hours apart, inside README's two-a-day ceiling per channel.
+  const q = question ?? 'What rule should this world have next?'
+  const tTitle = TWIST_TITLE[i + 1] ?? `${title} Again`   // "Again" would push a four-word title to five
+  const tWords = tTitle.split(/\s+/).filter(Boolean).length
+  if (tw2 && (tWords < 2 || tWords > 4)) problems.push(`day ${i + 1} twist edition title "${tTitle}" has ${tWords} words`)
+  const slots = [{ slot: 'regular', title, emoji: em, rule, twist, question: q, sfx: null, publishLocal: '10:00' },
+    tw2 ? { slot: 'twist', title: tTitle, emoji: em, rule, twist: tw2, question: q, sfx: 'boom', publishLocal: '14:00' }
+      : { slot: 'twist', title: tTitle, emoji: em, rule, twist: null, needsTwist2: true, question: q, sfx: 'boom', publishLocal: '14:00' }]
+  days.push({ day: i + 1, date, title, emoji: em, rule, twist, ...(tw2 ? { twist2: tw2, twistSfx: 'boom' } : {}), question: q, status: prev[i + 1] ?? 'planned', slots })
 }
 
 const seen = new Set()
@@ -242,8 +354,9 @@ if (process.argv.includes('--check') || problems.length) {
 }
 
 fs.writeFileSync(new URL('./plan-90.json', import.meta.url), JSON.stringify({ channel: 'BloxTales', start: START, days }, null, 2) + '\n')
-const table = ['| day | date | title | the rule | the loophole or the cost |', '|---|---|---|---|---|']
-  .concat(days.map((d) => `| ${d.day} | ${d.date.slice(5)} | **${d.title}** ${d.emoji} | in this world, ${d.rule} | ${d.twist} |`))
+const table = ['| day | date | title | 10:00 regular | 14:00 twist edition |', '|---|---|---|---|---|']
+  .concat(days.map((d) => `| ${d.day} | ${d.date.slice(5)} | **${d.title}** ${d.emoji} | in this world, ${d.rule} → ${d.twist} | ${d.twist2 ? `**${d.title} Again** ${d.emoji} → ${d.twist2}` : '— needs a second twist'} |`))
   .join('\n') + '\n'
 fs.writeFileSync(new URL('./_slate-table.md', import.meta.url), table)
-console.log(`wrote plan-90.json and _slate-table.md (${days.length} days)`)
+const ready = days.filter((d) => d.twist2).length
+console.log(`wrote plan-90.json and _slate-table.md (${days.length} days, ${days.length * 2} cuts: ${ready} twist editions briefed, ${days.length - ready} waiting on a second twist)`)

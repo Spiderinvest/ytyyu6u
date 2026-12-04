@@ -1,5 +1,6 @@
 {
   "kind": "comedy",
+  "hookMax": 2.5,
   "title": "Sold Out 🚫",
   "premise": "In this world anything you say you want disappears on the spot, so one kid's mum works out she can use it to get the chores done.",
   "device": "want",
@@ -134,7 +135,7 @@
   ],
   "beats": [
     {
-      "line": "In this world, anything you say you want disappears. Anything at all.",
+      "line": "In this world, anything you want disappears.",
       "place": "the shop",
       "see": "A kid in a helmet holds a cake up in a shop and it vanishes out of his hands",
       "how": [
@@ -153,6 +154,12 @@
           "face": {
             "blox": "grin"
           },
+          "has": [
+            {
+              "thing": "cake",
+              "hold": true
+            }
+          ],
           "blocking": {
             "blox": {
               "at": [
@@ -163,25 +170,11 @@
               "facing": "camera"
             }
           },
-          "has": [
-            {
-              "thing": "cake",
-              "hold": true
-            }
-          ],
-          "does": "I hold the cake up and grin at it"
+          "does": "I lift the cake up with both hands and grin at it"
         },
         {
-          "on": "anything",
-          "frame": "low",
-          "who": [
-            "blox"
-          ],
-          "does": "Blox points, sure of it"
-        },
-        {
-          "on": "disappears",
-          "frame": "face",
+          "on": "want",
+          "frame": "medium",
           "who": [
             "blox"
           ],
@@ -190,13 +183,17 @@
           "face": {
             "blox": "shock"
           },
-          "has": [
-            {
-              "thing": "cake",
-              "gone": true
+          "blocking": {
+            "blox": {
+              "at": [
+                0,
+                -1.9
+              ],
+              "pose": "stand",
+              "facing": "camera"
             }
-          ],
-          "does": "my hands are suddenly empty"
+          },
+          "does": "the cake is gone and my hands are still up"
         }
       ],
       "scene": "story",

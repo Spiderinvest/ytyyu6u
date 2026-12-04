@@ -1,0 +1,92 @@
+{
+  "_notes": {
+    "purpose": "What was rendered, uploaded and scheduled on 4 December 2026, and what could not be, read back where the API allows it.",
+    "route": "Cloud-browser YouTube Studio. YOUTUBE_MULTIPART_UPLOAD_VIDEO still needs a staged {name,mimetype,s3key} file that nothing in this workspace can produce, so every upload went through the Studio dialog: setInputFiles on the hidden file input, title and description into the two #textbox elements, 'No, it's not made for kids', then Visibility -> Schedule -> date and time -> Schedule. The dialog reports the date and time in channel-local time; both channels checked resolve to US Eastern (UTC-5), so 10:00 AM = 15:00Z.",
+    "accounts": "Two Google accounts are signed into the cloud browser: determining396@gmail.com (authuser=0) and kildrippy@gmail.com (authuser=1). Only HistoryCaps, Sticklabs (authuser=0) and BloxTales (authuser=1) opened their Studio pages in this session. Were They Wrong? (@WereTheyWrongTV), BlitzStudios+ (@BLTZPLUS), Brain Check (@braincheckpuzzles), Wait, That Works?! (@waitthatworkstv) and The Biblical Story (@thebiblicalstory-i6z) all answer 'Oops, you don't have permission to view this page' on both authuser=0 and authuser=1, so nothing could be posted to them today.",
+    "cadence": "Four cuts went out on four channels, but three of them landed in the same minute: HistoryCaps 15:00:19Z, Sticklabs 15:00:18Z and BloxTales' Borrowed Face at 15:00:08Z - YouTube's own publishDate for zxmepWC85aU, 10:00:08 AM in channel time. Borrowed Face was queued for 22:00Z and the schedule did not hold, so channels/README.md's 'nothing in the same minute' clause was broken by a schedule that fired early, not by a decision. A fifth cut, PUZZLE 019, was published at 17:16Z and pulled back to private the same evening, then queued for 5 December 19:00Z; it is not one of today's public posts. That leaves today at four public cuts, at the cap in channels/README.md.",
+    "render": "BloxTales 'Borrowed Face' was the only cut without a video. Rendered on the channel's own engine at 720p by channels/bloxtales/queue.sh: voice, plan, render, 20 minutes, out/video.mp4 8.2 MB, 27 s. The queue log carries the engine's own stability notes (vehicle pops at 2.7 s, 8.1 s and 24.3 s).",
+    "verified": "HistoryCaps and Sticklabs were read back with YOUTUBE_GET_VIDEO_DETAILS_BATCH where the id was captured. BloxTales has no API account, so its cut was read back in Studio instead: title, description, nine tag chips, 'No, it's not made for kids' and the visibility reading 'Scheduled' - which proved wrong: the cut went public at 15:00:08Z rather than 22:00Z (see the cadence note), so a 'Scheduled' dialog is not a read-back of the time. Sticklabs' dialog reported 'All changes saved' but its video id was not captured before the dialog closed, so its publishAt is not in this file and will only be confirmable once the cut goes live at 17:00Z."
+  },
+  "scheduled": [
+    {
+      "channel": "HistoryCaps",
+      "run": "DAY 06",
+      "account": "youtube_fandom-obit",
+      "channelId": "UCuiDvwdJjqnv_Fv4nRMejrw",
+      "source": "shorts/historycaps-tunnel-29.mp4",
+      "videoId": "7l8kfgPFgoA",
+      "title": "Thirty Students Dug Under the Berlin Wall",
+      "description": "In 1962 a group of students dug from a factory floor on Bernauer Strasse to a cellar on the other side of the Berlin Wall. Four and a half months by hand, about 130 metres, with water coming in the whole time - they pumped 30,000 litres out with a hand pump. To pay for the steel they sold the film rights to an American network, which filmed the dig. On 14 and 15 September 1962, 29 people came out the other side, which is where the name comes from. No one died in it and no one was arrested; most escape tunnels did not end that way.\n\n#history #berlin #coldwar #shorts",
+      "publishAt": "2026-12-04T15:00:00Z",
+      "readBack": "status.privacyStatus=private with status.publishAt set at 14:1xZ; madeForKids=false; uploadStatus=processed"
+    },
+    {
+      "channel": "Sticklabs",
+      "run": "QUESTION 06",
+      "account": "browser authuser=0",
+      "channelId": "UC7EqGTc2-p5XXA45gt9ijZA",
+      "source": "shorts/sticklabs-one-bad-comment.mp4",
+      "videoId": null,
+      "title": "Why Does One Bad Comment Erase Five Good Ones?",
+      "description": "Five people say the video was good and one says it was garbage, and the one is what you are still thinking about at midnight. That has a name: negativity bias, where bad events have more impact than good ones of the same size. A 2001 review of the research found it in mood, in memory, in learning and in how we judge people. So you rehearse the one and forget the five. The five still happened; they are just quieter.\n\n#psychology #comments #shorts",
+      "publishAt": "2026-12-04T17:00:00Z",
+      "readBack": "the dialog reported 'All changes saved' after Schedule; the video id was not captured, so this time is the schedule the dialog was set to, not an API read-back"
+    },
+    {
+      "channel": "BloxTales",
+      "run": "day 2 of the 90-day slate (Borrowed Face)",
+      "account": "browser authuser=1",
+      "channelId": "UCUvoK_K5S-uxwfQD1JUfm5g",
+      "source": "channels/bloxtales/episodes/2026-12-04-borrowed-face/out/video.mp4",
+      "videoId": "zxmepWC85aU",
+      "title": "Borrowed Face \ud83c\udfad",
+      "description": "#shorts #roblox #entertainment #viral #relatable",
+      "tags": ["roblox", "roblox story", "in this world", "roblox animation", "roblox shorts", "story", "bloxtales", "roblox edit", "borrowed face"],
+      "publishAt": "2026-12-04T15:00:08Z",
+      "readBack": "CORRECTION - the Studio read-back said 'Scheduled', but the cut went public at 15:00:08Z (10:00:08 AM channel time, from the watch page's publishDate), not the 22:00Z the dialog was set to. Six hours after publish: 1,073 views, 18 likes, 0 comments, 44.7% stayed to watch / 55.3% swiped away, +5 subscribers - a worse stay rate than both law-first cuts before it (62.4% Every Step, 61.6% Stand Up)."
+    }
+  ],
+  "rendered": [
+    {
+      "channel": "BloxTales",
+      "episode": "2026-12-04-borrowed-face",
+      "file": "channels/bloxtales/episodes/2026-12-04-borrowed-face/out/video.mp4",
+      "bytes": 8532338,
+      "length": "27 s",
+      "finishedAt": "2026-12-04T14:03:20Z",
+      "notes": "The plan check still prints one DIRECTOR'S NOTE: line 10 shot 1 plans 'me' in the picture when me is not on screen in that line. The engine rendered past it."
+    }
+  ],
+  "late": [
+    {
+      "channel": "BlitzStudios+",
+      "run": "PUZZLE 019",
+      "account": "youtube_jorge-urite",
+      "channelId": "UCo_fyFsigoL_KF-T2tEBFIA",
+      "source": "shorts/blitzplus-star-five-lines.mp4",
+      "videoId": "ehuBKDe_OSg",
+      "title": "A Star in Five Lines. Don't Lift the Pen.",
+      "privacy": "private, scheduled to go public 2026-12-05T19:00Z",
+      "readBack": "Published at 17:16Z as a fifth upload on a four-upload day, then pulled back to private with YOUTUBE_UPDATE_VIDEO at 18:05Z and queued for tomorrow instead. The queue was set in Studio and read back from the same dialog: 'Schedule as public / Dec 5, 2026 / 2:00 PM / Default set to local time zone (GMT-0500) / Video is private before publishing', page Visibility: Scheduled, Shorts list 'Scheduled - Dec 5, 2026'."
+    },
+    {
+      "channel": "Were They Wrong?",
+      "run": "VERDICT 07",
+      "account": "youtube_ewery-hasher",
+      "channelId": "UCndUw04t2I94DYbYqN-KPzQ",
+      "source": "shorts/weretheywrong-nephew-save.mp4",
+      "videoId": "DmIf7wXT3Yw",
+      "title": "My Nephew Wiped My Save. So I Wiped His.",
+      "privacy": "private, ready to publish",
+      "readBack": "status.privacyStatus=private, uploadStatus=processed, madeForKids=false, categoryId 24, packaging tags set. Held back because this channel already published at 15:00Z today and the day was already at its four-video ceiling."
+    }
+  ],
+  "blocked": [
+    "CORRECTION - the earlier note here that these upload dialogs had 'no Schedule control' was wrong. The Visibility dialog is two sections: 'Save or publish' (the Private / Unlisted / Public radios) and 'Schedule', a second section that starts collapsed and carries a plain p#visibility-title header. Clicking that header selects the section (the chevron alone does not) and only then does its ytcp-datetime-picker and its own Done button render. The recipe used earlier clicked the Private radio and saved, which is why no cut on these channels was ever queued. YOUTUBE_UPLOAD_VIDEO still cannot take a local file (its s3key must belong to a file staged in this session) and YOUTUBE_UPDATE_VIDEO has no publish-time field, so queuing a cut is a Studio job, not an API one.",
+    "Brain Check - no PUZZLE 005 exists yet; the next cut has to be written and its answer checked before it can be rendered.",
+    "Blitzstudios - PROTOTYPE 056 does not exist; every unnumbered cut left in shorts/ would break the 'run is on screen' rule, so nothing was posted there.",
+    "Wait, That Works?! - TIP 01 went out on 3 December and TIP 02 has no recorded demo, which the channel's own guardrail forbids shipping.",
+    "The Biblical Story - four READINGS cuts are rendered (2026-12-08-proverbs-15-1 to -3 and 23-6) but the channel is not reachable from either signed-in account.",
+    "Pinned comments: this integration has no comment tool, and a comment can only be pinned once a video is visible."
+  ]
+}

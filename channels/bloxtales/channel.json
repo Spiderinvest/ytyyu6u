@@ -2,13 +2,27 @@
   "channel": "BloxTales",
   "handle": "@BloxTales-w7m",
   "url": "https://youtube.com/@bloxtales-w7m",
-  "run": {"unit": "WORLD", "onScreen": "footer, right", "endsAt": null, "close": "a world that earns a part two keeps its number, so the parts sit together on the channel"},
+  "run": {
+    "unit": "WORLD",
+    "onScreen": "footer, right",
+    "endsAt": null,
+    "close": "a world that earns a part two keeps its number, so the parts sit together on the channel"
+  },
+  "viewJail": "VIEW-JAIL.md - 17 Shorts to 4 Dec 2026, every cut since 28 Nov inside 1.1-1.5K views; the 4 Dec hook pass cut stayed-to-watch from 62.4% to 44.7%, so line 1 goes back to the law and the close first frame stays; the file holds the numbers and the baseline to beat",
   "engine": "roblox-shorts 3.8 (the 3D engine already in this repo)",
+  "sound": {
+    "twistSting": "boom - on the line where the twist lands, and again on the twist's own reversal (the vine-boom sting, asked for 4 Dec 2026). It is a line-level sfx because boom is not in the 12-name per-shot whitelist; this is the channel's only line-level sound and an approved exception, not an oversight - see roblox-shorts/DIRECTING.md 'Sound'. 40 slate days carry it (plan-90.json twistSfx)."
+  },
   "style": "STYLE.md — the look and packaging of the niche's winners, measured 2 Dec 2026",
   "render": "cd roblox-shorts && source ../env.sh && node plan-scene.mjs story --force && node render.mjs video --res 720",
   "positioning": "'In this world, [one rule]' — a single absurd law of physics, played completely straight until it ruins someone's afternoon. Roblox-looking 3D, deadpan kid narrator.",
   "audience": "8-16 Roblox players. They watch for the rule and stay for the loophole; the comments are people inventing new rules.",
-  "voice": { "provider": "free", "id": "en-US-AnaNeural", "speed": 2.0, "note": "the existing engine's kid voice; keep the same voice on every video or the channel loses its narrator" },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 2.0,
+    "note": "the existing engine's kid voice; keep the same voice on every video or the channel loses its narrator"
+  },
   "format": {
     "length": "35-45 s (the winners in this niche run 35-57 s; long enough for three escalations, never padded)",
     "words": "80-120",
@@ -24,6 +38,12 @@
     "lines 10-12: the loophole: somebody weaponises the rule",
     "line 13: the reversal, then a comment question"
   ],
+  "hook": {
+    "line1": "the law, said plainly in 12 words or fewer - 'in this world, [rule]'. The 4 Dec pass dropped 'In this world' to reach the action 1.8 s sooner and stayed-to-watch fell from 62.4% to 44.7% (17th vs 16th upload, VIEW-JAIL.md), so the premise is back in line 1 and the close frame is kept",
+    "frame1": "face or medium, chest-up on the character the rule happens to, the place behind them; a wide establishing shot is never the first shot",
+    "caption1": "the hook is burned in too: captions on, 2 words, the physics-breaking word in #E8452C on line 1",
+    "why": "half the Shorts feed left in the first second or two on the 28 days to 4 Dec 2026 (51.0% stayed, 49.0% swiped). The first frame is the whole test. Removing the premise to get to the action sooner made it worse, not better: 44.7% stayed on the action-first cut against 62.4% on the law-first one before it."
+  },
   "hook_formulas": [
     "In this world, [rule].",
     "In this world, your [body part] [does the impossible thing].",
@@ -50,8 +70,29 @@
     "'would you survive this world?'",
     "a loophole challenge: 'find a way to cheat the rule'"
   ],
-  "posting": { "cadence": "1 per day when the render budget allows (a 30 s short is ~30 min at 720p on this machine)", "best_slots": ["15:00-19:00"], "batch": "plan 3 stories, render overnight" },
-  "kpi": { "firstTarget": "viewed vs swiped > 70%", "retention": "> 70% at 15 s", "comments": "> 0.5%", "series": "the rule format repeats; the places must not" },
+  "comments": {
+    "state": "on - verified 4 Dec 2026: the composer opens on every Short and the two public comments that exist are live. The gap is that nothing asks: 7 comments in 16 uploads.",
+    "pinnedQuestion": "the question the video ends on, posted as the channel and pinned within the first hour of publish",
+    "replyRule": "answer every comment and every reply under the pinned question for the first 24 hours, as the channel, not as a bot",
+    "loop": "one comment a week becomes the next world, credited by handle in the pinned comment; that is the series promise the format can actually keep",
+    "pinnedFirst": "not posted yet - on 4 Dec 2026 the Studio composer accepted typing but created no comment and sent no create_comment request from the cloud browser, so the first pin is a manual step"
+  },
+  "playlist": "Every World, In Order - every Short in publish order, so the series stamp, the number and the previous world are one tap from the one being watched",
+  "posting": {
+    "cadence": "2 per day from 5 Dec 2026: one regular cut at 10:00 AM channel time and one twist edition at 2:00 PM, four hours apart. Two is README's ceiling per channel, so these are the only two BloxTales slots; a missed day does not get a third cut to catch up, and both slots count against the four-a-day cap across channels.",
+    "best_slots": [
+      "11:00",
+      "15:00"
+    ],
+    "batch": "render overnight, two a day: the regular cut first, the twist edition second",
+    "cost": "~30 min per cut at 720p on this machine, so ~1 h of rendering a day for the pair"
+  },
+  "kpi": {
+    "firstTarget": "stayed to watch > 65% (the best upload is 61.5%)",
+    "retention": "> 65% average viewed",
+    "comments": "1 per 1,000 views, about 2 on a 2,000-view Short (the niche measures 0.009-0.09%, so the 0.5% written here on 2 Dec was 5-50x too high)",
+    "series": "the rule format repeats; the places must not"
+  },
   "guardrails": [
     "the engine draws every frame (render.mjs); no Blender, no image generator, no Roblox Studio",
     "one rule per video, never two",

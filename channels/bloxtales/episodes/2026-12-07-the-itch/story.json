@@ -1,5 +1,6 @@
 {
   "kind": "comedy",
+  "hookMax": 2.5,
   "title": "The Itch 🐜",
   "premise": "In this world nobody can scratch an itch until somebody else says the word, and the word only works once per person, so the whole town ends up trading scratches.",
   "device": "scratch",
@@ -141,9 +142,9 @@
   ],
   "beats": [
     {
-      "line": "In this world, nobody can scratch an itch. Not once, not ever.",
+      "line": "In this world, nobody can scratch an itch.",
       "place": "the street",
-      "see": "A kid in a helmet stands on the pavement with one arm held out and very still",
+      "see": "A kid in a helmet stands on the pavement with both arms held out and his fingers twitching",
       "how": [
         "establish",
         "sign"
@@ -151,14 +152,14 @@
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "blox"
           ],
           "subject": "blox",
           "camera": "front",
           "face": {
-            "blox": "cool"
+            "blox": "sweat"
           },
           "blocking": {
             "blox": {
@@ -170,10 +171,10 @@
               "facing": "camera"
             }
           },
-          "does": "I stand on the pavement and hold one arm out"
+          "does": "I stand with both arms out and my fingers twitching"
         },
         {
-          "on": "itch",
+          "on": "scratch",
           "frame": "face",
           "who": [
             "blox"
@@ -181,26 +182,9 @@
           "subject": "blox",
           "camera": "front",
           "face": {
-            "blox": "sweat"
+            "blox": "teeth"
           },
-          "act": {
-            "blox": [
-              {
-                "on": "itch",
-                "pose": "clutch",
-                "ease": "snap"
-              }
-            ]
-          },
-          "does": "my whole body locks up as the itch hits"
-        },
-        {
-          "on": "once",
-          "frame": "medium",
-          "who": [
-            "blox"
-          ],
-          "does": "Blox points, sure of it"
+          "does": "my hand hovers over my arm and will not touch it"
         }
       ],
       "scene": "story",

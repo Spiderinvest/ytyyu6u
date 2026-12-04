@@ -58,10 +58,50 @@ Two consequences that are now rules rather than taste:
   channel's palette to look more "premium" (the skins own their palette; the house look only has to put them in
   one light). Both were tempting and both were wrong for this repo.
 
+## How a cut is queued
+
+Scheduling is the one publishing step with no API route: `YOUTUBE_UPDATE_VIDEO` has a privacy status and no publish
+time, so a cut that has to wait is queued by hand in Studio. The control is easy to miss, and missing it is what
+sends a cut out hours early instead of into the queue.
+
+The Visibility dialog has **two sections**, not four radios:
+
+1. **Save or publish** - `PRIVATE`, `UNLISTED`, `PUBLIC`. Choosing one of these and saving publishes the video with
+   that visibility now. There is no fourth radio for scheduling.
+2. **Schedule** - a second section that opens collapsed. Its header is a plain `p#visibility-title` reading
+   "Schedule", which is why it reads as a label rather than a control. **Click the header** - the chevron does not
+   select it - and the section expands to "Schedule as public", a `ytcp-datetime-picker` and its own **Done** button.
+
+Then: set the date and time, press **Done** inside the dialog, and click the page's **Save**. Done alone leaves the
+page Save enabled and unsaved; Save alone queues nothing. Two checks that the queue **took**: the video's Visibility
+card reads **Scheduled**, and the Content list row reads "Scheduled" with the date. A video that ends up Private, or
+Public, was never queued at all.
+
+**"Scheduled" is not proof of the time.** It proves the dialog accepted a queue entry, nothing more. On 4 December
+2026 BloxTales' `Borrowed Face` read "Scheduled" in both places and went public at **15:00:08Z** - 10:00:08 AM
+channel time - instead of the 5:00 PM it had been set to. It landed in the same minute as the HistoryCaps and
+Sticklabs cuts, which the cadence rule forbids. So the queued time is checked **after** the cut publishes, not from
+the dialog:
+
+- open the watch page and read `ytInitialPlayerResponse.videoDetails.publishDate` - it carries the time *and* the zone
+  offset, so there is no local-time arithmetic to get wrong;
+- or read `status.publishAt` from `YOUTUBE_GET_VIDEO_DETAILS_BATCH`, on a channel that has an API account and quota
+  left.
+
+A cut that goes public in the wrong minute is a queue failure even though every check in Studio said "Scheduled".
+
+The time is channel-local, shown with the zone Studio has selected (`GMT-0500`, US Eastern, on these channels), so
+15:00Z is 10:00 AM and 19:00Z is 2:00 PM. Pick a slot that clears the cadence rule in [README.md](README.md)
+against everything already queued, not only against what went out today.
+
 ## What is still open
 
 - **Custom thumbnails.** Every pack specifies one; none is uploaded, because that needs the owner's phone
   verification ([YOUTUBE-SETUP.md](YOUTUBE-SETUP.md)). Until then rule 4 is half-held.
+- **The queue is only half-visible from the API.** `YOUTUBE_GET_VIDEO_DETAILS_BATCH` returns `publishAt` while a cut
+  is still private, but the quota is small and shared across all five accounts, and several channels - BloxTales,
+  Brain Check, The Biblical Story - have no API account at all. For those, the "Scheduled" card in Studio is the only
+  pre-publish evidence there is, which is exactly why the post-publish `publishDate` check above is not optional.
 - **No audio has been listened to and no cut has been watched on a phone**, for any batch. The frames were
   checked; the mix and the small-screen read were not. That is a gap in verification, not in the rules.
 - **Long-form.** Three of the eleven videos are about 20-minute videos - a stated challenge, chapters by day, a

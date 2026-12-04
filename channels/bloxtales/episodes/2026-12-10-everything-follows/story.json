@@ -1,0 +1,858 @@
+{
+  "kind": "comedy",
+  "hookMax": 2.5,
+  "title": "Whatever You Steal Follows 🛒",
+  "premise": "In this world whoever you steal from follows you home, so one kid takes a biscuit, a sweet and a ball, and his street fills up with people who want their things back.",
+  "device": "queue",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "stealing",
+    "followed",
+    "biscuit",
+    "back"
+  ],
+  "make": {
+    "biscuit": [
+      {
+        "shape": "box",
+        "color": "#c98a3c",
+        "size": 0.5
+      }
+    ],
+    "sweet": [
+      {
+        "shape": "ball",
+        "color": "#e8452c",
+        "size": 0.4
+      }
+    ],
+    "ball": [
+      {
+        "shape": "ball",
+        "color": "#2f6de8",
+        "size": 0.7
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: he steals three small things and gets a street full of people"
+    },
+    {
+      "name": "sister",
+      "preset": "sister",
+      "why": "the biscuit was hers: she is the one at the gate at the end, and she is in frame from line 2"
+    },
+    {
+      "name": "shopkeeper",
+      "preset": "businessman",
+      "why": "the sweet came off his counter"
+    },
+    {
+      "name": "kid",
+      "preset": "brother",
+      "why": "the ball came out of his hands"
+    },
+    {
+      "name": "mum",
+      "preset": "mom",
+      "why": "opens the door on the queue in the garden"
+    }
+  ],
+  "places": [
+    {
+      "name": "the shop",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "build": "city:store"
+    },
+    {
+      "name": "the street",
+      "lines": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "build": "world:suburb"
+    },
+    {
+      "name": "the living room",
+      "lines": [
+        8,
+        12,
+        13
+      ],
+      "build": "building:house:living"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, stealing gets you followed.",
+      "place": "the shop",
+      "see": "A kid stands in a shop doorway with his hand in his pocket, grinning at the camera",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "smirk"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand in the doorway of the shop with a biscuit already gone from the shelf"
+        },
+        {
+          "on": "stealing",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I took one biscuit. It was my sister's.",
+      "place": "the shop",
+      "see": "The kid holds the biscuit up while his little sister stands right behind him with her arms crossed",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "smirk"
+          },
+          "has": [
+            {
+              "thing": "biscuit",
+              "hold": true
+            }
+          ],
+          "does": "I hold the biscuit up and show it to the camera"
+        },
+        {
+          "on": "was",
+          "frame": "medium",
+          "who": [
+            "sister",
+            "me"
+          ],
+          "does": "Sister recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She followed me into the shop.",
+      "place": "the shop",
+      "see": "The little sister walks in behind the kid, close enough to touch his back",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sister"
+          ],
+          "subject": "sister",
+          "camera": "front",
+          "face": {
+            "sister": "determined"
+          },
+          "does": "she walks in through the door and stops behind me"
+        },
+        {
+          "on": "shop",
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous",
+            "sister": "mad"
+          },
+          "blocking": {
+            "sister": {
+              "at": [
+                -0.5,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "she is a step behind me and not going anywhere"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I took the shopkeeper's sweet too.",
+      "place": "the shop",
+      "see": "The kid swipes a red sweet off the counter and the shopkeeper turns around behind him",
+      "how": [
+        "action",
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "smirk"
+          },
+          "has": [
+            {
+              "thing": "sweet",
+              "hold": true
+            }
+          ],
+          "does": "I take a red sweet off the counter and close my fist on it"
+        },
+        {
+          "on": "sweet",
+          "frame": "medium",
+          "who": [
+            "shopkeeper",
+            "me"
+          ],
+          "does": "Shopkeeper recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Two of them behind me now.",
+      "place": "the street",
+      "see": "The kid walks down his street while his sister and the shopkeeper walk behind him in a line",
+      "how": [
+        "establish",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister",
+            "shopkeeper"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous",
+            "sister": "mad",
+            "shopkeeper": "mad"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "sister": {
+              "at": [
+                -1.4,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "shopkeeper": {
+              "at": [
+                1.4,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "I walk down the street with the two of them in a line behind me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I took a kid's ball on the way home.",
+      "place": "the street",
+      "see": "The kid snatches a blue ball out of another kid's hands and keeps walking",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "kid"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "smirk",
+            "kid": "shock"
+          },
+          "blocking": {
+            "kid": {
+              "at": [
+                1.8,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": true
+            }
+          ],
+          "does": "I take the blue ball straight out of his hands"
+        },
+        {
+          "on": "home",
+          "frame": "face",
+          "who": [
+            "kid"
+          ],
+          "subject": "kid",
+          "camera": "front",
+          "face": {
+            "kid": "mad"
+          },
+          "does": "he stands there with his empty hands out"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Three. And the whole street was watching.",
+      "place": "the street",
+      "see": "The kid stands in front of his house with three people lined up behind him and the street looking on",
+      "how": [
+        "whole",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister",
+            "shopkeeper",
+            "kid"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead",
+            "sister": "mad",
+            "shopkeeper": "mad",
+            "kid": "mad"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "sister": {
+              "at": [
+                -1.6,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "shopkeeper": {
+              "at": [
+                1.6,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "kid": {
+              "at": [
+                0,
+                -3.4
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "the three of them stand in a line behind me at my own front gate"
+        },
+        {
+          "on": "watching",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "sweat"
+          },
+          "does": "I turn round to the camera and pull my collar"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Mum opened the door and asked who they were.",
+      "place": "the living room",
+      "see": "Mum stands in the doorway with her hand on the handle, looking past the kid at the window",
+      "how": [
+        "establish",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "confused",
+            "me": "nervous"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                1.4,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "mum"
+            }
+          },
+          "does": "Mum comes in from the hall and stops when she sees the garden"
+        },
+        {
+          "on": "who",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "angry"
+          },
+          "does": "she points out of the window at them"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I gave it all back. One by one.",
+      "place": "the street",
+      "see": "The kid hands the sweet to the shopkeeper, the ball to the other kid and turns to his sister",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "shopkeeper"
+          ],
+          "subject": "shopkeeper",
+          "camera": "front",
+          "face": {
+            "shopkeeper": "bored",
+            "me": "sad"
+          },
+          "has": [
+            {
+              "thing": "sweet",
+              "hold": false,
+              "owner": "shopkeeper"
+            }
+          ],
+          "blocking": {
+            "shopkeeper": {
+              "at": [
+                1.6,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "I put the sweet in his hand and he closes his fingers round it"
+        },
+        {
+          "on": "by",
+          "frame": "wide",
+          "who": [
+            "me",
+            "kid",
+            "sister"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "sad",
+            "kid": "happy",
+            "sister": "mad"
+          },
+          "has": [
+            {
+              "thing": "ball",
+              "hold": false,
+              "owner": "kid"
+            }
+          ],
+          "blocking": {
+            "kid": {
+              "at": [
+                1.2,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "sister": {
+              "at": [
+                -1.2,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "the ball goes back and the other kid walks off with it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The street emptied.",
+      "place": "the street",
+      "see": "The kid stands alone on the pavement in front of his house, the street behind him empty",
+      "how": [
+        "empty"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "blank"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "everyone is gone and I am standing on my own"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Except one, standing at the gate.",
+      "place": "the street",
+      "see": "The little sister is still there at the gate with her hand held out",
+      "how": [
+        "reveal",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "low",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "subject": "sister",
+          "camera": "front",
+          "face": {
+            "sister": "stare",
+            "me": "oh"
+          },
+          "blocking": {
+            "sister": {
+              "at": [
+                -1.4,
+                -2.8
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "my sister has not moved, and her hand is out"
+        },
+        {
+          "on": "gate",
+          "frame": "medium",
+          "who": [
+            "sister"
+          ],
+          "subject": "sister",
+          "camera": "front",
+          "face": {
+            "sister": "determined"
+          },
+          "act": {
+            "sister": [
+              {
+                "on": 0,
+                "pose": "hold_up"
+              }
+            ]
+          },
+          "does": "she holds her empty palm up and waits"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "line": "I couldn't give the biscuit back. I ate it.",
+      "place": "the living room",
+      "see": "The kid opens both empty hands and shrugs at his sister, who is still holding her palm out",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous",
+            "sister": "stare"
+          },
+          "blocking": {
+            "sister": {
+              "at": [
+                -1.4,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "me": {
+              "at": [
+                0.4,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "sister"
+            }
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "shrug"
+              }
+            ]
+          },
+          "does": "I show her both empty hands and shrug"
+        },
+        {
+          "on": "ate",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I wipe crumbs off my mouth and smile at her"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "line": "What would you never give back?",
+      "place": "the living room",
+      "see": "The kid holds his hands up at the camera while his sister waits beside him",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "sister"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "grin",
+            "sister": "mad"
+          },
+          "act": {
+            "me": [
+              {
+                "on": "give",
+                "pose": "hold_up",
+                "ease": "snap"
+              }
+            ]
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0.4,
+                -2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "sister": {
+              "at": [
+                -1.2,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I throw my hands up at the camera and she glares at me"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}
