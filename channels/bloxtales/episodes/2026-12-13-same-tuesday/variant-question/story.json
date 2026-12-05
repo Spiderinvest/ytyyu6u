@@ -1,0 +1,775 @@
+{
+  "kind": "comedy",
+  "hookMax": 2.5,
+  "title": "Same Tuesday 🔁",
+  "premise": "In this world Tuesday repeats until you fix one thing in it, so one kid spends forty Tuesdays on the small things before he works out that the thing he has to fix is the argument with his mum.",
+  "device": "clock",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "keyColors": [
+      "#E8452C"
+    ],
+    "keyCase": "upper",
+    "y": 0.72
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "keys": [
+    "tuesday",
+    "fix",
+    "sorry",
+    "skipped"
+  ],
+  "make": {
+    "clock": [
+      {
+        "shape": "box",
+        "color": "#222222",
+        "size": 0.4
+      }
+    ],
+    "bin": [
+      {
+        "shape": "box",
+        "color": "#2f6de8",
+        "size": 0.6
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: he fixes forty little Tuesdays and never the one thing that counts"
+    },
+    {
+      "name": "mum",
+      "preset": "mom",
+      "why": "she stopped talking after the argument, and the Tuesday that fixes it is the one the town skips"
+    }
+  ],
+  "places": [
+    {
+      "name": "the living room",
+      "lines": [
+        3,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "build": "building:house:living"
+    },
+    {
+      "name": "the kitchen",
+      "lines": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "build": "building:house:kitchen"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, Tuesday repeats till I fix it.",
+      "place": "the kitchen",
+      "see": "A kid sits up in bed in a dark bedroom with a clock in his hand",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand beside the bed in the same clothes I wore yesterday"
+        },
+        {
+          "on": "repeats",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "bored"
+          },
+          "does": "I hold the clock up and look at it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "It is Tuesday. It is always Tuesday.",
+      "place": "the kitchen",
+      "see": "The kid holds the clock up to his face and drops his head back",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead"
+          },
+          "has": [
+            {
+              "thing": "clock",
+              "hold": true
+            }
+          ],
+          "does": "I hold the clock right up to my face",
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        },
+        {
+          "on": "always",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I fixed the little things.",
+      "place": "the living room",
+      "see": "The kid walks into the living room carrying a full bin bag",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "determined"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -0.6,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I come in with the bin and put it down by the door"
+        },
+        {
+          "on": "little",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "happy"
+          },
+          "does": "I lift the bin and grin at the camera"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The bin went out. The day came back.",
+      "place": "the living room",
+      "see": "The kid sets the empty bin down and looks at the door",
+      "how": [
+        "action",
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "determined"
+          },
+          "act": {
+            "me": [
+              {
+                "on": 0,
+                "pose": "hold_up"
+              }
+            ]
+          },
+          "does": "I put the bin down outside the door"
+        },
+        {
+          "on": "back",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "dead"
+          },
+          "does": "I open my eyes and it is the same morning again"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Tuesday again.",
+      "place": "the kitchen",
+      "see": "Mum sits at the kitchen table with her back to the room while the kid comes in",
+      "how": [
+        "establish",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "blank",
+            "me": "nervous"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                1.2,
+                -2.6
+              ],
+              "pose": "sit",
+              "facing": "me"
+            },
+            "me": {
+              "at": [
+                -0.8,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "mum"
+            }
+          },
+          "does": "Mum is at the table and I stop in the doorway"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Mum had not spoken since the argument.",
+      "place": "the kitchen",
+      "see": "Mum sits turned away with her arms folded, looking at the wall",
+      "how": [
+        "reaction",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum",
+            "me"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "mad",
+            "me": "worried"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                1.2,
+                -2.6
+              ],
+              "pose": "sit",
+              "facing": "me"
+            }
+          },
+          "does": "she has her arms folded and she will not look at me"
+        },
+        {
+          "on": "argument",
+          "frame": "medium",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "sad"
+          },
+          "does": "her face goes and she looks at the wall"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "A bin bag was not going to fix that.",
+      "place": "the kitchen",
+      "see": "The kid looks at the bin in his hand and then at his mum",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "sad"
+          },
+          "has": [
+            {
+              "thing": "bin",
+              "hold": true
+            }
+          ],
+          "does": "I look down at the bin in my hand"
+        },
+        {
+          "on": "fix",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "cry"
+          },
+          "does": "I look at her and my chin goes"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Forty Tuesdays later, I knew what to say.",
+      "place": "the kitchen",
+      "see": "The kid sits on the edge of the bed with the clock beside him, wide awake",
+      "how": [
+        "establish",
+        "sign"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "determined"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                -1.6,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I am up before the clock is, dressed, ready"
+        },
+        {
+          "on": "say",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I practise the words under my breath",
+          "blocking": {
+            "me": {
+              "at": [
+                -1.6,
+                -2.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I said sorry. Properly.",
+      "place": "the living room",
+      "see": "The kid stands in front of his mum and says it with his hands at his sides",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "confused"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                1.4,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "I stand in front of her with my hands down and say it"
+        },
+        {
+          "on": "properly",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "cry"
+          },
+          "does": "I do not look away while I say it"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "She hugged me.",
+      "place": "the living room",
+      "see": "Mum steps in and puts her arms round the kid, and he holds on",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "cry",
+            "me": "cry"
+          },
+          "does": "she crosses the room and puts her arms round me",
+          "blocking": {
+            "mum": {
+              "at": [
+                -1.5,
+                -2.7
+              ]
+            },
+            "me": {
+              "at": [
+                0.7,
+                -2.2
+              ]
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then the town skipped that Tuesday.",
+      "place": "the living room",
+      "see": "The kid stands alone in the living room with his arms still up round nothing",
+      "how": [
+        "empty",
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "confused"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "does": "the room is empty and my arms are still up round nothing"
+        },
+        {
+          "on": "skipped",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "oh"
+          },
+          "does": "I look round the room for her"
+        }
+      ],
+      "scene": "story",
+      "sfx": [
+        "boom"
+      ],
+      "style": "town"
+    },
+    {
+      "line": "Wednesday came. She had never heard it.",
+      "place": "the living room",
+      "see": "Mum stands with her back to the kid, arms folded, exactly as she was",
+      "how": [
+        "reveal",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "mum",
+          "camera": "front",
+          "face": {
+            "mum": "mad",
+            "me": "cry"
+          },
+          "blocking": {
+            "mum": {
+              "at": [
+                1.3,
+                -2.6
+              ],
+              "pose": "stand",
+              "facing": "me"
+            },
+            "me": {
+              "at": [
+                0,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "mum"
+            }
+          },
+          "does": "she is standing there with her arms folded, like none of it happened"
+        },
+        {
+          "on": "heard",
+          "frame": "medium",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "cry"
+          },
+          "does": "I say it again and she does not turn round",
+          "blocking": {
+            "mum": {
+              "at": [
+                -2.6,
+                -4
+              ]
+            },
+            "me": {
+              "at": [
+                0.6,
+                -2.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "sfx": [
+        "boom"
+      ],
+      "style": "town"
+    },
+    {
+      "line": "What would you fix first?",
+      "place": "the living room",
+      "see": "The kid turns to the camera with his hands out while his mum stands behind him",
+      "how": [
+        "sign",
+        "whole"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "sad",
+            "mum": "mad"
+          },
+          "act": {
+            "me": [
+              {
+                "on": "fix",
+                "pose": "hold_up",
+                "ease": "snap"
+              }
+            ]
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mum": {
+              "at": [
+                1.2,
+                -2.7
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "does": "I hold my hands out at the camera and she stays behind me",
+          "has": [
+            {
+              "thing": "dilemma card",
+              "hold": false,
+              "question": "WHAT WOULD YOU FIX FIRST?",
+              "a": "THE BIN",
+              "b": "THE SORRY"
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
+  }
+}

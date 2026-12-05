@@ -1,0 +1,11 @@
+{
+  "variant": "question",
+  "madeFrom": "../story.json",
+  "title": "What would you fix first: the bin or the sorry?",
+  "onScreen": {
+    "question": "WHAT WOULD YOU FIX FIRST?",
+    "a": "THE BIN",
+    "b": "THE SORRY"
+  },
+  "note": "Same cut, same voice, same timing; only the last line burns in the twist as a question with two named options, and the upload title is that question."
+}
