@@ -67,7 +67,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
       "build": "building:house:living"
     },
@@ -752,7 +753,53 @@
               "facing": "me"
             }
           },
-          "does": "I hold my hands out at the camera and she stays behind me",
+          "does": "I hold my hands out at the camera and she stays behind me"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "take": "end",
+      "holds": 1
+    },
+    {
+      "line": "",
+      "place": "the living room",
+      "see": "The kid and his mum hold exactly where they are while the question sits over them",
+      "how": [
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "me",
+          "camera": "front",
+          "face": {
+            "me": "sad",
+            "mum": "mad"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mum": {
+              "at": [
+                1.2,
+                -2.7
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
           "has": [
             {
               "thing": "dilemma card",
@@ -761,11 +808,14 @@
               "a": "THE BIN",
               "b": "THE SORRY"
             }
-          ]
+          ],
+          "does": "I keep my hands out at the camera and she stays behind me, neither of us moving"
         }
       ],
       "scene": "story",
-      "style": "town"
+      "style": "town",
+      "take": "end",
+      "holds": 1
     }
   ],
   "sound": {

@@ -7,5 +7,14 @@
     "a": "THE BIN",
     "b": "THE SORRY"
   },
-  "note": "Same cut, same voice, same timing; only the last line burns in the twist as a question with two named options, and the upload title is that question."
+  "note": "Same cut and same voice as the approved version; the spoken lines are untouched. The last line is followed by a silent 2.6 s tail beat where the twist is burned in as a question with two named options, and the upload title is that question.",
+  "duration": 27.8,
+  "structure": "The spoken cut is unchanged; a silent 2.6 s tail beat (line 14, no words) holds the last picture so the card can be read, and the card lands after the last spoken word, so no caption prints over it.",
+  "tail": {
+    "seconds": 2.6,
+    "line": 14,
+    "voice": false,
+    "music": true
+  },
+  "captionsOnCard": false
 }
