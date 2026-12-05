@@ -68,7 +68,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "build": "building:house:living"
     },
@@ -764,7 +765,7 @@
     {
       "line": "",
       "place": "the living room",
-      "see": "The kid and his mum hold exactly where they are while the question sits over them",
+      "see": "The kid keeps his hands out at the camera while his mum stands behind him and the question lands over them",
       "how": [
         "hold"
       ],
@@ -777,7 +778,7 @@
             "mum"
           ],
           "subject": "me",
-          "camera": "front",
+          "camera": "wide",
           "face": {
             "me": "sad",
             "mum": "mad"
@@ -806,7 +807,8 @@
               "hold": false,
               "question": "WHAT WOULD YOU FIX FIRST?",
               "a": "THE BIN",
-              "b": "THE SORRY"
+              "b": "THE SORRY",
+              "delay": 0.12
             }
           ],
           "does": "I keep my hands out at the camera and she stays behind me, neither of us moving"
@@ -814,7 +816,64 @@
       ],
       "scene": "story",
       "style": "town",
-      "take": "end",
+      "take": false,
+      "holds": 1
+    },
+    {
+      "line": "",
+      "place": "the living room",
+      "see": "A moment later, a step closer: the card still up over the kid and his mum, and neither of them has moved",
+      "how": [
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mum"
+          ],
+          "subject": "me",
+          "camera": "wide",
+          "face": {
+            "me": "cry",
+            "mum": "mad"
+          },
+          "blocking": {
+            "me": {
+              "at": [
+                0,
+                -2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "mum": {
+              "at": [
+                1.2,
+                -2.7
+              ],
+              "pose": "stand",
+              "facing": "me"
+            }
+          },
+          "has": [
+            {
+              "thing": "dilemma card",
+              "hold": false,
+              "question": "WHAT WOULD YOU FIX FIRST?",
+              "a": "THE BIN",
+              "b": "THE SORRY",
+              "delay": -1
+            }
+          ],
+          "does": "I hold my hands out at the camera, crying, and she stays right behind me"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "take": false,
       "holds": 1
     }
   ],
