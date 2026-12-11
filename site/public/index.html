@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six channels, one test cut each</title>
+<style>
+  :root { color-scheme: dark; --ink:#0c0d10; --card:#15171c; --line:#262a33; --text:#e9ecf2; --dim:#9aa2b1; --accent:#ffd23f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ink); color:var(--text); font:16px/1.5 Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
+  header { padding:56px 24px 24px; max-width:1200px; margin:0 auto; }
+  h1 { font-size:clamp(28px,4vw,44px); line-height:1.1; margin:0 0 12px; letter-spacing:-0.02em; }
+  header p { margin:0; color:var(--dim); max-width:70ch; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:20px; }
+  .chips span { border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:13px; color:var(--dim); }
+  main { max-width:1200px; margin:0 auto; padding:24px; display:grid; gap:22px; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
+  .frame { background:#000; display:flex; justify-content:center; }
+  video { width:100%; max-height:520px; aspect-ratio:9/16; object-fit:contain; background:#000; }
+  .meta { padding:18px 20px 22px; }
+  .lane { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); display:flex; gap:10px; align-items:center; }
+  .n { color:var(--accent); font-weight:700; }
+  h2 { font-size:22px; margin:8px 0 2px; letter-spacing:-.01em; }
+  .handle { font-size:13px; color:var(--dim); font-weight:500; }
+  .title { margin:6px 0 8px; font-size:16px; }
+  .note { margin:0 0 14px; color:var(--dim); font-size:14px; }
+  dl { display:grid; grid-template-columns:1fr 1fr; gap:8px 16px; margin:0 0 14px; font-size:13px; }
+  dl div { border-top:1px solid var(--line); padding-top:6px; }
+  dt { color:var(--dim); font-size:11px; letter-spacing:.1em; text-transform:uppercase; }
+  dd { margin:2px 0 0; }
+  .win { color:var(--dim); font-size:11px; }
+  .pass { color:#8fe07a; } .fail { color:#ff6b5e; }
+  .url { display:block; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:var(--accent); text-decoration:none; word-break:break-all; border:1px dashed var(--line); border-radius:10px; padding:10px 12px; }
+  .url:hover { border-color:var(--accent); }
+  footer { max-width:1200px; margin:0 auto; padding:8px 24px 64px; color:var(--dim); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Six channels, one test cut each</h1>
+  <p>One short per channel, written in its own lane and rendered in its own look. 1080 × 1920, 30 fps, narrator at normal speed, sound effects on the cuts and a quiet music bed under the voice. Nothing here is on YouTube.</p>
+  <p style="margin:18px 0 0;font-size:15px"><a href="2026-12-10/" style="color:#ffd23f">Cuts for 10 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-11/" style="color:#ffd23f">Cuts for 11 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-12/" style="color:#ffd23f">Cuts for 12 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-13/" style="color:#ffd23f">Cuts for 13 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-14/" style="color:#ffd23f">Cuts for 14 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-15/" style="color:#ffd23f">Cuts for 15 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-16/" style="color:#ffd23f">Cuts for 16 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-17/" style="color:#ffd23f">Cuts for 17 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-18/" style="color:#ffd23f">Cuts for 18 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-19/" style="color:#ffd23f">Cuts for 19 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-20/" style="color:#ffd23f">Cuts for 20 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-21/" style="color:#ffd23f">Cuts for 21 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-22/" style="color:#ffd23f">Cuts for 22 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-23/" style="color:#ffd23f">Cuts for 23 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-24/" style="color:#ffd23f">Cuts for 24 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-25/" style="color:#ffd23f">Cuts for 25 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-26/" style="color:#ffd23f">Cuts for 26 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-27/" style="color:#ffd23f">Cuts for 27 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-28/" style="color:#ffd23f">Cuts for 28 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-29/" style="color:#ffd23f">Cuts for 29 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-30/" style="color:#ffd23f">Cuts for 30 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-12-31/" style="color:#ffd23f">Cuts for 31 December 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-01/" style="color:#ffd23f">Cuts for 1 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-02/" style="color:#ffd23f">Cuts for 2 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-03/" style="color:#ffd23f">Cuts for 3 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-04/" style="color:#ffd23f">Cuts for 4 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-05/" style="color:#ffd23f">Cuts for 5 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-06/" style="color:#ffd23f">Cuts for 6 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-07/" style="color:#ffd23f">Cuts for 7 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-08/" style="color:#ffd23f">Cuts for 8 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-09/" style="color:#ffd23f">Cuts for 9 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-10/" style="color:#ffd23f">Cuts for 10 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-11/" style="color:#ffd23f">Cuts for 11 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-12/" style="color:#ffd23f">Cuts for 12 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-13/" style="color:#ffd23f">Cuts for 13 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-14/" style="color:#ffd23f">Cuts for 14 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-15/" style="color:#ffd23f">Cuts for 15 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-16/" style="color:#ffd23f">Cuts for 16 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-17/" style="color:#ffd23f">Cuts for 17 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-18/" style="color:#ffd23f">Cuts for 18 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-19/" style="color:#ffd23f">Cuts for 19 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-20/" style="color:#ffd23f">Cuts for 20 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-21/" style="color:#ffd23f">Cuts for 21 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-22/" style="color:#ffd23f">Cuts for 22 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-23/" style="color:#ffd23f">Cuts for 23 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-24/" style="color:#ffd23f">Cuts for 24 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-25/" style="color:#ffd23f">Cuts for 25 January 2026 (10 files) &rarr;</a></p>
+  <p style="margin:6px 0 0;font-size:15px"><a href="2026-01-26/" style="color:#ffd23f">Cuts for 26 January 2026 (10 files) &rarr;</a></p>
+  <div class="chips"><span>6 videos</span><span>1 folder per channel</span><span>every length measured with ffprobe</span><span>no cut reused across channels</span></div>
+</header>
+<main>
+    <article class="card">
+      <div class="frame">
+        <video src="sticklabs/video.mp4" poster="sticklabs/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">01</span> Cinematic story</div>
+        <h2>Sticklabs <span class="handle">@sticklabsss</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">The Thinker and The Bystander, 3D flat cinematic look</p>
+        <dl>
+          <div><dt>Length</dt><dd>47.83 s <span class="win">35–50 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>17.7 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="sticklabs/video.mp4" data-path="sticklabs/video.mp4">sticklabs/video.mp4</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <video src="blitz/video.mp4" poster="blitz/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">02</span> Cinematic absurdist comedy</div>
+        <h2>Blitzstudios <span class="handle">@bltzstdio</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">Serious visuals, ridiculous events, OUT OF ORDER city</p>
+        <dl>
+          <div><dt>Length</dt><dd>43.97 s <span class="win">20–45 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>18.7 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="blitz/video.mp4" data-path="blitz/video.mp4">blitz/video.mp4</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <video src="historycaps/video.mp4" poster="historycaps/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">03</span> First-person history storytime</div>
+        <h2>HistoryCaps <span class="handle">@historycaps</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">Real events, grim twist, ragebait title framing</p>
+        <dl>
+          <div><dt>Length</dt><dd>56.81 s <span class="win">45–60 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>18.7 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="historycaps/video.mp4" data-path="historycaps/video.mp4">historycaps/video.mp4</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <video src="weretheywrong/video.mp4" poster="weretheywrong/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">04</span> Ragebait moral dilemma</div>
+        <h2>Were They Wrong? <span class="handle">@weretheywrongtv</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">Second person, ends on a question so viewers comment</p>
+        <dl>
+          <div><dt>Length</dt><dd>39.19 s <span class="win">30–45 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>6.6 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="weretheywrong/video.mp4" data-path="weretheywrong/video.mp4">weretheywrong/video.mp4</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <video src="blitzplus/video.mp4" poster="blitzplus/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">05</span> Freaky storytime</div>
+        <h2>BlitzStudios+ <span class="handle">@bltzplus</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">Cursed, uncanny, funny, never sexual or gory</p>
+        <dl>
+          <div><dt>Length</dt><dd>32.88 s <span class="win">25–45 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>4.4 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="blitzplus/video.mp4" data-path="blitzplus/video.mp4">blitzplus/video.mp4</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <video src="bloxtales/video.mp4" poster="bloxtales/poster.jpg" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta">
+        <div class="lane"><span class="n">06</span> Roblox storytime</div>
+        <h2>BloxTales <span class="handle">@BloxTales-w7m</span></h2>
+        <p class="title">undefined</p>
+        <p class="note">Half cinematic, half unhinged comedy, deadpan delivery</p>
+        <dl>
+          <div><dt>Length</dt><dd>56.81 s <span class="win">40–60 s</span></dd></div>
+          <div><dt>Picture</dt><dd>1080 × 1920 · 30/1 fps</dd></div>
+          <div><dt>File</dt><dd>8.1 MB</dd></div>
+          <div><dt>Check</dt><dd class="pass">inside the length window</dd></div>
+        </dl>
+        <a class="url" href="bloxtales/video.mp4" data-path="bloxtales/video.mp4">bloxtales/video.mp4</a>
+      </div>
+    </article>
+</main>
+<footer>Each link under a card is the direct MP4 for that channel. Files are H.264 in MP4, faststart, 1080 × 1920.</footer>
+<script>
+  // absolute URLs, so a link can be copied and opened on its own
+  for (const a of document.querySelectorAll('a.url')) a.textContent = new URL(a.dataset.path, location.href).href;
+</script>
+</body>
+</html>
