@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/New_York",
-  "generatedAt": "2026-12-12T09:08:51.990Z",
+  "generatedAt": "2026-12-12T09:45:25.362Z",
   "horizon": {
     "from": "2026-01-01",
     "to": "2026-12-31",
@@ -7194,9 +7194,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Fog Knows Where The Path Is.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/blitz-0000/out/final.mp4",
+        "duration": 33.54,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Fog Knows Where The Path Is."
+      },
       "reason": null
     },
     {
@@ -7208,9 +7215,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Lamp Turns On When I Leave.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/blitzplus-0000/out/final.mp4",
+        "duration": 32.79,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Lamp Turns On When I Leave."
+      },
       "reason": null
     },
     {
@@ -7222,9 +7236,16 @@
       "channel": "historycaps",
       "channelName": "HistoryCaps",
       "handle": "@historycaps",
-      "status": "planned",
+      "status": "made",
       "title": "A Man Ate Nothing For 382 Days In 1965",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/historycaps-0000/out/final.mp4",
+        "duration": 52.67,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "A Man Ate Nothing For 382 Days In 1965"
+      },
       "reason": null
     },
     {
@@ -7236,9 +7257,16 @@
       "channel": "sticklabs",
       "channelName": "Sticklabs",
       "handle": "@sticklabsss",
-      "status": "planned",
+      "status": "made",
       "title": "Why Do You Feel Guilty For Resting On A Sunday?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/sticklabs-0000/out/final.mp4",
+        "duration": 39.85,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Why Do You Feel Guilty For Resting On A Sunday?"
+      },
       "reason": null
     },
     {
@@ -7250,9 +7278,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Borrow A Book And Keep It For A Year?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/weretheywrong-0000/out/final.mp4",
+        "duration": 35.76,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Borrow A Book And Keep It For A Year?"
+      },
       "reason": null
     },
     {
@@ -7264,9 +7299,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Kip Brings Back A Ball From A Locked Room",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/bloxtales-1000/out/final.mp4",
+        "duration": 48.75,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Kip Brings Back A Ball From A Locked Room"
+      },
       "reason": null
     },
     {
@@ -7278,9 +7320,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Cart Follows A Road That Is Not There.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/blitz-1200/out/final.mp4",
+        "duration": 32.28,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Cart Follows A Road That Is Not There."
+      },
       "reason": null
     },
     {
@@ -7292,9 +7341,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Corridor Has One More Door Each Night.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/blitzplus-1200/out/final.mp4",
+        "duration": 32.02,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Corridor Has One More Door Each Night."
+      },
       "reason": null
     },
     {
@@ -7306,9 +7362,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Correct My Boss In A Meeting?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/weretheywrong-1200/out/final.mp4",
+        "duration": 36.14,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Correct My Boss In A Meeting?"
+      },
       "reason": null
     },
     {
@@ -7320,9 +7383,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Mira Gets A Gift With Tomorrow Date",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-04/bloxtales-1400/out/final.mp4",
+        "duration": 48.3,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Mira Gets A Gift With Tomorrow Date"
+      },
       "reason": null
     },
     {
