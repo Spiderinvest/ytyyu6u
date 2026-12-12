@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/New_York",
-  "generatedAt": "2026-12-12T09:45:25.362Z",
+  "generatedAt": "2026-12-12T10:22:02.358Z",
   "horizon": {
     "from": "2026-01-01",
     "to": "2026-12-31",
@@ -7404,9 +7404,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Torch Burns Longer When You Stand Still.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/blitz-0000/out/final.mp4",
+        "duration": 33.71,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Torch Burns Longer When You Stand Still."
+      },
       "reason": null
     },
     {
@@ -7418,9 +7425,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Footsteps Stop When I Stand Still.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/blitzplus-0000/out/final.mp4",
+        "duration": 33.88,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Footsteps Stop When I Stand Still."
+      },
       "reason": null
     },
     {
@@ -7432,9 +7446,16 @@
       "channel": "historycaps",
       "channelName": "HistoryCaps",
       "handle": "@historycaps",
-      "status": "planned",
+      "status": "made",
       "title": "A Mine Fire Has Burned Since 1962",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/historycaps-0000/out/final.mp4",
+        "duration": 53.46,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "A Mine Fire Has Burned Since 1962"
+      },
       "reason": null
     },
     {
@@ -7446,9 +7467,16 @@
       "channel": "sticklabs",
       "channelName": "Sticklabs",
       "handle": "@sticklabsss",
-      "status": "planned",
+      "status": "made",
       "title": "Why Do You Answer A Question With A Question?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/sticklabs-0000/out/final.mp4",
+        "duration": 43.26,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Why Do You Answer A Question With A Question?"
+      },
       "reason": null
     },
     {
@@ -7460,9 +7488,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Ask For A Refund On A Used Item?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/weretheywrong-0000/out/final.mp4",
+        "duration": 34.67,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Ask For A Refund On A Used Item?"
+      },
       "reason": null
     },
     {
@@ -7474,9 +7509,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Zed Finds A Map With His House On It",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/bloxtales-1000/out/final.mp4",
+        "duration": 47.53,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Zed Finds A Map With His House On It"
+      },
       "reason": null
     },
     {
@@ -7488,9 +7530,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Bridge Builds Itself At Dawn.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/blitz-1200/out/final.mp4",
+        "duration": 33.32,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Bridge Builds Itself At Dawn."
+      },
       "reason": null
     },
     {
@@ -7502,9 +7551,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Photo Shows Me Asleep.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/blitzplus-1200/out/final.mp4",
+        "duration": 34.22,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Photo Shows Me Asleep."
+      },
       "reason": null
     },
     {
@@ -7516,9 +7572,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Send A Photo Of A Messy Flat?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/weretheywrong-1200/out/final.mp4",
+        "duration": 35.78,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Send A Photo Of A Messy Flat?"
+      },
       "reason": null
     },
     {
@@ -7530,9 +7593,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "The Server Sends Kip A Letter",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-05/bloxtales-1400/out/final.mp4",
+        "duration": 50.18,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Server Sends Kip A Letter"
+      },
       "reason": null
     },
     {
