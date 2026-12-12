@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/New_York",
-  "generatedAt": "2026-12-12T10:22:02.358Z",
+  "generatedAt": "2026-12-12T11:02:33.271Z",
   "horizon": {
     "from": "2026-01-01",
     "to": "2026-12-31",
@@ -7614,9 +7614,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Camera Learns Your Favourite Angle.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/blitz-0000/out/final.mp4",
+        "duration": 38.02,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Camera Learns Your Favourite Angle."
+      },
       "reason": null
     },
     {
@@ -7628,9 +7635,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Radio Plays A Message I Have Not Sent.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/blitzplus-0000/out/final.mp4",
+        "duration": 35.95,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Radio Plays A Message I Have Not Sent."
+      },
       "reason": null
     },
     {
@@ -7642,9 +7656,16 @@
       "channel": "historycaps",
       "channelName": "HistoryCaps",
       "handle": "@historycaps",
-      "status": "planned",
+      "status": "made",
       "title": "A Man Built A Stone Castle Alone For 28 Years",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/historycaps-0000/out/final.mp4",
+        "duration": 53.27,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "A Man Built A Stone Castle Alone For 28 Years"
+      },
       "reason": null
     },
     {
@@ -7656,9 +7677,16 @@
       "channel": "sticklabs",
       "channelName": "Sticklabs",
       "handle": "@sticklabsss",
-      "status": "planned",
+      "status": "made",
       "title": "Why Do You Walk Into A Room And Stop?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/sticklabs-0000/out/final.mp4",
+        "duration": 43.09,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Why Do You Walk Into A Room And Stop?"
+      },
       "reason": null
     },
     {
@@ -7670,9 +7698,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Refuse To Swap Seats On A Plane?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/weretheywrong-0000/out/final.mp4",
+        "duration": 36.63,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Refuse To Swap Seats On A Plane?"
+      },
       "reason": null
     },
     {
@@ -7684,9 +7719,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Mira Hears Her Name In The Chat",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/bloxtales-1000/out/final.mp4",
+        "duration": 50.33,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Mira Hears Her Name In The Chat"
+      },
       "reason": null
     },
     {
@@ -7698,9 +7740,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Rain Stops Where The Player Stands.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/blitz-1200/out/final.mp4",
+        "duration": 32.77,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Rain Stops Where The Player Stands."
+      },
       "reason": null
     },
     {
@@ -7712,9 +7761,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Key Fits A Lock I Do Not Own.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/blitzplus-1200/out/final.mp4",
+        "duration": 29.59,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Key Fits A Lock I Do Not Own."
+      },
       "reason": null
     },
     {
@@ -7726,9 +7782,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Cancel A Haircut One Hour Before?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/weretheywrong-1200/out/final.mp4",
+        "duration": 36.35,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Cancel A Haircut One Hour Before?"
+      },
       "reason": null
     },
     {
@@ -7740,9 +7803,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Zed Build Has A Room He Did Not Make",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-06/bloxtales-1400/out/final.mp4",
+        "duration": 46.87,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Zed Build Has A Room He Did Not Make"
+      },
       "reason": null
     },
     {
