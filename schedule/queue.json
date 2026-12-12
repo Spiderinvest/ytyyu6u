@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/New_York",
-  "generatedAt": "2026-12-12T08:31:03.799Z",
+  "generatedAt": "2026-12-12T09:08:51.990Z",
   "horizon": {
     "from": "2026-01-01",
     "to": "2026-12-31",
@@ -6984,9 +6984,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Map Is Drawn By The Player Feet.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/blitz-0000/out/final.mp4",
+        "duration": 33.49,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Map Is Drawn By The Player Feet."
+      },
       "reason": null
     },
     {
@@ -6998,9 +7005,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Phone Rings From My Own Number.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/blitzplus-0000/out/final.mp4",
+        "duration": 36.01,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Phone Rings From My Own Number."
+      },
       "reason": null
     },
     {
@@ -7012,9 +7026,16 @@
       "channel": "historycaps",
       "channelName": "HistoryCaps",
       "handle": "@historycaps",
-      "status": "planned",
+      "status": "made",
       "title": "A Woman Was Hit By A Meteorite In Her Sleep",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/historycaps-0000/out/final.mp4",
+        "duration": 50.56,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "A Woman Was Hit By A Meteorite In Her Sleep"
+      },
       "reason": null
     },
     {
@@ -7026,9 +7047,16 @@
       "channel": "sticklabs",
       "channelName": "Sticklabs",
       "handle": "@sticklabsss",
-      "status": "planned",
+      "status": "made",
       "title": "Why Do You Say The Same Word Until It Sounds Wrong?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/sticklabs-0000/out/final.mp4",
+        "duration": 42.84,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Why Do You Say The Same Word Until It Sounds Wrong?"
+      },
       "reason": null
     },
     {
@@ -7040,9 +7068,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Leave A Party Without Saying Goodbye?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/weretheywrong-0000/out/final.mp4",
+        "duration": 36.86,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Leave A Party Without Saying Goodbye?"
+      },
       "reason": null
     },
     {
@@ -7054,9 +7089,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Mira Counts 13 Players In A 12 Player Server",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/bloxtales-1000/out/final.mp4",
+        "duration": 52.29,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Mira Counts 13 Players In A 12 Player Server"
+      },
       "reason": null
     },
     {
@@ -7068,9 +7110,16 @@
       "channel": "blitz",
       "channelName": "Blitzstudios",
       "handle": "@bltzstdio",
-      "status": "planned",
+      "status": "made",
       "title": "The Score Resets At 99.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/blitz-1200/out/final.mp4",
+        "duration": 35.2,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Score Resets At 99."
+      },
       "reason": null
     },
     {
@@ -7082,9 +7131,16 @@
       "channel": "blitzplus",
       "channelName": "Blitzstudios+",
       "handle": "@bltzplus",
-      "status": "planned",
+      "status": "made",
       "title": "The Printout Has Tomorrow Date.",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/blitzplus-1200/out/final.mp4",
+        "duration": 32.19,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "The Printout Has Tomorrow Date."
+      },
       "reason": null
     },
     {
@@ -7096,9 +7152,16 @@
       "channel": "weretheywrong",
       "channelName": "Were They Wrong?",
       "handle": "@weretheywrongtv",
-      "status": "planned",
+      "status": "made",
       "title": "Was It Wrong To Take The Last Seat On The Bus?",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/weretheywrong-1200/out/final.mp4",
+        "duration": 34.97,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Was It Wrong To Take The Last Seat On The Bus?"
+      },
       "reason": null
     },
     {
@@ -7110,9 +7173,16 @@
       "channel": "bloxtales",
       "channelName": "BloxTales",
       "handle": "@BloxTales-w7m",
-      "status": "planned",
+      "status": "made",
       "title": "Zed Follows A Sign That Points At His Bed",
-      "video": null,
+      "video": {
+        "file": "showcase/days/2026-02-03/bloxtales-1400/out/final.mp4",
+        "duration": 49.39,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "title": "Zed Follows A Sign That Points At His Bed"
+      },
       "reason": null
     },
     {
