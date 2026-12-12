@@ -1,0 +1,2856 @@
+[
+  {
+    "date": "2026-01-29",
+    "channel": "blitz",
+    "slot": "00:00",
+    "story": {
+      "title": "The Game Counts The Players And Gets One Extra.",
+      "run": "OUT OF ORDER 04",
+      "beats": [
+        {
+          "line": "The game counts the players and gets one extra.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 1,
+              "counterLabel": "FLOOR",
+              "objective": "THE GAME COUNTS THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The list shows twelve names and a total of thirteen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE LIST SHOWS TWELVE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I counted the names twice.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I COUNTED THE NAMES",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The extra one has no name and no level.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE EXTRA ONE HAS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He stands at the edge of the square.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 5,
+              "counterLabel": "FLOOR",
+              "objective": "HE STANDS AT THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "When I walk to him, the count goes down.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "WHEN",
+              "label": "WHEN I WALK TO",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "When I walk away, it goes up again.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "WHEN",
+              "label": "WHEN I WALK AWAY",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked the chat about the total.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I ASKED THE CHAT"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "They see twelve.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 9,
+              "counterLabel": "FLOOR",
+              "objective": "THEY SEE TWELVE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I see thirteen, and one of them is looking at me.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I SEE THIRTEEN AND",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I made a new account and joined as a stranger.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 11,
+              "counterLabel": "FLOOR",
+              "objective": "I MADE A NEW"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The total still showed thirteen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE TOTAL STILL SHOWED",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So the extra one is not me.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "SO",
+              "label": "SO THE EXTRA ONE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The guide in the square said: twelve and one guest.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE GUIDE IN THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have stopped counting.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 15,
+              "counterLabel": "FLOOR",
+              "objective": "I HAVE STOPPED COUNTING"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "blitzplus",
+    "slot": "00:00",
+    "story": {
+      "title": "A Man Has Twelve Coins And Three Pockets.",
+      "run": "TAPE 017",
+      "beats": [
+        {
+          "line": "A man has twelve coins and three pockets.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "face",
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Every pocket must hold an odd number.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "EVERY POCKET",
+              "body": "Every pocket must hold an odd number.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "How?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HOW",
+              "body": "How?",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Five, five and two. No.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "FIVE FIVE AND TWO"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Three, three and six. No.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "THREE THREE AND SIX"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Put one pocket inside another.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "PUT ONE",
+              "body": "Put one pocket inside another.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Then the counts overlap.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "THEN THE COUNTS OVERLAP"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Six in the first, five in the second, one in the third.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "SIX IN THE FIRST"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The third pocket is inside the first.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE THIRD",
+              "body": "The third pocket is inside the first.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So the first holds seven.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "SO THE FIRST HOLDS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Odd numbers, three pockets, one trick.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "label": "ODD NUMBERS THREE POCKETS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "One, five and seven. All odd.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "ONE FIVE",
+              "body": "One, five and seven. All odd.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The small pocket adds its coin to the big one.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE SMALL",
+              "body": "The small pocket adds its coin to the big one.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So the big pocket counts seven, not six.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "SO THE BIG POCKET"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The other two pockets lie flat on the table.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "THE OTHER TWO POCKETS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "No coin is cut and no coin leaves the table.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "NO COIN",
+              "body": "No coin is cut and no coin leaves the table.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Where would you put the pocket?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "WHERE WOULD YOU PUT"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "historycaps",
+    "slot": "00:00",
+    "story": {
+      "title": "A Ship Sank With A Cargo Of Gold In 1857",
+      "run": "DAY 43",
+      "beats": [
+        {
+          "line": "In 1857, a ship sank with a cargo of gold.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "IN 1857 A SHIP",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The ship was the Central America, off the Carolinas.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "street",
+              "label": "THE SHIP WAS THE",
+              "flood": 0.2,
+              "people": [
+                [
+                  -1.1,
+                  1.7
+                ]
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It carried gold from California to New York.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "IT CARRIED GOLD FROM",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A storm hit and the ship took water for two days.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "fact",
+              "kicker": "THE NUMBER",
+              "num": "1",
+              "label": "A STORM HIT AND THE",
+              "body": "A storm hit and the ship took water for two days."
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The pumps failed and the coal ran low.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "map",
+              "x": 520,
+              "y": 700,
+              "label": "THE PUMPS FAILED AND",
+              "title": "THE PUMPS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A rescue ship took the women and children first.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "A RESCUE SHIP TOOK",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Four hundred and twenty five people died.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "quote",
+              "text": "Four hundred and twenty five people died.",
+              "label": "FOUR HUNDRED AND TWENTY"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The gold went down with the ship.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stamp",
+              "date": "THE GOLD",
+              "place": "THE GOLD WENT ",
+              "label": "THE GOLD WENT DOWN"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It was worth about two million dollars then.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "IT WAS WORTH ABOUT",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The wreck was found in 1988, deep and cold.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "cellar",
+              "label": "THE WRECK WAS FOUND"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Divers brought up coins and bars for years.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "DIVERS BROUGHT UP COINS",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The gold had kept its shape in the cold water.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "street",
+              "label": "THE GOLD HAD KEPT",
+              "flood": 0.2,
+              "people": [
+                [
+                  -1.1,
+                  1.7
+                ]
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Some of it is in a museum now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "SOME OF IT IS",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The rest is still on the sea floor.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "fact",
+              "kicker": "THE NUMBER",
+              "num": "1",
+              "label": "THE REST IS STILL ON",
+              "body": "The rest is still on the sea floor."
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The storm was the cause. The gold was the reason.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "map",
+              "x": 520,
+              "y": 700,
+              "label": "THE STORM WAS THE",
+              "title": "THE STORM"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The wreck sits two kilometres under the sea.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE WRECK SITS TWO",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Robots did the work at that depth.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "quote",
+              "text": "Robots did the work at that depth.",
+              "label": "ROBOTS DID THE WORK"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The coins came up in baskets of mud.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stamp",
+              "date": "THE COINS",
+              "place": "THE COINS CAME",
+              "label": "THE COINS CAME UP"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The ship is a grave and a bank at once.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE SHIP IS A",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "sticklabs",
+    "slot": "00:00",
+    "story": {
+      "title": "Why Do You Forget What You Went Upstairs For?",
+      "run": "STORY 03",
+      "beats": [
+        {
+          "line": "Why do you forget the reason you went upstairs?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "WHY DO YOU FORGET",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "why do you",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "You knew it at the bottom of the stairs.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "YOU KNEW IT",
+              "size": 110,
+              "sub": "you knew it at the bottom of"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Fourteen steps later it is gone.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "FOURTEEN STEPS LATER IT",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "fourteen steps later",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The stairs are a doorway with a delay.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "phone",
+              "label": "THE STAIRS ARE A",
+              "badge": "4",
+              "chat": [
+                "the stairs are",
+                "the stairs are a",
+                "the stairs are a doorway",
+                "sent"
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Each floor is a new place with a new task.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "EACH FLOOR IS",
+              "size": 110,
+              "sub": "each floor is a new place with"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The old task is filed under downstairs.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE OLD TASK IS",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "the old task",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So you stand in the bedroom with empty hands.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "crowd",
+              "n": 9,
+              "cols": 5,
+              "label": "SO YOU STAND IN"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Go back to the bottom step and wait.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "GO BACK TO",
+              "size": 110,
+              "sub": "go back to the bottom step and"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The reason usually comes back there.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE REASON USUALLY COMES",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "the reason usually",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is not lost. It is in the other room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "title",
+              "text": "IT IS NOT",
+              "size": 116,
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "People who study this call it the doorway effect.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "PEOPLE WHO STUDY THIS",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "people who study",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A doorway tells the brain: a new room has started.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "A DOORWAY TELLS",
+              "size": 110,
+              "sub": "a doorway tells the brain a new"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The brain saves the old work and clears the shelf.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE BRAIN SAVES THE",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "the brain saves",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The saved work stays in the room behind you.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "phone",
+              "label": "THE SAVED WORK STAYS",
+              "badge": "14",
+              "chat": [
+                "the saved work",
+                "the saved work stays",
+                "the saved work stays in",
+                "sent"
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Say the reason out loud at the bottom step.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "SAY THE REASON",
+              "size": 110,
+              "sub": "say the reason out loud at the"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The sound follows you up the stairs.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE SOUND FOLLOWS YOU",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "the sound follows",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "What did you go upstairs for today?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "crowd",
+              "n": 9,
+              "cols": 5,
+              "label": "WHAT DID YOU GO"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "weretheywrong",
+    "slot": "00:00",
+    "story": {
+      "title": "My Flatmate Used My Towel. So I Used His Robe.",
+      "run": "VERDICT 34",
+      "beats": [
+        {
+          "line": "My flatmate used my towel and left it wet.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MY FLATMATE USED MY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It was on the floor by the bath.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "IT WAS ON THE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said all towels are the same.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE SAID ALL TOWELS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Mine is blue. His is grey.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MINE IS BLUE HIS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So I used his robe to dry the floor.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SO I USED HIS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He found it by the sink.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE FOUND IT BY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He asked what happened.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE ASKED WHAT HAPPENED",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I said all robes are the same.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I SAID ALL ROBES",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He bought me a new towel.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE BOUGHT ME A",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is blue and it has my name on it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "IT IS BLUE AND",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The towel was still on the floor at lunch.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE TOWEL WAS STILL",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I put it in the wash and it came out grey.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I PUT IT IN",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He bought two towels and left one on my bed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE BOUGHT TWO TOWELS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The label on it says: not a floor cloth.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE LABEL ON IT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The bathroom has two hooks now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE BATHROOM HAS TWO",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He wears the robe now, dry.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE WEARS THE ROBE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The floor is dry too.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE FLOOR IS DRY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Was the robe too far?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WAS THE ROBE TOO",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "bloxtales",
+    "slot": "10:00",
+    "story": {
+      "title": "The Game Has A Bed That Is Always Warm",
+      "beats": [
+        {
+          "line": "The game has a bed that is always warm.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE GAME HAS A",
+              "time": "07:00"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is in a house at the end of the town.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "IT IS",
+              "body": "It is in a house at the end of the town.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The house has no door.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE HOUSE",
+              "body": "The house has no door.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I climbed in through the window.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I CLIMBED IN THROUGH",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The bed was made and the pillow was warm.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE BED WAS MADE",
+              "time": "07:04"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I lay down and the game saved.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I LAY",
+              "body": "I lay down and the game saved.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I woke up in my own house.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I WOKE UP IN",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The bed was in my room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE BED WAS IN",
+              "time": "07:07"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is still warm.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "IT IS",
+              "body": "It is still warm.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have not slept in it again.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I HAVE NOT SLEPT",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I put my hand on the sheet and it was warm.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I PUT MY HAND",
+              "time": "07:10"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The pillow had a shape in it, like a head.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE PILLOW",
+              "body": "The pillow had a shape in it, like a head.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked the chat about the house at the end of town.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I ASKED",
+              "body": "I asked the chat about the house at the end of town.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "One player said the bed belonged to a builder.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "ONE PLAYER SAID THE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I sat on the edge and the game saved again.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I SAT ON THE",
+              "time": "07:14"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The blanket in my own bed was warm too.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE BLANKET",
+              "body": "The blanket in my own bed was warm too.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The window in the other house is open.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE WINDOW IN THE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Somebody is using it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "SOMEBODY IS USING IT",
+              "time": "07:17"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "blitz",
+    "slot": "12:00",
+    "story": {
+      "title": "The Game Sends Me A Photo Of My Chair.",
+      "run": "OUT OF ORDER 04",
+      "beats": [
+        {
+          "line": "The game sends me a photo of my chair.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 1,
+              "counterLabel": "FLOOR",
+              "objective": "THE GAME SENDS ME"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It comes in the mail with no sender.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "IT",
+              "label": "IT COMES IN THE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The chair is the one I am sitting in.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE CHAIR IS THE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The photo was taken from the doorway.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE PHOTO WAS TAKEN"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "My coat is on the back of the chair.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 5,
+              "counterLabel": "FLOOR",
+              "objective": "MY COAT IS ON"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I turned the chair around and took another photo.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I TURNED THE CHAIR",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The next mail had the new photo.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE NEXT MAIL HAD",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The game is not using a camera.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE GAME IS NOT"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is using the light in the room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 9,
+              "counterLabel": "FLOOR",
+              "objective": "IT IS USING THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I covered the lens on my laptop.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I COVERED THE LENS",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The photos stopped for one day.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 11,
+              "counterLabel": "FLOOR",
+              "objective": "THE PHOTOS STOPPED FOR"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Then a photo came from under the door.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THEN",
+              "label": "THEN A PHOTO CAME",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The chair was empty and turned to the wall.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE CHAIR WAS EMPTY",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I went back and the chair was facing me.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I WENT BACK AND"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "blitzplus",
+    "slot": "12:00",
+    "story": {
+      "title": "A Room Has Four Corners. One Cat In Each.",
+      "run": "TAPE 017",
+      "beats": [
+        {
+          "line": "A room has four corners. One cat in each.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "face",
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Each cat sees three other cats.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "EACH CAT",
+              "body": "Each cat sees three other cats.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "How many cats are there?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HOW MANY",
+              "body": "How many cats are there?",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Four.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "FOUR"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Each cat sees the other three.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "EACH CAT SEES THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The question asks how many, not how many each sees.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE QUESTION",
+              "body": "The question asks how many, not how many each sees.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The number in the corner is the answer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "THE NUMBER IN THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "People multiply and get twelve.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "PEOPLE MULTIPLY AND GET"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The room is small and the cats are real.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE ROOM",
+              "body": "The room is small and the cats are real.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The cats are not moving and the door is shut.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "THE CATS ARE NOT"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The number of cats does not grow with the looking.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "label": "THE NUMBER OF CATS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Four tails, sixteen legs, one small room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "FOUR TAILS",
+              "body": "Four tails, sixteen legs, one small room.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The question hides the word total.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE QUESTION",
+              "body": "The question hides the word total.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "If each cat saw twelve, the room would be full.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "IF EACH CAT SAW"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "How many would you count?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "HOW MANY WOULD YOU"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "weretheywrong",
+    "slot": "12:00",
+    "story": {
+      "title": "My Sister Read My Messages. So I Read Her Diary.",
+      "run": "VERDICT 34",
+      "beats": [
+        {
+          "line": "My sister read my messages on my phone.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MY SISTER READ MY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "She said she was looking for a photo.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SHE SAID SHE WAS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The photo was not in the messages.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE PHOTO WAS NOT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So I read her diary on the shelf.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SO I READ HER",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I read one page and stopped.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I READ ONE PAGE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "She saw me with it and went red.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SHE SAW ME WITH",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "She asked how I could do that.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SHE ASKED HOW I",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I said I was looking for a photo.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I SAID I WAS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "She put a lock on her phone.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SHE PUT A LOCK",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I put a lock on my diary.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I PUT A LOCK",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The lock on her phone is a number I know.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE LOCK ON HER",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The lock on my diary is a small key.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE LOCK ON MY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "She asked me not to tell our mother.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SHE ASKED ME NOT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "We both have our own things now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WE BOTH HAVE OUR",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The page I read was about me.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE PAGE I READ",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Was one page too far?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WAS ONE PAGE TOO",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "channel": "bloxtales",
+    "slot": "14:00",
+    "story": {
+      "title": "A Player Copies My Voice In The Chat",
+      "beats": [
+        {
+          "line": "A player copies my voice in the chat.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "A PLAYER COPIES MY",
+              "time": "07:00"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He writes the way I write, with my spelling.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "HE WRITES",
+              "body": "He writes the way I write, with my spelling.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He answers questions before I do.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "HE ANSWERS",
+              "body": "He answers questions before I do.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked him to stop.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I ASKED HIM TO",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said: you asked me to.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "HE SAID YOU ASKED",
+              "time": "07:04"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have never asked anyone.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I HAVE",
+              "body": "I have never asked anyone.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The chat shows his messages as mine.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE CHAT SHOWS HIS",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "My friends think I am joking.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "MY FRIENDS THINK I",
+              "time": "07:07"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I changed my name and he changed his.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I CHANGED",
+              "body": "I changed my name and he changed his.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The same name, the same words.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE SAME NAME THE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I sent one line in a private message and he sent it back.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I SENT ONE LINE",
+              "time": "07:10"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The words were the same, with a full stop in the same place.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE WORDS",
+              "body": "The words were the same, with a full stop in the same place.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked him a question that only I could answer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I ASKED",
+              "body": "I asked him a question that only I could answer.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He answered it in the chat, in my name.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "HE ANSWERED IT IN",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "My friends asked why I was talking to myself.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "MY FRIENDS ASKED WHY",
+              "time": "07:14"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I stopped typing and he kept writing.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I STOPPED",
+              "body": "I stopped typing and he kept writing.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have stopped using the chat.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I HAVE STOPPED USING",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He is still talking.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "HE IS STILL TALKING",
+              "time": "07:17"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  }
+]
