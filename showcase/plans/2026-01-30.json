@@ -1,0 +1,2848 @@
+[
+  {
+    "date": "2026-01-30",
+    "channel": "blitz",
+    "slot": "00:00",
+    "story": {
+      "title": "The Tutorial Knows My Real Address.",
+      "run": "OUT OF ORDER 04",
+      "beats": [
+        {
+          "line": "The tutorial knows my real address.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 1,
+              "counterLabel": "FLOOR",
+              "objective": "THE TUTORIAL KNOWS MY"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The first task says: go to number fourteen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE FIRST TASK SAYS",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "My house is number fourteen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "MY",
+              "label": "MY HOUSE IS NUMBER",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The tutorial has a map with my street on it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE TUTORIAL HAS A"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The street is not in the game.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 5,
+              "counterLabel": "FLOOR",
+              "objective": "THE STREET IS NOT"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked support and they said it was a placeholder.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I ASKED SUPPORT AND",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The placeholder has my postcode.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE PLACEHOLDER HAS MY",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I changed the address in my account.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I CHANGED THE ADDRESS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The tutorial changed too.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 9,
+              "counterLabel": "FLOOR",
+              "objective": "THE TUTORIAL CHANGED TOO"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It now says: go to the new number.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "IT",
+              "label": "IT NOW SAYS GO",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The tutorial has a step for my bedroom.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 11,
+              "counterLabel": "FLOOR",
+              "objective": "THE TUTORIAL HAS A"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It says: stand at the window and count the cars.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "IT",
+              "label": "IT SAYS STAND AT",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I counted four cars and the game said: correct.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I COUNTED FOUR CARS",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I closed the laptop and the step stayed open.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I CLOSED THE LAPTOP"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have not finished the tutorial.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 15,
+              "counterLabel": "FLOOR",
+              "objective": "I HAVE NOT FINISHED"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "blitzplus",
+    "slot": "00:00",
+    "story": {
+      "title": "A Man Crosses A River With A Boat For Two.",
+      "run": "TAPE 017",
+      "beats": [
+        {
+          "line": "A man crosses a river with a boat for two.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "face",
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He has a wolf, a goat and a cabbage.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HE HAS",
+              "body": "He has a wolf, a goat and a cabbage.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He cannot leave the wolf with the goat.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HE CANNOT",
+              "body": "He cannot leave the wolf with the goat.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He cannot leave the goat with the cabbage.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "HE CANNOT LEAVE THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "How does he get all three across?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "HOW DOES HE GET"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He takes the goat first.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HE TAKES",
+              "body": "He takes the goat first.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He goes back alone and takes the wolf.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "HE GOES BACK ALONE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He brings the goat back.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "HE BRINGS THE GOAT"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He takes the cabbage across.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "HE TAKES",
+              "body": "He takes the cabbage across.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He goes back alone and takes the goat.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "HE GOES BACK ALONE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Seven trips, one order.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "label": "SEVEN TRIPS ONE ORDER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The goat is the problem in the middle.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE GOAT",
+              "body": "The goat is the problem in the middle.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The wolf and the cabbage can share a bank.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE WOLF",
+              "body": "The wolf and the cabbage can share a bank.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So the goat travels three times.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "SO THE GOAT TRAVELS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Count the trips and the answer is odd.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "COUNT THE TRIPS AND"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Which trip would you forget?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "WHICH TRIP",
+              "body": "Which trip would you forget?",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "historycaps",
+    "slot": "00:00",
+    "story": {
+      "title": "A Boy Found A Cave With Paintings In 1940",
+      "run": "DAY 43",
+      "beats": [
+        {
+          "line": "In 1940, four boys found a cave with paintings.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "IN 1940 FOUR BOYS",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The cave was in France, near a small town.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "street",
+              "label": "THE CAVE WAS IN",
+              "flood": 0.2,
+              "people": [
+                [
+                  -1.1,
+                  1.7
+                ]
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "They went in to find a dog and found a hole.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THEY WENT IN TO",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The hole led to a room with animals on the wall.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "fact",
+              "kicker": "THE NUMBER",
+              "num": "1",
+              "label": "THE HOLE LED TO A",
+              "body": "The hole led to a room with animals on the wall."
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The animals were horses, bulls and deer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "map",
+              "x": 520,
+              "y": 700,
+              "label": "THE ANIMALS WERE HORSES",
+              "title": "THE ANIMALS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The paint was red, black and yellow.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE PAINT WAS RED",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The boys told their teacher and he told a scholar.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "quote",
+              "text": "The boys told their teacher and he told a scholar.",
+              "label": "THE BOYS TOLD THEIR"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The scholar said the paintings were very old.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stamp",
+              "date": "THE SCHOLAR",
+              "place": "THE SCHOLAR SA",
+              "label": "THE SCHOLAR SAID THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "They are about seventeen thousand years old.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THEY ARE ABOUT SEVENTEEN",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The cave was closed to the public in 1963.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "cellar",
+              "label": "THE CAVE WAS CLOSED"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The breath of visitors was damaging the paint.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE BREATH OF VISITORS",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A copy of the cave was built nearby.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "street",
+              "label": "A COPY OF THE",
+              "flood": 0.2,
+              "people": [
+                [
+                  -1.1,
+                  1.7
+                ]
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "People visit the copy and see the same walls.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "PEOPLE VISIT THE COPY",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The real cave is dark and quiet.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "fact",
+              "kicker": "THE NUMBER",
+              "num": "1",
+              "label": "THE REAL CAVE IS DARK",
+              "body": "The real cave is dark and quiet."
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Four boys and a dog found a library of ice age art.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "map",
+              "x": 520,
+              "y": 700,
+              "label": "FOUR BOYS AND A",
+              "title": "FOUR BOYS"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The cave is called Lascaux.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE CAVE IS CALLED",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Some paint was blown onto the wall through a bone.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "quote",
+              "text": "Some paint was blown onto the wall through a bone.",
+              "label": "SOME PAINT WAS BLOWN"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The artists used red earth and black charcoal.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stamp",
+              "date": "THE ARTISTS",
+              "place": "THE ARTISTS US",
+              "label": "THE ARTISTS USED RED"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The dog never got the credit.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figures",
+              "label": "THE DOG NEVER GOT",
+              "people": [
+                {
+                  "n": "THEY",
+                  "hat": "cap"
+                },
+                {
+                  "n": "THE TOWN",
+                  "hat": "bonnet"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "sticklabs",
+    "slot": "00:00",
+    "story": {
+      "title": "Why Do You Feel Calm In A Moving Train?",
+      "run": "STORY 03",
+      "beats": [
+        {
+          "line": "Why do you feel calm on a train and not at home?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "WHY DO YOU FEEL",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "why do you",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The seat is small and the view keeps moving.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "THE SEAT IS",
+              "size": 110,
+              "sub": "the seat is small and the view"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "You cannot leave and you cannot fix anything.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "YOU CANNOT LEAVE AND",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "you cannot leave",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "That is the whole trick.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "phone",
+              "label": "THAT IS THE WHOLE",
+              "badge": "4",
+              "chat": [
+                "that is the",
+                "that is the whole",
+                "that is the whole trick",
+                "sent"
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A train gives you a reason to do nothing.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "A TRAIN GIVES",
+              "size": 110,
+              "sub": "a train gives you a reason to"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The noise is steady, so the ear stops listening.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE NOISE IS STEADY",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "the noise is",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The body reads steady noise as safe.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "crowd",
+              "n": 9,
+              "cols": 5,
+              "label": "THE BODY READS STEADY"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "At home the quiet asks you a question.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "AT HOME THE",
+              "size": 110,
+              "sub": "at home the quiet asks you a"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "On the train the question is already answered.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "ON THE TRAIN THE",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "on the train",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "You are not resting. You are excused.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "title",
+              "text": "YOU ARE NOT",
+              "size": 116,
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A train also keeps time for you.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "A TRAIN ALSO KEEPS",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "flat",
+                  "hair": "spikes",
+                  "say": "a train also",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The stops are announced and the doors close.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "THE STOPS ARE",
+              "size": 110,
+              "sub": "the stops are announced and the doors"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "You know the next step without a choice.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "YOU KNOW THE NEXT",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "you know the",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "That is why a delayed train feels like a loss.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "phone",
+              "label": "THAT IS WHY A",
+              "badge": "14",
+              "chat": [
+                "that is why",
+                "that is why a",
+                "that is why a delayed",
+                "sent"
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The calm leaves before the train stops.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "word",
+              "text": "THE CALM LEAVES",
+              "size": 110,
+              "sub": "the calm leaves before the train stops"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The platform asks you a question again.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "stage",
+              "label": "THE PLATFORM ASKS YOU",
+              "people": [
+                {
+                  "n": "YOU",
+                  "face": "shock",
+                  "hair": "spikes",
+                  "say": "the platform asks",
+                  "sayY": 420
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Where do you feel most calm?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "crowd",
+              "n": 9,
+              "cols": 5,
+              "label": "WHERE DO YOU FEEL"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "weretheywrong",
+    "slot": "00:00",
+    "story": {
+      "title": "My Colleague Took My Idea. So I Took The Credit Back.",
+      "run": "VERDICT 34",
+      "beats": [
+        {
+          "line": "My colleague took my idea to the morning meeting.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MY COLLEAGUE TOOK MY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said it in his own words.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE SAID IT IN",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The words were mine, in the same order.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE WORDS WERE MINE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So at the next meeting I brought the notes.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SO AT THE NEXT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I put the date on the screen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I PUT THE DATE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The date was three weeks before his.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE DATE WAS THREE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said we had the same idea.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE SAID WE HAD",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I said we had the same notes.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I SAID WE HAD",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The manager asked us to work together.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE MANAGER ASKED US",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "We did, and the idea shipped.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WE DID AND THE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "His name is on it too.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HIS NAME IS ON",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Mine is first.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MINE IS FIRST",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He asked me to take the date off the screen.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE ASKED ME TO",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I left it up and said the notes were shared.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I LEFT IT UP",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The manager wrote both names on the plan.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE MANAGER WROTE BOTH",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He reads my notes before the meeting now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE READS MY NOTES",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Was the date too much?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WAS THE DATE TOO",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "bloxtales",
+    "slot": "11:00",
+    "story": {
+      "title": "The Game Gives Me A Quest To Find Myself",
+      "run": "WORLD 91",
+      "beats": [
+        {
+          "line": "The game gives me a quest to find myself.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE GAME GIVES ME",
+              "time": "07:00"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The title is my name.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE TITLE",
+              "body": "The title is my name.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The marker is on a house I know.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE MARKER",
+              "body": "The marker is on a house I know.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I went there and the door was open.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I WENT THERE AND",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Inside there was a player at a table.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "INSIDE THERE WAS A",
+              "time": "07:04"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He had my face and my coat.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "HE HAD",
+              "body": "He had my face and my coat.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said: you are late.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "HE SAID YOU ARE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The quest was marked complete.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE QUEST WAS MARKED",
+              "time": "07:07"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The reward was a photo of the room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE REWARD",
+              "body": "The reward was a photo of the room.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The photo shows me at the table.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE PHOTO SHOWS ME",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I was standing at the door.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I WAS STANDING AT",
+              "time": "07:10"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The quest is back in my list.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE QUEST",
+              "body": "The quest is back in my list.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I walked to my house and the door was open.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I WALKED",
+              "body": "I walked to my house and the door was open.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The hall had my shoes by the door.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE HALL HAD MY",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The kitchen had a cup on the table, still warm.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE KITCHEN HAD A",
+              "time": "07:14"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The room upstairs had a bed with my blanket.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE ROOM",
+              "body": "The room upstairs had a bed with my blanket.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A player was asleep in the bed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "A PLAYER WAS ASLEEP",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The player in the bed had my hair.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE PLAYER IN THE",
+              "time": "07:17"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The marker is on my house now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE MARKER",
+              "body": "The marker is on my house now.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "blitz",
+    "slot": "12:00",
+    "story": {
+      "title": "The Game Changes The Weather When I Open The Window.",
+      "run": "OUT OF ORDER 04",
+      "beats": [
+        {
+          "line": "The game changes the weather when I open the window.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 1,
+              "counterLabel": "FLOOR",
+              "objective": "THE GAME CHANGES THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I open it and the game rain stops.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I OPEN IT AND",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I close it and the rain starts again.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I CLOSE IT AND",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The game is on a screen across the room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "THE GAME IS ON"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It cannot see the window.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 5,
+              "counterLabel": "FLOOR",
+              "objective": "IT CANNOT SEE THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I tested it with the blind down.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I TESTED IT WITH",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The rain did not stop.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE RAIN DID NOT",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I tested it with the blind up.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I TESTED IT WITH"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The rain stopped before I touched the glass.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 9,
+              "counterLabel": "FLOOR",
+              "objective": "THE RAIN STOPPED BEFORE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The game knows the light, not the window.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "THE",
+              "label": "THE GAME KNOWS THE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The rain follows the light in the room.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 11,
+              "counterLabel": "FLOOR",
+              "objective": "THE RAIN FOLLOWS THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "A lamp on the desk does the same as the sun.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "A",
+              "label": "A LAMP ON THE",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I turned the lamp off and the game went clear.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "num": "I",
+              "label": "I TURNED THE LAMP",
+              "body": ""
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I play in the dark now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "board",
+              "bugX": 540,
+              "label": "I PLAY IN THE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I keep the blind up now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "elevator",
+              "counter": 15,
+              "counterLabel": "FLOOR",
+              "objective": "I KEEP THE BLIND"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "blitzplus",
+    "slot": "12:00",
+    "story": {
+      "title": "Three Boxes. One Is Empty. Two Are Full.",
+      "run": "TAPE 017",
+      "beats": [
+        {
+          "line": "Three boxes. One is empty. Two are full.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "face",
+              "face": "flat"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "All three labels are wrong.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "ALL THREE",
+              "body": "All three labels are wrong.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "One says: full. One says: empty. One says: mixed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "ONE SAYS",
+              "body": "One says: full. One says: empty. One says: mixed.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "You may open one box.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "YOU MAY OPEN ONE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Which one?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "WHICH ONE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Open the box labelled mixed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "OPEN THE",
+              "body": "Open the box labelled mixed.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It cannot be mixed, so it is full or empty.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "IT CANNOT BE MIXED"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "If it is full, the box labelled empty is mixed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "IF IT IS FULL"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The box labelled full is empty.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "THE BOX",
+              "body": "The box labelled full is empty.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "One look sorts all three.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "flat",
+              "label": "ONE LOOK SORTS ALL"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The wrong labels are the map.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "hud",
+              "label": "THE WRONG LABELS ARE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Open the box marked empty first, if you like.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "OPEN THE",
+              "body": "Open the box marked empty first, if you like.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It cannot be empty, so it is full or mixed.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "IT CANNOT",
+              "body": "It cannot be empty, so it is full or mixed.",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The same one look sorts the other two.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "object",
+              "label": "THE SAME ONE LOOK"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "No second box and no second guess.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "figure",
+              "face": "shock",
+              "label": "NO SECOND BOX AND"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Which label would you trust?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "notice",
+              "title": "WHICH LABEL",
+              "body": "Which label would you trust?",
+              "label": "TAPE"
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "weretheywrong",
+    "slot": "12:00",
+    "story": {
+      "title": "My Brother Ate My Chocolate. So I Ate His Birthday Cake.",
+      "run": "VERDICT 34",
+      "beats": [
+        {
+          "line": "My brother ate the chocolate I hid in the freezer.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "MY BROTHER ATE THE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He said it was going soft.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE SAID IT WAS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It was frozen. It was not going soft.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "IT WAS FROZEN IT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "So on his birthday I ate the first slice of cake.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "SO ON HIS BIRTHDAY",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The slice with his name on it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE SLICE WITH HIS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He came in and the plate was empty.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE CAME IN AND",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He asked where his slice was.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE ASKED WHERE HIS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I said it was going soft.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I SAID IT WAS",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He laughed and cut another.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE LAUGHED AND CUT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He gave me the second slice.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE GAVE ME THE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I gave him a bar of chocolate.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "I GAVE HIM A",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "It is in the freezer now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "IT IS IN THE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He put the rest of the cake in the fridge.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE PUT THE REST",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The next morning there was a slice with my name.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "THE NEXT MORNING THERE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He had cut it and left it on a plate.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "HE HAD CUT IT",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "flat"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "smug"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Was the first slice fair?",
+          "shots": [
+            {
+              "on": 0,
+              "art": "room",
+              "label": "WAS THE FIRST SLICE",
+              "people": [
+                {
+                  "n": "ME",
+                  "x": 330,
+                  "shirt": "#3b6b8f",
+                  "hair": "short",
+                  "e": "mad"
+                },
+                {
+                  "n": "THEM",
+                  "x": 750,
+                  "shirt": "#8a5a4a",
+                  "hair": "bun",
+                  "e": "flat"
+                }
+              ]
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "channel": "bloxtales",
+    "slot": "19:00",
+    "story": {
+      "title": "The Server Has A Player With No Name",
+      "run": "WORLD 92",
+      "beats": [
+        {
+          "line": "The server has a player with no name.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE SERVER HAS A",
+              "time": "07:00"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He stands in the square and does not move.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "HE STANDS",
+              "body": "He stands in the square and does not move.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The list shows twelve players and he is not one.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE LIST",
+              "body": "The list shows twelve players and he is not one.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I walked up to him and the game said: no player.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I WALKED UP TO",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked the chat who he was.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I ASKED THE CHAT",
+              "time": "07:04"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "They said the square was empty.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THEY SAID",
+              "body": "They said the square was empty.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I took a photo and he was in it.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "I TOOK A PHOTO",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The photo shows a grey figure.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE PHOTO SHOWS A",
+              "time": "07:07"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The next day he was closer to my house.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THE NEXT",
+              "body": "The next day he was closer to my house.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The day after, he was at the gate.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE DAY AFTER HE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The list still shows twelve.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "THE LIST STILL SHOWS",
+              "time": "07:10"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I have stopped going to the square.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I HAVE",
+              "body": "I have stopped going to the square.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I put a lamp by the gate and he did not move.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "I PUT",
+              "body": "I put a lamp by the gate and he did not move.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "The light did not make a shadow behind him.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "THE LIGHT DID NOT",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "I asked the chat to stand beside him.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "world",
+              "label": "I ASKED THE CHAT",
+              "time": "07:14"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "Three players did and they saw nothing.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "screen",
+              "title": "THREE PLAYERS",
+              "body": "Three players did and they saw nothing.",
+              "button": "OK",
+              "label": "SERVER"
+            }
+          ],
+          "sfx": "tick"
+        },
+        {
+          "line": "He is at the gate now.",
+          "shots": [
+            {
+              "on": 0,
+              "art": "prop",
+              "prop": "sign",
+              "label": "HE IS AT THE",
+              "size": 460
+            }
+          ],
+          "sfx": "tick"
+        }
+      ]
+    }
+  }
+]
