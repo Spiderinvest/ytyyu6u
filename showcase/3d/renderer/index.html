@@ -71,10 +71,10 @@
       </div>
       <div class="storybox">
         <label class="sr-only" for="story">Story line</label>
-        <textarea id="story" rows="2" maxlength="150" placeholder="Type a story line, or pick one below…" spellcheck="true"></textarea>
+        <textarea id="story" rows="4" maxlength="8000" placeholder="Paste a full story here, or pick a line below…" spellcheck="true"></textarea>
         <div class="storyfoot">
-          <span>Used for the captions and end card.</span>
-          <span id="charCount">0 / 150</span>
+          <span>Used for the captions and end card. Paste a full story to fit the length.</span>
+          <span id="charCount">0 / 8000</span>
         </div>
         <div id="chips" class="chips" aria-label="Story line ideas"></div>
       </div>
@@ -83,18 +83,22 @@
         <span class="num">04</span>
         <h3>Length</h3>
       </div>
-      <div class="longlen">
+      <div id="lenModes" class="lenmodes" role="radiogroup" aria-label="Length mode">
+        <button class="lenmode on" type="button" role="radio" aria-checked="true" data-mode="auto">Auto (fit story)</button>
+        <button class="lenmode" type="button" role="radio" aria-checked="false" data-mode="manual">Manual 60–90 s</button>
+      </div>
+      <div id="manualLenBox" class="longlen" hidden>
         <label for="longLength">Length <output id="longLengthOut" for="longLength">60 s</output></label>
         <input id="longLength" type="range" min="60" max="90" step="1" value="60" aria-label="Clip length in seconds">
-        <p class="hint">60–90 s. Renders loop the action and spread captions, cuts, music and the end card across the whole clip.</p>
       </div>
+      <p id="lenHint" class="hint lenhint" aria-live="polite">Auto fits the clip to the story. Longer stories get longer videos.</p>
 
       <button id="addJobBtn" class="btn primary big" type="button">
         <span class="plus" aria-hidden="true">+</span>
         <span>Add to batch</span>
       </button>
       <button id="editCancelBtn" class="btn ghost big" type="button" hidden>Cancel edit</button>
-      <p id="addNote" class="note" aria-live="polite">Pick a channel, an engine and a length, then add it to the batch.</p>
+              <p id="addNote" class="note" aria-live="polite">Pick a channel, an engine and a story, then add it to the batch.</p>
 
       <div class="bulk">
         <div class="step">
@@ -103,9 +107,9 @@
           <span id="bulkCount" class="step-note"></span>
         </div>
         <label class="sr-only" for="bulkText">Paste a list of story lines</label>
-        <textarea id="bulkText" rows="5" placeholder="One story line per line. Add | channel | engine | length if you like." spellcheck="false"></textarea>
+        <textarea id="bulkText" rows="5" placeholder="One story per line. Add | channel | engine | length if you like. No length = Auto." spellcheck="false"></textarea>
         <div class="bulkfoot">
-          <span id="bulkNote" class="note" aria-live="polite">Empty lines are skipped. Each line becomes a job in order.</span>
+          <span id="bulkNote" class="note" aria-live="polite">Empty lines are skipped. Each line gets its own length from its own story (Auto), unless the line carries a length.</span>
           <button id="bulkAddBtn" class="btn ghost" type="button">Add list to batch</button>
         </div>
       </div>

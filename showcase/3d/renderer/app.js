@@ -11,7 +11,7 @@ import { openAudio, startBed } from './synth.js';
 const W = 720;
 const H = 1280;
 const FPS = 30;
-const MAX_STORY = 150;
+const MAX_STORY = 8000;
 const DB_NAME = 'renderer-studio-db';
 const DB_VERSION = 2;
 const STORE = 'renders';
@@ -20,12 +20,33 @@ const MAX_RECENT = 60;
 const LONG_MIN = 60;
 const LONG_MAX = 90;
 const LONG_DEFAULT = 60;
-const isValidLength = (sec) => Number.isInteger(sec) && sec >= LONG_MIN && sec <= LONG_MAX;
+const LONG_WARN = 240;
+const AUTO_MIN = 5;
 const clampLength = (sec) => {
   const n = Number(sec);
   if (!Number.isFinite(n)) return LONG_DEFAULT;
   return Math.min(LONG_MAX, Math.max(LONG_MIN, Math.round(n)));
 };
+// A manual length typed into a bulk line (or saved on a job) is kept as written. Only the slider
+// has the 60-90 s range; the length itself is not capped.
+const saneDuration = (sec, fallback = LONG_DEFAULT) => {
+  const n = Number(sec);
+  if (!Number.isFinite(n) || n <= 0) return fallback;
+  return Math.max(1, Math.round(n));
+};
+// Auto (fit story): the natural time of a story from its words. Roughly 133 words a minute for the
+// narration, plus a beat for every sentence (an action beat / camera cut) and a short pause for
+// every clause. A 227-word story comes out at about 2 min 10 s; longer stories get longer videos.
+function autoDuration(story) {
+  const clean = String(story || '').trim().replace(/\s+/g, ' ');
+  if (!clean) return AUTO_MIN;
+  const words = clean.split(' ').filter((w) => /[A-Za-z0-9]/.test(w)).length;
+  if (!words) return AUTO_MIN;
+  const sentences = (clean.match(/[.!?…]+/g) || []).length || 1;
+  const clauses = (clean.match(/[,;:—–]/g) || []).length;
+  const sec = words * 0.45 + sentences * 1.2 + clauses * 0.3;
+  return Math.max(AUTO_MIN, Math.round(sec));
+}
 
 const $ = (id) => document.getElementById(id);
 const outCanvas = $('out');
@@ -50,6 +71,9 @@ const charCount = $('charCount');
 const chipsEl = $('chips');
 const longLength = $('longLength');
 const longLengthOut = $('longLengthOut');
+const lenModes = $('lenModes');
+const manualLenBox = $('manualLenBox');
+const lenHint = $('lenHint');
 const addJobBtn = $('addJobBtn');
 const editCancelBtn = $('editCancelBtn');
 const addNote = $('addNote');
@@ -111,7 +135,7 @@ try {
 
 function makeDraft() {
   const channelId = 'sticklabs';
-  return { channelId, engineId: getEngines(channelId)[0].id, story: CHANNELS[channelId].presets[0], duration: LONG_DEFAULT };
+  return { channelId, engineId: getEngines(channelId)[0].id, story: CHANNELS[channelId].presets[0], durationMode: 'auto', duration: LONG_DEFAULT };
 }
 
 const state = {
@@ -266,14 +290,17 @@ function saveJobs() {
 function normalizeJob(raw) {
   if (!raw || typeof raw !== 'object') return null;
   const channelId = String(raw.channelId || '');
-  const duration = clampLength(raw.duration);
+  const auto = raw.auto === true;
+  const story = String(raw.story || '').slice(0, MAX_STORY);
+  const duration = auto ? autoDuration(story) : saneDuration(raw.duration);
   const status = ['queued', 'done', 'failed'].includes(raw.status) ? raw.status : 'queued';
   return {
     id: String(raw.id || `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`),
     channelId,
     engineId: String(raw.engineId || ''),
-    story: String(raw.story || '').slice(0, MAX_STORY),
+    story,
     duration,
+    auto,
     status,
     error: status === 'failed' ? String(raw.error || 'Render failed.') : '',
     clipId: raw.clipId ? String(raw.clipId) : '',
@@ -393,12 +420,38 @@ function renderDurations() {
   syncLongControl();
 }
 
+function draftDuration() {
+  const auto = state.draft.durationMode !== 'manual';
+  return auto ? autoDuration(state.draft.story) : saneDuration(state.draft.duration, state.lastLong);
+}
+
 function syncLongControl() {
-  if (!longLength) return;
+  const auto = state.draft.durationMode !== 'manual';
+  const sec = draftDuration();
   const value = clampLength(state.draft.duration);
-  longLength.value = String(value);
+  if (longLength) {
+    longLength.value = String(value);
+    longLength.disabled = state.batchRunning || state.rendering || auto;
+  }
   if (longLengthOut) longLengthOut.textContent = `${value} s`;
-  longLength.setAttribute('aria-valuetext', `${value} seconds`);
+  longLength?.setAttribute('aria-valuetext', `${value} seconds`);
+  if (manualLenBox) manualLenBox.hidden = auto;
+  if (lenModes) {
+    for (const b of lenModes.querySelectorAll('button')) {
+      const on = (b.dataset.mode === 'manual') === !auto;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-checked', String(on));
+      b.disabled = state.batchRunning || state.rendering;
+    }
+  }
+  if (lenHint) {
+    let text = auto
+      ? `Auto (fit story): about ${fmtSec(sec)} for this story. Longer stories get longer videos.`
+      : 'Manual length: 60–90 s. Renders loop the action and spread captions, cuts, music and the end card across the whole clip.';
+    if (sec > LONG_WARN) text += ` This clip is very long (${fmtSec(sec)}), so it will take a while to render.`;
+    lenHint.textContent = text;
+    lenHint.classList.toggle('warn', sec > LONG_WARN);
+  }
 }
 
 function updateStoryMeta() {
@@ -421,6 +474,7 @@ function setBuildDisabled(disabled) {
   storyEl.disabled = disabled;
   addJobBtn.disabled = disabled;
   if (longLength) longLength.disabled = disabled;
+  if (lenModes) for (const b of lenModes.querySelectorAll('button')) b.disabled = disabled;
   if (bulkText) bulkText.disabled = disabled;
   if (bulkAddBtn) bulkAddBtn.disabled = disabled;
   if (editCancelBtn) editCancelBtn.disabled = disabled;
@@ -461,6 +515,7 @@ function setDraftStory(value) {
   if (storyEl.value !== state.draft.story) storyEl.value = state.draft.story;
   updateStoryMeta();
   state.selectedJobId = null;
+  renderDurations();
   renderQueue();
   updatePreview(false);
 }
@@ -468,6 +523,7 @@ function setDraftStory(value) {
 function setDraftDuration(sec) {
   if (state.batchRunning || state.rendering) return;
   const next = clampLength(sec);
+  state.draft.durationMode = 'manual';
   state.draft.duration = next;
   state.lastLong = next;
   state.selectedJobId = null;
@@ -476,11 +532,33 @@ function setDraftDuration(sec) {
   updatePreview(false);
 }
 
+function setDraftDurationMode(mode) {
+  if (state.batchRunning || state.rendering) return;
+  const next = mode === 'manual' ? 'manual' : 'auto';
+  if (state.draft.durationMode === next) return;
+  state.draft.durationMode = next;
+  if (next === 'manual') state.draft.duration = clampLength(state.lastLong || state.draft.duration);
+  state.selectedJobId = null;
+  renderDurations();
+  renderQueue();
+  updatePreview(false);
+  addNote.textContent = next === 'auto'
+    ? `Length set to Auto (fit story): about ${fmtSec(draftDuration())} for this story.`
+    : 'Length set to Manual. Pick 60–90 s on the slider.';
+}
+
 // ---------------------------------------------------------------- preview of the selected job
 function activePreview() {
   const job = state.selectedJobId ? state.jobs.find((j) => j.id === state.selectedJobId) : null;
-  if (job) return { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration, jobId: job.id };
-  return { ...state.draft, jobId: null };
+  if (job) return { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration, auto: !!job.auto, jobId: job.id };
+  return {
+    channelId: state.draft.channelId,
+    engineId: state.draft.engineId,
+    story: state.draft.story,
+    duration: draftDuration(),
+    auto: state.draft.durationMode !== 'manual',
+    jobId: null,
+  };
 }
 function jobNumber(id) {
   const i = state.jobs.findIndex((j) => j.id === id);
@@ -553,7 +631,7 @@ function updatePreview(force = false) {
   if (state.videoMode) enterPreviewMode();
   state.preview = { ...p };
   prevLabel.textContent = p.jobId ? `Selected job ${jobNumber(p.jobId)}` : 'Draft preview';
-  prevMeta.textContent = `${ch ? ch.name : p.channelId} · ${eng ? eng.name : 'Unknown engine'} · ${p.duration} s`;
+  prevMeta.textContent = `${ch ? ch.name : p.channelId} · ${eng ? eng.name : 'Unknown engine'} · ${fmtSec(p.duration)}${p.auto ? ' · Auto' : ''}`;
   resetTransportUI(p.duration);
   if (!renderer) return;
   const scene = ensurePreviewScene(p, force);
@@ -662,10 +740,11 @@ function renderQueue() {
             <span class="qi-top">
               <span class="qi-channel">${esc(chName)}</span>
               <span class="qi-engine">${esc(engName)}</span>
-              <span class="qi-len">${job.duration} s</span>
+              <span class="qi-len">${esc(fmtSec(job.duration))}${job.auto ? ' · Auto' : ''}</span>
             </span>
             <span class="qi-story">${esc(job.story || 'No story line')}</span>
             <span class="qi-state"><span class="dot" aria-hidden="true"></span><span class="qi-state-text">${esc(runningText)}</span></span>
+            ${job.duration > LONG_WARN ? `<span class="qi-warn">Very long clip (${esc(fmtSec(job.duration))}) — it will take a while to render.</span>` : ''}
             ${job.status === 'failed' && job.error ? `<span class="qi-error">Reason: ${esc(job.error)}</span>` : ''}
             ${running ? `<span class="qi-mini-bar" aria-hidden="true"><span class="qi-mini-fill"></span></span>` : ''}
           </button>
@@ -697,7 +776,10 @@ function updateQueueButtons() {
 function updateQueueNote(force = false) {
   if (!force && state.noteLock) return;
   if (state.batchRunning) {
-    queueNote.textContent = 'Batch is running. It keeps going on its own; keep this tab open until the batch is done.';
+    const veryLong = (state.batch && state.batch.plan.some((p) => p.duration > LONG_WARN)) || state.jobs.some((j) => j.status === 'running' && j.duration > LONG_WARN);
+    queueNote.textContent = veryLong
+      ? 'Batch is running and has a very long clip (over 4 min). It will take a while; keep this tab open until the batch is done.'
+      : 'Batch is running. It keeps going on its own; keep this tab open until the batch is done.';
   } else if (!state.jobs.length) {
     queueNote.textContent = 'Add jobs from the build panel. They render one after another when you press Start.';
   } else if (pendingCount() === 0) {
@@ -761,6 +843,10 @@ async function addJobFromDraft() {
     return;
   }
   state.draft.story = story;
+  const auto = state.draft.durationMode !== 'manual';
+  const duration = auto ? autoDuration(story) : saneDuration(state.draft.duration, state.lastLong);
+  const lenText = `${fmtSec(duration)}${auto ? ' (Auto)' : ''}`;
+  const longWarn = duration > LONG_WARN ? ' It is a very long clip and will take a while to render.' : '';
 
   if (state.editingJobId) {
     const job = state.jobs.find((j) => j.id === state.editingJobId);
@@ -773,7 +859,8 @@ async function addJobFromDraft() {
     job.channelId = state.draft.channelId;
     job.engineId = state.draft.engineId;
     job.story = story;
-    job.duration = state.draft.duration;
+    job.duration = duration;
+    job.auto = auto;
     job.status = 'queued';
     job.error = '';
     job.clipId = '';
@@ -783,7 +870,7 @@ async function addJobFromDraft() {
     syncBuildControls();
     renderQueue();
     updatePreview(true);
-    addNote.textContent = `Job ${jobNumber(job.id)} updated: ${ch.name} · ${eng.name} · ${job.duration} s.`;
+    addNote.textContent = `Job ${jobNumber(job.id)} updated: ${ch.name} · ${eng.name} · ${lenText}.${longWarn}`;
     return;
   }
 
@@ -792,7 +879,8 @@ async function addJobFromDraft() {
     channelId: state.draft.channelId,
     engineId: state.draft.engineId,
     story,
-    duration: state.draft.duration,
+    duration,
+    auto,
     status: 'queued',
     error: '',
     clipId: '',
@@ -802,7 +890,7 @@ async function addJobFromDraft() {
   await saveJobs();
   renderQueue();
   updatePreview(true);
-  addNote.textContent = `Job ${state.jobs.length} added: ${ch.name} · ${eng.name} · ${job.duration} s.`;
+  addNote.textContent = `Job ${state.jobs.length} added: ${ch.name} · ${eng.name} · ${lenText}.${longWarn}`;
 }
 
 function editJob(id) {
@@ -811,8 +899,14 @@ function editJob(id) {
   if (!job) return;
   state.editingJobId = id;
   state.selectedJobId = id;
-  state.draft = { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration };
-  state.lastLong = job.duration;
+  state.draft = {
+    channelId: job.channelId,
+    engineId: job.engineId,
+    story: job.story,
+    durationMode: job.auto ? 'auto' : 'manual',
+    duration: job.auto ? clampLength(job.duration) : saneDuration(job.duration),
+  };
+  state.lastLong = clampLength(job.duration);
   syncBuildControls();
   renderQueue();
   updatePreview(true);
@@ -834,8 +928,8 @@ function normToken(s) {
 function parseLengthToken(tok) {
   const m = String(tok || '').trim().match(/^(\d+)\s*(s(ec(onds?)?)?)?$/i);
   if (!m) return null;
-  // Pasted lengths always clamp into 60-90: a short value like 8 becomes 60, a long one 90.
-  return clampLength(Number(m[1]));
+  // A length pasted on a line is kept as written; the 60-90 s range is only the manual slider.
+  return saneDuration(Number(m[1]));
 }
 function findChannelToken(tok) {
   const n = normToken(tok);
@@ -862,7 +956,7 @@ function parseBulkLine(line, fallback) {
   if (!story) return null;
   let channelId = fallback.channelId;
   let engineId = fallback.engineId;
-  let duration = fallback.duration;
+  let duration = null; // null = no length on the line: fit the story with Auto
   let warnings = 0;
   let explicitChannel = false;
   for (const tok of parts) {
@@ -889,8 +983,9 @@ function parseBulkLine(line, fallback) {
   if (!CHANNELS[channelId]) channelId = fallback.channelId;
   const list = getEngines(channelId);
   if (!list.some((e) => e.id === engineId)) engineId = list[0]?.id || '';
-  duration = clampLength(duration);
-  return { channelId, engineId, story, duration, warnings };
+  const auto = duration === null;
+  const finalDuration = auto ? autoDuration(story) : saneDuration(duration);
+  return { channelId, engineId, story, duration: finalDuration, auto, warnings };
 }
 function updateBulkCount() {
   if (!bulkText || !bulkCount) return;
@@ -916,6 +1011,7 @@ async function addBulkJobs() {
   let added = 0;
   let skipped = 0;
   let warnings = 0;
+  let longOnes = 0;
   let lastId = '';
   for (const line of lines) {
     const parsed = parseBulkLine(line, fallback);
@@ -924,12 +1020,14 @@ async function addBulkJobs() {
       continue;
     }
     warnings += parsed.warnings;
+    if (parsed.duration > LONG_WARN) longOnes++;
     const job = {
       id: `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}-${added}`,
       channelId: parsed.channelId,
       engineId: parsed.engineId,
       story: parsed.story,
       duration: parsed.duration,
+      auto: parsed.auto,
       status: 'queued',
       error: '',
       clipId: '',
@@ -950,7 +1048,7 @@ async function addBulkJobs() {
   updatePreview(true);
   bulkText.value = '';
   updateBulkCount();
-  bulkNote.textContent = `Added ${added} job${added === 1 ? '' : 's'} in order.${skipped ? ` Skipped ${skipped} empty line${skipped === 1 ? '' : 's'}.` : ''}${warnings ? ` ${warnings} token${warnings === 1 ? '' : 's'} not recognised.` : ''}`;
+  bulkNote.textContent = `Added ${added} job${added === 1 ? '' : 's'} in order.${skipped ? ` Skipped ${skipped} empty line${skipped === 1 ? '' : 's'}.` : ''}${warnings ? ` ${warnings} token${warnings === 1 ? '' : 's'} not recognised.` : ''}${longOnes ? ` ${longOnes} clip${longOnes === 1 ? ' is' : 's are'} very long (over 4 min) and will take a while to render.` : ''}`;
   addNote.textContent = `Added ${added} job${added === 1 ? '' : 's'} from the pasted list.`;
 }
 
@@ -1627,6 +1725,10 @@ function wire() {
   longLength?.addEventListener('input', () => {
     setDraftDuration(Number(longLength.value));
   });
+  lenModes?.addEventListener('click', (e) => {
+    const btn = e.target.closest('button.lenmode');
+    if (btn) setDraftDurationMode(btn.dataset.mode);
+  });
   addJobBtn.addEventListener('click', () => {
     addJobFromDraft();
   });
@@ -1741,7 +1843,9 @@ async function boot() {
       const engines = getEngines(pick.channelId);
       state.draft.engineId = engines.some((e) => e.id === pick.engineId) ? pick.engineId : engines[0]?.id || '';
       state.draft.story = pick.story;
-      state.draft.duration = pick.duration;
+      state.draft.durationMode = pick.auto ? 'auto' : 'manual';
+      state.draft.duration = pick.auto ? clampLength(pick.duration) : saneDuration(pick.duration);
+      state.lastLong = clampLength(pick.duration);
     }
   }
   syncBuildControls();
