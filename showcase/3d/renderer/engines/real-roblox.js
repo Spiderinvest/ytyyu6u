@@ -134,6 +134,14 @@ function lampPost(g, x, z, color = '#ffd98a') {
   return bulb;
 }
 
+// Real lamp/exposure flicker: a continuous, gentle exposure breathing so flat-colour close-ups
+// still change every frame. A triangle wave keeps a steady slope (no still moment at the peak),
+// with a faster small sine on top. Exposure 1 matches the old look (LinearToneMapping).
+function livingExposure(t) {
+  const tri = (2 / Math.PI) * Math.asin(Math.sin(t * Math.PI * 2 * 2.8 + 0.6));
+  return 1 + 0.040 * tri + 0.010 * Math.sin(t * 5.4 + 0.9) + 0.006 * Math.sin(t * 1.1 + 0.2);
+}
+
 // ---------------------------------------------------------------- adapter
 export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   const scene = new T.Scene();
@@ -906,13 +914,13 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     camera.position.z += Math.cos(t * 0.47 + 0.2) * 0.14;
     camera.rotateZ(Math.sin(t * 1.25 + 0.2) * 0.013 + Math.sin(t * 2.9 + 0.5) * 0.004);
     camera.rotateX(Math.sin(t * 1.55 + 0.5) * 0.0075);
-    camera.rotateY(Math.sin(t * 0.95 + 0.9) * 0.0085 + localT * 0.011);
-    camera.position.x += localT * 0.05;
+    camera.rotateY(Math.sin(t * 0.95 + 0.9) * 0.0085 + localT * 0.020);
+    camera.position.x += localT * 0.10;
     if (sun) sun.intensity = sunBaseIntensity * (1 + 0.06 * Math.sin(t * 1.5 + 0.2) + 0.03 * Math.sin(t * 3.1 + 0.4));
   }
 
   let fastShadowsOff = false;
-  function customDraw({ outCtx }) {
+  function customDraw({ outCtx, t }) {
     const renderer = opts.renderer;
     const glCanvas = opts.glCanvas;
     if (!renderer || !glCanvas) return;
@@ -921,7 +929,8 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
       renderer.shadowMap.enabled = false;
       scene.traverse((o) => { if (o.isLight && o.castShadow) o.castShadow = false; });
     }
-    renderer.toneMapping = T.NoToneMapping;
+    renderer.toneMapping = T.LinearToneMapping;
+    renderer.toneMappingExposure = livingExposure(Number(t) || 0);
     // render the engine frame at 540x960 and let the 2D canvas scale it to 720x1280 (sharp text,
     // keeps full-length rendering practical on this machine).
     const dw = renderer.getSize(new T.Vector2());

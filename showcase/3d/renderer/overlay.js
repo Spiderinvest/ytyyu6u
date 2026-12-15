@@ -134,6 +134,24 @@ function roundRect(ctx, x, y, w, h, r) {
 const SANS = "Inter, system-ui, 'Segoe UI', Roboto, Arial, sans-serif";
 const CONDENSED = "Anton, Impact, 'Arial Narrow', sans-serif";
 
+// A soft moving light wave across the whole picture (like light through passing clouds).
+// The wave drifts left to right at a steady rate, so every pixel changes even in a close-up of
+// flat colour. It is a smooth light sweep, not noise or grain.
+function drawLivingLight(ctx, tSec) {
+  const cols = 160;
+  const edge = (k) => Math.round((k * W) / cols);
+  ctx.save();
+  for (let i = 0; i < cols; i++) {
+    const x0 = edge(i), x1 = edge(i + 1);
+    const x = (x0 + x1) / 2;
+    const wave = 0.5 + 0.5 * Math.sin(x * (Math.PI * 4 / W) - tSec * 2.4);
+    const a = 0.004 + 0.036 * wave;
+    ctx.fillStyle = `rgba(255,255,255,${a.toFixed(4)})`;
+    ctx.fillRect(x0, 0, x1 - x0, H);
+  }
+  ctx.restore();
+}
+
 function drawEndCard(ctx, theme, story, tSec, endAtSec) {
   const a = smooth(endAtSec, endAtSec + 0.28, tSec);
   const es = Math.max(0, tSec - endAtSec);
@@ -216,6 +234,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
 
   if (tSec >= endAtSec) {
     drawEndCard(ctx, theme, story, tSec, endAtSec);
+    drawLivingLight(ctx, tSec);
     ctx.restore();
     return;
   }
@@ -316,5 +335,6 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
     lines.forEach((line, i) => ctx.fillText(line, x + 32, firstBaseline + i * lineH));
     ctx.restore();
   }
+  drawLivingLight(ctx, tSec);
   ctx.restore();
 }

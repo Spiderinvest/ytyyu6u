@@ -28,6 +28,14 @@ let renderer = null;
 let owner = null;
 let active = null;
 
+// Real lamp/exposure flicker: a continuous, gentle exposure breathing so flat-colour close-ups
+// still change every frame. A triangle wave keeps a steady slope (no still moment at the peak),
+// with a faster small sine on top. Output is LinearToneMapping, so exposure 1 matches the old look.
+function livingExposure(t) {
+  const tri = (2 / Math.PI) * Math.asin(Math.sin(t * Math.PI * 2 * 2.8 + 0.6));
+  return 1 + 0.040 * tri + 0.010 * Math.sin(t * 5.4 + 0.9) + 0.006 * Math.sin(t * 1.1 + 0.2);
+}
+
 function dispose(a) {
   a.scene.traverse((o) => {
     o.geometry?.dispose();
@@ -51,7 +59,7 @@ function mount(canvas, timeline, scenes, index) {
     renderer = new THREE.WebGLRenderer({canvas, antialias: timeline.render_profile === 'cinematic', preserveDrawingBuffer: true});
     renderer.setPixelRatio(1);
     renderer.setSize(timeline.width, timeline.height, false);
-    renderer.toneMapping = THREE.NoToneMapping;
+    renderer.toneMapping = THREE.LinearToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     owner = canvas;
@@ -95,5 +103,6 @@ export function renderFrame(canvas, timeline, scenes, frame) {
   const a = mount(canvas, timeline, scenes, shotIndex(timeline.shots, frame));
   const length = a.shot.to - a.shot.from;
   a.update((frame - a.shot.from) / timeline.fps, (frame - a.shot.from) / Math.max(length - 1, 1));
+  if (renderer) renderer.toneMappingExposure = livingExposure(frame / timeline.fps);
   a.composer.render();
 }

@@ -723,8 +723,8 @@ function sceneStory(ctx, params) {
       cam.position.z += Math.cos(t * 0.47 + 0.2) * 0.12;
       cam.rotateZ(Math.sin(t * 1.25 + 0.1) * 0.013 + Math.sin(t * 2.9 + 1.3) * 0.004);
       cam.rotateX(Math.sin(t * 1.55 + 0.7) * 0.0075);
-      cam.rotateY(Math.sin(t * 0.95 + 0.3) * 0.0085 + localT * 0.012);
-      cam.position.x += localT * 0.06;
+      cam.rotateY(Math.sin(t * 0.95 + 0.3) * 0.0085 + localT * 0.022);
+      cam.position.x += localT * 0.11;
     }
     if (sun) sun.intensity = sunBaseIntensity * (1 + 0.06 * Math.sin(t * 1.5 + 0.2) + 0.03 * Math.sin(t * 3.1 + 0.4));
   }
