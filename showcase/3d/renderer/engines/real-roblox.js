@@ -145,6 +145,7 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   // the sun's shadow box covers every set (the engine's default is around the origin only)
   const sun = w.sun;
   const sunOff = sun ? sun.position.clone() : null;
+  const sunBaseIntensity = sun ? sun.intensity : 1;
   if (sun) {
     sun.shadow.mapSize.set(512, 512);
     Object.assign(sun.shadow.camera, { left: -42, right: 42, top: 42, bottom: -42, near: 1, far: 240 });
@@ -896,7 +897,18 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
       }
     }
     const local = Math.min(1, Math.max(0, (t - s.start) / Math.max(1e-4, s.duration)));
-    stage(sceneName, t, t - s.start, local, s);
+    const localT = Math.max(0, t - s.start);
+    stage(sceneName, t, localT, local, s);
+    // Living shot: slow camera drift, handheld bob and a soft light shimmer, continuous at any t,
+    // so the picture keeps moving even when the shot's own camera settles.
+    camera.position.x += Math.sin(t * 0.63 + 0.3) * 0.18 + Math.sin(t * 2.1 + 0.4) * 0.06;
+    camera.position.y += Math.sin(t * 0.83 + 1.2) * 0.13 + Math.sin(t * 2.9 + 0.4) * 0.045;
+    camera.position.z += Math.cos(t * 0.47 + 0.2) * 0.14;
+    camera.rotateZ(Math.sin(t * 1.25 + 0.2) * 0.013 + Math.sin(t * 2.9 + 0.5) * 0.004);
+    camera.rotateX(Math.sin(t * 1.55 + 0.5) * 0.0075);
+    camera.rotateY(Math.sin(t * 0.95 + 0.9) * 0.0085 + localT * 0.011);
+    camera.position.x += localT * 0.05;
+    if (sun) sun.intensity = sunBaseIntensity * (1 + 0.06 * Math.sin(t * 1.5 + 0.2) + 0.03 * Math.sin(t * 3.1 + 0.4));
   }
 
   let fastShadowsOff = false;
@@ -910,12 +922,12 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
       scene.traverse((o) => { if (o.isLight && o.castShadow) o.castShadow = false; });
     }
     renderer.toneMapping = T.NoToneMapping;
-    // render the engine frame at 360x640 and let the 2D canvas upscale it to 720x1280:
-    // same 9:16 picture, about 2.25x fewer pixels to shade on software WebGL.
+    // render the engine frame at 540x960 and let the 2D canvas scale it to 720x1280 (sharp text,
+    // keeps full-length rendering practical on this machine).
     const dw = renderer.getSize(new T.Vector2());
-    if (dw.x !== 180 || dw.y !== 320) {
+    if (dw.x !== 540 || dw.y !== 960) {
       renderer.setPixelRatio(1);
-      renderer.setSize(180, 320, false);
+      renderer.setSize(540, 960, false);
     }
     renderShot(renderer, scene, camera, { dof: null });
     const cw = outCtx.canvas.width || 720;

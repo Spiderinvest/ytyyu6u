@@ -69,7 +69,9 @@ function mount(canvas, timeline, scenes, index) {
   if (!build) throw new Error(`scenes.js has no scene called "${shot.scene}"`);
   const update = build(ctx, shot.params ?? {}) ?? (() => {});
 
-  const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, samples: 4}));
+  // The Renderer page draws the pack at 540x960 and scales it to 720x1280; 4x MSAA on a
+  // 540x960 half-float target is too slow on this machine, so the composer target uses 1 sample.
+  const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, samples: 0}));
   composer.addPass(new RenderPass(scene, camera));
   if (ctx.post.ao > 0) {
     const gtao = new GTAOPass(scene, camera, W, H);

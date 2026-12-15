@@ -13,8 +13,8 @@ import { renderFrame } from './real/lowpoly/renderer.js';
 
 const ENGINE_ID = 'lowpoly-videos';
 const FPS = 30;
-const RW = 180;
-const RH = 320;
+const RW = 540;
+const RH = 960;
 const lerp = (a, b, k) => a + (b - a) * k;
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 const smooth01 = (x) => {
@@ -692,6 +692,7 @@ function sceneStory(ctx, params) {
     sets[name] = { group, px, pz, update };
   });
   const sunBase = sun ? sun.position.clone() : null;
+  const sunBaseIntensity = sun ? sun.intensity : 1;
   const lastEnd = Math.max(0.2, plan[plan.length - 1].end || 1);
   function updateStory(t) {
     let s = plan[plan.length - 1];
@@ -713,6 +714,19 @@ function sceneStory(ctx, params) {
     const localT = Math.max(0, t - st);
     const localP = clamp01((t - st) / Math.max(0.2, en - st));
     set.update(localT, localP);
+    // Living shot: slow camera drift, handheld bob and a soft light shimmer, continuous at any t,
+    // so no patch of the picture stays still even when the shot's own camera settles.
+    const cam = ctx.camera;
+    if (cam) {
+      cam.position.x += Math.sin(t * 0.63 + 0.4) * 0.16 + Math.sin(t * 1.9 + 0.5) * 0.05;
+      cam.position.y += Math.sin(t * 0.81 + 1.1) * 0.11 + Math.sin(t * 2.7 + 0.2) * 0.04;
+      cam.position.z += Math.cos(t * 0.47 + 0.2) * 0.12;
+      cam.rotateZ(Math.sin(t * 1.25 + 0.1) * 0.013 + Math.sin(t * 2.9 + 1.3) * 0.004);
+      cam.rotateX(Math.sin(t * 1.55 + 0.7) * 0.0075);
+      cam.rotateY(Math.sin(t * 0.95 + 0.3) * 0.0085 + localT * 0.012);
+      cam.position.x += localT * 0.06;
+    }
+    if (sun) sun.intensity = sunBaseIntensity * (1 + 0.06 * Math.sin(t * 1.5 + 0.2) + 0.03 * Math.sin(t * 3.1 + 0.4));
   }
   updateStory(0);
   return updateStory;

@@ -136,27 +136,45 @@ const CONDENSED = "Anton, Impact, 'Arial Narrow', sans-serif";
 
 function drawEndCard(ctx, theme, story, tSec, endAtSec) {
   const a = smooth(endAtSec, endAtSec + 0.28, tSec);
+  const es = Math.max(0, tSec - endAtSec);
   ctx.globalAlpha = a;
 
+  // scrim flexes a little so the moving scene behind it stays alive through the end card
   ctx.fillStyle = theme.endScrim;
+  ctx.globalAlpha = a * (0.86 + 0.12 * Math.sin(es * 1.9));
   ctx.fillRect(0, 0, W, H);
 
-  // thin warm rules at the top and bottom, like a studio slate
+  // thin warm rules at the top and bottom slide gently, like a studio slate
   ctx.fillStyle = theme.accent;
   ctx.globalAlpha = a * 0.9;
-  ctx.fillRect(56, 94, W - 112, 3);
-  ctx.fillRect(56, H - 128, W - 112, 3);
+  const ruleShift = Math.sin(es * 1.45) * 22;
+  ctx.fillRect(56 + ruleShift, 94, W - 112, 3);
+  ctx.fillRect(56 - ruleShift, H - 128, W - 112, 3);
   ctx.globalAlpha = a;
+
+  // a soft band of accent light sweeps across the card
+  const bandX = ((es * 330) % (W + 520)) - 260;
+  const band = ctx.createLinearGradient(bandX - 180, 0, bandX + 180, 0);
+  band.addColorStop(0, 'rgba(255,255,255,0)');
+  band.addColorStop(0.5, theme.accent);
+  band.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.save();
+  ctx.globalAlpha = a * 0.16;
+  ctx.fillStyle = band;
+  ctx.fillRect(0, 70, W, H - 180);
+  ctx.restore();
 
   const titleSize = fitFont(ctx, theme.wordmark, CONDENSED, 400, W - 100, 104, 54);
   ctx.font = `400 ${titleSize}px ${CONDENSED}`;
   ctx.fillStyle = theme.endText;
   ctx.textAlign = 'left';
-  const titleY = H * 0.365;
-  drawSpaced(ctx, theme.wordmark, W / 2, titleY, Math.max(2, titleSize * 0.045), 'center');
+  const titleY = H * 0.365 + Math.sin(es * 1.4) * 4.5;
+  drawSpaced(ctx, theme.wordmark, W / 2 + Math.sin(es * 1.05) * 5.0, titleY, Math.max(2, titleSize * 0.045), 'center');
 
+  // accent bar breathes and sways under the title
+  const barW = 88 + Math.sin(es * 2.4) * 30;
   ctx.fillStyle = theme.accent;
-  ctx.fillRect(W / 2 - 44, titleY + 34, 88, 7);
+  ctx.fillRect(W / 2 - barW / 2 + Math.sin(es * 1.45) * 12, titleY + 34, barW, 7);
 
   const clean = endCardLine(story);
   let bodySize = 34;
@@ -274,7 +292,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
     const cardH = topPad + labelH + (lines.length - 1) * lineH + size + bottomPad;
     const x = 30;
     const w = W - 60;
-    const y = H - 76 - cardH;
+    const y = H - 76 - cardH + Math.sin(tSec * 1.8 + 0.4) * 3.6;
 
     ctx.fillStyle = 'rgba(0,0,0,0.20)';
     roundRect(ctx, x + 4, y + 6, w, cardH, 22);
@@ -287,7 +305,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
     ctx.stroke();
 
     ctx.fillStyle = theme.accent;
-    ctx.fillRect(x + 32, y + topPad, 44, 5);
+    ctx.fillRect(x + 32, y + topPad, 44 + Math.sin(tSec * 2.1) * 10, 5);
     ctx.font = `800 15px ${SANS}`;
     ctx.fillStyle = theme.label;
     drawSpaced(ctx, theme.labelText, x + 32, y + topPad + 33, 2.0, 'left');
