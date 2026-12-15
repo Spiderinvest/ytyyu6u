@@ -1,8 +1,10 @@
-// app.js — the Renderer page: channel picker, story line, live 3D preview, in-browser recording,
-// progress and the recent renders shelf. Every finished file is made on this device.
+// app.js — the Renderer page: build a batch of 3D shorts, choose a channel and an engine for each
+// job, preview the selected job, render the whole batch one job after another and keep the clips
+// and the job list in this browser. Every finished file is made on this device.
 
 import * as THREE from 'three';
-import { CHANNELS, CHANNEL_ORDER, createChannelScene, hashString } from './channels.js';
+import { CHANNELS, CHANNEL_ORDER, hashString } from './channels.js';
+import { getEngines, getEngine, createEngineScene } from './engines.js';
 import { drawOverlay } from './overlay.js';
 import { openAudio, startBed } from './synth.js';
 
@@ -11,8 +13,11 @@ const H = 1280;
 const FPS = 30;
 const MAX_STORY = 150;
 const DB_NAME = 'renderer-studio-db';
+const DB_VERSION = 2;
 const STORE = 'renders';
-const MAX_RECENT = 6;
+const META = 'meta';
+const MAX_RECENT = 60;
+const LENGTHS = [4, 6, 8];
 
 const $ = (id) => document.getElementById(id);
 const outCanvas = $('out');
@@ -27,18 +32,34 @@ const timeEl = $('timeLeft');
 const dlBtn = $('dlBtn');
 const dlLabel = $('dlLabel');
 const againBtn = $('againBtn');
+const prevLabel = $('prevLabel');
+const prevMeta = $('prevMeta');
 const channelsEl = $('channels');
+const enginesEl = $('engines');
+const engineCount = $('engineCount');
 const storyEl = $('story');
 const charCount = $('charCount');
 const chipsEl = $('chips');
 const durationsEl = $('durations');
-const renderBtn = $('renderBtn');
-const renderLabel = $('renderLabel');
+const addJobBtn = $('addJobBtn');
+const addNote = $('addNote');
+const queueCount = $('queueCount');
+const queueList = $('queueList');
+const batchStatus = $('batchStatus');
+const batchWhat = $('batchWhat');
+const batchLeft = $('batchLeft');
+const batchBarFill = $('batchBarFill');
+const batchTime = $('batchTime');
+const batchPct = $('batchPct');
+const startBtn = $('startBtn');
+const downloadAllBtn = $('downloadAllBtn');
+const queueNote = $('queueNote');
+const clearDoneBtn = $('clearDoneBtn');
 const recentList = $('recentList');
 const recentCount = $('recentCount');
 const stageCard = $('stageCard');
 
-const compact = window.matchMedia('(max-width: 820px), (pointer: coarse)').matches;
+const compact = window.matchMedia('(max-width: 860px), (pointer: coarse)').matches;
 const SHADOW_SIZE = compact ? 512 : 1024;
 const PREVIEW_FPS = compact ? 20 : 24;
 
@@ -70,48 +91,56 @@ try {
   webglError = err && err.message ? err.message : 'WebGL could not start';
 }
 
+function makeDraft() {
+  const channelId = 'sticklabs';
+  return { channelId, engineId: getEngines(channelId)[0].id, story: CHANNELS[channelId].presets[0], duration: 6 };
+}
+
 const state = {
-  channelId: 'sticklabs',
-  duration: 6,
-  story: CHANNELS.sticklabs.presets[0],
-  scene: null,
-  sceneChannel: '',
+  draft: makeDraft(),
+  jobs: [],
+  selectedJobId: null,
+  previewScene: null,
+  previewKey: '',
   previewSeed: 1,
   previewT0: performance.now(),
-  lastPreviewDraw: 0,
+  previewCut: 12,
+  previewError: '',
+  preview: null,
   rendering: false,
   render: null,
+  runningJobId: null,
+  batchRunning: false,
+  batch: null,
   videoMode: false,
   recent: [],
   db: null,
+  lastBatchId: '',
+  lastPreviewAt: 0,
+  ticker: null,
+  fallbackTimer: null,
 };
 
 function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
-
-function mb(bytes) {
-  return (bytes / 1048576).toFixed(1);
-}
-
-function pad(n, width = 3) {
-  return String(n).padStart(width, '0');
-}
+const mb = (bytes) => (bytes / 1048576).toFixed(1);
+const pad = (n, width = 3) => String(n).padStart(width, '0');
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 
 function stamp(ts) {
   const d = new Date(ts);
   const p = (n) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}`;
+  return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`;
 }
-
 function slug(s) {
-  return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 28) || 'render';
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 28);
 }
-
 function fileName(rec) {
-  return `${rec.channelId}-${slug(rec.title)}-${stamp(rec.createdAt)}.${rec.ext}`;
+  const eng = rec.engineId ? `-${slug(rec.engineId)}` : '';
+  const title = slug(rec.title) || 'clip';
+  return `${rec.channelId || 'render'}-${title}${eng}-${stamp(rec.createdAt)}.${rec.ext || 'webm'}`;
 }
-
 function whenLabel(ts) {
   const diff = Date.now() - ts;
   if (diff < 60000) return 'just now';
@@ -119,10 +148,120 @@ function whenLabel(ts) {
   const d = new Date(ts);
   return `${d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}, ${d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })}`;
 }
+function fmtSec(sec) {
+  sec = Math.max(0, Math.ceil(sec));
+  if (sec < 60) return `${sec} s`;
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m} min${s ? ` ${s} s` : ''}`;
+}
+
+// ---------------------------------------------------------------- IndexedDB: clips, jobs, last batch
+function openDb() {
+  return new Promise((resolve) => {
+    if (!('indexedDB' in window)) return resolve(null);
+    let req;
+    try {
+      req = indexedDB.open(DB_NAME, DB_VERSION);
+    } catch {
+      return resolve(null);
+    }
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE, { keyPath: 'id' });
+      if (!db.objectStoreNames.contains(META)) db.createObjectStore(META, { keyPath: 'key' });
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => resolve(null);
+    req.onblocked = () => resolve(null);
+  });
+}
+function dbAll() {
+  return new Promise((resolve) => {
+    if (!state.db) return resolve([]);
+    try {
+      const req = state.db.transaction(STORE, 'readonly').objectStore(STORE).getAll();
+      req.onsuccess = () => resolve(req.result || []);
+      req.onerror = () => resolve([]);
+    } catch {
+      resolve([]);
+    }
+  });
+}
+function dbPut(rec) {
+  return new Promise((resolve) => {
+    if (!state.db) return resolve(false);
+    try {
+      const tx = state.db.transaction(STORE, 'readwrite');
+      tx.objectStore(STORE).put(rec);
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => resolve(false);
+    } catch {
+      resolve(false);
+    }
+  });
+}
+function dbDelete(id) {
+  return new Promise((resolve) => {
+    if (!state.db) return resolve(false);
+    try {
+      const tx = state.db.transaction(STORE, 'readwrite');
+      tx.objectStore(STORE).delete(id);
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => resolve(false);
+    } catch {
+      resolve(false);
+    }
+  });
+}
+function metaGet(key) {
+  return new Promise((resolve) => {
+    if (!state.db) return resolve(null);
+    try {
+      const req = state.db.transaction(META, 'readonly').objectStore(META).get(key);
+      req.onsuccess = () => resolve(req.result ? req.result.value : null);
+      req.onerror = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+function metaPut(key, value) {
+  return new Promise((resolve) => {
+    if (!state.db) return resolve(false);
+    try {
+      const tx = state.db.transaction(META, 'readwrite');
+      tx.objectStore(META).put({ key, value });
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => resolve(false);
+    } catch {
+      resolve(false);
+    }
+  });
+}
+function saveJobs() {
+  return metaPut('jobs', state.jobs.map((j) => ({ ...j })));
+}
+function normalizeJob(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const channelId = String(raw.channelId || '');
+  const duration = LENGTHS.includes(Number(raw.duration)) ? Number(raw.duration) : 6;
+  const status = ['queued', 'done', 'failed'].includes(raw.status) ? raw.status : 'queued';
+  return {
+    id: String(raw.id || `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`),
+    channelId,
+    engineId: String(raw.engineId || ''),
+    story: String(raw.story || '').slice(0, MAX_STORY),
+    duration,
+    status,
+    error: status === 'failed' ? String(raw.error || 'Render failed.') : '',
+    clipId: raw.clipId ? String(raw.clipId) : '',
+  };
+}
 
 // ---------------------------------------------------------------- scene + drawing
 function disposeScene(s) {
-  if (!s) return;
+  if (!s || !s.scene) return;
   s.scene.traverse((o) => {
     if (!o.isMesh) return;
     try {
@@ -137,34 +276,25 @@ function disposeScene(s) {
   });
 }
 
-function ensurePreviewScene(force = false) {
-  if (!force && state.scene && state.sceneChannel === state.channelId) return state.scene;
-  disposeScene(state.scene);
-  state.previewSeed = hashString(`${state.channelId}|preview|${Math.floor(Math.random() * 1e9)}`);
-  state.scene = createChannelScene(state.channelId, state.previewSeed, { shadowSize: SHADOW_SIZE });
-  state.sceneChannel = state.channelId;
-  state.previewT0 = performance.now();
-  return state.scene;
-}
-
 function frameHash(n, k) {
   const x = Math.sin(n * 127.1 + k * 311.7) * 43758.5453;
   return x - Math.floor(x);
 }
 
-function drawFrame(scene, t, D, story, seed, cut) {
-  renderer.toneMappingExposure = scene.exposure;
-  scene.update(t, { duration: D, story, seed });
+function drawFrame(scene, t, D, story, cut, channelId) {
+  renderer.toneMappingExposure = scene.exposure ?? 1.12;
+  scene.update(t, { duration: D, story });
 
   // a hair of stop-motion camera jitter, so no two frames sit on a perfect rail
   const n = Math.floor(t * 14);
-  scene.camera.position.x += (frameHash(n, 3) - 0.5) * 0.011;
-  scene.camera.position.y += (frameHash(n, 7) - 0.5) * 0.008;
-  scene.camera.rotation.z += (frameHash(n, 11) - 0.5) * 0.0035;
+  scene.camera.position.x += (frameHash(n, 3) - 0.5) * 0.010;
+  scene.camera.position.y += (frameHash(n, 7) - 0.5) * 0.007;
+  scene.camera.rotation.z += (frameHash(n, 11) - 0.5) * 0.003;
 
   renderer.render(scene.scene, scene.camera);
   outCtx.drawImage(glCanvas, 0, 0, W, H);
-  drawOverlay(outCtx, CHANNELS[state.channelId].theme, { t, duration: D, story, cut });
+  const theme = CHANNELS[channelId]?.theme || scene.theme;
+  drawOverlay(outCtx, theme, { t, duration: D, story, cut });
 }
 
 function makePoster() {
@@ -179,12 +309,12 @@ function makePoster() {
   }
 }
 
-// ---------------------------------------------------------------- fonts
 async function loadFonts() {
   if (!document.fonts || !document.fonts.load) return;
   try {
     await Promise.all([
       document.fonts.load('400 34px Anton'),
+      document.fonts.load('600 34px Inter'),
       document.fonts.load('700 34px Inter'),
       document.fonts.load('800 34px Inter'),
     ]);
@@ -192,59 +322,12 @@ async function loadFonts() {
   } catch {}
 }
 
-// ---------------------------------------------------------------- transport UI
-function setBadge(text, live = false) {
-  stageBadge.textContent = text;
-  stageBadge.classList.toggle('live', live);
-}
-
-function resetTransport() {
-  const total = state.duration * FPS;
-  setBadge('LIVE PREVIEW', false);
-  statusText.textContent = 'Ready. Pick a channel, write a line, press Render.';
-  pctEl.textContent = '0%';
-  barFill.style.width = '0%';
-  frameEl.textContent = `0 / ${total}`;
-  timeEl.textContent = '—';
-  renderLabel.textContent = 'Render video';
-  renderBtn.classList.remove('busy');
-  dlBtn.hidden = true;
-  againBtn.hidden = true;
-}
-
-function setControlsDisabled(disabled) {
-  renderBtn.disabled = disabled;
-  storyEl.disabled = disabled;
-  for (const el of channelsEl.querySelectorAll('button')) el.disabled = disabled;
-  for (const el of chipsEl.querySelectorAll('button')) el.disabled = disabled;
-  for (const el of durationsEl.querySelectorAll('button')) el.disabled = disabled;
-}
-
-function enterPreviewMode() {
-  state.videoMode = false;
-  resultVideo.pause();
-  resultVideo.hidden = true;
-  resultVideo.removeAttribute('src');
-  resultVideo.load?.();
-  outCanvas.style.display = 'block';
-  dlBtn.hidden = true;
-  againBtn.hidden = true;
-  resetTransport();
-  state.previewT0 = performance.now();
-}
-
-function resetForNewSetup() {
-  if (state.rendering) return;
-  if (state.videoMode) enterPreviewMode();
-  else resetTransport();
-  state.previewT0 = performance.now();
-}
-
-// ---------------------------------------------------------------- channels, chips, durations
-function buildChannels() {
+// ---------------------------------------------------------------- build panel
+function renderChannels() {
   channelsEl.innerHTML = CHANNEL_ORDER.map((id) => {
     const ch = CHANNELS[id];
-    return `<button class="channel${id === state.channelId ? ' on' : ''}" data-id="${id}" role="radio" aria-checked="${id === state.channelId}">
+    const on = id === state.draft.channelId;
+    return `<button class="channel${on ? ' on' : ''}" data-id="${id}" type="button" role="radio" aria-checked="${on}">
       <span class="swatch" style="--c1:${ch.swatch[0]};--c2:${ch.swatch[1]}"></span>
       <span class="cname">${esc(ch.name)}</span>
       <span class="cdesc">${esc(ch.desc)}</span>
@@ -252,102 +335,235 @@ function buildChannels() {
   }).join('');
 }
 
-function selectChannel(id) {
-  if (state.rendering || !CHANNELS[id]) return;
-  const old = CHANNELS[state.channelId];
-  const wasPreset = old.presets.includes(state.story);
-  state.channelId = id;
-  if (wasPreset) state.story = CHANNELS[id].presets[0];
-  storyEl.value = state.story;
-  updateStoryMeta();
-  for (const el of channelsEl.querySelectorAll('button')) {
-    const on = el.dataset.id === id;
-    el.classList.toggle('on', on);
-    el.setAttribute('aria-checked', String(on));
-  }
-  resetForNewSetup();
-  ensurePreviewScene(true);
-  buildChips();
+function renderEngines() {
+  const list = getEngines(state.draft.channelId);
+  if (!list.some((e) => e.id === state.draft.engineId) && list.length) state.draft.engineId = list[0].id;
+  engineCount.textContent = `${list.length} engines`;
+  enginesEl.innerHTML = list
+    .map((e) => {
+      const on = e.id === state.draft.engineId;
+      return `<button class="engine${on ? ' on' : ''}" data-id="${esc(e.id)}" type="button" role="radio" aria-checked="${on}">
+        <span class="radio" aria-hidden="true"></span>
+        <span class="etext"><span class="ename">${esc(e.name)}</span><span class="edesc">${esc(e.desc)}</span></span>
+      </button>`;
+    })
+    .join('');
+}
+
+function renderChips() {
+  const presets = CHANNELS[state.draft.channelId]?.presets || [];
+  chipsEl.innerHTML = presets
+    .map((p) => `<button class="chip${p === storyEl.value.trim() ? ' on' : ''}" data-text="${esc(p)}" type="button">${esc(p)}</button>`)
+    .join('');
+}
+
+function renderDurations() {
+  durationsEl.innerHTML = LENGTHS.map(
+    (d) => `<button type="button" class="dur${d === state.draft.duration ? ' on' : ''}" data-sec="${d}" aria-pressed="${d === state.draft.duration}">${d} s <small>${d * FPS} fr</small></button>`,
+  ).join('');
 }
 
 function updateStoryMeta() {
   charCount.textContent = `${storyEl.value.length} / ${MAX_STORY}`;
-  const presets = CHANNELS[state.channelId].presets;
-  for (const el of chipsEl.querySelectorAll('button')) {
-    el.classList.toggle('on', el.dataset.text === state.story);
+  for (const el of chipsEl.querySelectorAll('button')) el.classList.toggle('on', el.dataset.text === storyEl.value.trim());
+}
+
+function syncBuildControls() {
+  storyEl.value = state.draft.story;
+  renderChannels();
+  renderEngines();
+  renderChips();
+  renderDurations();
+  updateStoryMeta();
+}
+
+function setBuildDisabled(disabled) {
+  storyEl.disabled = disabled;
+  addJobBtn.disabled = disabled;
+  for (const el of [...channelsEl.querySelectorAll('button'), ...enginesEl.querySelectorAll('button'), ...chipsEl.querySelectorAll('button'), ...durationsEl.querySelectorAll('button')]) {
+    el.disabled = disabled;
   }
 }
 
-function buildChips() {
-  const presets = CHANNELS[state.channelId].presets;
-  chipsEl.innerHTML = presets.map((p) => `<button class="chip${p === state.story ? ' on' : ''}" data-text="${esc(p)}" type="button">${esc(p)}</button>`).join('');
+function selectChannel(id) {
+  if (state.batchRunning || state.rendering || !CHANNELS[id]) return;
+  const old = CHANNELS[state.draft.channelId];
+  const wasPreset = old && old.presets.includes(state.draft.story);
+  state.draft.channelId = id;
+  const engines = getEngines(id);
+  if (!engines.some((e) => e.id === state.draft.engineId)) state.draft.engineId = engines[0]?.id || '';
+  if (wasPreset) state.draft.story = CHANNELS[id].presets[0];
+  state.selectedJobId = null;
+  syncBuildControls();
+  renderQueue();
+  updatePreview(true);
+  addNote.textContent = 'Draft changed. Press Add to batch to queue it.';
 }
 
-function buildDurations() {
-  const opts = [4, 6, 8];
-  durationsEl.innerHTML = opts.map((d) => `<button type="button" class="dur${d === state.duration ? ' on' : ''}" data-sec="${d}" aria-pressed="${d === state.duration}">${d} s <small>${d * FPS} fr</small></button>`).join('');
+function selectEngine(id) {
+  if (state.batchRunning || state.rendering) return;
+  if (!getEngines(state.draft.channelId).some((e) => e.id === id)) return;
+  state.draft.engineId = id;
+  state.selectedJobId = null;
+  syncBuildControls();
+  renderQueue();
+  updatePreview(true);
+  addNote.textContent = 'Draft changed. Press Add to batch to queue it.';
 }
 
-// ---------------------------------------------------------------- recent renders (IndexedDB)
-function openDb() {
-  return new Promise((resolve) => {
-    if (!('indexedDB' in window)) return resolve(null);
-    let req;
-    try {
-      req = indexedDB.open(DB_NAME, 1);
-    } catch {
-      return resolve(null);
-    }
-    req.onupgradeneeded = () => {
-      const db = req.result;
-      if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE, { keyPath: 'id' });
-    };
-    req.onsuccess = () => resolve(req.result);
-    req.onerror = () => resolve(null);
-    req.onblocked = () => resolve(null);
-  });
+function setDraftStory(value) {
+  if (state.batchRunning || state.rendering) return;
+  state.draft.story = value.slice(0, MAX_STORY);
+  if (storyEl.value !== state.draft.story) storyEl.value = state.draft.story;
+  updateStoryMeta();
+  state.selectedJobId = null;
+  renderQueue();
+  updatePreview(false);
 }
 
-function dbAll() {
-  return new Promise((resolve) => {
-    if (!state.db) return resolve([]);
-    try {
-      const tx = state.db.transaction(STORE, 'readonly');
-      const req = tx.objectStore(STORE).getAll();
-      req.onsuccess = () => resolve(req.result || []);
-      req.onerror = () => resolve([]);
-    } catch {
-      resolve([]);
-    }
-  });
+function setDraftDuration(sec) {
+  if (state.batchRunning || state.rendering || !LENGTHS.includes(sec)) return;
+  state.draft.duration = sec;
+  state.selectedJobId = null;
+  renderDurations();
+  renderQueue();
+  updatePreview(false);
 }
 
-function dbPut(rec) {
-  return new Promise((resolve) => {
-    if (!state.db) return resolve(false);
-    try {
-      const tx = state.db.transaction(STORE, 'readwrite');
-      tx.objectStore(STORE).put(rec);
-      tx.oncomplete = () => resolve(true);
-      tx.onerror = () => resolve(false);
-    } catch {
-      resolve(false);
-    }
-  });
+// ---------------------------------------------------------------- preview of the selected job
+function activePreview() {
+  const job = state.selectedJobId ? state.jobs.find((j) => j.id === state.selectedJobId) : null;
+  if (job) return { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration, jobId: job.id };
+  return { ...state.draft, jobId: null };
+}
+function jobNumber(id) {
+  const i = state.jobs.findIndex((j) => j.id === id);
+  return i >= 0 ? i + 1 : '?';
 }
 
-function dbDelete(id) {
-  return new Promise((resolve) => {
-    if (!state.db) return resolve(false);
-    try {
-      const tx = state.db.transaction(STORE, 'readwrite');
-      tx.objectStore(STORE).delete(id);
-      tx.oncomplete = () => resolve(true);
-      tx.onerror = () => resolve(false);
-    } catch {
-      resolve(false);
-    }
-  });
+function ensurePreviewScene(p, force = false) {
+  const key = `${p.channelId}|${p.engineId}`;
+  if (!force && state.previewScene && state.previewKey === key) return state.previewScene;
+  disposeScene(state.previewScene);
+  state.previewScene = null;
+  state.previewKey = '';
+  state.previewError = '';
+  try {
+    const seed = hashString(`${key}|${Date.now()}|${Math.floor(Math.random() * 1e9)}`);
+    state.previewScene = createEngineScene(p.channelId, p.engineId, seed, { shadowSize: SHADOW_SIZE });
+    state.previewKey = key;
+    state.previewSeed = seed;
+    state.previewCut = (seed % 89) + 12;
+    state.previewT0 = performance.now();
+  } catch (err) {
+    state.previewError = err && err.message ? err.message : 'Could not build this preview.';
+  }
+  return state.previewScene;
+}
+
+function showCanvasMessage(line1, line2) {
+  outCtx.fillStyle = '#0d0e11';
+  outCtx.fillRect(0, 0, W, H);
+  outCtx.fillStyle = '#9aa1ad';
+  outCtx.textAlign = 'center';
+  outCtx.font = "700 30px Inter, sans-serif";
+  outCtx.fillText(line1, W / 2, H / 2 - 12);
+  if (line2) {
+    outCtx.font = "600 22px Inter, sans-serif";
+    outCtx.fillText(line2, W / 2, H / 2 + 28);
+  }
+}
+
+function resetTransportUI(D) {
+  setBadge('LIVE PREVIEW', false);
+  statusText.textContent = 'Live preview';
+  pctEl.textContent = '0%';
+  barFill.style.width = '0%';
+  barFill.parentElement.setAttribute('aria-valuenow', '0');
+  frameEl.textContent = `0 / ${D * FPS}`;
+  timeEl.textContent = '—';
+  dlBtn.hidden = true;
+  againBtn.hidden = true;
+}
+
+function enterPreviewMode() {
+  state.videoMode = false;
+  resultVideo.pause();
+  resultVideo.hidden = true;
+  resultVideo.removeAttribute('src');
+  try {
+    resultVideo.load?.();
+  } catch {}
+  outCanvas.style.display = 'block';
+  dlBtn.hidden = true;
+  againBtn.hidden = true;
+}
+
+function updatePreview(force = false) {
+  if (state.batchRunning) return;
+  const p = activePreview();
+  const ch = CHANNELS[p.channelId];
+  const eng = getEngine(p.channelId, p.engineId);
+  if (state.videoMode) enterPreviewMode();
+  state.preview = { ...p };
+  prevLabel.textContent = p.jobId ? `Selected job ${jobNumber(p.jobId)}` : 'Draft preview';
+  prevMeta.textContent = `${ch ? ch.name : p.channelId} · ${eng ? eng.name : 'Unknown engine'} · ${p.duration} s`;
+  resetTransportUI(p.duration);
+  if (!renderer) return;
+  const scene = ensurePreviewScene(p, force);
+  if (!scene) {
+    statusText.textContent = state.previewError || 'Could not load this preview.';
+    setBadge('NO PREVIEW', false);
+    showCanvasMessage('Preview not available', state.previewError);
+    return;
+  }
+  try {
+    const t = ((performance.now() - state.previewT0) / 1000) % p.duration;
+    drawFrame(scene, t, p.duration, p.story, state.previewCut, p.channelId);
+  } catch (err) {
+    console.error(err);
+    state.previewError = err && err.message ? err.message : 'Preview failed.';
+    statusText.textContent = 'Preview failed: ' + state.previewError;
+  }
+}
+
+function showSavedClip(rec) {
+  const url = ensureUrl(rec);
+  if (!url) return;
+  state.videoMode = true;
+  outCanvas.style.display = 'none';
+  resultVideo.hidden = false;
+  resultVideo.src = url;
+  resultVideo.muted = true;
+  resultVideo.loop = true;
+  resultVideo.controls = true;
+  resultVideo.currentTime = 0;
+  const pl = resultVideo.play();
+  if (pl && pl.catch) pl.catch(() => {});
+  dlBtn.href = url;
+  dlBtn.download = fileName(rec);
+  dlLabel.textContent = `${(rec.ext || 'webm').toUpperCase()} · ${mb(rec.size)} MB`;
+  dlBtn.hidden = false;
+  againBtn.hidden = false;
+  prevLabel.textContent = 'Finished clip';
+  prevMeta.textContent = `${rec.channelName}${rec.engineName ? ` · ${rec.engineName}` : ''} · ${Number(rec.duration).toFixed(1)} s`;
+  setBadge('SAVED RENDER', false);
+  statusText.textContent = `Playing saved render: ${rec.channelName}${rec.engineName ? ` · ${rec.engineName}` : ''} · ${rec.title}`;
+  pctEl.textContent = '100%';
+  barFill.style.width = '100%';
+  barFill.parentElement.setAttribute('aria-valuenow', '100');
+  frameEl.textContent = `${rec.frames} / ${rec.frames}`;
+  timeEl.textContent = 'Saved';
+}
+
+function playSaved(rec) {
+  if (state.batchRunning || state.rendering) return;
+  showSavedClip(rec);
+}
+
+// ---------------------------------------------------------------- queue UI
+function pendingCount() {
+  return state.jobs.filter((j) => j.status === 'queued' || j.status === 'failed').length;
 }
 
 function ensureUrl(rec) {
@@ -361,26 +577,259 @@ function ensureUrl(rec) {
   return rec.url;
 }
 
+function jobStatusLine(job) {
+  if (job.status === 'running') return 'Rendering…';
+  if (job.status === 'done') return 'Done · saved to recent renders';
+  if (job.status === 'failed') return 'Failed · skipped';
+  return 'Queued';
+}
+
+function renderQueue() {
+  const n = state.jobs.length;
+  const pend = pendingCount();
+  queueCount.textContent = n ? `${n} job${n === 1 ? '' : 's'}${pend ? ` · ${pend} to render` : ''}` : '0 jobs';
+
+  if (!n) {
+    queueList.innerHTML = `<div class="queue-empty"><b>No jobs yet.</b><br>Build a video on the left and press <b>Add to batch</b>. Add as many as you like, then press Start.</div>`;
+  } else {
+    queueList.innerHTML = state.jobs
+      .map((job, i) => {
+        const ch = CHANNELS[job.channelId];
+        const eng = getEngine(job.channelId, job.engineId);
+        const chName = ch ? ch.name : job.channelId || 'Unknown channel';
+        const engName = eng ? eng.name : job.engineId || 'Unknown engine';
+        const selected = job.id === state.selectedJobId;
+        const running = job.status === 'running';
+        const cls = ['queue-item'];
+        if (selected) cls.push('selected');
+        if (running) cls.push('running');
+        if (job.status === 'done') cls.push('done');
+        if (job.status === 'failed') cls.push('failed');
+        const dis = state.batchRunning ? ' disabled' : '';
+        const totalFr = job.duration * FPS;
+        const runningText = running && state.render
+          ? `Rendering · frame ${pad(Math.min(totalFr, Math.max(1, state.render.lastLogical)))} of ${totalFr}`
+          : jobStatusLine(job);
+        return `<div class="${cls.join(' ')}" data-id="${esc(job.id)}">
+          <button class="qi-main" type="button" data-act="select" aria-pressed="${selected}"${dis}>
+            <span class="qi-num">${i + 1}</span>
+            <span class="qi-top">
+              <span class="qi-channel">${esc(chName)}</span>
+              <span class="qi-engine">${esc(engName)}</span>
+              <span class="qi-len">${job.duration} s</span>
+            </span>
+            <span class="qi-story">${esc(job.story || 'No story line')}</span>
+            <span class="qi-state"><span class="dot" aria-hidden="true"></span><span class="qi-state-text">${esc(runningText)}</span></span>
+            ${job.status === 'failed' && job.error ? `<span class="qi-error">Reason: ${esc(job.error)}</span>` : ''}
+            ${running ? `<span class="qi-mini-bar" aria-hidden="true"><span class="qi-mini-fill"></span></span>` : ''}
+          </button>
+          <div class="qi-actions">
+            <button class="qbtn" type="button" data-act="up" aria-label="Move job ${i + 1} up"${i === 0 || state.batchRunning ? ' disabled' : ''}>Up</button>
+            <button class="qbtn" type="button" data-act="down" aria-label="Move job ${i + 1} down"${i === n - 1 || state.batchRunning ? ' disabled' : ''}>Down</button>
+            <button class="qbtn danger" type="button" data-act="remove" aria-label="Remove job ${i + 1}"${dis}>Remove</button>
+          </div>
+        </div>`;
+      })
+      .join('');
+  }
+  updateQueueButtons();
+  updateBatchStatusUI();
+  updateQueueNote();
+}
+
+function updateQueueButtons() {
+  const pend = pendingCount();
+  startBtn.disabled = state.batchRunning || pend === 0 || !renderer;
+  startBtn.textContent = state.batchRunning ? 'Rendering batch…' : 'Start batch';
+  const clips = state.lastBatchId ? state.recent.filter((r) => r.batchId === state.lastBatchId) : [];
+  downloadAllBtn.disabled = clips.length === 0;
+  downloadAllBtn.textContent = clips.length ? `Download all (${clips.length})` : 'Download all';
+  clearDoneBtn.hidden = state.batchRunning || !state.jobs.some((j) => j.status === 'done');
+}
+
+function updateQueueNote(force = false) {
+  if (!force && state.noteLock) return;
+  if (state.batchRunning) {
+    queueNote.textContent = 'Batch is running. It keeps going on its own; keep this tab open until the batch is done.';
+  } else if (!state.jobs.length) {
+    queueNote.textContent = 'Add jobs from the build panel. They render one after another when you press Start.';
+  } else if (pendingCount() === 0) {
+    queueNote.textContent = 'All jobs are done. Add a new job to render more, or clear the finished ones.';
+  } else {
+    queueNote.textContent = 'Jobs render in order. If one fails, it is skipped and the batch carries on.';
+  }
+}
+
+function updateBatchStatusUI() {
+  const b = state.batch;
+  if (!b) {
+    batchStatus.hidden = true;
+    return;
+  }
+  batchStatus.hidden = false;
+  const plan = b.plan;
+  const totalSec = plan.reduce((s, p) => s + p.duration + 0.5, 0);
+  let pct = 0;
+  if (b.finished) {
+    pct = 100;
+    batchWhat.textContent = `Batch finished · ${b.doneCount} done${b.failedCount ? `, ${b.failedCount} failed` : ''}`;
+    batchLeft.textContent = '0 left';
+    batchTime.textContent = 'Done';
+  } else {
+    let completedSec = 0;
+    for (let i = 0; i < b.index; i++) completedSec += plan[i].duration + 0.5;
+    const cur = plan[b.index] || { duration: 1 };
+    const curElapsed = Math.min(cur.duration, Math.max(0, b.currentElapsed || 0));
+    completedSec += curElapsed + 0.5 * clamp(curElapsed / Math.max(0.01, cur.duration), 0, 1);
+    pct = clamp(Math.round((completedSec / Math.max(0.01, totalSec)) * 100), 0, 99);
+    const curJob = state.jobs.find((j) => j.id === b.jobIds[b.index]);
+    const ch = curJob && CHANNELS[curJob.channelId] ? CHANNELS[curJob.channelId].name : '';
+    const engName = curJob ? getEngine(curJob.channelId, curJob.engineId)?.name || curJob.engineId : '';
+    batchWhat.textContent = `Rendering job ${b.index + 1} of ${b.total}${ch ? ` · ${ch} / ${engName}` : ''}`;
+    const left = b.total - b.index - 1;
+    batchLeft.textContent = left > 0 ? `${left} job${left > 1 ? 's' : ''} left` : 'Last job';
+    const remainSec = Math.max(0, totalSec - completedSec);
+    batchTime.textContent = state.render && state.render.finishing ? 'Saving clip…' : `~${fmtSec(remainSec)} left for the batch`;
+  }
+  batchPct.textContent = `${pct}%`;
+  batchBarFill.style.width = `${pct}%`;
+  batchBarFill.parentElement.setAttribute('aria-valuenow', String(pct));
+}
+
+async function addJobFromDraft() {
+  if (state.batchRunning || state.rendering) return;
+  const story = storyEl.value.trim().slice(0, MAX_STORY);
+  if (!story) {
+    storyEl.focus();
+    storyEl.classList.remove('nudge');
+    void storyEl.offsetWidth;
+    storyEl.classList.add('nudge');
+    addNote.textContent = 'Write a story line first (or pick one under the box).';
+    return;
+  }
+  const ch = CHANNELS[state.draft.channelId];
+  const eng = getEngine(state.draft.channelId, state.draft.engineId);
+  if (!ch || !eng) {
+    addNote.textContent = 'Pick a channel and an engine first.';
+    return;
+  }
+  state.draft.story = story;
+  const job = {
+    id: `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
+    channelId: state.draft.channelId,
+    engineId: state.draft.engineId,
+    story,
+    duration: state.draft.duration,
+    status: 'queued',
+    error: '',
+    clipId: '',
+  };
+  state.jobs.push(job);
+  state.selectedJobId = job.id;
+  await saveJobs();
+  renderQueue();
+  updatePreview(true);
+  addNote.textContent = `Job ${state.jobs.length} added: ${ch.name} · ${eng.name} · ${job.duration} s.`;
+}
+
+async function moveJob(id, dir) {
+  if (state.batchRunning || state.rendering) return;
+  const i = state.jobs.findIndex((j) => j.id === id);
+  const j = i + dir;
+  if (i < 0 || j < 0 || j >= state.jobs.length) return;
+  [state.jobs[i], state.jobs[j]] = [state.jobs[j], state.jobs[i]];
+  await saveJobs();
+  renderQueue();
+}
+
+async function removeJob(id) {
+  if (state.batchRunning || state.rendering) return;
+  const job = state.jobs.find((j) => j.id === id);
+  if (!job) return;
+  state.jobs = state.jobs.filter((j) => j.id !== id);
+  if (state.selectedJobId === id) state.selectedJobId = null;
+  await saveJobs();
+  renderQueue();
+  updatePreview(false);
+  addNote.textContent = 'Job removed from the batch. Saved clips stay in Recent renders.';
+}
+
+async function clearFinished() {
+  if (state.batchRunning || state.rendering) return;
+  const before = state.jobs.length;
+  state.jobs = state.jobs.filter((j) => j.status !== 'done');
+  if (state.selectedJobId && !state.jobs.some((j) => j.id === state.selectedJobId)) state.selectedJobId = null;
+  if (state.jobs.length === before) return;
+  await saveJobs();
+  renderQueue();
+  updatePreview(false);
+  addNote.textContent = 'Finished jobs cleared from the queue. Their clips are still in Recent renders.';
+}
+
+function selectQueueJob(id) {
+  if (state.batchRunning || state.rendering) return;
+  if (!state.jobs.some((j) => j.id === id)) return;
+  state.selectedJobId = id;
+  renderQueue();
+  updatePreview(true);
+  if (compact) stageCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function downloadAllBatch() {
+  const clips = state.recent.filter((r) => r.batchId === state.lastBatchId).slice().reverse();
+  if (!clips.length) return;
+  state.noteLock = true;
+  queueNote.textContent = `Saving ${clips.length} clip${clips.length > 1 ? 's' : ''}…`;
+  clips.forEach((rec, i) => {
+    setTimeout(() => {
+      try {
+        const url = ensureUrl(rec);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fileName(rec);
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } catch (err) {
+        console.warn('[Renderer] download failed', err);
+      }
+      if (i === clips.length - 1) {
+        setTimeout(() => {
+          queueNote.textContent = `Saved ${clips.length} clip${clips.length > 1 ? 's' : ''}. Check your downloads folder.`;
+          setTimeout(() => {
+            state.noteLock = false;
+            updateQueueNote(true);
+          }, 3500);
+        }, 350);
+      }
+    }, i * 240);
+  });
+}
+
+// ---------------------------------------------------------------- recent renders
 function renderRecent() {
   recentCount.textContent = `${state.recent.length} saved`;
   if (!state.recent.length) {
-    recentList.innerHTML = `<div class="empty"><span class="empty-mark" aria-hidden="true"></span><p>No renders yet.<br>Pick a channel, write a line and press Render.</p></div>`;
+    recentList.innerHTML = `<div class="empty"><span class="empty-mark" aria-hidden="true"></span><p>No renders yet.<br>Add a job to the batch and press Start. Finished clips land here with a Download button.</p></div>`;
     return;
   }
   recentList.innerHTML = state.recent
     .map((rec) => {
       const url = ensureUrl(rec);
       const poster = rec.poster ? `<img src="${rec.poster}" alt="">` : `<span class="poster-fallback">${esc((rec.channelName || 'R')[0])}</span>`;
+      const chLine = [rec.channelName || 'Render', rec.engineName, `${Number(rec.duration).toFixed(1)} s`].filter(Boolean).join(' · ').toUpperCase();
       return `<div class="recent-item" data-id="${esc(rec.id)}">
         <button class="poster" type="button" data-act="play" aria-label="Play saved render">${poster}</button>
         <div class="ri-main">
-          <div class="ri-ch">${esc((rec.channelName || 'Render').toUpperCase())} · ${Number(rec.duration).toFixed(1)} S</div>
+          <div class="ri-ch">${esc(chLine)}</div>
           <div class="ri-title">${esc(rec.title)}</div>
           <div class="ri-meta">${esc((rec.ext || 'webm').toUpperCase())} · ${mb(rec.size)} MB · ${esc(whenLabel(rec.createdAt))}</div>
         </div>
         <div class="ri-actions">
           <button class="mini" type="button" data-act="play">Play</button>
-          <a class="mini save" data-act="save" href="${url}" download="${esc(fileName(rec))}">Save</a>
+          <a class="mini save" data-act="save" href="${url}" download="${esc(fileName(rec))}">Download</a>
         </div>
       </div>`;
     })
@@ -404,6 +853,8 @@ async function addRecent(rec) {
     id: rec.id,
     channelId: rec.channelId,
     channelName: rec.channelName,
+    engineId: rec.engineId || '',
+    engineName: rec.engineName || '',
     title: rec.title,
     blob: rec.blob,
     mime: rec.mime,
@@ -413,115 +864,17 @@ async function addRecent(rec) {
     duration: rec.duration,
     frames: rec.frames,
     poster: rec.poster,
+    batchId: rec.batchId || '',
+    jobId: rec.jobId || '',
   });
   renderRecent();
+  updateQueueButtons();
 }
 
-function playSaved(rec) {
-  if (state.rendering) return;
-  const url = ensureUrl(rec);
-  if (!url) return;
-  state.videoMode = true;
-  outCanvas.style.display = 'none';
-  resultVideo.hidden = false;
-  resultVideo.src = url;
-  resultVideo.muted = true;
-  resultVideo.loop = true;
-  resultVideo.currentTime = 0;
-  const p = resultVideo.play();
-  if (p && p.catch) p.catch(() => {});
-  dlBtn.href = url;
-  dlBtn.download = fileName(rec);
-  dlLabel.textContent = `${rec.ext.toUpperCase()} · ${mb(rec.size)} MB`;
-  dlBtn.hidden = false;
-  againBtn.hidden = false;
-  renderLabel.textContent = 'Render video';
-  setBadge('SAVED RENDER', false);
-  statusText.textContent = `Playing saved render: ${rec.channelName} · ${rec.title}`;
-  pctEl.textContent = '100%';
-  barFill.style.width = '100%';
-  frameEl.textContent = `${rec.frames} / ${rec.frames}`;
-  timeEl.textContent = 'Saved';
-}
-
-// ---------------------------------------------------------------- the render loop
-let lastPreviewAt = 0;
-
-function loop(now) {
-  if (state.rendering && state.render) {
-    renderStep(now);
-  } else if (!state.videoMode && state.scene && !document.hidden) {
-    if (now - lastPreviewAt >= 1000 / PREVIEW_FPS) {
-      lastPreviewAt = now;
-      const D = state.duration;
-      const t = ((now - state.previewT0) / 1000) % D;
-      try {
-        drawFrame(state.scene, t, D, state.story, state.previewSeed, (state.previewSeed % 89) + 12);
-      } catch (err) {
-        console.error(err);
-      }
-    }
-  }
-  requestAnimationFrame(loop);
-}
-
-function renderStep(now) {
-  const rs = state.render;
-  if (!rs || rs.finishing) return;
-  const elapsed = (now - rs.t0) / 1000;
-  const t = Math.min(rs.D, Math.max(0, elapsed));
-  const logical = Math.min(rs.totalFrames, Math.floor(t * FPS) + 1);
-  // draw every new 30 fps frame; at the very end always draw the final frame
-  if (logical !== rs.lastLogical || t >= rs.D) {
-    try {
-      drawFrame(rs.scene, t, rs.D, rs.story, rs.seed, rs.cut);
-      rs.drawn++;
-      if (!rs.poster && t >= 1.05) rs.poster = makePoster();
-    } catch (err) {
-      failRender('The 3D scene stopped drawing: ' + (err && err.message ? err.message : 'unknown error'));
-      return;
-    }
-    rs.lastLogical = logical;
-  }
-  const remain = Math.max(0, rs.D - elapsed);
-  const p = Math.min(100, Math.round((logical / rs.totalFrames) * 100));
-  pctEl.textContent = `${p}%`;
-  barFill.style.width = `${p}%`;
-  frameEl.textContent = `${pad(logical)} / ${rs.totalFrames}`;
-  timeEl.textContent = remain > 0.06 ? `${remain.toFixed(1)} s left` : 'Saving…';
-  statusText.textContent = `Rendering frame ${pad(logical)} of ${rs.totalFrames}…`;
-  renderLabel.textContent = `Rendering ${pad(logical)} / ${rs.totalFrames}`;
-  setBadge('RENDERING', true);
-
-  if (elapsed >= rs.D + 0.12) {
-    rs.finishing = true;
-    try {
-      drawFrame(rs.scene, rs.D, rs.D, rs.story, rs.seed, rs.cut);
-      if (!rs.poster) rs.poster = makePoster();
-    } catch {}
-    timeEl.textContent = 'Saving…';
-    statusText.textContent = 'Saving the file…';
-    barFill.style.width = '100%';
-    pctEl.textContent = '100%';
-    frameEl.textContent = `${rs.totalFrames} / ${rs.totalFrames}`;
-    try {
-      rs.bed?.close?.();
-    } catch {}
-    setTimeout(() => {
-      try {
-        if (rs.rec.state !== 'inactive') rs.rec.stop();
-      } catch {
-        failRender('The recorder could not stop cleanly.');
-      }
-      setTimeout(() => {
-        for (const tr of rs.stream.getTracks()) {
-          try {
-            tr.stop();
-          } catch {}
-        }
-      }, 120);
-    }, 220);
-  }
+// ---------------------------------------------------------------- render loop + batch
+function setBadge(text, live = false) {
+  stageBadge.textContent = text;
+  stageBadge.classList.toggle('live', live);
 }
 
 function pickMime() {
@@ -542,7 +895,6 @@ function pickMime() {
       if (MR.isTypeSupported && MR.isTypeSupported(mime)) return { mime, ext };
     } catch {}
   }
-  // some browsers record a default type without answering isTypeSupported for it
   try {
     const probe = new MR(new MediaStream());
     if (probe && probe.mimeType) {
@@ -553,234 +905,457 @@ function pickMime() {
   return null;
 }
 
-function failRender(message) {
+function renderStep(now) {
   const rs = state.render;
-  if (rs) {
+  if (!rs || rs.finishing || rs.settled) return;
+  const elapsed = Math.max(0, (now - rs.t0) / 1000);
+  const t = Math.min(rs.D, elapsed);
+  const logical = Math.min(rs.totalFrames, Math.floor(t * FPS) + 1);
+
+  if (logical !== rs.lastLogical || t >= rs.D) {
     try {
-      if (rs.rec && rs.rec.state !== 'inactive') rs.rec.stop();
+      drawFrame(rs.scene, t, rs.D, rs.story, rs.cut, rs.channelId);
+      rs.drawn++;
+      if (!rs.poster && t >= 1.05) rs.poster = makePoster();
+    } catch (err) {
+      rs.fail('The 3D scene stopped drawing: ' + (err && err.message ? err.message : 'unknown error'));
+      return;
+    }
+    rs.lastLogical = logical;
+  }
+
+  const remain = Math.max(0, rs.D - elapsed);
+  const p = Math.min(100, Math.round((logical / rs.totalFrames) * 100));
+  pctEl.textContent = `${p}%`;
+  barFill.style.width = `${p}%`;
+  barFill.parentElement.setAttribute('aria-valuenow', String(p));
+  frameEl.textContent = `${pad(logical)} / ${rs.totalFrames}`;
+  timeEl.textContent = remain > 0.06 ? `${remain.toFixed(1)} s left` : 'Saving…';
+  const jobNo = state.batch ? `Job ${state.batch.index + 1} of ${state.batch.total} · ` : '';
+  statusText.textContent = `${jobNo}Rendering frame ${pad(logical)} of ${rs.totalFrames}…`;
+  setBadge('RENDERING', true);
+  prevLabel.textContent = state.batch ? `Rendering job ${state.batch.index + 1} of ${state.batch.total}` : 'Rendering';
+
+  if (state.batch) {
+    state.batch.currentElapsed = elapsed;
+    const fillEl = queueList.querySelector('.queue-item.running .qi-mini-fill');
+    if (fillEl) fillEl.style.width = `${p}%`;
+    const stEl = queueList.querySelector('.queue-item.running .qi-state-text');
+    if (stEl) stEl.textContent = `Rendering · frame ${pad(logical)} of ${rs.totalFrames}`;
+    updateBatchStatusUI();
+  }
+
+  if (elapsed >= rs.D + 0.12) {
+    rs.finishing = true;
+    try {
+      drawFrame(rs.scene, rs.D, rs.D, rs.story, rs.cut, rs.channelId);
+      if (!rs.poster) rs.poster = makePoster();
     } catch {}
+    timeEl.textContent = 'Saving…';
+    statusText.textContent = `Saving clip${state.batch ? ` ${state.batch.index + 1} of ${state.batch.total}` : ''}…`;
+    barFill.style.width = '100%';
+    pctEl.textContent = '100%';
+    frameEl.textContent = `${rs.totalFrames} / ${rs.totalFrames}`;
     try {
       rs.bed?.close?.();
+      rs.bed = null;
     } catch {}
-    for (const tr of rs.stream?.getTracks() || []) {
+    if (state.batch) updateBatchStatusUI();
+    setTimeout(() => {
+      if (rs.settled) return;
       try {
-        tr.stop();
+        if (rs.rec.state !== 'inactive') rs.rec.stop();
+      } catch {
+        rs.fail('The recorder could not stop cleanly.');
+      }
+    }, 220);
+    // safety net: make sure the recorder really stops so the batch can move on
+    setTimeout(() => {
+      if (rs.settled) return;
+      try {
+        if (rs.rec.state !== 'inactive') rs.rec.stop();
       } catch {}
-    }
+    }, 1100);
   }
-  state.rendering = false;
-  state.render = null;
-  setControlsDisabled(false);
-  renderBtn.classList.remove('busy');
-  renderLabel.textContent = 'Render video';
-  setBadge('NOT RECORDED', false);
-  statusText.textContent = message;
-  timeEl.textContent = '—';
-  console.error('[Renderer]', message);
 }
 
-async function startRender() {
-  if (state.rendering) return;
+function startTicker() {
+  stopTicker();
+  try {
+    const code = "let id=null;onmessage=function(e){if(e.data==='start'){if(id)clearInterval(id);id=setInterval(function(){postMessage(1)},16)}else if(e.data==='stop'){if(id)clearInterval(id);id=null}}";
+    const url = URL.createObjectURL(new Blob([code], { type: 'text/javascript' }));
+    const w = new Worker(url);
+    w.onmessage = () => {
+      if (state.rendering && state.render) renderStep(performance.now());
+    };
+    w.postMessage('start');
+    state.ticker = w;
+  } catch {
+    state.ticker = null;
+  }
+  state.fallbackTimer = setInterval(() => {
+    if (state.rendering && state.render) renderStep(performance.now());
+  }, 33);
+}
+
+function stopTicker() {
+  if (state.ticker) {
+    try {
+      state.ticker.postMessage('stop');
+      state.ticker.terminate();
+    } catch {}
+    state.ticker = null;
+  }
+  if (state.fallbackTimer) {
+    clearInterval(state.fallbackTimer);
+    state.fallbackTimer = null;
+  }
+}
+
+function finishRenderJob(rs, result, resolve) {
+  if (rs.settled) return;
+  rs.settled = true;
+  clearTimeout(rs.watchdog);
+  if (state.render === rs) state.render = null;
+  state.rendering = false;
+  try {
+    if (rs.rec && rs.rec.state !== 'inactive') {
+      rs.rec.ondataavailable = null;
+      rs.rec.onerror = null;
+      rs.rec.onstop = null;
+      rs.rec.stop();
+    }
+  } catch {}
+  try {
+    rs.bed?.close?.();
+  } catch {}
+  for (const tr of rs.stream?.getTracks() || []) {
+    try {
+      tr.stop();
+    } catch {}
+  }
+  setTimeout(() => {
+    try {
+      disposeScene(rs.scene);
+    } catch {}
+  }, 120);
+  resolve(result);
+}
+
+function renderOneJob(job, ctx) {
+  return new Promise((resolve) => {
+    let rs = null;
+    let settled = false;
+    const settle = (result) => {
+      if (settled) return;
+      settled = true;
+      if (rs) finishRenderJob(rs, result, resolve);
+      else resolve(result);
+    };
+    const fail = (reason) => settle({ ok: false, reason: reason || 'Render failed.' });
+
+    (async () => {
+      try {
+        if (!CHANNELS[job.channelId]) throw new Error(`Unknown channel: ${job.channelId}`);
+        const engine = getEngine(job.channelId, job.engineId);
+        if (!engine) throw new Error(`Unknown engine: ${job.engineId}`);
+        const story = String(job.story || '').trim().slice(0, MAX_STORY);
+        if (!story) throw new Error('This job has no story line.');
+        if (!renderer) throw new Error('WebGL is not available in this browser.');
+        if (!window.MediaRecorder || !outCanvas.captureStream) throw new Error('Canvas recording is not available in this browser.');
+
+        const D = job.duration;
+        const totalFrames = D * FPS;
+        const ch = CHANNELS[job.channelId];
+
+        state.videoMode = false;
+        resultVideo.pause();
+        resultVideo.hidden = true;
+        outCanvas.style.display = 'block';
+        dlBtn.hidden = true;
+        againBtn.hidden = true;
+        setBadge('STAGING', true);
+        statusText.textContent = `Staging job ${ctx.index + 1} of ${ctx.total}: ${ch.name} · ${engine.name}…`;
+        prevLabel.textContent = `Rendering job ${ctx.index + 1} of ${ctx.total}`;
+        prevMeta.textContent = `${ch.name} · ${engine.name} · ${D} s`;
+        pctEl.textContent = '0%';
+        barFill.style.width = '0%';
+        frameEl.textContent = `000 / ${totalFrames}`;
+        timeEl.textContent = 'Preparing…';
+
+        await loadFonts();
+
+        const seed = hashString(`${job.channelId}|${job.engineId}|${story}|${Date.now()}|${Math.floor(Math.random() * 1e9)}`);
+        const scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE });
+
+        // paint frame zero before the recorder rolls
+        drawFrame(scene, 0, D, story, (seed % 89) + 12, job.channelId);
+        const choice = pickMime();
+        if (!choice) throw new Error('No video format is available in this browser.');
+
+        let videoStream;
+        try {
+          videoStream = outCanvas.captureStream(FPS);
+        } catch (err) {
+          throw new Error('Could not capture the canvas: ' + (err && err.message ? err.message : 'unknown error'));
+        }
+
+        let bed = null;
+        if (ctx.ac) {
+          try {
+            if (ctx.ac.state === 'suspended') await ctx.ac.resume().catch(() => {});
+            bed = startBed(ctx.ac, job.channelId, D, engine.music || {});
+          } catch {
+            bed = null;
+          }
+        }
+        const stream = new MediaStream();
+        for (const tr of videoStream.getVideoTracks()) stream.addTrack(tr);
+        if (bed && bed.stream) {
+          for (const tr of bed.stream.getAudioTracks()) stream.addTrack(tr);
+        }
+
+        let rec;
+        try {
+          rec = new MediaRecorder(stream, {
+            ...(choice.mime ? { mimeType: choice.mime } : {}),
+            videoBitsPerSecond: 4_200_000,
+            audioBitsPerSecond: 128_000,
+          });
+        } catch {
+          rec = new MediaRecorder(stream, choice.mime ? { mimeType: choice.mime } : undefined);
+        }
+
+        rs = {
+          rec, stream, bed, chunks: [], D, totalFrames, seed, story, scene,
+          channelId: job.channelId, channelName: ch.name,
+          engineId: job.engineId, engineName: engine.name,
+          cut: (seed % 89) + 12,
+          jobId: job.id, batchId: ctx.batchId,
+          t0: performance.now(), lastLogical: -1, drawn: 0, poster: '', finishing: false, settled: false,
+          ext: choice.ext,
+          mime: (choice.mime || (rec.mimeType || choice.fallbackMime || 'video/webm')).split(';')[0],
+          fail,
+        };
+        state.render = rs;
+        state.rendering = true;
+
+        rec.ondataavailable = (e) => {
+          if (e.data && e.data.size > 0) rs.chunks.push(e.data);
+        };
+        rec.onerror = (e) => {
+          const msg = e && e.error && e.error.message ? e.error.message : 'the browser stopped the recorder';
+          fail('Recording failed: ' + msg);
+        };
+        rec.onstop = () => {
+          if (rs.settled) return;
+          const blob = new Blob(rs.chunks, { type: rs.mime || 'video/webm' });
+          if (!blob.size) {
+            fail('The recorder produced an empty file.');
+            return;
+          }
+          const out = {
+            id: `r-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
+            channelId: job.channelId,
+            channelName: ch.name,
+            engineId: job.engineId,
+            engineName: engine.name,
+            title: story,
+            blob,
+            mime: blob.type || rs.mime,
+            ext: rs.ext,
+            size: blob.size,
+            createdAt: Date.now(),
+            duration: D,
+            frames: totalFrames,
+            poster: rs.poster || '',
+            batchId: ctx.batchId,
+            jobId: job.id,
+          };
+          settle({ ok: true, clip: out });
+        };
+
+        rs.watchdog = setTimeout(() => {
+          if (rs.settled) return;
+          try {
+            if (rs.rec.state !== 'inactive') rs.rec.stop();
+          } catch {}
+          fail('The recorder took too long to finish and was stopped.');
+        }, D * 1000 + 20000);
+
+        rec.start(250);
+        rs.t0 = performance.now();
+        statusText.textContent = `Job ${ctx.index + 1} of ${ctx.total} · rendering frame 001 of ${totalFrames}…`;
+        setBadge('RENDERING', true);
+      } catch (err) {
+        fail(err && err.message ? err.message : 'Render failed.');
+      }
+    })();
+  });
+}
+
+async function startBatch() {
+  if (state.batchRunning || state.rendering) return;
   if (!renderer) {
+    queueNote.textContent = 'This browser could not start WebGL, so 3D rendering is off. Try Chrome, Edge or Safari.';
     statusText.textContent = 'This browser could not start WebGL, so 3D rendering is off. Try Chrome, Edge or Safari.';
     return;
   }
-  const story = state.story.trim().slice(0, MAX_STORY);
-  if (!story) {
-    storyEl.focus();
-    storyEl.classList.remove('nudge');
-    void storyEl.offsetWidth;
-    storyEl.classList.add('nudge');
-    statusText.textContent = 'Write a story line first (or pick one under the box).';
-    return;
-  }
   if (!window.MediaRecorder || !outCanvas.captureStream) {
+    queueNote.textContent = 'This browser cannot record a video from a canvas. Try Chrome, Edge or Safari.';
     statusText.textContent = 'This browser cannot record a video from a canvas. Try Chrome, Edge or Safari.';
     return;
   }
+  const pending = state.jobs.filter((j) => j.status !== 'done');
+  if (!pending.length) {
+    updateQueueNote(true);
+    return;
+  }
 
-  // open audio inside the click, before any await
+  // open audio inside this click, then reuse the same AudioContext for every job in the batch
   const ac = openAudio();
+  if (ac && ac.state === 'suspended') {
+    try {
+      await ac.resume();
+    } catch {}
+  }
 
-  state.rendering = true;
+  state.batchRunning = true;
+  state.noteLock = false;
+  state.selectedJobId = pending[0].id;
   state.videoMode = false;
-  setControlsDisabled(true);
-  resultVideo.pause();
-  resultVideo.hidden = true;
-  outCanvas.style.display = 'block';
-  dlBtn.hidden = true;
-  againBtn.hidden = true;
-  renderBtn.classList.add('busy');
-  renderBtn.disabled = true;
-  setBadge('STAGING', true);
-  statusText.textContent = 'Staging the 3D scene…';
-  timeEl.textContent = 'Preparing…';
-  pctEl.textContent = '0%';
-  barFill.style.width = '0%';
-  const D = state.duration;
-  const totalFrames = D * FPS;
-  frameEl.textContent = `000 / ${totalFrames}`;
+  enterPreviewMode();
+  setBuildDisabled(true);
+  if (compact) stageCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-  if (compact) setTimeout(() => stageCard.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+  const batchId = `b-${Date.now()}-${Math.floor(Math.random() * 1e6)}`;
+  state.lastBatchId = batchId;
+  metaPut('lastBatch', batchId);
 
-  await loadFonts();
-
-  // a fresh scene per render, seeded by the story and the clock, so each take varies a little
-  const seed = hashString(`${state.channelId}|${story}|${Date.now()}`);
-  disposeScene(state.scene);
-  let scene;
-  try {
-    scene = createChannelScene(state.channelId, seed, { shadowSize: SHADOW_SIZE });
-  } catch (err) {
-    failRender('Could not build the 3D scene: ' + (err && err.message ? err.message : 'unknown error'));
-    return;
-  }
-  state.scene = scene;
-  state.sceneChannel = state.channelId;
-  state.previewSeed = seed;
-  state.previewT0 = performance.now();
-
-  // paint frame zero before the recorder rolls
-  try {
-    drawFrame(scene, 0, D, story, seed, (seed % 89) + 12);
-  } catch (err) {
-    failRender('Could not draw the first frame: ' + (err && err.message ? err.message : 'unknown error'));
-    return;
+  for (const j of pending) {
+    j.status = 'queued';
+    j.error = '';
   }
 
-  const choice = pickMime();
-  if (!choice) {
-    failRender('No video format is available in this browser. Try Chrome, Edge or Safari.');
-    return;
-  }
+  const plan = pending.map((j) => ({ id: j.id, duration: j.duration }));
+  state.batch = {
+    id: batchId,
+    jobIds: pending.map((j) => j.id),
+    plan,
+    total: pending.length,
+    index: 0,
+    doneCount: 0,
+    failedCount: 0,
+    clips: [],
+    currentElapsed: 0,
+    startedAt: Date.now(),
+    finished: false,
+  };
 
-  let videoStream;
-  try {
-    videoStream = outCanvas.captureStream(FPS);
-  } catch (err) {
-    failRender('Could not capture the canvas: ' + (err && err.message ? err.message : 'unknown error'));
-    return;
-  }
+  renderQueue();
+  updateQueueButtons();
+  updateBatchStatusUI();
+  await saveJobs();
+  startTicker();
 
-  let bed = null;
-  if (ac) {
+  let lastClip = null;
+  const acRef = ac;
+
+  for (let i = 0; i < pending.length; i++) {
+    const job = pending[i];
+    if (!state.jobs.some((j) => j.id === job.id)) continue; // safety if the list changed
+    state.batch.index = i;
+    state.batch.currentElapsed = 0;
+    state.runningJobId = job.id;
+    state.selectedJobId = job.id;
+    job.status = 'running';
+    job.error = '';
+    renderQueue();
+    updateBatchStatusUI();
+
+    let res;
     try {
-      if (ac.state === 'suspended') await ac.resume().catch(() => {});
-      bed = startBed(ac, state.channelId, D);
-    } catch {
-      bed = null;
-    }
-  }
-  const stream = new MediaStream();
-  for (const tr of videoStream.getVideoTracks()) stream.addTrack(tr);
-  if (bed && bed.stream) {
-    for (const tr of bed.stream.getAudioTracks()) stream.addTrack(tr);
-  }
-
-  let rec;
-  try {
-    rec = new MediaRecorder(stream, {
-      ...(choice.mime ? { mimeType: choice.mime } : {}),
-      videoBitsPerSecond: 4_200_000,
-      audioBitsPerSecond: 128_000,
-    });
-  } catch {
-    try {
-      rec = new MediaRecorder(stream, choice.mime ? { mimeType: choice.mime } : undefined);
+      res = await renderOneJob(job, { ac: acRef, batchId, index: i, total: pending.length });
     } catch (err) {
-      try {
-        ac?.close();
-      } catch {}
-      failRender('Could not start the recorder: ' + (err && err.message ? err.message : 'unknown error'));
-      return;
+      res = { ok: false, reason: err && err.message ? err.message : 'Render failed.' };
     }
+
+    state.runningJobId = null;
+    state.rendering = false;
+    if (state.render) state.render = null;
+
+    if (res.ok && res.clip) {
+      job.status = 'done';
+      job.clipId = res.clip.id;
+      job.error = '';
+      state.batch.doneCount++;
+      state.batch.clips.push(res.clip.id);
+      lastClip = res.clip;
+      await addRecent(res.clip);
+    } else {
+      job.status = 'failed';
+      job.error = res && res.reason ? res.reason : 'Render failed.';
+      state.batch.failedCount++;
+      console.warn('[Renderer] job skipped:', job.error);
+      state.batch.currentElapsed = job.duration;
+    }
+    await saveJobs();
+    renderQueue();
+    updateBatchStatusUI();
   }
 
-  const rs = {
-    rec,
-    stream,
-    bed,
-    chunks: [],
-    D,
-    totalFrames,
-    seed,
-    story,
-    scene,
-    cut: (seed % 89) + 12,
-    t0: performance.now(),
-    lastLogical: -1,
-    drawn: 0,
-    poster: '',
-    finishing: false,
-    ext: choice.ext,
-    mime: (choice.mime || (rec.mimeType || choice.fallbackMime || 'video/webm')).split(';')[0],
-  };
-  state.render = rs;
+  stopTicker();
+  try {
+    acRef?.close?.();
+  } catch {}
 
-  rec.ondataavailable = (e) => {
-    if (e.data && e.data.size > 0) rs.chunks.push(e.data);
-  };
-  rec.onerror = (e) => {
-    const msg = e && e.error && e.error.message ? e.error.message : 'the browser stopped the recorder';
-    failRender('Recording failed: ' + msg);
-  };
-  rec.onstop = () => {
-    if (state.render !== rs) return;
-    const blob = new Blob(rs.chunks, { type: rs.mime || 'video/webm' });
-    if (!blob.size) {
-      failRender('The recorder produced an empty file. Try again, or use Chrome or Edge.');
-      return;
+  state.batch.finished = true;
+  state.batch.currentElapsed = 0;
+  state.batchRunning = false;
+  state.rendering = false;
+  state.render = null;
+  setBuildDisabled(false);
+  renderQueue();
+  updateQueueButtons();
+  updateBatchStatusUI();
+
+  const done = state.batch.doneCount;
+  const failed = state.batch.failedCount;
+  const summary = `Batch finished: ${done} clip${done === 1 ? '' : 's'} saved${failed ? `, ${failed} job${failed === 1 ? '' : 's'} failed and skipped` : ''}.`;
+  addNote.textContent = summary;
+  state.noteLock = true;
+  queueNote.textContent = summary + (done ? ' Use Download all for the finished clips from this batch.' : '');
+  setTimeout(() => {
+    state.noteLock = false;
+    updateQueueNote(true);
+  }, 6000);
+
+  if (lastClip) {
+    const rec = state.recent.find((r) => r.id === lastClip.id) || lastClip;
+    showSavedClip(rec);
+  } else {
+    enterPreviewMode();
+    updatePreview(true);
+  }
+}
+
+// ---------------------------------------------------------------- rAF preview loop
+function loop(now) {
+  if (state.rendering && state.render) {
+    renderStep(now);
+  } else if (!state.rendering && !state.videoMode && state.previewScene && !state.previewError && !document.hidden && state.preview) {
+    if (now - state.lastPreviewAt >= 1000 / PREVIEW_FPS) {
+      state.lastPreviewAt = now;
+      const p = state.preview;
+      const t = ((now - state.previewT0) / 1000) % p.duration;
+      try {
+        drawFrame(state.previewScene, t, p.duration, p.story, state.previewCut, p.channelId);
+      } catch (err) {
+        console.error(err);
+      }
     }
-    const out = {
-      id: `r-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
-      channelId: state.channelId,
-      channelName: CHANNELS[state.channelId].name,
-      title: story,
-      blob,
-      mime: blob.type || rs.mime,
-      ext: rs.ext,
-      size: blob.size,
-      createdAt: Date.now(),
-      duration: D,
-      frames: totalFrames,
-      poster: rs.poster || '',
-    };
-    state.rendering = false;
-    state.render = null;
-    state.videoMode = true;
-    outCanvas.style.display = 'none';
-    resultVideo.hidden = false;
-    resultVideo.src = '';
-    ensureUrl(out);
-    resultVideo.src = out.url;
-    resultVideo.muted = true;
-    resultVideo.loop = true;
-    resultVideo.controls = true;
-    resultVideo.currentTime = 0;
-    const p = resultVideo.play();
-    if (p && p.catch) p.catch(() => {});
-    dlBtn.href = out.url;
-    dlBtn.download = fileName(out);
-    dlLabel.textContent = `${out.ext.toUpperCase()} · ${mb(out.size)} MB`;
-    dlBtn.hidden = false;
-    againBtn.hidden = false;
-    setControlsDisabled(false);
-    renderBtn.classList.remove('busy');
-    renderBtn.disabled = false;
-    renderLabel.textContent = 'Render video';
-    setBadge('READY · SAVED', false);
-    statusText.textContent = `Done. ${out.channelName} · ${D.toFixed(1)} s · ${mb(out.size)} MB. Saved to recent renders.`;
-    pctEl.textContent = '100%';
-    barFill.style.width = '100%';
-    frameEl.textContent = `${totalFrames} / ${totalFrames}`;
-    timeEl.textContent = 'Done';
-    addRecent(out);
-  };
-
-  rec.start(250);
-  rs.t0 = performance.now();
-  statusText.textContent = `Rendering frame 001 of ${totalFrames}…`;
-  setBadge('RENDERING', true);
+  }
+  requestAnimationFrame(loop);
 }
 
 // ---------------------------------------------------------------- wiring
@@ -789,45 +1364,54 @@ function wire() {
     const btn = e.target.closest('button.channel');
     if (btn) selectChannel(btn.dataset.id);
   });
-
+  enginesEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('button.engine');
+    if (btn) selectEngine(btn.dataset.id);
+  });
   chipsEl.addEventListener('click', (e) => {
     const btn = e.target.closest('button.chip');
-    if (!btn || state.rendering) return;
-    state.story = btn.dataset.text;
-    storyEl.value = state.story;
-    updateStoryMeta();
-    resetForNewSetup();
+    if (!btn || state.batchRunning || state.rendering) return;
+    storyEl.value = btn.dataset.text;
+    setDraftStory(btn.dataset.text);
   });
-
   storyEl.addEventListener('input', () => {
-    if (state.rendering) return;
-    state.story = storyEl.value.slice(0, MAX_STORY);
-    if (storyEl.value !== state.story) storyEl.value = state.story;
-    updateStoryMeta();
-    resetForNewSetup();
+    if (state.batchRunning || state.rendering) return;
+    setDraftStory(storyEl.value);
   });
-
   durationsEl.addEventListener('click', (e) => {
     const btn = e.target.closest('button.dur');
-    if (!btn || state.rendering) return;
-    state.duration = Number(btn.dataset.sec) || 6;
-    for (const el of durationsEl.querySelectorAll('button')) {
-      const on = Number(el.dataset.sec) === state.duration;
-      el.classList.toggle('on', on);
-      el.setAttribute('aria-pressed', String(on));
-    }
-    resetForNewSetup();
-    state.previewT0 = performance.now();
+    if (btn) setDraftDuration(Number(btn.dataset.sec) || 6);
+  });
+  addJobBtn.addEventListener('click', () => {
+    addJobFromDraft();
   });
 
-  renderBtn.addEventListener('click', () => {
-    startRender();
+  queueList.addEventListener('click', (e) => {
+    const act = e.target.closest('[data-act]');
+    if (!act) return;
+    const item = act.closest('.queue-item');
+    if (!item) return;
+    const id = item.dataset.id;
+    if (act.dataset.act === 'select') selectQueueJob(id);
+    else if (act.dataset.act === 'up') moveJob(id, -1);
+    else if (act.dataset.act === 'down') moveJob(id, 1);
+    else if (act.dataset.act === 'remove') removeJob(id);
+  });
+
+  startBtn.addEventListener('click', () => {
+    startBatch();
+  });
+  downloadAllBtn.addEventListener('click', () => {
+    downloadAllBatch();
+  });
+  clearDoneBtn.addEventListener('click', () => {
+    clearFinished();
   });
 
   againBtn.addEventListener('click', () => {
-    if (state.rendering) return;
+    if (state.batchRunning || state.rendering) return;
     enterPreviewMode();
-    ensurePreviewScene(true);
+    updatePreview(true);
   });
 
   recentList.addEventListener('click', (e) => {
@@ -845,50 +1429,66 @@ function wire() {
 
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) {
-      lastPreviewAt = 0;
+      state.lastPreviewAt = 0;
       state.previewT0 = performance.now();
     }
   });
 }
 
+// ---------------------------------------------------------------- boot
 async function boot() {
-  buildChannels();
-  buildChips();
-  buildDurations();
-  storyEl.value = state.story;
-  updateStoryMeta();
-  wire();
-
   if (!renderer) {
-    resetTransport();
+    syncBuildControls();
+    wire();
+    renderQueue();
+    resetTransportUI(state.draft.duration);
     setBadge('WEBGL OFF', false);
     statusText.textContent = 'This browser could not start WebGL, so 3D rendering is off. Try Chrome, Edge or Safari.';
-    renderBtn.disabled = true;
-    outCanvas.style.display = 'block';
-    outCtx.fillStyle = '#0d0e11';
-    outCtx.fillRect(0, 0, W, H);
-    outCtx.fillStyle = '#9aa1ad';
-    outCtx.font = "700 34px Inter, system-ui, sans-serif";
-    outCtx.textAlign = 'center';
-    outCtx.fillText('WebGL is not available', W / 2, H / 2);
+    startBtn.disabled = true;
+    addJobBtn.disabled = true;
+    showCanvasMessage('WebGL is not available', 'Try Chrome, Edge or Safari.');
     console.warn('[Renderer] WebGL error:', webglError);
     return;
   }
 
-  await loadFonts();
+  syncBuildControls();
+  wire();
+
   state.db = await openDb();
+  await loadFonts();
+
   const saved = await dbAll();
   saved.sort((a, b) => b.createdAt - a.createdAt);
   state.recent = saved.map((r) => ({ ...r, url: '' }));
   renderRecent();
 
-  ensurePreviewScene(true);
-  try {
-    drawFrame(state.scene, 0, state.duration, state.story, state.previewSeed, (state.previewSeed % 89) + 12);
-  } catch (err) {
-    console.error(err);
+  const savedJobs = await metaGet('jobs');
+  state.jobs = Array.isArray(savedJobs) ? savedJobs.map(normalizeJob).filter(Boolean) : [];
+  // a job that was mid-render when the tab closed goes back to queued so Start can run it again
+  for (const j of state.jobs) {
+    if (j.status === 'running') {
+      j.status = 'queued';
+      j.error = '';
+    }
   }
-  resetTransport();
+  state.lastBatchId = (await metaGet('lastBatch')) || '';
+  if (!state.lastBatchId && state.recent[0] && state.recent[0].batchId) state.lastBatchId = state.recent[0].batchId;
+
+  // pick the first pending job (or the last job) as the selected preview and load it into the builder
+  if (state.jobs.length) {
+    const pick = state.jobs.find((j) => j.status === 'queued' || j.status === 'failed') || state.jobs[state.jobs.length - 1];
+    state.selectedJobId = pick.id;
+    if (CHANNELS[pick.channelId]) {
+      state.draft.channelId = pick.channelId;
+      const engines = getEngines(pick.channelId);
+      state.draft.engineId = engines.some((e) => e.id === pick.engineId) ? pick.engineId : engines[0]?.id || '';
+      state.draft.story = pick.story;
+      state.draft.duration = pick.duration;
+    }
+  }
+  syncBuildControls();
+  renderQueue();
+  updatePreview(true);
   requestAnimationFrame(loop);
 }
 

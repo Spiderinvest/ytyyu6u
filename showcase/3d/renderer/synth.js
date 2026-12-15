@@ -88,9 +88,18 @@ function hat(ac, out, when, vol, buffer) {
   };
 }
 
-export function startBed(ac, channelId, duration) {
+// music: optional per-engine overrides ({ wave, rootMul, stepMul, kickMul }) so each engine has
+// its own tempo and sound for its cuts.
+export function startBed(ac, channelId, duration, music = {}) {
   if (!ac) return null;
-  const sp = SPECS[channelId] || SPECS.sticklabs;
+  const base = SPECS[channelId] || SPECS.sticklabs;
+  const sp = {
+    ...base,
+    wave: music.wave || base.wave,
+    root: base.root * (music.rootMul ?? 1),
+    step: base.step * (music.stepMul ?? 1),
+    kick: base.kick * (music.kickMul ?? 1),
+  };
   const dest = ac.createMediaStreamDestination();
   const master = ac.createGain();
   master.gain.value = 0.82;
@@ -127,11 +136,13 @@ export function startBed(ac, channelId, duration) {
   return {
     stream: dest.stream,
     close() {
+      // disconnect this bed only; the caller owns the shared AudioContext and closes it when the
+      // whole batch is done, so later jobs can start without a new click.
       try {
         master.disconnect();
       } catch {}
       try {
-        ac.close();
+        dest.disconnect();
       } catch {}
     },
   };
