@@ -8,6 +8,8 @@
 
 import * as THREE from 'three';
 import { CHANNELS, createChannelScene } from './channels.js';
+import { createLowPolyScene } from './engines/lowpoly-engine.js';
+import { createRobloxScene, preloadRobloxAssets } from './engines/roblox-engine.js';
 
 const TAU = Math.PI * 2;
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
@@ -391,6 +393,22 @@ export const ENGINE_SETS = {
         cut(0.75, 1, (k, u, t, i) => E(0.35, 1.5, -0.3, 0.3, 1.15, 8.6, 40)),
       ],
     },
+    {
+      id: 'roblox-shorts',
+      name: 'Roblox Shorts Engine',
+      desc: 'The supplied Roblox engine: starter-rig avatars, real HD faces and Roblox outfits.',
+      kind: 'roblox',
+      mode: 'shorts',
+      music: { rootMul: 1, stepMul: 1.15, kickMul: 1.3, wave: 'square' },
+    },
+    {
+      id: 'starter-rigs',
+      name: 'Starter Rigs HD',
+      desc: 'Starter Rigs v1.2 + HD Faces showcase: three avatars, close-ups and a 10-beat finale.',
+      kind: 'roblox',
+      mode: 'starter',
+      music: { rootMul: 0.75, stepMul: 1.25, kickMul: 1.4, wave: 'triangle' },
+    },
   ],
   ahapop: [
     {
@@ -435,8 +453,19 @@ export const ENGINE_SETS = {
         cut(0.66, 1, (k, u, t, i) => E(0.3, 1.55, 0.05, 0.2, 0.5, 6.8, 38)),
       ],
     },
+    {
+      id: 'lowpoly-videos',
+      name: 'Low-Poly Videos',
+      desc: 'The LOW-POLY-VIDEOS look: PS2-era low-poly world, pixel dither and a giant bulb.',
+      kind: 'lowpoly',
+      music: { rootMul: 1.19, stepMul: 1.1, kickMul: 1.2, wave: 'triangle' },
+    },
   ],
 };
+
+export function preloadEngineAssets() {
+  return preloadRobloxAssets();
+}
 
 export function getEngines(channelId) {
   return ENGINE_SETS[channelId] || [];
@@ -567,6 +596,19 @@ export function createEngineScene(channelId, engineId, seed, opts = {}) {
   if (!ch) throw new Error(`Unknown channel: ${channelId}`);
   const engine = getEngine(channelId, engineId);
   if (!engine) throw new Error(`Unknown engine: ${engineId}`);
+  if (engine.kind === 'lowpoly' || engine.kind === 'roblox') {
+    const built = engine.kind === 'lowpoly'
+      ? createLowPolyScene({ engine, seed, opts })
+      : createRobloxScene({ engine, seed, opts });
+    return {
+      ...built,
+      engine: engine.id,
+      engineName: engine.name,
+      engineDesc: engine.desc,
+      theme: ch.theme,
+      exposure: ch.exposure ?? 1.12,
+    };
+  }
   const base = createChannelScene(channelId, seed, opts);
   const camera = base.camera;
   const scene = base.scene;
@@ -587,10 +629,16 @@ export function createEngineScene(channelId, engineId, seed, opts = {}) {
 
   function update(t, state) {
     const D = state.duration;
-    const u = clamp(t / D, 0, 1);
+    // Long videos loop the staged action in 8 s beats, so the whole 20-60 s is filled with real
+    // action and camera cuts instead of one stretched, frozen pose.
+    const long = D > 10;
+    const cycle = 8;
+    const cs = long ? cycle : D;
+    const lt = long ? t % cycle : t;
+    const u = clamp(lt / cs, 0, 1);
     const baseU = clamp(win[0] + (win[1] - win[0]) * u, 0, 1);
     // 1) the channel's real staged action, sampled at this engine's own slice of its timeline
-    base.update(baseU * D, { duration: D, story: state.story, seed: state.seed });
+    base.update(baseU * cs, { duration: cs, story: state.story, seed: state.seed });
     // 2) this engine's own camera cut list, following the actor's track
     const pos = track(baseU);
     const { c, k } = pickCut(engine.cuts, u);
@@ -602,7 +650,7 @@ export function createEngineScene(channelId, engineId, seed, opts = {}) {
     }
     // 3) engine effect layer, pulsing with this engine's beat
     const beat = 0.5 + 0.5 * Math.sin(t * beatSpeed * 2.0);
-    fx.update(t, u, beat);
+    fx.update(lt, u, beat);
   }
 
   return {

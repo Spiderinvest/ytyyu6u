@@ -6,7 +6,6 @@
 
 const W = 720;
 const H = 1280;
-const END_AT = 0.84;
 
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const smooth = (a, b, x) => {
@@ -78,8 +77,8 @@ function roundRect(ctx, x, y, w, h, r) {
 const SANS = "Inter, system-ui, 'Segoe UI', Roboto, Arial, sans-serif";
 const CONDENSED = "Anton, Impact, 'Arial Narrow', sans-serif";
 
-function drawEndCard(ctx, theme, story, u) {
-  const a = smooth(END_AT, END_AT + 0.06, u);
+function drawEndCard(ctx, theme, story, u, endAt) {
+  const a = smooth(endAt, endAt + 0.06, u);
   ctx.globalAlpha = a;
 
   ctx.fillStyle = theme.endScrim;
@@ -126,6 +125,9 @@ function drawEndCard(ctx, theme, story, u) {
 
 export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
   const u = clamp(t / duration, 0, 1);
+  // The end card always lands at the end: about 12% of the clip, kept between 0.7 s and 3.2 s.
+  const endCardSec = clamp(duration * 0.12, 0.7, 3.2);
+  const endAt = 1 - endCardSec / duration;
   ctx.save();
 
   // soft lens vignette, so the edges sit down without hiding the scene
@@ -135,8 +137,8 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
   ctx.fillStyle = vg;
   ctx.fillRect(0, 0, W, H);
 
-  if (u >= END_AT) {
-    drawEndCard(ctx, theme, story, u);
+  if (u >= endAt) {
+    drawEndCard(ctx, theme, story, u, endAt);
     ctx.restore();
     return;
   }
@@ -166,14 +168,27 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
   if (wShadow) setWordShadow(false);
   ctx.globalAlpha = 1;
 
-  // caption card, one sentence at a time
-  const beats = splitBeats(story);
+  // caption cards: short clips use one sentence at a time; long clips use short phrase cards that
+  // cycle across the whole active time, so a 20-60 s render never sits on one caption or dead air.
+  const long = duration > 10;
+  let beats = splitBeats(story);
+  if (long) {
+    const clean = (story || '').trim().replace(/\s+/g, ' ') || 'A new story starts here.';
+    const words = clean.split(' ');
+    const chunks = [];
+    for (let i = 0; i < words.length; i += 4) chunks.push(words.slice(i, i + 4).join(' '));
+    if (chunks.length) beats = chunks;
+  }
   const start = 0.035;
-  const span = (END_AT - 0.015 - start) / beats.length;
-  const idx = clamp(Math.floor((u - start) / span), 0, beats.length - 1);
+  const activeEnd = endAt - 0.015;
+  const activeSec = Math.max(0.1, (activeEnd - start) * duration);
+  const cards = long ? Math.max(beats.length, Math.round(activeSec / 2.7)) : beats.length;
+  const span = (activeEnd - start) / cards;
+  const cardNo = clamp(Math.floor((u - start) / span), 0, cards - 1);
+  const idx = cardNo % beats.length;
   const beat = beats[idx];
-  const beatT = (u - start) / span - idx;
-  const cardAlpha = smooth(0, 0.035, u) * (1 - smooth(END_AT - 0.045, END_AT - 0.01, u)) * smooth(0, 0.07, beatT);
+  const beatT = (u - start) / span - cardNo;
+  const cardAlpha = smooth(0, 0.035, u) * (1 - smooth(endAt - 0.045, endAt - 0.01, u)) * smooth(0, 0.07, beatT);
 
   if (cardAlpha > 0.005) {
     ctx.save();

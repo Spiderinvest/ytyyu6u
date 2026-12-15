@@ -82,14 +82,34 @@
       <div class="step">
         <span class="num">04</span>
         <h3>Length</h3>
-        <div id="durations" class="durations" role="group" aria-label="Clip length"></div>
+        <div id="durations" class="durations" role="group" aria-label="Quick clip length"></div>
+      </div>
+      <div class="longlen">
+        <label for="longLength">Long length <output id="longLengthOut" for="longLength">30 s</output></label>
+        <input id="longLength" type="range" min="20" max="60" step="1" value="30" aria-label="Long clip length in seconds">
+        <p class="hint">20–60 s. Long renders loop the action and spread captions, cuts and the end card across the whole clip.</p>
       </div>
 
       <button id="addJobBtn" class="btn primary big" type="button">
         <span class="plus" aria-hidden="true">+</span>
         <span>Add to batch</span>
       </button>
+      <button id="editCancelBtn" class="btn ghost big" type="button" hidden>Cancel edit</button>
       <p id="addNote" class="note" aria-live="polite">Pick a channel, an engine and a length, then add it to the batch.</p>
+
+      <div class="bulk">
+        <div class="step">
+          <span class="num">05</span>
+          <h3>Paste a list</h3>
+          <span id="bulkCount" class="step-note"></span>
+        </div>
+        <label class="sr-only" for="bulkText">Paste a list of story lines</label>
+        <textarea id="bulkText" rows="5" placeholder="One story line per line. Add | channel | engine | length if you like." spellcheck="false"></textarea>
+        <div class="bulkfoot">
+          <span id="bulkNote" class="note" aria-live="polite">Empty lines are skipped. Each line becomes a job in order.</span>
+          <button id="bulkAddBtn" class="btn ghost" type="button">Add list to batch</button>
+        </div>
+      </div>
     </section>
 
     <!-- ------------------------------------------------ batch queue -->
@@ -180,7 +200,7 @@
   <footer class="foot">
     <span>Everything renders on this device. Nothing is uploaded.</span>
     <span class="sep">/</span>
-    <span>7 channels · 21 engines</span>
+    <span>7 channels · 24 engines</span>
     <span class="sep">/</span>
     <span>Real 3D · WebGL</span>
   </footer>

@@ -4,7 +4,7 @@
 
 import * as THREE from 'three';
 import { CHANNELS, CHANNEL_ORDER, hashString } from './channels.js';
-import { getEngines, getEngine, createEngineScene } from './engines.js';
+import { getEngines, getEngine, createEngineScene, preloadEngineAssets } from './engines.js';
 import { drawOverlay } from './overlay.js';
 import { openAudio, startBed } from './synth.js';
 
@@ -18,6 +18,10 @@ const STORE = 'renders';
 const META = 'meta';
 const MAX_RECENT = 60;
 const LENGTHS = [4, 6, 8];
+const LONG_MIN = 20;
+const LONG_MAX = 60;
+const LONG_DEFAULT = 30;
+const isValidLength = (sec) => LENGTHS.includes(sec) || (Number.isInteger(sec) && sec >= LONG_MIN && sec <= LONG_MAX);
 
 const $ = (id) => document.getElementById(id);
 const outCanvas = $('out');
@@ -41,8 +45,15 @@ const storyEl = $('story');
 const charCount = $('charCount');
 const chipsEl = $('chips');
 const durationsEl = $('durations');
+const longLength = $('longLength');
+const longLengthOut = $('longLengthOut');
 const addJobBtn = $('addJobBtn');
+const editCancelBtn = $('editCancelBtn');
 const addNote = $('addNote');
+const bulkText = $('bulkText');
+const bulkAddBtn = $('bulkAddBtn');
+const bulkNote = $('bulkNote');
+const bulkCount = $('bulkCount');
 const queueCount = $('queueCount');
 const queueList = $('queueList');
 const batchStatus = $('batchStatus');
@@ -62,11 +73,15 @@ const stageCard = $('stageCard');
 const compact = window.matchMedia('(max-width: 860px), (pointer: coarse)').matches;
 const SHADOW_SIZE = compact ? 512 : 1024;
 const PREVIEW_FPS = compact ? 20 : 24;
+// Phones render the 3D pass at 540x960 and upscale to the 720x1280 output: same file size, but the
+// software/phone GPU can paint enough frames for a long clip to move instead of stuttering.
+const RENDER_W = compact ? 540 : W;
+const RENDER_H = compact ? 960 : H;
 
 // hidden WebGL canvas; the visible canvas is 2D and receives the WebGL picture plus the overlay
 const glCanvas = document.createElement('canvas');
-glCanvas.width = W;
-glCanvas.height = H;
+glCanvas.width = RENDER_W;
+glCanvas.height = RENDER_H;
 glCanvas.setAttribute('aria-hidden', 'true');
 glCanvas.style.cssText = 'position:fixed;left:-9999px;top:0;width:720px;height:1280px;pointer-events:none;opacity:0;';
 document.body.appendChild(glCanvas);
@@ -76,13 +91,13 @@ let webglError = '';
 try {
   renderer = new THREE.WebGLRenderer({
     canvas: glCanvas,
-    antialias: true,
-    preserveDrawingBuffer: true,
+    antialias: !compact,
+    preserveDrawingBuffer: false,
     alpha: false,
     powerPreference: 'high-performance',
   });
   renderer.setPixelRatio(1);
-  renderer.setSize(W, H, false);
+  renderer.setSize(RENDER_W, RENDER_H, false);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.shadowMap.enabled = true;
@@ -119,6 +134,9 @@ const state = {
   lastPreviewAt: 0,
   ticker: null,
   fallbackTimer: null,
+  editingJobId: null,
+  lastLong: LONG_DEFAULT,
+  bulkPending: null,
 };
 
 function esc(s) {
@@ -245,7 +263,8 @@ function saveJobs() {
 function normalizeJob(raw) {
   if (!raw || typeof raw !== 'object') return null;
   const channelId = String(raw.channelId || '');
-  const duration = LENGTHS.includes(Number(raw.duration)) ? Number(raw.duration) : 6;
+  const rawDuration = Number(raw.duration);
+  const duration = isValidLength(rawDuration) ? rawDuration : 6;
   const status = ['queued', 'done', 'failed'].includes(raw.status) ? raw.status : 'queued';
   return {
     id: String(raw.id || `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`),
@@ -262,6 +281,12 @@ function normalizeJob(raw) {
 // ---------------------------------------------------------------- scene + drawing
 function disposeScene(s) {
   if (!s || !s.scene) return;
+  if (s.dispose) {
+    try {
+      s.dispose();
+    } catch {}
+    return;
+  }
   s.scene.traverse((o) => {
     if (!o.isMesh) return;
     try {
@@ -285,14 +310,19 @@ function drawFrame(scene, t, D, story, cut, channelId) {
   renderer.toneMappingExposure = scene.exposure ?? 1.12;
   scene.update(t, { duration: D, story });
 
-  // a hair of stop-motion camera jitter, so no two frames sit on a perfect rail
-  const n = Math.floor(t * 14);
-  scene.camera.position.x += (frameHash(n, 3) - 0.5) * 0.010;
-  scene.camera.position.y += (frameHash(n, 7) - 0.5) * 0.007;
-  scene.camera.rotation.z += (frameHash(n, 11) - 0.5) * 0.003;
+  if (scene.customDraw) {
+    // the low-poly engine renders its own 270x480 frame, dithers it and upscales it to 720x1280
+    scene.customDraw({ outCtx, t, duration: D, story });
+  } else {
+    // a hair of stop-motion camera jitter, so no two frames sit on a perfect rail
+    const n = Math.floor(t * 14);
+    scene.camera.position.x += (frameHash(n, 3) - 0.5) * 0.010;
+    scene.camera.position.y += (frameHash(n, 7) - 0.5) * 0.007;
+    scene.camera.rotation.z += (frameHash(n, 11) - 0.5) * 0.003;
 
-  renderer.render(scene.scene, scene.camera);
-  outCtx.drawImage(glCanvas, 0, 0, W, H);
+    renderer.render(scene.scene, scene.camera);
+    outCtx.drawImage(glCanvas, 0, 0, W, H);
+  }
   const theme = CHANNELS[channelId]?.theme || scene.theme;
   drawOverlay(outCtx, theme, { t, duration: D, story, cut });
 }
@@ -361,6 +391,15 @@ function renderDurations() {
   durationsEl.innerHTML = LENGTHS.map(
     (d) => `<button type="button" class="dur${d === state.draft.duration ? ' on' : ''}" data-sec="${d}" aria-pressed="${d === state.draft.duration}">${d} s <small>${d * FPS} fr</small></button>`,
   ).join('');
+  syncLongControl();
+}
+
+function syncLongControl() {
+  if (!longLength) return;
+  const value = state.draft.duration >= LONG_MIN ? state.draft.duration : state.lastLong;
+  longLength.value = String(value);
+  if (longLengthOut) longLengthOut.textContent = `${value} s`;
+  longLength.setAttribute('aria-valuetext', `${value} seconds`);
 }
 
 function updateStoryMeta() {
@@ -375,11 +414,17 @@ function syncBuildControls() {
   renderChips();
   renderDurations();
   updateStoryMeta();
+  addJobBtn.querySelector('span:last-child').textContent = state.editingJobId ? 'Save changes' : 'Add to batch';
+  editCancelBtn.hidden = !state.editingJobId;
 }
 
 function setBuildDisabled(disabled) {
   storyEl.disabled = disabled;
   addJobBtn.disabled = disabled;
+  if (longLength) longLength.disabled = disabled;
+  if (bulkText) bulkText.disabled = disabled;
+  if (bulkAddBtn) bulkAddBtn.disabled = disabled;
+  if (editCancelBtn) editCancelBtn.disabled = disabled;
   for (const el of [...channelsEl.querySelectorAll('button'), ...enginesEl.querySelectorAll('button'), ...chipsEl.querySelectorAll('button'), ...durationsEl.querySelectorAll('button')]) {
     el.disabled = disabled;
   }
@@ -422,8 +467,9 @@ function setDraftStory(value) {
 }
 
 function setDraftDuration(sec) {
-  if (state.batchRunning || state.rendering || !LENGTHS.includes(sec)) return;
+  if (state.batchRunning || state.rendering || !isValidLength(sec)) return;
   state.draft.duration = sec;
+  if (sec >= LONG_MIN) state.lastLong = sec;
   state.selectedJobId = null;
   renderDurations();
   renderQueue();
@@ -626,6 +672,7 @@ function renderQueue() {
           <div class="qi-actions">
             <button class="qbtn" type="button" data-act="up" aria-label="Move job ${i + 1} up"${i === 0 || state.batchRunning ? ' disabled' : ''}>Up</button>
             <button class="qbtn" type="button" data-act="down" aria-label="Move job ${i + 1} down"${i === n - 1 || state.batchRunning ? ' disabled' : ''}>Down</button>
+            <button class="qbtn" type="button" data-act="edit" aria-label="Edit job ${i + 1}"${dis}>Edit</button>
             <button class="qbtn danger" type="button" data-act="remove" aria-label="Remove job ${i + 1}"${dis}>Remove</button>
           </div>
         </div>`;
@@ -714,6 +761,32 @@ async function addJobFromDraft() {
     return;
   }
   state.draft.story = story;
+
+  if (state.editingJobId) {
+    const job = state.jobs.find((j) => j.id === state.editingJobId);
+    if (!job) {
+      state.editingJobId = null;
+      syncBuildControls();
+      addNote.textContent = 'That job is no longer in the queue.';
+      return;
+    }
+    job.channelId = state.draft.channelId;
+    job.engineId = state.draft.engineId;
+    job.story = story;
+    job.duration = state.draft.duration;
+    job.status = 'queued';
+    job.error = '';
+    job.clipId = '';
+    state.editingJobId = null;
+    state.selectedJobId = job.id;
+    await saveJobs();
+    syncBuildControls();
+    renderQueue();
+    updatePreview(true);
+    addNote.textContent = `Job ${jobNumber(job.id)} updated: ${ch.name} · ${eng.name} · ${job.duration} s.`;
+    return;
+  }
+
   const job = {
     id: `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
     channelId: state.draft.channelId,
@@ -732,6 +805,154 @@ async function addJobFromDraft() {
   addNote.textContent = `Job ${state.jobs.length} added: ${ch.name} · ${eng.name} · ${job.duration} s.`;
 }
 
+function editJob(id) {
+  if (state.batchRunning || state.rendering) return;
+  const job = state.jobs.find((j) => j.id === id);
+  if (!job) return;
+  state.editingJobId = id;
+  state.selectedJobId = id;
+  state.draft = { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration };
+  if (job.duration >= LONG_MIN) state.lastLong = job.duration;
+  syncBuildControls();
+  renderQueue();
+  updatePreview(true);
+  addNote.textContent = `Editing job ${jobNumber(id)}. Change it, then press Save changes.`;
+  document.querySelector('.panel.build')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function cancelEdit() {
+  if (state.batchRunning || state.rendering) return;
+  state.editingJobId = null;
+  syncBuildControls();
+  addNote.textContent = 'Edit cancelled. The job is unchanged.';
+}
+
+// ---------------------------------------------------------------- bulk paste
+function normToken(s) {
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+function parseLengthToken(tok) {
+  const m = String(tok || '').trim().match(/^(\d{1,2})\s*(s(ec(onds?)?)?)?$/i);
+  if (!m) return null;
+  const n = Number(m[1]);
+  return isValidLength(n) ? n : null;
+}
+function findChannelToken(tok) {
+  const n = normToken(tok);
+  if (!n) return null;
+  for (const id of CHANNEL_ORDER) {
+    if (normToken(id) === n || normToken(CHANNELS[id].name) === n) return id;
+  }
+  return null;
+}
+function findEngineToken(tok, channelId) {
+  const n = normToken(tok);
+  if (!n) return null;
+  const channels = channelId ? [channelId] : CHANNEL_ORDER;
+  for (const cid of channels) {
+    for (const e of getEngines(cid)) {
+      if (normToken(e.id) === n || normToken(e.name) === n) return { channelId: cid, engineId: e.id };
+    }
+  }
+  return null;
+}
+function parseBulkLine(line, fallback) {
+  const parts = String(line).split(/\t|\|/).map((s) => s.trim());
+  const story = (parts.shift() || '').trim().slice(0, MAX_STORY);
+  if (!story) return null;
+  let channelId = fallback.channelId;
+  let engineId = fallback.engineId;
+  let duration = fallback.duration;
+  let warnings = 0;
+  let explicitChannel = false;
+  for (const tok of parts) {
+    if (!tok) continue;
+    const len = parseLengthToken(tok);
+    if (len) {
+      duration = len;
+      continue;
+    }
+    const ch = findChannelToken(tok);
+    if (ch) {
+      channelId = ch;
+      explicitChannel = true;
+      continue;
+    }
+    const eng = findEngineToken(tok, explicitChannel ? channelId : null);
+    if (eng) {
+      channelId = eng.channelId;
+      engineId = eng.engineId;
+      continue;
+    }
+    warnings++;
+  }
+  if (!CHANNELS[channelId]) channelId = fallback.channelId;
+  const list = getEngines(channelId);
+  if (!list.some((e) => e.id === engineId)) engineId = list[0]?.id || '';
+  return { channelId, engineId, story, duration, warnings };
+}
+function updateBulkCount() {
+  if (!bulkText || !bulkCount) return;
+  const n = bulkText.value.split(/\r?\n/).filter((l) => l.trim()).length;
+  bulkCount.textContent = n ? `${n} line${n === 1 ? '' : 's'}` : '';
+}
+async function addBulkJobs() {
+  if (state.batchRunning || state.rendering) return;
+  const raw = bulkText.value;
+  const lines = raw.split(/\r?\n/).filter((l) => l.trim());
+  if (!lines.length) {
+    bulkNote.textContent = 'Paste one story line per line first.';
+    bulkText.focus();
+    return;
+  }
+  if (lines.length > 500 && !state.bulkPending) {
+    state.bulkPending = { raw, count: lines.length };
+    bulkAddBtn.textContent = `Add ${lines.length} jobs`;
+    bulkNote.textContent = `${lines.length} jobs ready. Press again to add all ${lines.length}.`;
+    return;
+  }
+  const fallback = { ...state.draft };
+  let added = 0;
+  let skipped = 0;
+  let warnings = 0;
+  let lastId = '';
+  for (const line of lines) {
+    const parsed = parseBulkLine(line, fallback);
+    if (!parsed) {
+      skipped++;
+      continue;
+    }
+    warnings += parsed.warnings;
+    const job = {
+      id: `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}-${added}`,
+      channelId: parsed.channelId,
+      engineId: parsed.engineId,
+      story: parsed.story,
+      duration: parsed.duration,
+      status: 'queued',
+      error: '',
+      clipId: '',
+    };
+    state.jobs.push(job);
+    lastId = job.id;
+    added++;
+  }
+  state.bulkPending = null;
+  bulkAddBtn.textContent = 'Add list to batch';
+  if (!added) {
+    bulkNote.textContent = 'No jobs added. Each line needs a story line first.';
+    return;
+  }
+  state.selectedJobId = lastId;
+  await saveJobs();
+  renderQueue();
+  updatePreview(true);
+  bulkText.value = '';
+  updateBulkCount();
+  bulkNote.textContent = `Added ${added} job${added === 1 ? '' : 's'} in order.${skipped ? ` Skipped ${skipped} empty line${skipped === 1 ? '' : 's'}.` : ''}${warnings ? ` ${warnings} token${warnings === 1 ? '' : 's'} not recognised.` : ''}`;
+  addNote.textContent = `Added ${added} job${added === 1 ? '' : 's'} from the pasted list.`;
+}
+
 async function moveJob(id, dir) {
   if (state.batchRunning || state.rendering) return;
   const i = state.jobs.findIndex((j) => j.id === id);
@@ -748,6 +969,10 @@ async function removeJob(id) {
   if (!job) return;
   state.jobs = state.jobs.filter((j) => j.id !== id);
   if (state.selectedJobId === id) state.selectedJobId = null;
+  if (state.editingJobId === id) {
+    state.editingJobId = null;
+    syncBuildControls();
+  }
   await saveJobs();
   renderQueue();
   updatePreview(false);
@@ -759,6 +984,10 @@ async function clearFinished() {
   const before = state.jobs.length;
   state.jobs = state.jobs.filter((j) => j.status !== 'done');
   if (state.selectedJobId && !state.jobs.some((j) => j.id === state.selectedJobId)) state.selectedJobId = null;
+  if (state.editingJobId && !state.jobs.some((j) => j.id === state.editingJobId)) {
+    state.editingJobId = null;
+    syncBuildControls();
+  }
   if (state.jobs.length === before) return;
   await saveJobs();
   renderQueue();
@@ -881,10 +1110,12 @@ function pickMime() {
   const MR = window.MediaRecorder;
   if (!MR) return null;
   const picks = [
-    ['video/webm;codecs=vp9,opus', 'webm'],
+    // VP8 is the safer long-clip choice: Chrome's software VP9 encoder stalled after the first
+    // few seconds on 720x1280 canvas captures, while VP8 keeps writing frames for the full clip.
     ['video/webm;codecs=vp8,opus', 'webm'],
-    ['video/webm;codecs=vp9', 'webm'],
+    ['video/webm;codecs=vp9,opus', 'webm'],
     ['video/webm;codecs=vp8', 'webm'],
+    ['video/webm;codecs=vp9', 'webm'],
     ['video/webm', 'webm'],
     ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'mp4'],
     ['video/mp4;codecs=avc1.42E01E', 'mp4'],
@@ -915,6 +1146,7 @@ function renderStep(now) {
   if (logical !== rs.lastLogical || t >= rs.D) {
     try {
       drawFrame(rs.scene, t, rs.D, rs.story, rs.cut, rs.channelId);
+      rs.videoTrack?.requestFrame?.();
       rs.drawn++;
       if (!rs.poster && t >= 1.05) rs.poster = makePoster();
     } catch (err) {
@@ -949,6 +1181,7 @@ function renderStep(now) {
     rs.finishing = true;
     try {
       drawFrame(rs.scene, rs.D, rs.D, rs.story, rs.cut, rs.channelId);
+      rs.videoTrack?.requestFrame?.();
       if (!rs.poster) rs.poster = makePoster();
     } catch {}
     timeEl.textContent = 'Saving…';
@@ -979,35 +1212,37 @@ function renderStep(now) {
   }
 }
 
+// A steady paced pump keeps the canvas capture healthy: one draw + requestFrame per tick, about
+// 10 fps. Hammering the same canvas from a worker plus rAF made MediaRecorder stop taking frames
+// after a few seconds on long clips, while this steady cadence records the whole 20-60 s.
 function startTicker() {
   stopTicker();
-  try {
-    const code = "let id=null;onmessage=function(e){if(e.data==='start'){if(id)clearInterval(id);id=setInterval(function(){postMessage(1)},16)}else if(e.data==='stop'){if(id)clearInterval(id);id=null}}";
-    const url = URL.createObjectURL(new Blob([code], { type: 'text/javascript' }));
-    const w = new Worker(url);
-    w.onmessage = () => {
-      if (state.rendering && state.render) renderStep(performance.now());
-    };
-    w.postMessage('start');
-    state.ticker = w;
-  } catch {
-    state.ticker = null;
-  }
-  state.fallbackTimer = setInterval(() => {
+  let stopped = false;
+  state.ticker = {
+    stop() {
+      stopped = true;
+    },
+  };
+  const tick = () => {
+    if (stopped) return;
+    // keep pumping even in the small gap between two jobs, so the next job starts drawing
     if (state.rendering && state.render) renderStep(performance.now());
-  }, 33);
+    state.fallbackTimer = setTimeout(tick, 85);
+  };
+  state.fallbackTimer = setTimeout(tick, 85);
 }
 
 function stopTicker() {
   if (state.ticker) {
     try {
-      state.ticker.postMessage('stop');
-      state.ticker.terminate();
+      state.ticker.stop?.();
+      state.ticker.postMessage?.('stop');
+      state.ticker.terminate?.();
     } catch {}
     state.ticker = null;
   }
   if (state.fallbackTimer) {
-    clearInterval(state.fallbackTimer);
+    clearTimeout(state.fallbackTimer);
     state.fallbackTimer = null;
   }
 }
@@ -1084,6 +1319,7 @@ function renderOneJob(job, ctx) {
         timeEl.textContent = 'Preparing…';
 
         await loadFonts();
+        await preloadEngineAssets();
 
         const seed = hashString(`${job.channelId}|${job.engineId}|${story}|${Date.now()}|${Math.floor(Math.random() * 1e9)}`);
         const scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE });
@@ -1095,10 +1331,20 @@ function renderOneJob(job, ctx) {
 
         let videoStream;
         try {
-          videoStream = outCanvas.captureStream(FPS);
-        } catch (err) {
-          throw new Error('Could not capture the canvas: ' + (err && err.message ? err.message : 'unknown error'));
+          // captureStream(0) + requestFrame() after every draw: the recorder gets every painted frame
+          // even when software WebGL is slower than 30 fps, instead of a few compositor samples.
+          videoStream = outCanvas.captureStream(0);
+        } catch {
+          videoStream = null;
         }
+        if (!videoStream || !videoStream.getVideoTracks().length) {
+          try {
+            videoStream = outCanvas.captureStream(FPS);
+          } catch (err) {
+            throw new Error('Could not capture the canvas: ' + (err && err.message ? err.message : 'unknown error'));
+          }
+        }
+        const videoTrack = videoStream.getVideoTracks()[0] || null;
 
         let bed = null;
         if (ctx.ac) {
@@ -1127,7 +1373,7 @@ function renderOneJob(job, ctx) {
         }
 
         rs = {
-          rec, stream, bed, chunks: [], D, totalFrames, seed, story, scene,
+          rec, stream, bed, chunks: [], D, totalFrames, seed, story, scene, videoTrack,
           channelId: job.channelId, channelName: ch.name,
           engineId: job.engineId, engineName: engine.name,
           cut: (seed % 89) + 12,
@@ -1185,6 +1431,7 @@ function renderOneJob(job, ctx) {
 
         rec.start(250);
         rs.t0 = performance.now();
+        videoTrack?.requestFrame?.();
         statusText.textContent = `Job ${ctx.index + 1} of ${ctx.total} · rendering frame 001 of ${totalFrames}…`;
         setBadge('RENDERING', true);
       } catch (err) {
@@ -1341,9 +1588,7 @@ async function startBatch() {
 
 // ---------------------------------------------------------------- rAF preview loop
 function loop(now) {
-  if (state.rendering && state.render) {
-    renderStep(now);
-  } else if (!state.rendering && !state.videoMode && state.previewScene && !state.previewError && !document.hidden && state.preview) {
+  if (!state.rendering && !state.videoMode && state.previewScene && !state.previewError && !document.hidden && state.preview) {
     if (now - state.lastPreviewAt >= 1000 / PREVIEW_FPS) {
       state.lastPreviewAt = now;
       const p = state.preview;
@@ -1382,8 +1627,22 @@ function wire() {
     const btn = e.target.closest('button.dur');
     if (btn) setDraftDuration(Number(btn.dataset.sec) || 6);
   });
+  longLength?.addEventListener('input', () => {
+    setDraftDuration(Number(longLength.value));
+  });
   addJobBtn.addEventListener('click', () => {
     addJobFromDraft();
+  });
+  editCancelBtn?.addEventListener('click', () => {
+    cancelEdit();
+  });
+  bulkText?.addEventListener('input', () => {
+    state.bulkPending = null;
+    bulkAddBtn.textContent = 'Add list to batch';
+    updateBulkCount();
+  });
+  bulkAddBtn?.addEventListener('click', () => {
+    addBulkJobs();
   });
 
   queueList.addEventListener('click', (e) => {
@@ -1395,6 +1654,7 @@ function wire() {
     if (act.dataset.act === 'select') selectQueueJob(id);
     else if (act.dataset.act === 'up') moveJob(id, -1);
     else if (act.dataset.act === 'down') moveJob(id, 1);
+    else if (act.dataset.act === 'edit') editJob(id);
     else if (act.dataset.act === 'remove') removeJob(id);
   });
 
@@ -1456,6 +1716,7 @@ async function boot() {
 
   state.db = await openDb();
   await loadFonts();
+  await preloadEngineAssets();
 
   const saved = await dbAll();
   saved.sort((a, b) => b.createdAt - a.createdAt);
