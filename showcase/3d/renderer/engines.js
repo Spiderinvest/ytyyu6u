@@ -629,7 +629,7 @@ export function createEngineScene(channelId, engineId, seed, opts = {}) {
 
   function update(t, state) {
     const D = state.duration;
-    // Long videos loop the staged action in 8 s beats, so the whole 20-60 s is filled with real
+    // Long videos loop the staged action in 8 s beats, so the whole 60-90 s is filled with real
     // action and camera cuts instead of one stretched, frozen pose.
     const long = D > 10;
     const cycle = 8;

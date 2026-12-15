@@ -169,7 +169,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
   ctx.globalAlpha = 1;
 
   // caption cards: short clips use one sentence at a time; long clips use short phrase cards that
-  // cycle across the whole active time, so a 20-60 s render never sits on one caption or dead air.
+  // cycle across the whole active time, so a 60-90 s render never sits on one caption or dead air.
   const long = duration > 10;
   let beats = splitBeats(story);
   if (long) {

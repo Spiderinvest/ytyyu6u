@@ -17,11 +17,15 @@ const DB_VERSION = 2;
 const STORE = 'renders';
 const META = 'meta';
 const MAX_RECENT = 60;
-const LENGTHS = [4, 6, 8];
-const LONG_MIN = 20;
-const LONG_MAX = 60;
-const LONG_DEFAULT = 30;
-const isValidLength = (sec) => LENGTHS.includes(sec) || (Number.isInteger(sec) && sec >= LONG_MIN && sec <= LONG_MAX);
+const LONG_MIN = 60;
+const LONG_MAX = 90;
+const LONG_DEFAULT = 60;
+const isValidLength = (sec) => Number.isInteger(sec) && sec >= LONG_MIN && sec <= LONG_MAX;
+const clampLength = (sec) => {
+  const n = Number(sec);
+  if (!Number.isFinite(n)) return LONG_DEFAULT;
+  return Math.min(LONG_MAX, Math.max(LONG_MIN, Math.round(n)));
+};
 
 const $ = (id) => document.getElementById(id);
 const outCanvas = $('out');
@@ -44,7 +48,6 @@ const engineCount = $('engineCount');
 const storyEl = $('story');
 const charCount = $('charCount');
 const chipsEl = $('chips');
-const durationsEl = $('durations');
 const longLength = $('longLength');
 const longLengthOut = $('longLengthOut');
 const addJobBtn = $('addJobBtn');
@@ -108,7 +111,7 @@ try {
 
 function makeDraft() {
   const channelId = 'sticklabs';
-  return { channelId, engineId: getEngines(channelId)[0].id, story: CHANNELS[channelId].presets[0], duration: 6 };
+  return { channelId, engineId: getEngines(channelId)[0].id, story: CHANNELS[channelId].presets[0], duration: LONG_DEFAULT };
 }
 
 const state = {
@@ -263,8 +266,7 @@ function saveJobs() {
 function normalizeJob(raw) {
   if (!raw || typeof raw !== 'object') return null;
   const channelId = String(raw.channelId || '');
-  const rawDuration = Number(raw.duration);
-  const duration = isValidLength(rawDuration) ? rawDuration : 6;
+  const duration = clampLength(raw.duration);
   const status = ['queued', 'done', 'failed'].includes(raw.status) ? raw.status : 'queued';
   return {
     id: String(raw.id || `j-${Date.now()}-${Math.floor(Math.random() * 1e6)}`),
@@ -388,15 +390,12 @@ function renderChips() {
 }
 
 function renderDurations() {
-  durationsEl.innerHTML = LENGTHS.map(
-    (d) => `<button type="button" class="dur${d === state.draft.duration ? ' on' : ''}" data-sec="${d}" aria-pressed="${d === state.draft.duration}">${d} s <small>${d * FPS} fr</small></button>`,
-  ).join('');
   syncLongControl();
 }
 
 function syncLongControl() {
   if (!longLength) return;
-  const value = state.draft.duration >= LONG_MIN ? state.draft.duration : state.lastLong;
+  const value = clampLength(state.draft.duration);
   longLength.value = String(value);
   if (longLengthOut) longLengthOut.textContent = `${value} s`;
   longLength.setAttribute('aria-valuetext', `${value} seconds`);
@@ -425,7 +424,7 @@ function setBuildDisabled(disabled) {
   if (bulkText) bulkText.disabled = disabled;
   if (bulkAddBtn) bulkAddBtn.disabled = disabled;
   if (editCancelBtn) editCancelBtn.disabled = disabled;
-  for (const el of [...channelsEl.querySelectorAll('button'), ...enginesEl.querySelectorAll('button'), ...chipsEl.querySelectorAll('button'), ...durationsEl.querySelectorAll('button')]) {
+  for (const el of [...channelsEl.querySelectorAll('button'), ...enginesEl.querySelectorAll('button'), ...chipsEl.querySelectorAll('button')]) {
     el.disabled = disabled;
   }
 }
@@ -467,9 +466,10 @@ function setDraftStory(value) {
 }
 
 function setDraftDuration(sec) {
-  if (state.batchRunning || state.rendering || !isValidLength(sec)) return;
-  state.draft.duration = sec;
-  if (sec >= LONG_MIN) state.lastLong = sec;
+  if (state.batchRunning || state.rendering) return;
+  const next = clampLength(sec);
+  state.draft.duration = next;
+  state.lastLong = next;
   state.selectedJobId = null;
   renderDurations();
   renderQueue();
@@ -812,7 +812,7 @@ function editJob(id) {
   state.editingJobId = id;
   state.selectedJobId = id;
   state.draft = { channelId: job.channelId, engineId: job.engineId, story: job.story, duration: job.duration };
-  if (job.duration >= LONG_MIN) state.lastLong = job.duration;
+  state.lastLong = job.duration;
   syncBuildControls();
   renderQueue();
   updatePreview(true);
@@ -832,10 +832,10 @@ function normToken(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 function parseLengthToken(tok) {
-  const m = String(tok || '').trim().match(/^(\d{1,2})\s*(s(ec(onds?)?)?)?$/i);
+  const m = String(tok || '').trim().match(/^(\d+)\s*(s(ec(onds?)?)?)?$/i);
   if (!m) return null;
-  const n = Number(m[1]);
-  return isValidLength(n) ? n : null;
+  // Pasted lengths always clamp into 60-90: a short value like 8 becomes 60, a long one 90.
+  return clampLength(Number(m[1]));
 }
 function findChannelToken(tok) {
   const n = normToken(tok);
@@ -889,6 +889,7 @@ function parseBulkLine(line, fallback) {
   if (!CHANNELS[channelId]) channelId = fallback.channelId;
   const list = getEngines(channelId);
   if (!list.some((e) => e.id === engineId)) engineId = list[0]?.id || '';
+  duration = clampLength(duration);
   return { channelId, engineId, story, duration, warnings };
 }
 function updateBulkCount() {
@@ -1214,7 +1215,7 @@ function renderStep(now) {
 
 // A steady paced pump keeps the canvas capture healthy: one draw + requestFrame per tick, about
 // 10 fps. Hammering the same canvas from a worker plus rAF made MediaRecorder stop taking frames
-// after a few seconds on long clips, while this steady cadence records the whole 20-60 s.
+// after a few seconds on long clips, while this steady cadence records the whole 60-90 s.
 function startTicker() {
   stopTicker();
   let stopped = false;
@@ -1622,10 +1623,6 @@ function wire() {
   storyEl.addEventListener('input', () => {
     if (state.batchRunning || state.rendering) return;
     setDraftStory(storyEl.value);
-  });
-  durationsEl.addEventListener('click', (e) => {
-    const btn = e.target.closest('button.dur');
-    if (btn) setDraftDuration(Number(btn.dataset.sec) || 6);
   });
   longLength?.addEventListener('input', () => {
     setDraftDuration(Number(longLength.value));

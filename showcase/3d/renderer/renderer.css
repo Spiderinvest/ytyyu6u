@@ -183,19 +183,6 @@ button, textarea, a { font-family: inherit; }
 .chip.on { color: var(--amber); border-color: rgba(240, 163, 74, 0.5); background: #1d1812; }
 .chip:disabled { opacity: 0.5; cursor: default; }
 
-.durations { display: flex; gap: 7px; margin-left: auto; }
-.dur {
-  display: inline-flex; align-items: baseline; gap: 5px; min-height: 44px; padding: 10px 12px;
-  background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; color: var(--dim);
-  font: 800 13px/1 Inter, ui-sans-serif, system-ui, sans-serif; cursor: pointer;
-  transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
-}
-.dur small { font-weight: 650; font-size: 10px; color: var(--faint); font-variant-numeric: tabular-nums; }
-.dur:hover { border-color: var(--line2); color: var(--text); }
-.dur.on { background: var(--amber); border-color: var(--amber); color: #1b1308; }
-.dur.on small { color: #55380f; }
-.dur:disabled { opacity: 0.5; cursor: default; }
-
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 46px; padding: 0 16px; border: 1px solid transparent; border-radius: 12px;
@@ -425,7 +412,6 @@ button, textarea, a { font-family: inherit; }
   .cname { font-size: 13.5px; }
   #story { font-size: 16px; min-height: 62px; }
   .chip { min-height: 40px; padding: 9px 12px; font-size: 12.5px; }
-  .dur { min-height: 46px; padding: 10px 13px; }
   .btn.big { min-height: 56px; }
   .qbtn { min-height: 42px; padding: 0 13px; font-size: 11.5px; }
   .mini { min-height: 44px; }
