@@ -7,6 +7,27 @@ import { CHANNELS, CHANNEL_ORDER, hashString } from './channels.js';
 import { getEngines, getEngine, createEngineScene, preloadEngineAssets } from './engines.js';
 import { drawOverlay } from './overlay.js';
 import { openAudio, startBed } from './synth.js';
+import { analyzeStory } from './engine-models/story-plan.js';
+import { ensureModels, describeIds } from './engine-models/model-library.js';
+
+// Build any model the story needs that is not in the engine model library yet, and log it.
+function prepareStoryModels(engineId, story, duration) {
+  try {
+    const plan = analyzeStory(story, duration);
+    const ids = plan.models.filter((id) => id !== 'car'); // the car is a built-in engine vehicle
+    if (!ids.length) return null;
+    const rep = ensureModels(engineId, ids);
+    window.__rendererLastModels = { engineId, built: rep.built, reused: rep.reused, fromRepo: rep.fromRepo, ids };
+    const parts = [];
+    if (rep.built.length) parts.push(`built ${rep.built.length} new model${rep.built.length > 1 ? 's' : ''} from engine parts: ${describeIds(rep.built)}`);
+    if (rep.reused.length) parts.push(`reused ${rep.reused.length} saved model${rep.reused.length > 1 ? 's' : ''}: ${describeIds(rep.reused)}`);
+    if (parts.length) console.log(`[Renderer] ${engineId} models — ${parts.join(' | ')}`);
+    return rep;
+  } catch (err) {
+    console.warn('[Renderer] model preparation skipped:', err && err.message ? err.message : err);
+    return null;
+  }
+}
 
 const W = 720;
 const H = 1280;
@@ -574,7 +595,8 @@ function ensurePreviewScene(p, force = false) {
   state.previewError = '';
   try {
     const seed = hashString(`${key}|${Date.now()}|${Math.floor(Math.random() * 1e9)}`);
-    state.previewScene = createEngineScene(p.channelId, p.engineId, seed, { shadowSize: SHADOW_SIZE });
+    prepareStoryModels(p.engineId, p.story, p.duration);
+    state.previewScene = createEngineScene(p.channelId, p.engineId, seed, { shadowSize: SHADOW_SIZE, renderer, glCanvas, story: p.story, duration: p.duration });
     state.previewKey = key;
     state.previewSeed = seed;
     state.previewCut = (seed % 89) + 12;
@@ -1421,7 +1443,14 @@ function renderOneJob(job, ctx) {
         await preloadEngineAssets();
 
         const seed = hashString(`${job.channelId}|${job.engineId}|${story}|${Date.now()}|${Math.floor(Math.random() * 1e9)}`);
-        const scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE });
+        const modelRep = prepareStoryModels(job.engineId, story, D);
+        if (modelRep) {
+          const bits = [];
+          if (modelRep.built.length) bits.push(`Built ${modelRep.built.length} model${modelRep.built.length > 1 ? 's' : ''} from engine parts: ${describeIds(modelRep.built)}`);
+          if (modelRep.reused.length) bits.push(`reused saved models: ${describeIds(modelRep.reused)}`);
+          if (bits.length) addNote.textContent = `${engine.name}: ${bits.join(' · ')}.`;
+        }
+        const scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE, renderer, glCanvas, story, duration: D });
 
         // paint frame zero before the recorder rolls
         drawFrame(scene, 0, D, story, (seed % 89) + 12, job.channelId);
