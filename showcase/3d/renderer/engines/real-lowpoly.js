@@ -13,8 +13,8 @@ import { renderFrame } from './real/lowpoly/renderer.js';
 
 const ENGINE_ID = 'lowpoly-videos';
 const FPS = 30;
-const RW = 360;
-const RH = 640;
+const RW = 180;
+const RH = 320;
 const lerp = (a, b, k) => a + (b - a) * k;
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 const smooth01 = (x) => {
@@ -758,6 +758,7 @@ export function createRealLowPolyScene({ engine, seed, opts = {} } = {}) {
   let planKey = '';
   let modelsKey = '';
   let disposed = false;
+  let warmed = false;
 
   function buildTimeline(story, duration) {
     const dur = Math.max(0.5, Number(duration) || 5);
@@ -817,6 +818,23 @@ export function createRealLowPolyScene({ engine, seed, opts = {} } = {}) {
       const matProto = THREE.Material.prototype, origDispose = matProto.dispose;
       matProto.dispose = function () {};
       try {
+        // Prewarm every place once before recording starts: draw one frame of each set
+        // so its shaders compile and its textures upload in staging, not at a story cut.
+        if (!warmed) {
+          warmed = true;
+          try {
+            const plan = (tl.shots && tl.shots[0] && tl.shots[0].params && tl.shots[0].params.plan) || [];
+            const seen = new Set();
+            for (const s of plan) {
+              if (!s || seen.has(s.scene)) continue;
+              seen.add(s.scene);
+              const fr = Math.min(total - 1, Math.max(0, Math.round(((Number(s.start) || 0) + 0.25) * FPS)));
+              renderFrame(canvas, tl, scenes, fr);
+            }
+          } catch (err) {
+            console.warn('[Renderer] lowpoly prewarm skipped:', err && err.message ? err.message : err);
+          }
+        }
         renderFrame(canvas, tl, scenes, frame);
       } finally {
         matProto.dispose = origDispose;

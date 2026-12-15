@@ -90,8 +90,7 @@ function hat(ac, out, when, vol, buffer) {
 
 // music: optional per-engine overrides ({ wave, rootMul, stepMul, kickMul }) so each engine has
 // its own tempo and sound for its cuts.
-export function startBed(ac, channelId, duration, music = {}) {
-  if (!ac) return null;
+function scheduleBed(ac, master, channelId, duration, music = {}, startAt = 0.08) {
   const base = SPECS[channelId] || SPECS.sticklabs;
   const sp = {
     ...base,
@@ -100,10 +99,6 @@ export function startBed(ac, channelId, duration, music = {}) {
     step: base.step * (music.stepMul ?? 1),
     kick: base.kick * (music.kickMul ?? 1),
   };
-  const dest = ac.createMediaStreamDestination();
-  const master = ac.createGain();
-  master.gain.value = 0.82;
-  master.connect(dest);
 
   let noiseBuf = null;
   if (sp.hat) {
@@ -113,7 +108,7 @@ export function startBed(ac, channelId, duration, music = {}) {
     for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
   }
 
-  const t0 = ac.currentTime + 0.08;
+  const t0 = startAt;
   const dur = Math.max(1.5, duration - 0.15);
   const midi = (semi) => sp.root * Math.pow(2, semi / 12);
 
@@ -132,7 +127,30 @@ export function startBed(ac, channelId, duration, music = {}) {
   const chimeRoot = midi(sp.notes[0] + 12);
   note(ac, master, 'sine', chimeRoot, endAt, 1.05, 0.16);
   note(ac, master, 'sine', chimeRoot * 1.5, endAt + 0.09, 0.95, 0.1);
+}
 
+// Render the same music bed offline into an exact-length stereo AudioBuffer, so the MP4
+// export has sound with the same length as the story (no real-time recording needed).
+export async function renderBedOffline(channelId, duration, music = {}, sampleRate = 48000) {
+  const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  if (!OAC) return null;
+  const frames = Math.max(1, Math.round(duration * sampleRate));
+  const oac = new OAC(2, frames, sampleRate);
+  const master = oac.createGain();
+  master.gain.value = 0.82;
+  master.connect(oac.destination);
+  scheduleBed(oac, master, channelId, duration, music, 0.02);
+  const buf = await oac.startRendering();
+  return buf;
+}
+
+export function startBed(ac, channelId, duration, music = {}) {
+  if (!ac) return null;
+  const dest = ac.createMediaStreamDestination();
+  const master = ac.createGain();
+  master.gain.value = 0.82;
+  master.connect(dest);
+  scheduleBed(ac, master, channelId, duration, music, ac.currentTime + 0.08);
   return {
     stream: dest.stream,
     close() {

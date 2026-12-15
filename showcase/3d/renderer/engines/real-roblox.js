@@ -19,6 +19,7 @@ globalThis.FK_BLOOM = false;
 globalThis.FK_MSAA = 0;
 globalThis.FK_AUTOEXP = false;
 globalThis.FK_BATCH = true;
+globalThis.FK_LOOK = false;
 
 const MODEL_BASE = ['welcome-sign', 'suitcase', 'gas-station', 'walking-toilet', 'town-gate', 'gps', 'dumpster'];
 const SCENE_SET = {
@@ -898,17 +899,23 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     stage(sceneName, t, t - s.start, local, s);
   }
 
+  let fastShadowsOff = false;
   function customDraw({ outCtx }) {
     const renderer = opts.renderer;
     const glCanvas = opts.glCanvas;
     if (!renderer || !glCanvas) return;
+    if (!fastShadowsOff) {
+      fastShadowsOff = true;
+      renderer.shadowMap.enabled = false;
+      scene.traverse((o) => { if (o.isLight && o.castShadow) o.castShadow = false; });
+    }
     renderer.toneMapping = T.NoToneMapping;
     // render the engine frame at 360x640 and let the 2D canvas upscale it to 720x1280:
     // same 9:16 picture, about 2.25x fewer pixels to shade on software WebGL.
     const dw = renderer.getSize(new T.Vector2());
-    if (dw.x !== 360 || dw.y !== 640) {
+    if (dw.x !== 180 || dw.y !== 320) {
       renderer.setPixelRatio(1);
-      renderer.setSize(360, 640, false);
+      renderer.setSize(180, 320, false);
     }
     renderShot(renderer, scene, camera, { dof: null });
     const cw = outCtx.canvas.width || 720;

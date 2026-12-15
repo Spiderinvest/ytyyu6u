@@ -7,6 +7,7 @@ import { CHANNELS, CHANNEL_ORDER, hashString } from './channels.js';
 import { getEngines, getEngine, createEngineScene, preloadEngineAssets } from './engines.js';
 import { drawOverlay } from './overlay.js';
 import { openAudio, startBed } from './synth.js';
+import { openMp4Writer, canExportMp4 } from './mp4-export.js';
 import { analyzeStory } from './engine-models/story-plan.js';
 import { ensureModels, describeIds } from './engine-models/model-library.js';
 
@@ -205,7 +206,7 @@ function slug(s) {
 function fileName(rec) {
   const eng = rec.engineId ? `-${slug(rec.engineId)}` : '';
   const title = slug(rec.title) || 'clip';
-  return `${rec.channelId || 'render'}-${title}${eng}-${stamp(rec.createdAt)}.${rec.ext || 'webm'}`;
+  return `${rec.channelId || 'render'}-${title}${eng}-${stamp(rec.createdAt)}.${rec.ext || 'mp4'}`;
 }
 function whenLabel(ts) {
   const diff = Date.now() - ts;
@@ -361,7 +362,7 @@ function drawFrame(scene, t, D, story, cut, channelId) {
   scene.update(t, { duration: D, story });
 
   if (scene.customDraw) {
-    // the low-poly engine renders its own 270x480 frame, dithers it and upscales it to 720x1280
+    // the engine renders its own 9:16 frame and the 2D canvas upscales it to 720x1280
     scene.customDraw({ outCtx, t, duration: D, story });
   } else {
     // a hair of stop-motion camera jitter, so no two frames sit on a perfect rail
@@ -688,7 +689,7 @@ function showSavedClip(rec) {
   if (pl && pl.catch) pl.catch(() => {});
   dlBtn.href = url;
   dlBtn.download = fileName(rec);
-  dlLabel.textContent = `${(rec.ext || 'webm').toUpperCase()} · ${mb(rec.size)} MB`;
+  dlLabel.textContent = `${(rec.ext || 'mp4').toUpperCase()} · ${mb(rec.size)} MB`;
   dlBtn.hidden = false;
   againBtn.hidden = false;
   prevLabel.textContent = 'Finished clip';
@@ -1175,7 +1176,7 @@ function renderRecent() {
         <div class="ri-main">
           <div class="ri-ch">${esc(chLine)}</div>
           <div class="ri-title">${esc(rec.title)}</div>
-          <div class="ri-meta">${esc((rec.ext || 'webm').toUpperCase())} · ${mb(rec.size)} MB · ${esc(whenLabel(rec.createdAt))}</div>
+          <div class="ri-meta">${esc((rec.ext || 'mp4').toUpperCase())} · ${mb(rec.size)} MB · ${esc(whenLabel(rec.createdAt))}</div>
         </div>
         <div class="ri-actions">
           <button class="mini" type="button" data-act="play">Play</button>
@@ -1400,17 +1401,20 @@ function finishRenderJob(rs, result, resolve) {
 
 function renderOneJob(job, ctx) {
   return new Promise((resolve) => {
-    let rs = null;
     let settled = false;
+    let writer = null;
     const settle = (result) => {
       if (settled) return;
       settled = true;
-      if (rs) finishRenderJob(rs, result, resolve);
-      else resolve(result);
+      state.rendering = false;
+      if (state.render) state.render = null;
+      try { writer?.cancel?.(); } catch {}
+      resolve(result);
     };
     const fail = (reason) => settle({ ok: false, reason: reason || 'Render failed.' });
 
     (async () => {
+      let scene = null;
       try {
         if (!CHANNELS[job.channelId]) throw new Error(`Unknown channel: ${job.channelId}`);
         const engine = getEngine(job.channelId, job.engineId);
@@ -1418,13 +1422,14 @@ function renderOneJob(job, ctx) {
         const story = String(job.story || '').trim().slice(0, MAX_STORY);
         if (!story) throw new Error('This job has no story line.');
         if (!renderer) throw new Error('WebGL is not available in this browser.');
-        if (!window.MediaRecorder || !outCanvas.captureStream) throw new Error('Canvas recording is not available in this browser.');
+        if (!canExportMp4()) throw new Error('This browser cannot export MP4. Use a current Chrome or Edge.');
 
         const D = job.duration;
-        const totalFrames = D * FPS;
+        const totalFrames = Math.round(D * FPS);
         const ch = CHANNELS[job.channelId];
 
         state.videoMode = false;
+        state.rendering = true;
         resultVideo.pause();
         resultVideo.hidden = true;
         outCanvas.style.display = 'block';
@@ -1450,119 +1455,85 @@ function renderOneJob(job, ctx) {
           if (modelRep.reused.length) bits.push(`reused saved models: ${describeIds(modelRep.reused)}`);
           if (bits.length) addNote.textContent = `${engine.name}: ${bits.join(' · ')}.`;
         }
-        const scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE, renderer, glCanvas, story, duration: D });
+        scene = createEngineScene(job.channelId, job.engineId, seed, { shadowSize: SHADOW_SIZE, renderer, glCanvas, story, duration: D });
+        const cut = (seed % 89) + 12;
 
-        // paint frame zero before the recorder rolls
-        drawFrame(scene, 0, D, story, (seed % 89) + 12, job.channelId);
-        const choice = pickMime();
-        if (!choice) throw new Error('No video format is available in this browser.');
+        // Warm the scene once before the export clock starts. This first draw is not a frame in the file.
+        drawFrame(scene, 0, D, story, cut, job.channelId);
 
-        let videoStream;
-        try {
-          // captureStream(0) + requestFrame() after every draw: the recorder gets every painted frame
-          // even when software WebGL is slower than 30 fps, instead of a few compositor samples.
-          videoStream = outCanvas.captureStream(0);
-        } catch {
-          videoStream = null;
-        }
-        if (!videoStream || !videoStream.getVideoTracks().length) {
-          try {
-            videoStream = outCanvas.captureStream(FPS);
-          } catch (err) {
-            throw new Error('Could not capture the canvas: ' + (err && err.message ? err.message : 'unknown error'));
-          }
-        }
-        const videoTrack = videoStream.getVideoTracks()[0] || null;
+        statusText.textContent = `Staging job ${ctx.index + 1} of ${ctx.total}: music and MP4 encoder…`;
+        writer = await openMp4Writer({ width: W, height: H, fps: FPS, duration: D, channelId: job.channelId, music: engine.music || {} });
 
-        let bed = null;
-        if (ctx.ac) {
-          try {
-            if (ctx.ac.state === 'suspended') await ctx.ac.resume().catch(() => {});
-            bed = startBed(ctx.ac, job.channelId, D, engine.music || {});
-          } catch {
-            bed = null;
-          }
-        }
-        const stream = new MediaStream();
-        for (const tr of videoStream.getVideoTracks()) stream.addTrack(tr);
-        if (bed && bed.stream) {
-          for (const tr of bed.stream.getAudioTracks()) stream.addTrack(tr);
-        }
-
-        let rec;
-        try {
-          rec = new MediaRecorder(stream, {
-            ...(choice.mime ? { mimeType: choice.mime } : {}),
-            videoBitsPerSecond: 4_200_000,
-            audioBitsPerSecond: 128_000,
-          });
-        } catch {
-          rec = new MediaRecorder(stream, choice.mime ? { mimeType: choice.mime } : undefined);
-        }
-
-        rs = {
-          rec, stream, bed, chunks: [], D, totalFrames, seed, story, scene, videoTrack,
-          channelId: job.channelId, channelName: ch.name,
-          engineId: job.engineId, engineName: engine.name,
-          cut: (seed % 89) + 12,
-          jobId: job.id, batchId: ctx.batchId,
-          t0: performance.now(), lastLogical: -1, drawn: 0, poster: '', finishing: false, settled: false,
-          ext: choice.ext,
-          mime: (choice.mime || (rec.mimeType || choice.fallbackMime || 'video/webm')).split(';')[0],
-          fail,
-        };
-        state.render = rs;
         state.rendering = true;
-
-        rec.ondataavailable = (e) => {
-          if (e.data && e.data.size > 0) rs.chunks.push(e.data);
-        };
-        rec.onerror = (e) => {
-          const msg = e && e.error && e.error.message ? e.error.message : 'the browser stopped the recorder';
-          fail('Recording failed: ' + msg);
-        };
-        rec.onstop = () => {
-          if (rs.settled) return;
-          const blob = new Blob(rs.chunks, { type: rs.mime || 'video/webm' });
-          if (!blob.size) {
-            fail('The recorder produced an empty file.');
-            return;
-          }
-          const out = {
-            id: `r-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
-            channelId: job.channelId,
-            channelName: ch.name,
-            engineId: job.engineId,
-            engineName: engine.name,
-            title: story,
-            blob,
-            mime: blob.type || rs.mime,
-            ext: rs.ext,
-            size: blob.size,
-            createdAt: Date.now(),
-            duration: D,
-            frames: totalFrames,
-            poster: rs.poster || '',
-            batchId: ctx.batchId,
-            jobId: job.id,
-          };
-          settle({ ok: true, clip: out });
-        };
-
-        rs.watchdog = setTimeout(() => {
-          if (rs.settled) return;
-          try {
-            if (rs.rec.state !== 'inactive') rs.rec.stop();
-          } catch {}
-          fail('The recorder took too long to finish and was stopped.');
-        }, D * 1000 + 20000);
-
-        rec.start(250);
-        rs.t0 = performance.now();
-        videoTrack?.requestFrame?.();
-        statusText.textContent = `Job ${ctx.index + 1} of ${ctx.total} · rendering frame 001 of ${totalFrames}…`;
         setBadge('RENDERING', true);
+        const t0 = performance.now();
+        let poster = '';
+        const jobNo = state.batch ? `Job ${state.batch.index + 1} of ${state.batch.total} · ` : '';
+        prevLabel.textContent = state.batch ? `Rendering job ${state.batch.index + 1} of ${state.batch.total}` : 'Rendering';
+
+        // Fixed-clock render: frame i is drawn at exactly i / FPS seconds. No real clock is used
+        // for timing, so every step is drawn once, in order, and no frame is dropped or repeated.
+        for (let i = 0; i < totalFrames; i++) {
+          if (settled) return;
+          const t = i / FPS;
+          drawFrame(scene, t, D, story, cut, job.channelId);
+          if (!poster && t >= 1.05) poster = makePoster();
+          await writer.addFrame(i, outCanvas);
+
+          const logical = i + 1;
+          const p = Math.min(100, Math.round((logical / totalFrames) * 100));
+          pctEl.textContent = `${p}%`;
+          barFill.style.width = `${p}%`;
+          barFill.parentElement.setAttribute('aria-valuenow', String(p));
+          frameEl.textContent = `${pad(logical)} / ${totalFrames}`;
+          const elapsed = (performance.now() - t0) / 1000;
+          const remain = Math.max(0, D - elapsed);
+          timeEl.textContent = remain > 0.2 ? `${remain.toFixed(1)} s left` : 'Encoding…';
+          statusText.textContent = `${jobNo}Rendering frame ${pad(logical)} of ${totalFrames}…`;
+          if (state.batch) {
+            state.batch.currentElapsed = elapsed;
+            const fillEl = queueList.querySelector('.queue-item.running .qi-mini-fill');
+            if (fillEl) fillEl.style.width = `${p}%`;
+            const stEl = queueList.querySelector('.queue-item.running .qi-state-text');
+            if (stEl) stEl.textContent = `Rendering · frame ${pad(logical)} of ${totalFrames}`;
+            updateBatchStatusUI();
+          }
+          // let the page show progress and keep encoder callbacks flowing; MessageChannel is not
+          // throttled in background tabs, so a render keeps full speed when another tab is open.
+          if ((i & 3) === 3) await new Promise((r) => { const ch = new MessageChannel(); ch.port1.onmessage = () => { ch.port1.close(); r(); }; ch.port2.postMessage(0); });
+        }
+
+        if (!poster) poster = makePoster();
+        timeEl.textContent = 'Encoding MP4…';
+        statusText.textContent = `Encoding MP4${state.batch ? ` ${state.batch.index + 1} of ${state.batch.total}` : ''}…`;
+        const blob = await writer.finish();
+        writer = null;
+        if (!blob || !blob.size) throw new Error('The MP4 encoder produced an empty file.');
+
+        const out = {
+          id: `r-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
+          channelId: job.channelId,
+          channelName: ch.name,
+          engineId: job.engineId,
+          engineName: engine.name,
+          title: story,
+          blob,
+          mime: 'video/mp4',
+          ext: 'mp4',
+          size: blob.size,
+          createdAt: Date.now(),
+          duration: D,
+          frames: totalFrames,
+          poster: poster || '',
+          batchId: ctx.batchId,
+          jobId: job.id,
+        };
+        try { disposeScene(scene); } catch {}
+        scene = null;
+        settle({ ok: true, clip: out });
       } catch (err) {
+        try { writer?.cancel?.(); } catch {}
+        try { if (scene) disposeScene(scene); } catch {}
         fail(err && err.message ? err.message : 'Render failed.');
       }
     })();
@@ -1576,9 +1547,9 @@ async function startBatch() {
     statusText.textContent = 'This browser could not start WebGL, so 3D rendering is off. Try Chrome, Edge or Safari.';
     return;
   }
-  if (!window.MediaRecorder || !outCanvas.captureStream) {
-    queueNote.textContent = 'This browser cannot record a video from a canvas. Try Chrome, Edge or Safari.';
-    statusText.textContent = 'This browser cannot record a video from a canvas. Try Chrome, Edge or Safari.';
+  if (!canExportMp4()) {
+    queueNote.textContent = 'This browser cannot export MP4 video. Try a current Chrome or Edge.';
+    statusText.textContent = 'This browser cannot export MP4 video. Try a current Chrome or Edge.';
     return;
   }
   const pending = state.jobs.filter((j) => j.status !== 'done');
