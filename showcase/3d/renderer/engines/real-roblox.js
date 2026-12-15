@@ -174,10 +174,12 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     [0, 0], [72, 0], [-72, 0], [0, -72], [72, -72], [-72, -72],
     [0, 72], [72, 72], [-72, 72], [144, 0], [-144, 0], [0, 144],
   ];
+  // Hide every non-sky, non-light world group. The story sets build their own houses, roads,
+  // trees, sky and ground, so the extra suburb behind and around them is never needed and its
+  // merged background mesh is drawn on every frame (about a third of the Roblox render time).
   for (const o of [...w.root.children]) {
     if (!o.isGroup || o.isLight || o.userData?.sky || o.userData?.env) continue;
-    if (o.position.x === 0 && o.position.y === 0 && o.position.z === 0) continue;
-    if (SET_CENTERS.some(([x, z]) => Math.hypot(o.position.x - x, o.position.z - z) < 27)) o.visible = false;
+    o.visible = false;
   }
 
   const R = {};
