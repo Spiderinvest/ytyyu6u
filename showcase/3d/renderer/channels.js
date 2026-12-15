@@ -1,4 +1,4 @@
-// channels.js — five small 3D worlds for the in-browser Renderer.
+// channels.js — seven small 3D worlds for the in-browser Renderer.
 //
 // Each channel is a real three.js scene: real geometry, real lights, real cast shadows, a camera with
 // cuts and a stop-motion clock. Sticklabs reuses the same model and studio files as showcase/3d/
@@ -11,6 +11,7 @@
 import * as THREE from 'three';
 import { buildStickman, pose as poseStickman, handWorld } from '../src/stickman.js';
 import { buildStudio, STAGE } from '../src/studio.js';
+import { buildBloxTales, buildAhaPop } from './channels-extra.js';
 
 const TAU = Math.PI * 2;
 const W = 720;
@@ -1049,7 +1050,7 @@ function buildWereTheyWrong(seed, opts = {}) {
 }
 
 // ---------------------------------------------------------------- channel registry
-export const CHANNEL_ORDER = ['sticklabs', 'blitz', 'blitzlabs', 'historycaps', 'weretheywrong'];
+export const CHANNEL_ORDER = ['sticklabs', 'bloxtales', 'blitz', 'blitzlabs', 'historycaps', 'ahapop', 'weretheywrong'];
 
 export const CHANNELS = {
   sticklabs: {
@@ -1166,6 +1167,54 @@ export const CHANNELS = {
       footer: '3D · MADE IN RENDERER',
     },
     build: buildWereTheyWrong,
+  },
+  bloxtales: {
+    id: 'bloxtales',
+    name: 'BloxTales',
+    sub: 'Roblox story worlds',
+    desc: 'In this world… blocky chaos',
+    swatch: ['#e8452c', '#c9a464'],
+    presets: [
+      'In this world, every server already knows your name.',
+      'In this world, every ball you throw comes back to you.',
+      'In this world, the server list has a player who is not on it.',
+      'In this world, my shadow is a person.',
+      'In this world, saying I am fine actually works.',
+    ],
+    exposure: 1.12,
+    theme: {
+      wordmark: 'BLOX TALES', labelText: 'BLOXTALES · IN THIS WORLD',
+      wordmarkColor: '#fff7e6', wordmarkShadow: 'rgba(11,11,14,0.72)',
+      cardBg: 'rgba(11,11,14,0.93)', cardText: '#fff3dd',
+      cardLine: 'rgba(201,164,100,0.24)', accent: '#e8452c', label: '#c9a464',
+      endScrim: 'rgba(11,11,14,0.82)', endText: '#fff3dd',
+      footer: '3D · MADE IN RENDERER',
+    },
+    build: buildBloxTales,
+  },
+  ahapop: {
+    id: 'ahapop',
+    name: 'AhaPop',
+    sub: 'Pop fact studio',
+    desc: 'A daily fact, turned up loud',
+    swatch: ['#ff3d95', '#ffd93d'],
+    presets: [
+      'Octopuses have three hearts. Two of them pump blood to the gills.',
+      'Bananas are berries. Strawberries are not.',
+      'A day on Venus is longer than its year.',
+      'Sharks are older than trees.',
+      'Honey never spoils. People have eaten 3,000-year-old honey.',
+    ],
+    exposure: 1.16,
+    theme: {
+      wordmark: 'AHAPOP', labelText: 'AHAPOP · DAILY POP FACT',
+      wordmarkColor: '#ffffff', wordmarkShadow: 'rgba(22,10,60,0.75)',
+      cardBg: 'rgba(255,250,236,0.96)', cardText: '#1a1033',
+      cardLine: 'rgba(26,16,51,0.14)', accent: '#ff2f95', label: '#e0167a',
+      endScrim: 'rgba(25,12,62,0.86)', endText: '#fff8e8',
+      footer: '3D · MADE IN RENDERER',
+    },
+    build: buildAhaPop,
   },
 };
 

@@ -144,16 +144,26 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut }) {
   // top line: channel wordmark and a small cut number
   ctx.textAlign = 'left';
   ctx.textBaseline = 'alphabetic';
+  const wShadow = theme.wordmarkShadow;
+  const setWordShadow = (on) => {
+    ctx.shadowColor = on ? wShadow : 'transparent';
+    ctx.shadowBlur = on ? 10 : 0;
+    ctx.shadowOffsetY = on ? 2 : 0;
+  };
+  if (wShadow) setWordShadow(true);
   ctx.font = `400 31px ${CONDENSED}`;
   ctx.fillStyle = theme.wordmarkColor;
   drawSpaced(ctx, theme.wordmark, 40, 67, 2.4, 'left');
+  if (wShadow) setWordShadow(false);
   ctx.fillStyle = theme.accent;
   ctx.globalAlpha = 0.95;
   ctx.fillRect(40, 79, 42, 4);
   ctx.globalAlpha = 0.72;
+  if (wShadow) setWordShadow(true);
   ctx.font = `700 15px ${SANS}`;
   ctx.fillStyle = theme.wordmarkColor;
   drawSpaced(ctx, `CUT ${String(cut).padStart(2, '0')}`, W - 40, 64, 2.2, 'right');
+  if (wShadow) setWordShadow(false);
   ctx.globalAlpha = 1;
 
   // caption card, one sentence at a time

@@ -22,6 +22,8 @@ const SPECS = {
   blitzlabs: { wave: 'square', root: 196, notes: [0, 7, 12, 16, 12, 7, 14, 7], step: 0.25, vol: 0.075, kick: 0.5, kickVol: 0.19, hat: false },
   historycaps: { wave: 'sine', root: 130.81, notes: [0, 7, 12, 7, 5, 7, 0, 7], step: 0.5, vol: 0.22, kick: 1.0, kickVol: 0.1, fifth: true },
   weretheywrong: { wave: 'triangle', root: 146.83, notes: [0, 3, 7, 3, 0, 5, 3, 0], step: 0.375, vol: 0.19, kick: 0.375, kickVol: 0.26, low: true },
+  bloxtales: { wave: 'square', root: 220, notes: [0, 7, 12, 7, 5, 7, 3, 7], step: 0.2143, vol: 0.082, kick: 0.4286, kickVol: 0.23, hat: true },
+  ahapop: { wave: 'triangle', root: 329.63, notes: [0, 4, 7, 12, 7, 4, 9, 7], step: 0.1667, vol: 0.14, kick: 0.3333, kickVol: 0.21, hat: true },
 };
 
 function note(ac, out, type, freq, when, dur, vol) {
