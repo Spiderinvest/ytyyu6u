@@ -42,6 +42,9 @@ const SCENE_SET = {
   'bible-prodigal-home': 'bible-prodigal-home',
   'bible-prodigal-city': 'bible-prodigal-city',
   'bible-prodigal-pigs': 'bible-prodigal-pigs',
+  'bible-valley': 'bible-valley',
+  'bible-camp': 'bible-camp',
+  'bible-duel': 'bible-duel',
 };
 
 // ---------------------------------------------------------------- spec -> engine parts
@@ -263,10 +266,11 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
       g.add(m);
     }
   }
-  function bibleFig(g, x, z, ry, top, pants, hair = '#2f2118') {
+  function bibleFig(g, x, z, ry, top, pants, hair = '#2f2118', scale = 1.0) {
     const c = Classic({ name: 'kin', top: { kind: 'tee', color: top, print: 'none', inner: top }, pants: { kind: 'plain', color: pants }, hair: { style: 'short', color: hair }, face: 'neutral', seed: 21 + Math.round(Math.abs(x * 3 + z * 5)), scale: 1.0 });
     c.root.position.set(x, 0, z);
     c.root.rotation.y = ry;
+    c.root.scale.setScalar(scale);
     c.root.traverse((o) => { if (o.isMesh) o.castShadow = true; });
     g.add(c.root);
     return c;
@@ -804,6 +808,175 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     bibleFig(g, 8.7, -5.6, -0.35, '#c96a3b', '#6b4a2f', '#2f2118');
   });
 
+  // ================================================================ BloxTales valley sets (David and Goliath)
+  function giantFig(g, x, z, ry = 0, scale = 2.2) {
+    const c = Classic({ name: 'giant', top: { kind: 'jacket', color: '#5a4a3a', print: 'none', inner: '#3a2f28' }, pants: { kind: 'plain', color: '#3a2f28' }, hair: { style: 'short', color: '#2f2118' }, face: 'angry', seed: 44, scale: 1.0 });
+    c.root.position.set(x, 0, z);
+    c.root.rotation.y = ry;
+    c.root.scale.setScalar(scale);
+    c.root.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+    g.add(c.root);
+    return c;
+  }
+  function fiveStones(g, x, z, count = 5, y = 0.42) {
+    box(g, 2.5, 0.3, 1.5, '#9a8f7c', x, y - 0.15, z);
+    for (let i = 0; i < count; i++) {
+      const st = new T.Mesh(new T.SphereGeometry(0.2, 10, 8), mat(i % 2 ? '#c9c2b4' : '#b3aca0', 0.9));
+      st.position.set(x - 0.8 + i * 0.4, y + 0.16, z + (i % 2 ? 0.14 : -0.1));
+      st.scale.set(1.15, 0.85, 1.0);
+      st.castShadow = true;
+      g.add(st);
+    }
+  }
+  function stonePouch(g, x, y, z, count = 5) {
+    box(g, 0.9, 0.7, 0.7, '#8a5a2c', x, y + 0.35, z);
+    box(g, 0.5, 0.24, 0.5, '#6b4a2c', x, y + 0.78, z);
+    for (let i = 0; i < count; i++) {
+      const st = new T.Mesh(new T.SphereGeometry(0.13, 8, 6), mat('#c9c2b4', 0.9));
+      st.position.set(x - 0.26 + (i % 3) * 0.26, y + 0.86, z + (i > 2 ? 0.18 : -0.12));
+      g.add(st);
+    }
+  }
+  function spear(g, x, z, ry = 0, s = 1) {
+    const p = new T.Group();
+    p.position.set(x, 0, z);
+    p.rotation.y = ry;
+    p.scale.setScalar(s);
+    g.add(p);
+    box(p, 0.16, 7.2, 0.16, '#6b4a2c', 0, 3.6, 0);
+    const tip = new T.Mesh(new T.ConeGeometry(0.34, 1.1, 8), mat('#b9c2cc', 0.4));
+    tip.position.set(0, 7.7, 0);
+    tip.castShadow = true;
+    p.add(tip);
+  }
+  function shield(g, x, y, z, ry = 0) {
+    const sh = new T.Mesh(new T.CylinderGeometry(1.15, 1.15, 0.22, 16), mat('#7a5a3a', 0.7));
+    sh.rotation.x = Math.PI / 2;
+    sh.rotation.z = ry;
+    sh.position.set(x, y, z);
+    sh.castShadow = true;
+    g.add(sh);
+    const boss = new T.Mesh(new T.SphereGeometry(0.34, 12, 8), mat('#d9b25a', 0.4));
+    boss.position.set(x, y, z + 0.16);
+    g.add(boss);
+  }
+
+  // VALLEY at (0, 288): the river, the two camps and the giant shouting across the water.
+  makeSet('bible-valley', 0, 288, (g) => {
+    bibleGround(g, '#c9a46a', 84, 74, -6);
+    box(g, 84, 0.1, 5.2, '#3f8fb5', 0, 0.13, 1.2);
+    for (const zz of [-1.5, 3.9]) box(g, 84, 0.16, 0.8, '#d8c79a', 0, 0.16, zz);
+    const hillL = new T.Mesh(new T.ConeGeometry(19, 9, 8), mat('#7f9a5a', 0.95));
+    hillL.position.set(-25, 4.5, -18); hillL.castShadow = true; g.add(hillL);
+    const hillR = new T.Mesh(new T.ConeGeometry(19, 9, 8), mat('#7f9a5a', 0.95));
+    hillR.position.set(25, 4.5, -18); hillR.castShadow = true; g.add(hillR);
+    tent(g, -11, -6.5, 0.25, '#e4d2b0', '#b45d3c');
+    tent(g, -15, -11.5, 0.4, '#dccaa6', '#2f7de8');
+    tent(g, 11, -6.5, -0.25, '#e4d2b0', '#7d5bd6');
+    tent(g, 15, -11.5, -0.4, '#dccaa6', '#e8452c');
+    bibleTree(g, -18, 4.5, 1.0);
+    bibleTree(g, 18, 4.5, 1.0);
+    giantFig(g, 0.4, -3.4, 0.05, 2.25);
+    spear(g, 2.2, -3.0, 0.1, 1.15);
+    shield(g, -1.5, 3.6, -2.6, 0.15);
+    // five smooth stones on a flat rock near the river bank
+    fiveStones(g, 2.6, 4.8, 5, 0.42);
+    bibleFig(g, 0.2, 4.4, 0.1, '#e9e2d2', '#6b4a2f', '#4a2f1e', 0.78);
+    bibleFig(g, -4.6, 5.2, 0.35, '#2f5d9e', '#4f3b2c', '#2f2118', 1.0);
+    bibleFig(g, -7.2, 4.2, 0.5, '#c96a3b', '#5a4030', '#2f2118', 1.0);
+    bibleFig(g, 6.8, 4.8, -0.4, '#7d5bd6', '#5a4030', '#2f2118', 1.0);
+    for (let i = 0; i < 5; i++) {
+      const rock = new T.Mesh(new T.SphereGeometry(0.35 + (i % 2) * 0.16, 8, 6), mat('#a89a80', 0.95));
+      rock.position.set(-3.2 + i * 1.6, 0.2, 2.2 + (i % 2) * 0.5);
+      rock.scale.y = 0.5;
+      g.add(rock);
+    }
+  });
+
+  // CAMP at (72, 288): Milo arrives with bread and cheese while the team hides.
+  makeSet('bible-camp', 72, 288, (g) => {
+    bibleGround(g, '#d6ad70', 84, 74, -6);
+    tent(g, -10, -8.5, 0.3, '#e4d2b0', '#b45d3c');
+    tent(g, 10.5, -9.0, -0.3, '#dccaa6', '#2f7de8');
+    tent(g, 0, -13.5, 0, '#e8d9ba', '#7d5bd6');
+    bibleTree(g, -14, 2.5, 1.05);
+    bibleTree(g, 14, 2.0, 1.0);
+    // low table with bread, cheese and the five stones in a pouch
+    box(g, 4.4, 0.22, 2.0, '#8a5a2c', 3.4, 1.25, -1.0);
+    for (const sx of [-1.7, 1.7]) box(g, 0.2, 1.15, 0.2, '#6b4a2c', 3.4 + sx, 0.6, -1.0);
+    for (let i = 0; i < 3; i++) {
+      const loaf = new T.Mesh(new T.SphereGeometry(0.36, 10, 7), mat('#d99a4e', 0.8));
+      loaf.position.set(2.0 + i * 0.75, 1.62, -1.0);
+      loaf.scale.set(1.25, 0.72, 0.95);
+      loaf.castShadow = true;
+      g.add(loaf);
+    }
+    for (let i = 0; i < 2; i++) {
+      const cheese = new T.Mesh(new T.ConeGeometry(0.34, 0.42, 4), mat('#f2c230', 0.7));
+      cheese.position.set(4.4 + i * 0.7, 1.58, -1.0);
+      cheese.rotation.y = 0.6;
+      g.add(cheese);
+    }
+    stonePouch(g, 5.6, 1.36, -1.0, 5);
+    // Milo with the bread basket
+    bibleFig(g, -0.6, 2.6, -0.25, '#e9e2d2', '#6b4a2f', '#4a2f1e', 0.78);
+    box(g, 1.0, 0.55, 0.7, '#b57a4a', -1.2, 2.0, 2.2);
+    for (let i = 0; i < 2; i++) {
+      const loaf = new T.Mesh(new T.SphereGeometry(0.24, 8, 6), mat('#d99a4e', 0.8));
+      loaf.position.set(-1.35 + i * 0.34, 2.34, 2.2);
+      g.add(loaf);
+    }
+    // the team hiding around the camp
+    bibleFig(g, -4.8, 1.2, 0.45, '#2f5d9e', '#4f3b2c', '#2f2118', 1.0);
+    bibleFig(g, -7.0, 0.2, 0.6, '#c96a3b', '#5a4030', '#2f2118', 1.0);
+    bibleFig(g, 6.2, 2.8, -0.5, '#7d5bd6', '#5a4030', '#2f2118', 1.0);
+    bibleFig(g, 8.4, 1.2, -0.7, '#3f7d3c', '#4f3b2c', '#2f2118', 1.0);
+  });
+
+  // DUEL at (144, 288): the giant is down, Milo stands with the sling, the pouch is short one stone.
+  makeSet('bible-duel', 144, 288, (g) => {
+    bibleGround(g, '#c9a46a', 84, 74, -6);
+    box(g, 84, 0.1, 4.2, '#3f8fb5', 0, 0.13, 5.6);
+    const hillL = new T.Mesh(new T.ConeGeometry(18, 8, 8), mat('#7f9a5a', 0.95));
+    hillL.position.set(-24, 4, -18); g.add(hillL);
+    const hillR = new T.Mesh(new T.ConeGeometry(18, 8, 8), mat('#7f9a5a', 0.95));
+    hillR.position.set(24, 4, -18); g.add(hillR);
+    tent(g, -12, -8, 0.3, '#e4d2b0', '#b45d3c');
+    tent(g, 12, -8, -0.3, '#dccaa6', '#2f7de8');
+    bibleTree(g, -16, 2.0, 1.0);
+    bibleTree(g, 16, 2.0, 1.0);
+    // fallen giant
+    const fallen = giantFig(g, 0.6, -2.4, 0.2, 2.25);
+    fallen.root.rotation.x = -Math.PI / 2;
+    fallen.root.position.set(0.6, 0.95, -2.4);
+    spear(g, 4.6, -3.6, 1.1, 1.15);
+    shield(g, -3.2, 0.35, -2.0, 0.5);
+    // Milo with the sling
+    const milo = bibleFig(g, -1.4, 1.6, 0.15, '#e9e2d2', '#6b4a2f', '#4a2f1e', 0.82);
+    milo.pose({ armL: [30, 12], armR: [150, 18], legL: [0], legR: [0], torso: [-4, 0, 0], head: [-6, 0, 0] });
+    // the pouch with four stones, and the one stone that fell
+    stonePouch(g, 2.8, 0.3, 2.2, 4);
+    const hit = new T.Mesh(new T.SphereGeometry(0.22, 10, 8), mat('#c9c2b4', 0.9));
+    hit.position.set(1.8, 0.28, -0.6);
+    hit.scale.set(1.15, 0.85, 1.0);
+    hit.castShadow = true;
+    g.add(hit);
+    // narrator with the empty purse
+    bibleFig(g, -5.2, 3.2, 0.35, '#2f5d9e', '#4f3b2c', '#2f2118', 1.0);
+    box(g, 0.7, 0.5, 0.6, '#8a5a2c', -5.8, 1.2, 2.6);
+    // rival crew running for the hills
+    bibleFig(g, 8.6, -5.4, 2.6, '#c96a3b', '#5a4030', '#2f2118', 1.0);
+    bibleFig(g, 11.2, -6.6, 2.7, '#7d5bd6', '#5a4030', '#2f2118', 1.0);
+    bibleFig(g, 13.6, -7.8, 2.8, '#3f7d3c', '#4f3b2c', '#2f2118', 1.0);
+    // dust puffs
+    for (let i = 0; i < 5; i++) {
+      const d = new T.Mesh(new T.SphereGeometry(0.45 + (i % 2) * 0.2, 8, 6), mat('#d8c79a', 0.95));
+      d.position.set(-2.4 + i * 1.3, 0.5 + (i % 2) * 0.2, -0.8 + (i % 3) * 0.5);
+      d.scale.y = 0.7;
+      g.add(d);
+    }
+  });
+
   // ================================================================ animation helpers
   function rigShow(C, x, y, z, ry) {
     C.root.visible = true;
@@ -1272,6 +1445,21 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
         look = [0.3, 2.5, -2.8];
         fov = 54;
         break;
+      case 'bible-valley':
+        eye = [0.5 + Math.sin(t * 0.6) * 0.45, 6.4, 19.5];
+        look = [0.2, 4.8, -2.0];
+        fov = 56;
+        break;
+      case 'bible-camp':
+        eye = [0.8 + Math.sin(t * 0.55) * 0.35, 5.0, 14.0];
+        look = [0.2, 3.9, -1.8];
+        fov = 52;
+        break;
+      case 'bible-duel':
+        eye = [-1.2 + Math.sin(t * 0.55) * 0.4, 5.6, 15.0];
+        look = [0.2, 2.8, -2.2];
+        fov = 56;
+        break;
       case 'town-neighbors':
         eye = [0.2, 4.9, 7.5];
         look = [0, 4.2, 0.2];
@@ -1351,10 +1539,13 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   // BloxTales Bible stories use the old-land sets above, chosen from the story line itself.
   function firstPersonScene(text, prev) {
     const t = String(text || '');
+    if (/stone hit|forehead|fell face|dropped their spears|ran after|empty purse|bet everything|one was gone|five stones that morning/i.test(t)) return 'bible-duel';
+    if (/bread and cheese|walked in with|asked why nobody|laughed at him|kid with a sling|five smooth stones in a pouch|tent flap|must be the wind/i.test(t)) return 'bible-camp';
+    if (/giant stood|valley|champion|forty mornings|twice my height|spear|shield|whole team hid|put my money|walked down to the river|picked up five|come closer|put one stone|ran toward/i.test(t)) return 'bible-valley';
     if (/city was|paid for every|party|stranger|money ran out|doors closed/i.test(t)) return 'bible-prodigal-city';
     if (/walked home|porch light|dad saw me|good coat|wrapped|brother Sam|doorway|my son|lost|found|must be the wind|gate|left him standing|share of everything|house, then at me|watched from the porch|practiced a speech/i.test(t)) return 'bible-prodigal-home';
     if (/pigs|food stall|dropped|piece of bread|one coin/i.test(t)) return 'bible-prodigal-pigs';
-    return prev || 'bible-prodigal-home';
+    return prev || 'bible-valley';
   }
   function update(t, state = {}) {
     const story = state.story ?? opts.story ?? '';

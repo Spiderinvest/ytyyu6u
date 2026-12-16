@@ -1,8 +1,24 @@
 # Witness batch — 2026-12-16
 
-Hidden-reveal witness pieces. Neutral modern story first; the Bible story, verse, gospel and comment question appear only in the last 5–8 seconds. Nothing was uploaded or posted.
+Hidden-reveal witness pieces. Neutral modern story first; the Bible story, verse, gospel and comment question appear only in the last 5–8 seconds. Nothing was uploaded or posted by us except the long-form file to the public file host below.
 
-## 1. BloxTales Short (clean 1080x1920)
+## Publish pack
+
+### Thumbnails (1280x720 PNG)
+
+| Piece | Thumbnail | Text on image |
+|---|---|---|
+| BloxTales Short (Prodigal Son) | `renders/witness/bloxtales-prodigal-thumbnail.png` | I TOOK MY DAD'S MONEY / AND LEFT HIM AT THE GATE / (Roblox Story) |
+| Blitzstudios long-form (THE VACANCY) | `renders/witness/blitzstudios-vacancy-thumbnail.png` | I SURVIVED / 12 GUESTS / AT THE VACANCY |
+
+Maker: `renders/witness/make_thumbnails.py`. BloxTales uses the porch-light scene from `bt-96.png`; THE VACANCY uses gameplay from `lf4-400.png`. No Bible word or Bible name is on either image.
+
+### Long-form download link
+
+- `https://pomf2.lain.la/f/igfmvdqf.mp4` — 422,478,682 bytes, SHA-256 file hash `cb61e6b23c6034356844e262946e34e58af7c0e5` from the host response.
+- BloxTales Short is 60,901,408 bytes (under 150 MB), so it was not uploaded, as requested.
+
+## 1. BloxTales Short (Prodigal Son, clean 1080x1920)
 
 - **File:** `renders/witness/bloxtales-prodigal-short.mp4`
 - **Title:** I Took My Dad’s Money and Left Him at the Gate (Roblox Story)
@@ -16,7 +32,7 @@ Hidden-reveal witness pieces. Neutral modern story first; the Bible story, verse
 - **Stills:** `bt-1.png`, `bt-30.png`, `bt-70.png`, `bt-96.png`, `bt-101.png` (reveal verified readable).
 - **Note:** rendered clean-only (`?shortonly=1`). The branded main pass for this Short was cancelled for time and was not rendered.
 
-## 2. Blitzstudios long-form (1920x1080)
+## 2. Blitzstudios long-form (THE VACANCY, 1920x1080)
 
 - **File:** `renders/witness/blitzstudios-i-survived-12-guests-at-the-vacancy.mp4`
 - **Title:** I Survived 12 GUESTS at THE VACANCY
@@ -31,4 +47,20 @@ Hidden-reveal witness pieces. Neutral modern story first; the Bible story, verse
 - **Checks:** 0 black events; 0 freezedetect events (n=0.003 d=0.1); 23338/23348 unique frames, 10 repeated frames, longest identical run 2 frames (0.067 s).
 - **Stills:** `lf4-2.png` (hook), `lf4-100.png`, `lf4-400.png`, `lf4-768.png` (end screen), `lf4-775.png` (reveal).
 - **Build:** `build_longform.sh` (raw `vacancy-raw2.webm` + `longform-reveal.png` + audio bed from `renders/brainrot-town/blitzstudios.mp4`; subtle per-frame exposure flicker keeps the frame alive).
-- **Note:** the 422 MB master is over GitHub’s 100 MB per-file limit and is left untracked in the workspace. The raw browser capture (`vacancy-raw2.webm`) was variable-rate (~18.6 fps early, ~3.6 fps later), so the 30 fps transcode uses the exposure flicker to avoid holds.
+- **Note:** the 422 MB master is over GitHub’s 100 MB per-file limit; it is in the workspace and at the download link above.
+
+## 3. BloxTales Short for the 14:00 Eastern slot (David and Goliath, clean 1080x1920)
+
+- **File:** `renders/witness/bloxtales-giant-short.mp4`
+- **Title:** I Bet My Whole Team on the Giant and Lost Everything (Roblox Story)
+- **Story:** David and Goliath (neutral names: Milo and “the giant”)
+- **Planted detail / payoff:** five smooth stones in a pouch → “The pouch had five stones that morning. One was gone.”
+- **Verse:** 1 Samuel 17:47 — “The battle is the Lord’s, and he will give all of you into our hands.”
+- **Gospel:** We cannot win our own battle against sin. Jesus fought it for us, died on the cross and rose again, so everyone who trusts him can stand.
+- **Question:** Was this just a story, or is it for you too?
+- **Outro beat kept:** IT MUST BE THE WIND
+- **Specs:** 1080x1920, 30 fps, 3660 frames, 122.00 s, H.264 High + Opus 48 kHz stereo, 70,770,156 bytes, mean −31.3 dB / max −11.4 dB.
+- **Checks:** 3660/3660 unique frames (0 duplicates); 0 black events; freezedetect n=0.003 d=0.1 → 8 holds of exactly 0.1 s, none over 0.1 s.
+- **Stills:** `giant2-2.png` (hook), `giant2-30.png` (valley), `giant2-50.png` (camp), `giant2-90.png` (duel), `giant2-110.png` (payoff), `giant2-120.png` (reveal).
+- **New sets:** `bible-valley`, `bible-camp`, `bible-duel` in `showcase/3d/renderer/engines/real-roblox.js` (giant, river, tents, bread table, five-stone pouch, fallen giant, dust, spear and shield).
+- **Note:** rendered clean-only (`?shortonly=1`). The first pass had the camera too close to the giant; the camera was pulled back and the Short was re-rendered.
