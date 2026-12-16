@@ -574,6 +574,21 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
   ctx.globalAlpha = 1;
 }
 
+// Optional series badge for clean shorts (for example "BRAINROT: EPISODE 1").
+function drawSeriesBadge(ctx, theme, kit) {
+  if (!kit || !kit.series) return;
+  ctx.save();
+  ctx.font = `800 14px ${SANS}`;
+  const text = kit.series.toUpperCase();
+  const w = Math.min(W - 68, ctx.measureText(text).width + 52);
+  kitPill(ctx, 34, 52, w, 32, 'rgba(8,8,12,0.78)', kit.signature.color);
+  ctx.fillStyle = kit.signature.color;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, 34 + w / 2, 68, W - 108);
+  ctx.restore();
+}
+
 // Clean short end: no channel wordmark, no cut number and no branded end card. In the last
 // seconds it names the Bible story and verse, then ends on the comment question.
 function drawCleanReveal(ctx, theme, kit, tSec, endAtSec) {
@@ -584,13 +599,13 @@ function drawCleanReveal(ctx, theme, kit, tSec, endAtSec) {
   ctx.globalAlpha = a;
   ctx.fillStyle = theme.endScrim;
   ctx.fillRect(0, 0, W, H);
-  const bandX = ((es * 360) % (W + 520)) - 260;
-  const band = ctx.createLinearGradient(bandX - 180, 0, bandX + 180, 0);
+  const bandX = ((es * 520) % (W + 640)) - 320;
+  const band = ctx.createLinearGradient(bandX - 220, 0, bandX + 220, 0);
   band.addColorStop(0, 'rgba(255,255,255,0)');
   band.addColorStop(0.5, theme.accent);
   band.addColorStop(1, 'rgba(255,255,255,0)');
   ctx.save();
-  ctx.globalAlpha = a * 0.16;
+  ctx.globalAlpha = a * 0.24;
   ctx.fillStyle = band;
   ctx.fillRect(0, 70, W, H - 180);
   ctx.restore();
@@ -721,6 +736,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, cl
   if (clean && kit && kit.reveal && tSec >= endAtSec) {
     drawCleanReveal(ctx, theme, kit, tSec, endAtSec);
     drawRewatchDetail(ctx, theme, kit, tSec, duration);
+    drawSeriesBadge(ctx, theme, kit);
     drawLivingLight(ctx, tSec);
     ctx.restore();
     return;
@@ -823,7 +839,8 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, cl
     ctx.fillRect(x + 32, y + topPad, 44 + Math.sin(tSec * 2.1) * 10, 5);
     ctx.font = `800 15px ${SANS}`;
     ctx.fillStyle = theme.label;
-    drawSpaced(ctx, theme.labelText, x + 32, y + topPad + 33, 2.0, 'left');
+    const capLabel = clean && kit && kit.series ? kit.series.toUpperCase() : theme.labelText;
+    drawSpaced(ctx, capLabel, x + 32, y + topPad + 33, 2.0, 'left');
 
     ctx.font = `800 ${size}px ${SANS}`;
     ctx.fillStyle = theme.cardText;
@@ -831,6 +848,7 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, cl
     lines.forEach((line, i) => ctx.fillText(line, x + 32, firstBaseline + i * lineH));
     ctx.restore();
   }
+  if (clean) drawSeriesBadge(ctx, theme, kit);
   drawLivingLight(ctx, tSec);
   ctx.restore();
 }

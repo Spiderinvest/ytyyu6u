@@ -411,6 +411,7 @@ async function loadFonts() {
       document.fonts.load('600 34px Inter'),
       document.fonts.load('700 34px Inter'),
       document.fonts.load('800 34px Inter'),
+      document.fonts.load('700 34px Montserrat'),
     ]);
     if (document.fonts.ready) await document.fonts.ready;
   } catch {}

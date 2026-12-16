@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Local segment renderer — chat pipeline</title>
+<style>
+  @font-face { font-family: 'Anton'; src: url('../fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'Inter'; src: url('../fonts/Inter.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: 'Montserrat'; src: url('../fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+  html, body { margin: 0; background: #000; }
+  #out { display: block; width: 540px; height: 960px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../vendor/three.module.js", "three/addons/": "../vendor/three-addons/" } }
+</script>
+</head>
+<body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { CHANNELS } from './channels.js';
+import { createEngineScene } from './engines.js';
+import { drawOverlay } from './overlay.js';
+import { CHANNEL_KIT } from './channel-kit.js';
+import { openMp4Writer } from './mp4-export.js';
+import { renderBedOffline } from './synth.js';
+
+const params = new URLSearchParams(location.search);
+const channelId = params.get('ch') || 'bloxtales';
+const engineId = params.get('eng') || 'roblox-shorts';
+const D = Number(params.get('d') || 76);
+const SEED = Number(params.get('seed') || 12345);
+const FPS = 30;
+const SHORT_W = 1080;
+const SHORT_H = 1920;
+const kit = CHANNEL_KIT[channelId];
+const story = kit.script;
+const music = { rootMul: 1, stepMul: 1.15, kickMul: 1.3, wave: 'square' };
+
+const glCanvas = document.createElement('canvas');
+glCanvas.width = 540;
+glCanvas.height = 960;
+const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
+renderer.setPixelRatio(1);
+renderer.setSize(540, 960, false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NeutralToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const outCanvas = document.getElementById('out');
+outCanvas.width = SHORT_W;
+outCanvas.height = SHORT_H;
+const outCtx = outCanvas.getContext('2d', { alpha: false });
+let scene = null;
+
+function drawFrame(t) {
+  renderer.toneMappingExposure = scene.exposure ?? 1.12;
+  scene.update(t, { duration: D, story });
+  scene.customDraw({ outCtx, t, duration: D, story });
+  const theme = CHANNELS[channelId]?.theme || scene.theme;
+  drawOverlay(outCtx, theme, { t, duration: D, story, cut: 27, channelId, clean: true });
+}
+
+const sleepShort = () => new Promise((r) => setTimeout(r, 0));
+
+window.__render = async (startFrame, endFrame) => {
+  try {
+    const total = endFrame - startFrame;
+    const segDur = total / FPS;
+    const writer = await openMp4Writer({ width: SHORT_W, height: SHORT_H, fps: FPS, duration: segDur, channelId, music });
+    for (let j = 0; j < total; j++) {
+      const t = (startFrame + j) / FPS;
+      drawFrame(t);
+      await writer.addFrame(j, outCanvas);
+      window.__progress = j + 1;
+      if ((j & 3) === 3) await sleepShort();
+    }
+    const blob = await writer.finish();
+    window.__blob = blob;
+    window.__done = true;
+    return blob.size;
+  } catch (err) {
+    window.__err = err && err.message ? err.message : String(err);
+    throw err;
+  }
+};
+
+function wavFromBuffer(buf, sampleRate) {
+  const ch = Math.min(2, buf.numberOfChannels);
+  const L = buf.getChannelData(0);
+  const R = ch > 1 ? buf.getChannelData(1) : L;
+  const n = buf.length;
+  const bytes = 44 + n * ch * 2;
+  const ab = new ArrayBuffer(bytes);
+  const dv = new DataView(ab);
+  const wr = (o, s) => { for (let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+  wr(0, 'RIFF'); dv.setUint32(4, bytes - 8, true); wr(8, 'WAVE'); wr(12, 'fmt ');
+  dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, ch, true);
+  dv.setUint32(24, sampleRate, true); dv.setUint32(28, sampleRate * ch * 2, true);
+  dv.setUint16(32, ch * 2, true); dv.setUint16(34, 16, true); wr(36, 'data'); dv.setUint32(40, n * ch * 2, true);
+  let o = 44;
+  for (let i = 0; i < n; i++) {
+    const l = Math.max(-1, Math.min(1, L[i]));
+    dv.setInt16(o, Math.round(l < 0 ? l * 32768 : l * 32767), true); o += 2;
+    if (ch > 1) {
+      const r = Math.max(-1, Math.min(1, R[i]));
+      dv.setInt16(o, Math.round(r < 0 ? r * 32768 : r * 32767), true); o += 2;
+    }
+  }
+  return new Blob([ab], { type: 'audio/wav' });
+}
+
+window.__makeAudio = async () => {
+  try {
+    const buf = await renderBedOffline(channelId, D, music, 48000);
+    if (!buf) throw new Error('No OfflineAudioContext');
+    window.__audioblob = wavFromBuffer(buf, 48000);
+    window.__audioready = true;
+    return window.__audioblob.size;
+  } catch (err) {
+    window.__err = err && err.message ? err.message : String(err);
+    throw err;
+  }
+};
+
+(async () => {
+  try {
+    await document.fonts.ready;
+    await Promise.all([
+      document.fonts.load('400 34px Anton'),
+      document.fonts.load('600 34px Inter'),
+      document.fonts.load('700 34px Inter'),
+      document.fonts.load('800 34px Inter'),
+      document.fonts.load('700 34px Montserrat'),
+    ]);
+    await document.fonts.ready;
+    scene = createEngineScene(channelId, engineId, SEED, { shadowSize: 512, renderer, glCanvas, story, duration: D });
+    window.__ready = true;
+  } catch (err) {
+    window.__failed = err && err.message ? err.message : String(err);
+  }
+})();
+</script>
+</body>
+</html>

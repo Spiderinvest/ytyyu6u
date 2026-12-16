@@ -45,6 +45,9 @@ const SCENE_SET = {
   'bible-valley': 'bible-valley',
   'bible-camp': 'bible-camp',
   'bible-duel': 'bible-duel',
+  'brainrot-square': 'brainrot-square',
+  'brainrot-mob': 'brainrot-mob',
+  'brainrot-ash': 'brainrot-ash',
 };
 
 // ---------------------------------------------------------------- spec -> engine parts
@@ -977,6 +980,212 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     }
   });
 
+  // ================================================================ BloxTales Brainrot sets
+  function goldMesh(g, geo, x, y, z, rx = 0, ry = 0, rz = 0) {
+    const m = new T.Mesh(geo, mat('#f2c230', 0.28));
+    m.material.metalness = 0.35;
+    m.material.emissive = new T.Color('#f2c230');
+    m.material.emissiveIntensity = 0.28;
+    m.position.set(x, y, z);
+    m.rotation.set(rx, ry, rz);
+    m.castShadow = true;
+    g.add(m);
+    return m;
+  }
+  function goldBull(g, x, y, z, s = 1) {
+    const b = new T.Group();
+    b.position.set(x, y, z);
+    b.scale.setScalar(s);
+    g.add(b);
+    goldMesh(b, new T.BoxGeometry(4.4, 2.3, 2.1), 0, 2.6, 0);
+    goldMesh(b, new T.BoxGeometry(1.6, 1.7, 1.8), 2.35, 2.9, 0);
+    goldMesh(b, new T.BoxGeometry(1.0, 0.85, 1.1), 3.25, 2.45, 0);
+    goldMesh(b, new T.BoxGeometry(0.3, 0.3, 1.3), 2.3, 3.85, 0);
+    for (const sz of [-0.72, 0.72]) {
+      goldMesh(b, new T.ConeGeometry(0.26, 1.1, 8), 2.15, 4.35, sz, 0.5, 0, 0.35);
+      goldMesh(b, new T.BoxGeometry(0.3, 0.34, 0.12), 2.75, 3.6, sz * 0.62);
+    }
+    for (const sx of [-1.5, 1.45]) for (const sz of [-0.7, 0.7]) {
+      goldMesh(b, new T.BoxGeometry(0.55, 1.55, 0.6), sx, 0.78, sz);
+    }
+    goldMesh(b, new T.BoxGeometry(0.24, 1.1, 0.24), -2.35, 2.5, 0, 0, 0, 0.35);
+    goldMesh(b, new T.SphereGeometry(0.28, 10, 8), -2.6, 1.95, 0);
+    for (const sz of [-0.62, 0.62]) {
+      const eye = new T.Mesh(new T.SphereGeometry(0.1, 8, 6), mat('#3b2b1f', 0.7));
+      eye.position.set(3.78, 2.85, sz);
+      b.add(eye);
+    }
+    return b;
+  }
+  function goldEarring(g, x, y, z) {
+    goldMesh(g, new T.TorusGeometry(0.26, 0.07, 8, 18), x, y, z, Math.PI / 2, 0, 0);
+  }
+  function tableEarring(g, x, z, has = true) {
+    box(g, 2.2, 0.22, 1.4, '#8a5a2c', x, 1.0, z);
+    for (const sx of [-0.9, 0.9]) for (const sz of [-0.5, 0.5]) box(g, 0.16, 0.95, 0.16, '#6b4a2c', x + sx, 0.48, z + sz);
+    if (has) goldEarring(g, x + 0.25, 1.18, z + 0.1);
+    else goldMesh(g, new T.TorusGeometry(0.26, 0.07, 8, 18), x + 0.25, 1.18, z + 0.1, Math.PI / 2, 0, 0);
+  }
+  function speakerStack(g, x, z, ry = 0) {
+    const p = new T.Group();
+    p.position.set(x, 0, z);
+    p.rotation.y = ry;
+    g.add(p);
+    box(p, 2.2, 4.4, 1.8, '#1b1030', 0, 2.2, 0);
+    for (const yy of [1.3, 3.1]) {
+      const cone = new T.Mesh(new T.ConeGeometry(0.62, 0.34, 14), mat('#ff3c9c', 0.5));
+      cone.rotation.x = Math.PI / 2;
+      cone.position.set(0, yy, 1.0);
+      cone.material.emissive = new T.Color('#ff3c9c');
+      cone.material.emissiveIntensity = 0.5;
+      p.add(cone);
+    }
+    box(p, 2.0, 0.2, 1.9, '#3df0ff', 0, 4.52, 0);
+  }
+  function phone(g, x, y, z, ry = 0) {
+    const p = new T.Group();
+    p.position.set(x, y, z);
+    p.rotation.y = ry;
+    g.add(p);
+    box(p, 0.44, 0.78, 0.1, '#16161c', 0, 0, 0);
+    const sc = box(p, 0.34, 0.6, 0.05, '#7ff3ff', 0, 0, 0.07);
+    sc.material.emissive = new T.Color('#7ff3ff');
+    sc.material.emissiveIntensity = 1.2;
+  }
+  function confetti(g, n = 26) {
+    const cols = ['#ff3c9c', '#3df0ff', '#f2c230', '#7d5bd6', '#4cd964', '#e8452c'];
+    for (let i = 0; i < n; i++) {
+      const x = ((i * 29) % 27) - 13;
+      const z = 8 - ((i * 17) % 20);
+      const m = box(g, 0.34, 0.06, 0.22, cols[i % cols.length], x, 0.19 + (i % 3) * 0.01, z);
+      m.rotation.y = i * 0.7;
+    }
+  }
+  function crowdFig(g, x, z, ry, top, pants = '#4f3b2c', phoneAt = null) {
+    const c = bibleFig(g, x, z, ry, top, pants, '#2f2118', 0.95);
+    c.pose({
+      armL: [150 + ((Math.round(x * 10) % 5) * 5), 20],
+      armR: [150 - ((Math.round(z * 10) % 5) * 5), -20],
+      legL: [0], legR: [0],
+      torso: [-6, Math.sin(x + z) * 8, 0],
+      head: [-10, Math.sin(z * 2) * 12, 0],
+    });
+    if (phoneAt) phone(g, x + phoneAt[0], 5.3 + phoneAt[1], z + phoneAt[2], ry);
+    return c;
+  }
+  function brainrotSign(g, x, y, z, ry = 0, col = '#ff3c9c') {
+    const sg = sign('BRAINROT', 11, 3.2, '#1b1030', col, 160);
+    sg.position.set(x, y, z);
+    sg.rotation.y = ry;
+    g.add(sg);
+    return sg;
+  }
+
+  // BRAINROT SQUARE at (0, 360): the town square with the gold bull on its pedestal.
+  makeSet('brainrot-square', 0, 360, (g) => {
+    bibleGround(g, '#c9a46a', 84, 74, -6);
+    g.add(house(-15, -11, { w: 11, h: 6, d: 9, wall: '#f4e3c2', roof: '#e8452c', turn: 0.22 }));
+    g.add(house(15, -11, { w: 11, h: 6, d: 9, wall: '#e8d9ba', roof: '#7d5bd6', turn: -0.22 }));
+    g.add(house(-18, 4, { w: 9, h: 5.2, d: 8, wall: '#d9b373', roof: '#3f7d3c', turn: 1.2 }));
+    for (const sx of [-4.8, 4.8]) box(g, 0.4, 9.2, 0.4, '#3a2a1c', sx, 4.6, -13.2);
+    brainrotSign(g, 0, 11.4, -13.0, 0, '#ff3c9c');
+    // pedestal + gold bull
+    box(g, 7.0, 1.2, 5.0, '#6b4a2c', 0, 0.6, -2.6);
+    box(g, 5.8, 0.8, 4.0, '#8a5a2c', 0, 1.6, -2.6);
+    goldBull(g, 0, 2.0, -2.6, 1.0);
+    speakerStack(g, -9.0, -4.8, 0.25);
+    speakerStack(g, 9.0, -4.8, -0.25);
+    // neon lamps
+    lantern2(g, -11.5, 7.2, 2.0, '#ff3c9c');
+    lantern2(g, 11.5, 7.2, 2.0, '#3df0ff');
+    // Mia at the pedestal, Dan and Sam up front
+    bibleFig(g, -3.0, -0.2, 0.55, '#ff3c9c', '#4f3b2c', '#2f2118', 0.95);
+    crowdFig(g, 1.6, 6.2, -0.15, '#3df0ff');
+    bibleFig(g, -2.2, 6.8, 0.2, '#2f5d9e', '#4f3b2c', '#2f2118', 1.0);
+    crowdFig(g, -7.2, 2.8, 0.5, '#f2c230', '#4f3b2c', [0.2, 0.2, 0.1]);
+    crowdFig(g, 7.4, 2.6, -0.5, '#7d5bd6', '#4f3b2c', [-0.2, 0.1, 0.1]);
+    crowdFig(g, 4.8, 5.2, -0.2, '#4cd964', '#4f3b2c', [0.1, 0.1, 0.1]);
+    crowdFig(g, -4.6, 4.9, 0.25, '#e8452c');
+    crowdFig(g, 9.6, 0.4, -0.7, '#ff3c9c');
+    crowdFig(g, -9.8, 0.2, 0.7, '#3df0ff');
+    // table with the one small gold earring
+    tableEarring(g, -3.8, 5.6, true);
+    confetti(g, 30);
+    bibleTree(g, -19, 9.5, 1.05);
+    bibleTree(g, 19, 9.5, 1.0);
+  });
+
+  // BRAINROT MOB at (72, 360): the crowd loses it around the bull.
+  makeSet('brainrot-mob', 72, 360, (g) => {
+    bibleGround(g, '#c9a46a', 84, 74, -6);
+    g.add(house(-14, -12, { w: 11, h: 6, d: 9, wall: '#f4e3c2', roof: '#e8452c', turn: 0.2 }));
+    g.add(house(14, -12, { w: 11, h: 6, d: 9, wall: '#e8d9ba', roof: '#7d5bd6', turn: -0.2 }));
+    brainrotSign(g, 0, 11.0, -14.0, 0, '#3df0ff');
+    box(g, 7.4, 1.2, 5.2, '#6b4a2c', 0.4, 0.6, -4.2);
+    box(g, 6.2, 0.8, 4.2, '#8a5a2c', 0.4, 1.6, -4.2);
+    goldBull(g, 0.4, 2.0, -4.2, 1.12);
+    speakerStack(g, -7.6, -3.8, 0.35);
+    speakerStack(g, 8.2, -3.8, -0.35);
+    speakerStack(g, -11.8, 2.6, 0.7);
+    lantern2(g, -9.5, 7.0, 1.0, '#f2c230');
+    lantern2(g, 9.8, 7.0, 1.0, '#ff3c9c');
+    // ring of dancers and flashing phones
+    const ring = [
+      [-5.2, 2.4, 0.5, '#ff3c9c'], [5.4, 2.2, -0.5, '#3df0ff'], [-2.6, 4.6, 0.2, '#f2c230'],
+      [2.8, 4.7, -0.2, '#7d5bd6'], [6.8, 5.4, -0.4, '#4cd964'], [-6.8, 5.2, 0.4, '#e8452c'],
+      [-8.8, 0.4, 0.7, '#f2c230'], [8.9, 0.2, -0.7, '#ff3c9c'], [0.2, 6.8, 0, '#e8452c'],
+      [-4.0, 7.0, 0.2, '#3df0ff'], [4.2, 7.0, -0.2, '#f2c230'],
+    ];
+    ring.forEach((r, i) => crowdFig(g, r[0], r[1], r[2], r[3], '#4f3b2c', i % 3 === 0 ? [0.25, 0.25, 0.15] : (i % 3 === 1 ? [-0.25, 0.15, 0.1] : null)));
+    bibleFig(g, -2.4, -1.4, 0.6, '#ff3c9c', '#4f3b2c', '#2f2118', 1.0);
+    tableEarring(g, -4.2, 6.2, true);
+    confetti(g, 42);
+  });
+
+  // BRAINROT ASH at (144, 360): broken gold, two stone slabs, Joe, and the one earring left on the table.
+  makeSet('brainrot-ash', 144, 360, (g) => {
+    bibleGround(g, '#b99a6a', 84, 74, -6);
+    g.add(house(-15, -12, { w: 11, h: 6, d: 9, wall: '#b9a98c', roof: '#7a3f33', turn: 0.22 }));
+    g.add(house(15, -12, { w: 11, h: 6, d: 9, wall: '#b0a07f', roof: '#4f3b58', turn: -0.22 }));
+    const sg = brainrotSign(g, -2.0, 2.2, -12.4, 0.35, '#8a6a7d');
+    sg.rotation.z = -0.16;
+    // broken pedestal and scattered gold leftovers
+    box(g, 7.0, 1.0, 5.0, '#6b4a2c', 0, 0.5, -3.2);
+    box(g, 3.6, 0.7, 2.6, '#8a5a2c', 1.4, 1.25, -2.8, 0.2);
+    goldMesh(g, new T.BoxGeometry(1.7, 0.7, 0.9), -1.8, 0.45, 0.6, 0.2, 0.5, 0.15);
+    goldMesh(g, new T.BoxGeometry(1.2, 0.55, 0.8), 2.2, 0.4, 1.6, 0.1, -0.4, -0.2);
+    goldMesh(g, new T.BoxGeometry(1.0, 0.45, 0.7), 0.4, 0.35, 2.6, 0.3, 0.8, 0.1);
+    goldMesh(g, new T.ConeGeometry(0.22, 0.9, 8), -3.0, 0.45, -1.0, 1.2, 0.3, 0.2);
+    goldMesh(g, new T.SphereGeometry(0.32, 10, 8), 3.4, 0.4, -0.2);
+    // two stone slabs dropped in the dirt
+    box(g, 1.9, 0.34, 2.9, '#a9a59a', -3.3, 0.25, -0.6, 0, 0.35, 0.08);
+    box(g, 1.9, 0.34, 2.9, '#b3afa2', -5.0, 0.25, 0.2, 0, 0.8, -0.06);
+    // ash and dust piles
+    for (let i = 0; i < 9; i++) {
+      const d = new T.Mesh(new T.SphereGeometry(0.5 + (i % 3) * 0.22, 10, 7), mat(i % 2 ? '#8f8778' : '#7c7568', 0.95));
+      d.position.set(-4.0 + i * 1.1, 0.35 + (i % 2) * 0.12, 1.6 + (i % 3) * 0.8);
+      d.scale.y = 0.55;
+      g.add(d);
+    }
+    // Joe with the two slabs, Sam running to him, Dan alone at the side
+    bibleFig(g, -3.0, -2.4, 0.25, '#e9e2d2', '#5a4030', '#5a4030', 1.08);
+    const sam = bibleFig(g, -0.7, 0.6, 0.55, '#3df0ff', '#4f3b2c', '#2f2118', 0.95);
+    sam.pose({ armL: [140, 20], armR: [140, -20], legL: [0], legR: [0], torso: [-6, 0, 0], head: [-8, 0, 0] });
+    bibleFig(g, 5.2, 5.0, 2.5, '#2f5d9e', '#4f3b2c', '#2f2118', 1.0);
+    // the one small gold earring left on the table
+    tableEarring(g, -3.8, 5.4, true);
+    bibleTree(g, -18, 3.0, 1.05);
+    bibleTree(g, 18, 2.0, 1.0);
+  });
+
+  function lantern2(g, x, y, z, col = '#ffd88a') {
+    box(g, 0.12, y, 0.12, '#3a2a1c', x, y / 2, z);
+    const bulb = new T.Mesh(new T.SphereGeometry(0.4, 14, 10), mat(col, 0.4));
+    bulb.position.set(x, y, z);
+    bulb.material.emissive = new T.Color(col);
+    bulb.material.emissiveIntensity = 1.6;
+    g.add(bulb);
+  }
   // ================================================================ animation helpers
   function rigShow(C, x, y, z, ry) {
     C.root.visible = true;
@@ -1460,6 +1669,21 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
         look = [0.2, 2.8, -2.2];
         fov = 56;
         break;
+      case 'brainrot-square':
+        eye = [0.5 + Math.sin(t * 0.6) * 0.45, 6.6, 20.5];
+        look = [0.2, 5.0, -2.2];
+        fov = 56;
+        break;
+      case 'brainrot-mob':
+        eye = [0.9 + Math.sin(t * 0.6) * 0.42, 7.6, 21.5];
+        look = [0.2, 3.6, -2.8];
+        fov = 56;
+        break;
+      case 'brainrot-ash':
+        eye = [-0.8 + Math.sin(t * 0.55) * 0.38, 6.0, 21.0];
+        look = [0.2, 2.8, -2.2];
+        fov = 56;
+        break;
       case 'town-neighbors':
         eye = [0.2, 4.9, 7.5];
         look = [0, 4.2, 0.2];
@@ -1539,6 +1763,9 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   // BloxTales Bible stories use the old-land sets above, chosen from the story line itself.
   function firstPersonScene(text, prev) {
     const t = String(text || '');
+    if (/stone slabs|dropped them|smashed the bull|burned it to powder|who is on my side|Sam ran to him|stayed with the crowd|Sam left with Joe|never saw my brother|earring was still|dust moved|must be the wind/i.test(t)) return 'brainrot-ash';
+    if (/danced to the same beat|brainrot|passed the bag|cheered the loudest|earring stayed|give it later|music got louder|phones flashed|nobody looked at the hill/i.test(t)) return 'brainrot-mob';
+    if (/follow the crowd|small voice that tells me|town got quiet|Joe went up the hill|square was loud|shouted for a statue|Mia took our gold|built a bull/i.test(t)) return 'brainrot-square';
     if (/stone hit|forehead|fell face|dropped their spears|ran after|empty purse|bet everything|one was gone|five stones that morning/i.test(t)) return 'bible-duel';
     if (/bread and cheese|walked in with|asked why nobody|laughed at him|kid with a sling|five smooth stones in a pouch|tent flap|must be the wind/i.test(t)) return 'bible-camp';
     if (/giant stood|valley|champion|forty mornings|twice my height|spear|shield|whole team hid|put my money|walked down to the river|picked up five|come closer|put one stone|ran toward/i.test(t)) return 'bible-valley';

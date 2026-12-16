@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Local stills — chat pipeline</title>
+<style>
+  @font-face { font-family: 'Anton'; src: url('../fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'Inter'; src: url('../fonts/Inter.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: 'Montserrat'; src: url('../fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+  html, body { margin: 0; background: #000; }
+  #out { display: block; width: 540px; height: 960px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../vendor/three.module.js", "three/addons/": "../vendor/three-addons/" } }
+</script>
+</head>
+<body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { CHANNELS } from './channels.js';
+import { createEngineScene } from './engines.js';
+import { drawOverlay } from './overlay.js';
+import { CHANNEL_KIT } from './channel-kit.js';
+
+const params = new URLSearchParams(location.search);
+const channelId = params.get('ch') || 'bloxtales';
+const engineId = params.get('eng') || 'roblox-shorts';
+const D = Number(params.get('d') || 111);
+const kit = CHANNEL_KIT[channelId];
+const story = kit.script;
+const glCanvas = document.createElement('canvas');
+glCanvas.width = 540;
+glCanvas.height = 960;
+const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
+renderer.setPixelRatio(1);
+renderer.setSize(540, 960, false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NeutralToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const outCanvas = document.getElementById('out');
+const outCtx = outCanvas.getContext('2d', { alpha: false });
+let scene = null;
+
+window.__frame = (t) => {
+  if (!scene) return false;
+  scene.update(t, { duration: D, story });
+  scene.customDraw({ outCtx, t, duration: D, story });
+  const theme = CHANNELS[channelId]?.theme || scene.theme;
+  drawOverlay(outCtx, theme, { t, duration: D, story, cut: 27, channelId, clean: true });
+  return true;
+};
+
+(async () => {
+  try {
+    await document.fonts.ready;
+    await Promise.all([
+      document.fonts.load('400 34px Anton'),
+      document.fonts.load('600 34px Inter'),
+      document.fonts.load('700 34px Inter'),
+      document.fonts.load('800 34px Inter'),
+      document.fonts.load('700 34px Montserrat'),
+    ]);
+    scene = createEngineScene(channelId, engineId, 12345, { shadowSize: 512, renderer, glCanvas, story, duration: D });
+    window.__ready = true;
+  } catch (err) {
+    window.__failed = err && err.message ? err.message : String(err);
+  }
+})();
+</script>
+</body>
+</html>

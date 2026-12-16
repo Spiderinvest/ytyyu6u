@@ -14,11 +14,25 @@ export function canExportMp4() {
 function waitForDequeue(encoder, limit) {
   if (encoder.encodeQueueSize <= limit) return Promise.resolve();
   return new Promise((resolve) => {
-    const on = () => {
+    let settled = false;
+    let timer = 0;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
       encoder.removeEventListener('dequeue', on);
-      if (encoder.encodeQueueSize <= limit || encoder.state !== 'configured') resolve();
-      else encoder.addEventListener('dequeue', on);
+      resolve();
     };
+    const on = () => {
+      if (encoder.encodeQueueSize <= limit || encoder.state !== 'configured') finish();
+    };
+    // Safety net: if the browser encoder stops sending dequeue events, flush it so the
+    // render cannot hang forever on one frame. The encoder stays usable after flush().
+    timer = setTimeout(() => {
+      if (settled) return;
+      try { if (encoder.state === 'configured') encoder.flush().catch(() => {}); } catch {}
+      setTimeout(finish, 1200);
+    }, 12000);
     encoder.addEventListener('dequeue', on);
   });
 }
