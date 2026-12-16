@@ -1,0 +1,109 @@
+{
+  "title": "Why Does Coffee Taste Better at Coffee Shops?",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 184,
+  "mood": "playful",
+  "root": "G",
+  "music_gain": 0.42,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook-cafe",
+      "scene": "cafe",
+      "title": "WHY DOES CAFE COFFEE TASTE BETTER?",
+      "lines": [
+        "You buy coffee at a coffee shop.",
+        "One sip, and suddenly life makes sense."
+      ],
+      "min_s": 4.2,
+      "ambience": "room",
+      "amb_gain": 0.28,
+      "sfx": [{"name": "sparkle", "at": 1.5, "gain": 0.32}]
+    },
+    {
+      "id": "home-disappointment",
+      "scene": "home",
+      "lines": [
+        "Then you use the same beans at home.",
+        "And somehow, it tastes like regret."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "music": {"mood": "playful", "root": "G", "gain": 0.45},
+      "sfx": [{"name": "thud", "on": "regret", "gain": 0.28}]
+    },
+    {
+      "id": "same-beans",
+      "scene": "beans",
+      "lines": [
+        "But the beans are only part of the recipe."
+      ],
+      "ambience": "machine",
+      "amb_gain": 0.18,
+      "music": {"mood": "mystery", "root": "E", "gain": 0.42}
+    },
+    {
+      "id": "grind-size",
+      "scene": "grinder",
+      "lines": [
+        "Grind size changes the surface area.",
+        "That changes how water extracts flavor."
+      ],
+      "ambience": "machine",
+      "amb_gain": 0.22,
+      "sfx": [{"name": "whoosh", "at": 0.15, "gain": 0.24}]
+    },
+    {
+      "id": "water-science",
+      "scene": "water",
+      "lines": [
+        "Water temperature and mineral content matter too.",
+        "They can change what ends up in your cup."
+      ],
+      "ambience": "machine",
+      "amb_gain": 0.2,
+      "sfx": [{"name": "splash", "at": 1.1, "gain": 0.28}]
+    },
+    {
+      "id": "barista-control",
+      "scene": "barista",
+      "lines": [
+        "Coffee shops often measure the dose, grind, and timing.",
+        "That makes the result more consistent."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.24,
+      "music": {"mood": "wonder", "root": "G", "gain": 0.4}
+    },
+    {
+      "id": "the-experience",
+      "scene": "experience",
+      "lines": [
+        "And smell, atmosphere, and expectation matter.",
+        "Your brain helps shape what you taste."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.18
+    },
+    {
+      "id": "verdict",
+      "scene": "verdict",
+      "title": "IT IS NOT MAGIC.",
+      "lines": [
+        "It is technique, chemistry, and experience.",
+        "Now settle this: cafe or homemade?"
+      ],
+      "min_s": 3.4,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {"mood": "playful", "root": "G", "gain": 0.42},
+      "sfx": [{"name": "select", "on": "homemade", "gain": 0.3}]
+    }
+  ]
+}

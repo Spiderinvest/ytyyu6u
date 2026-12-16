@@ -1,0 +1,189 @@
+{
+  "title": "Why Do We Say 'The Writing on the Wall'?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 507,
+  "mood": "mystery",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "female",
+    "name": "af_nicole",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook-wall",
+      "scene": "wall",
+      "title": "THE WRITING ON THE WALL",
+      "lines": [
+        "We say it when something is doomed.",
+        "Here is where that phrase came from."
+      ],
+      "min_s": 4.4,
+      "ambience": "fire",
+      "amb_gain": 0.25,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "gain": 0.4
+        },
+        {
+          "name": "sparkle",
+          "gain": 0.3,
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "feast",
+      "scene": "feast",
+      "lines": [
+        "A Babylonian king threw a huge feast.",
+        "He drank from gold cups taken from God's temple."
+      ],
+      "ambience": "fire",
+      "amb_gain": 0.3,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "glass",
+          "at": 0.6,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "scene": "writing",
+      "lines": [
+        "Suddenly, a hand appeared and wrote on the wall.",
+        "The whole room went silent."
+      ],
+      "ambience": "fire",
+      "amb_gain": 0.18,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "appeared",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "scene": "fear",
+      "lines": [
+        "The king's knees shook.",
+        "He offered a fortune to anyone who could read it."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "wise-men",
+      "scene": "wise",
+      "lines": [
+        "His wise men stared at the four words.",
+        "Nobody could explain them."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2
+    },
+    {
+      "id": "captive",
+      "scene": "captive",
+      "lines": [
+        "Then a captive was brought in.",
+        "He told the king what they meant."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "mystery",
+        "root": "G",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "scales",
+      "scene": "scales",
+      "lines": [
+        "Mene: your kingdom has been counted and it is finished.",
+        "Tekel: you were weighed, and you came up light."
+      ],
+      "ambience": "space",
+      "amb_gain": 0.25,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.2,
+          "gain": 0.3
+        },
+        {
+          "name": "thud",
+          "on": "light",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "fell",
+      "scene": "fall",
+      "lines": [
+        "That same night, the kingdom fell.",
+        "The writing on the wall came true."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.25,
+      "music": {
+        "mood": "heroic",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 0.3,
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

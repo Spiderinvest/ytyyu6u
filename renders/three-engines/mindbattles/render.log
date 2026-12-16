@@ -1,0 +1,13 @@
+[18:44:52] start seg 0 0-312
+segment 0 312 /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/seg-00.mp4 5962521 348.4s
+[18:50:42] start seg 1 312-624
+segment 312 624 /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/seg-01.mp4 5939367 406.4s
+[18:57:29] start seg 2 624-936
+segment 624 936 /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/seg-02.mp4 5943790 520.2s
+[19:06:12] start seg 3 936-1248
+segment 936 1248 /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/seg-03.mp4 5962260 405.0s
+[19:12:59] start seg 4 1248-1560
+segment 1248 1560 /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/seg-04.mp4 5958650 485.5s
+[19:21:06] start audio
+audio /workspace/chats/1ff437d6e7d95057e0dcae11/renders/three-engines/mindbattles/parts/audio.wav 9984044 9.9s
+[19:21:18] ALL PARTS DONE

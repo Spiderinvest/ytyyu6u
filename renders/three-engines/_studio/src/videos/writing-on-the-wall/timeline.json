@@ -1,0 +1,181 @@
+{
+ "slug": "writing-on-the-wall",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1700,
+ "seconds": 56.67,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook-wall",
+   "scene": "wall",
+   "from": 0,
+   "to": 159,
+   "params": {}
+  },
+  {
+   "id": "feast",
+   "scene": "feast",
+   "from": 159,
+   "to": 394,
+   "params": {}
+  },
+  {
+   "id": "hand",
+   "scene": "writing",
+   "from": 394,
+   "to": 593,
+   "params": {}
+  },
+  {
+   "id": "fear",
+   "scene": "fear",
+   "from": 593,
+   "to": 764,
+   "params": {}
+  },
+  {
+   "id": "wise-men",
+   "scene": "wise",
+   "from": 764,
+   "to": 942,
+   "params": {}
+  },
+  {
+   "id": "captive",
+   "scene": "captive",
+   "from": 942,
+   "to": 1100,
+   "params": {}
+  },
+  {
+   "id": "scales",
+   "scene": "scales",
+   "from": 1100,
+   "to": 1344,
+   "params": {}
+  },
+  {
+   "id": "fell",
+   "scene": "fall",
+   "from": 1344,
+   "to": 1508,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1508,
+   "to": 1700,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 85,
+   "text": "We say it when something is doomed.",
+   "kind": "phrase"
+  },
+  {
+   "from": 85,
+   "to": 155,
+   "text": "Here is where that phrase came from.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 159,
+   "text": "THE WRITING ON THE WALL",
+   "kind": "title"
+  },
+  {
+   "from": 164,
+   "to": 274,
+   "text": "A Babylonian king threw a huge feast.",
+   "kind": "phrase"
+  },
+  {
+   "from": 274,
+   "to": 389,
+   "text": "He drank from gold cups taken from God's temple.",
+   "kind": "phrase"
+  },
+  {
+   "from": 399,
+   "to": 522,
+   "text": "Suddenly, a hand appeared and wrote on the wall.",
+   "kind": "phrase"
+  },
+  {
+   "from": 522,
+   "to": 588,
+   "text": "The whole room went silent.",
+   "kind": "phrase"
+  },
+  {
+   "from": 598,
+   "to": 649,
+   "text": "The king's knees shook.",
+   "kind": "phrase"
+  },
+  {
+   "from": 649,
+   "to": 759,
+   "text": "He offered a fortune to anyone who could read it.",
+   "kind": "phrase"
+  },
+  {
+   "from": 769,
+   "to": 876,
+   "text": "His wise men stared at the four words.",
+   "kind": "phrase"
+  },
+  {
+   "from": 876,
+   "to": 937,
+   "text": "Nobody could explain them.",
+   "kind": "phrase"
+  },
+  {
+   "from": 947,
+   "to": 1016,
+   "text": "Then a captive was brought in.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1016,
+   "to": 1096,
+   "text": "He told the king what they meant.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1105,
+   "to": 1235,
+   "text": "Mene: your kingdom has been counted and it is finished.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1235,
+   "to": 1339,
+   "text": "Tekel: you were weighed, and you came up light.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1349,
+   "to": 1424,
+   "text": "That same night, the kingdom fell.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1424,
+   "to": 1503,
+   "text": "The writing on the wall came true.",
+   "kind": "phrase"
+  }
+ ]
+}
