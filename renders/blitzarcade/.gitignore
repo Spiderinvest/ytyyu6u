@@ -1,0 +1,12 @@
+# Heavy capture frames and intermediate audio are rebuilt by the scripts, not committed.
+capture-scrap/frames/
+capture-vacancy/frames/
+capture-scrap/*.log
+capture-vacancy/*.log
+audio/*/*.wav
+audio/*/*.mp3
+audio/*/tts.log
+stills/
+checks-out/
+render_*.log
+__pycache__/

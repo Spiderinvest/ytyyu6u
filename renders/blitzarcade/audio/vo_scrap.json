@@ -1,0 +1,24 @@
+{
+  "voice": "en-US-BrianNeural",
+  "rate": "+20%",
+  "pitch": "+2Hz",
+  "outdir": "scrap",
+  "lines": [
+    {"id": "s01", "text": "I tried to pay a scrap truck with junk.", "rate": "+22%"},
+    {"id": "s02", "text": "It wanted ninety bucks. Load one of five.", "rate": "+22%"},
+    {"id": "s03", "text": "Break a machine. Join two parts. Sell it.", "rate": "+22%"},
+    {"id": "s04", "text": "Sieve plus spring? That's junk. Three dollars.", "rate": "+20%"},
+    {"id": "s05", "text": "Thank you, truck.", "rate": "+8%"},
+    {"id": "s06", "text": "Winch. One hundred. Load two, paid.", "rate": "+22%"},
+    {"id": "s07", "text": "Load three. I'm cooking now.", "rate": "+20%"},
+    {"id": "s08", "text": "Fan. Stove. Fan. Bin.", "rate": "+16%"},
+    {"id": "s09", "text": "Load four. Three hundred bucks. Behold: furnace.", "rate": "+20%"},
+    {"id": "s10", "text": "Load five. Four hundred dollars. Six sales max.", "rate": "+22%"},
+    {"id": "s11", "text": "Grinder. Boiler. Fan. Bin. Furnace. Paid!", "rate": "+22%"},
+    {"id": "s12", "text": "Five loads. One shift. I made the yard.", "rate": "+18%"},
+    {"id": "s13", "text": "Five loads. Two parts each. Huh. Sounds familiar.", "rate": "+10%"},
+    {"id": "r1", "text": "Five loaves. Two fish. Twelve baskets of leftovers.", "rate": "+10%"},
+    {"id": "r2", "text": "Jesus didn't throw the leftovers away. He gave his life on the cross and rose again to gather everyone who trusts him.", "rate": "+16%"},
+    {"id": "r3", "text": "What would you do with twelve baskets?", "rate": "+8%"}
+  ]
+}

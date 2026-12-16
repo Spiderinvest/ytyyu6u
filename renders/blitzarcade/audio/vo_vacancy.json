@@ -1,0 +1,88 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "vacancy",
+ "lines": [
+  {
+   "id": "v01",
+   "text": "Twelve guests. Five were already dead.",
+   "rate": "+8%"
+  },
+  {
+   "id": "v02",
+   "text": "I took the night shift at The Vacancy.",
+   "rate": "+8%"
+  },
+  {
+   "id": "v03",
+   "text": "Check the book. In it? Lift the phone.",
+   "rate": "+10%"
+  },
+  {
+   "id": "v04",
+   "text": "Mira Holt. Normal. Ring the bell.",
+   "rate": "+20%"
+  },
+  {
+   "id": "v05",
+   "text": "June Talbot. Died here in ninety-six. Phone.",
+   "rate": "+22%"
+  },
+  {
+   "id": "v06",
+   "text": "Ida Merrin. Seventy-one. Nice try, Ida.",
+   "rate": "+22%"
+  },
+  {
+   "id": "v07",
+   "text": "Harlow Vance. Eighty-four. Nora Wick. Twenty-eleven. Phone.",
+   "rate": "+22%"
+  },
+  {
+   "id": "v08",
+   "text": "Bea, Cole. Real people. Ring, ring.",
+   "rate": "+22%"
+  },
+  {
+   "id": "v09",
+   "text": "Esau Price. Two thousand three. Nope.",
+   "rate": "+20%"
+  },
+  {
+   "id": "v10",
+   "text": "Owen, Wes, Della. Real people. Come in.",
+   "rate": "+20%"
+  },
+  {
+   "id": "v11",
+   "text": "Theo Brant. Not in the book. But no reflection. Phone.",
+   "rate": "+14%"
+  },
+  {
+   "id": "v12",
+   "text": "Twelve for twelve. The night passes.",
+   "rate": "+8%"
+  },
+  {
+   "id": "v13",
+   "text": "One thing bugged me. Somebody tore the last page out of the book.",
+   "rate": "+8%"
+  },
+  {
+   "id": "r1",
+   "text": "But there's another book. No page gets torn out of this one.",
+   "rate": "+6%"
+  },
+  {
+   "id": "r2",
+   "text": "We all deserve the list of the dead. Jesus took our place on the cross and rose again, so everyone who trusts him is written in God's book.",
+   "rate": "+24%"
+  },
+  {
+   "id": "r3",
+   "text": "Is your name in the book?",
+   "rate": "+4%"
+  }
+ ]
+}

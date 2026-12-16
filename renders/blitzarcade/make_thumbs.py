@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Build the 1280x720 thumbnails for the two Blitz Arcade ad Shorts."""
+import os
+import sys
+
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from shorts_lib import *  # noqa
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+TW, TH = 1280, 720
+INK = (27, 20, 12)
+CREAM = (247, 240, 224)
+YELLOW = (255, 211, 61)
+RED = (200, 40, 34)
+TEAL = (24, 122, 112)
+
+
+def kraft_bg():
+    rng = np.random.default_rng(31)
+    base = np.zeros((TH, TW, 3), np.float32)
+    base[:] = (190, 143, 88)
+    xs = np.arange(TW)
+    corr = 0.5 + 0.5 * np.sin(xs * 2 * np.pi / 13.0)
+    base *= (0.93 + 0.07 * corr)[None, :, None]
+    small = rng.normal(0, 1, (TH // 48, TW // 48)).astype(np.float32)
+    blotch = np.array(Image.fromarray(small).resize((TW, TH), Image.BICUBIC))
+    base += blotch[..., None] * 7.0 + rng.normal(0, 3.0, (TH, TW, 1))
+    yy, xx = np.mgrid[0:TH, 0:TW]
+    d = np.sqrt(((xx - TW / 2) / (TW * 0.62)) ** 2 + ((yy - TH / 2) / (TH * 0.62)) ** 2)
+    base *= np.clip(1.08 - 0.28 * d ** 2, 0.72, 1.08)[..., None]
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def dark_bg():
+    rng = np.random.default_rng(37)
+    base = np.zeros((TH, TW, 3), np.float32)
+    base[:] = (20, 22, 32)
+    yy, xx = np.mgrid[0:TH, 0:TW]
+    d = np.sqrt(((xx - 180) / 700.0) ** 2 + ((yy - 120) / 600.0) ** 2)
+    glow = np.clip(1.25 - 0.55 * d ** 2, 0.35, 1.25)
+    base[..., 0] *= glow * 1.05
+    base[..., 1] *= glow * 0.98
+    base[..., 2] *= glow * 0.9
+    base += rng.normal(0, 3.0, (TH, TW, 1))
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def marker_block(text, size, color, hl_color, maxw, seed, hl_all=True):
+    f = font('marker', size)
+    d0 = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+    lines = wrap_lines(d0, text, f, maxw)
+    asc, desc = f.getmetrics()
+    lh = asc + desc
+    gap = 2
+    tw = max(d0.textlength(ln, font=f) for ln in lines)
+    th = lh * len(lines) + gap * (len(lines) - 1)
+    pad = 14
+    layer = Image.new('RGBA', (int(tw) + pad * 2 + 16, int(th) + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cy = pad
+    for i, ln in enumerate(lines):
+        lw = d.textlength(ln, font=f)
+        px = pad + 8
+        if hl_all:
+            hl = highlight(int(lw + 24), int(lh * 0.64), color=hl_color, seed=seed * 5 + i)
+            layer.alpha_composite(hl, (int(px - 12 - 6), int(cy + lh * 0.52 - lh * 0.32 - 6)))
+            d = ImageDraw.Draw(layer)
+        d.text((px, cy), ln, font=f, fill=color)
+        cy += lh + gap
+    return layer
+
+
+def make_scrap():
+    canvas = kraft_bg()
+    # left text column
+    tp = tape(300, 54, color=(26, 21, 17), alpha=235, seed=3).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(canvas, tp, 36, 30)
+    d = ImageDraw.Draw(canvas)
+    d.text((36 + 150, 30 + 27), "BLITZ ARCADE", font=font('archivo', 27), fill=CREAM, anchor='mm')
+    head = marker_block("I PAID A SCRAP TRUCK WITH JUNK.", 62, INK, YELLOW, 560, seed=1)
+    blit(canvas, head, 24, 110)
+    d = ImageDraw.Draw(canvas)
+    d.text((48, 420), "SCRAP KING", font=font('anton', 96), fill=(150, 30, 24), stroke_width=5, stroke_fill=INK)
+    d.text((52, 540), "Play free at Arcade Vault", font=font('marker', 40), fill=INK)
+    d.text((52, 600), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 26), fill=(70, 46, 24))
+    # right panel from the JUNK moment
+    src = Image.open(os.path.join(ROOT, 'capture-scrap', 'frames', 'f_00192.jpg')).convert('RGB')
+    panel = make_panel(src, (960, 530, 760), 620, 349, angle=-2.0, seed=5, border=12, pad=24, grade=(1.05, 1.05))
+    blit_scaled(canvas, panel, 930, 300)
+    st = stamp_layer("JUNK.", RED, 84, 'archivo', seed=9, angle=-9)
+    blit_scaled(canvas, st, 1010, 500)
+    st2 = stamp_layer("$3", TEAL, 70, 'archivo', seed=11, angle=7)
+    blit_scaled(canvas, st2, 770, 540)
+    out = canvas.convert('RGB')
+    p = os.path.join(ROOT, 'scrap-king-thumbnail.png')
+    out.save(p, 'PNG', optimize=True)
+    print(p, out.size)
+
+
+def make_vacancy():
+    canvas = dark_bg()
+    tp = tape(300, 54, color=(20, 18, 16), alpha=235, seed=13).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(canvas, tp, 36, 30)
+    d = ImageDraw.Draw(canvas)
+    d.text((36 + 150, 30 + 27), "BLITZ ARCADE", font=font('archivo', 27), fill=CREAM, anchor='mm')
+    head = marker_block("12 GUESTS. 5 WERE ALREADY DEAD.", 66, CREAM, YELLOW, 580, seed=2)
+    blit(canvas, head, 24, 110)
+    d = ImageDraw.Draw(canvas)
+    d.text((48, 420), "THE VACANCY", font=font('anton', 100), fill=YELLOW, stroke_width=5, stroke_fill=INK)
+    d.text((52, 548), "Play free at Arcade Vault", font=font('marker', 40), fill=CREAM)
+    d.text((52, 606), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 26), fill=(190, 170, 140))
+    src = Image.open(os.path.join(ROOT, 'capture-vacancy', 'frames', 'f_00020.jpg')).convert('RGB')
+    panel = make_panel(src, (640, 260, 700), 620, 349, angle=2.0, seed=15, border=12, pad=24, grade=(1.04, 1.02))
+    blit_scaled(canvas, panel, 930, 300)
+    st = stamp_layer("DEAD.", RED, 84, 'archivo', seed=19, angle=-8)
+    blit_scaled(canvas, st, 1010, 500)
+    out = canvas.convert('RGB')
+    p = os.path.join(ROOT, 'the-vacancy-thumbnail.png')
+    out.save(p, 'PNG', optimize=True)
+    print(p, out.size)
+
+
+if __name__ == '__main__':
+    make_scrap()
+    make_vacancy()

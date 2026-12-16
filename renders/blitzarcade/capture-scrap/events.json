@@ -1,0 +1,829 @@
+{
+ "mode": "capture",
+ "seed": 3,
+ "dtMs": 50,
+ "frames": 1527,
+ "picks": 14,
+ "joins": 17,
+ "sales": 20,
+ "events": [
+  {
+   "frame": 1,
+   "t": 0.05,
+   "what": "play"
+  },
+  {
+   "frame": 27,
+   "t": 1.35,
+   "what": "book-closed"
+  },
+  {
+   "frame": 28,
+   "t": 1.4,
+   "what": "load-start",
+   "load": 1,
+   "need": 90
+  },
+  {
+   "frame": 28,
+   "t": 1.4,
+   "what": "pick",
+   "free": 8,
+   "pile": 6,
+   "load": 1
+  },
+  {
+   "frame": 44,
+   "t": 2.2,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "GRINDER",
+   "price": 90,
+   "parts": [
+    "MOTOR",
+    "BELT"
+   ]
+  },
+  {
+   "frame": 52,
+   "t": 2.6,
+   "what": "sell",
+   "slot": 0,
+   "name": "GRINDER",
+   "price": 90,
+   "soldBefore": 0,
+   "load": 1,
+   "why": "value"
+  },
+  {
+   "frame": 91,
+   "t": 4.55,
+   "what": "sale-done",
+   "score": 115,
+   "earned": 90,
+   "sold": 1,
+   "load": 1,
+   "truck": "away",
+   "waited": 39
+  },
+  {
+   "frame": 155,
+   "t": 7.75,
+   "what": "load-start",
+   "load": 2,
+   "need": 150
+  },
+  {
+   "frame": 155,
+   "t": 7.75,
+   "what": "pick",
+   "free": 7,
+   "pile": 6,
+   "load": 2
+  },
+  {
+   "frame": 171,
+   "t": 8.55,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "JUNK",
+   "price": 3,
+   "parts": [
+    "SIEVE",
+    "SPRING"
+   ]
+  },
+  {
+   "frame": 179,
+   "t": 8.95,
+   "what": "sell",
+   "slot": 0,
+   "name": "JUNK",
+   "price": 3,
+   "soldBefore": 0,
+   "load": 2,
+   "why": "value"
+  },
+  {
+   "frame": 218,
+   "t": 10.9,
+   "what": "sale-done",
+   "score": 118,
+   "earned": 3,
+   "sold": 1,
+   "load": 2,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 219,
+   "t": 10.95,
+   "what": "pick",
+   "free": 6,
+   "pile": 6,
+   "load": 2
+  },
+  {
+   "frame": 235,
+   "t": 11.75,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "TAP",
+   "price": 45,
+   "parts": [
+    "PIPE",
+    "VALVE"
+   ]
+  },
+  {
+   "frame": 243,
+   "t": 12.15,
+   "what": "sell",
+   "slot": 0,
+   "name": "TAP",
+   "price": 45,
+   "soldBefore": 1,
+   "load": 2,
+   "why": "value"
+  },
+  {
+   "frame": 282,
+   "t": 14.1,
+   "what": "sale-done",
+   "score": 163,
+   "earned": 48,
+   "sold": 2,
+   "load": 2,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 283,
+   "t": 14.15,
+   "what": "pick",
+   "free": 5,
+   "pile": 6,
+   "load": 2
+  },
+  {
+   "frame": 294,
+   "t": 14.7,
+   "what": "scrap-part",
+   "slot": 0,
+   "name": "COIL",
+   "load": 2
+  },
+  {
+   "frame": 333,
+   "t": 16.65,
+   "what": "sale-done",
+   "score": 166,
+   "earned": 51,
+   "sold": 3,
+   "load": 2,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 334,
+   "t": 16.7,
+   "what": "pick",
+   "free": 3,
+   "pile": 5,
+   "load": 2
+  },
+  {
+   "frame": 350,
+   "t": 17.5,
+   "what": "join",
+   "a": 3,
+   "b": 7,
+   "made": "WINCH",
+   "price": 100,
+   "parts": [
+    "GEAR",
+    "CHAIN"
+   ]
+  },
+  {
+   "frame": 358,
+   "t": 17.9,
+   "what": "sell",
+   "slot": 3,
+   "name": "WINCH",
+   "price": 100,
+   "soldBefore": 3,
+   "load": 2,
+   "why": "value"
+  },
+  {
+   "frame": 397,
+   "t": 19.85,
+   "what": "sale-done",
+   "score": 306,
+   "earned": 151,
+   "sold": 4,
+   "load": 2,
+   "truck": "away",
+   "waited": 39
+  },
+  {
+   "frame": 461,
+   "t": 23.05,
+   "what": "load-start",
+   "load": 3,
+   "need": 220
+  },
+  {
+   "frame": 466,
+   "t": 23.3,
+   "what": "join",
+   "a": 0,
+   "b": 6,
+   "made": "FAN",
+   "price": 60,
+   "parts": [
+    "MOTOR",
+    "BLADE"
+   ]
+  },
+  {
+   "frame": 474,
+   "t": 23.7,
+   "what": "sell",
+   "slot": 0,
+   "name": "FAN",
+   "price": 60,
+   "soldBefore": 0,
+   "load": 3,
+   "why": "value"
+  },
+  {
+   "frame": 513,
+   "t": 25.65,
+   "what": "sale-done",
+   "score": 366,
+   "earned": 60,
+   "sold": 1,
+   "load": 3,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 514,
+   "t": 25.7,
+   "what": "pick",
+   "free": 4,
+   "pile": 6,
+   "load": 3
+  },
+  {
+   "frame": 530,
+   "t": 26.5,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "STOVE",
+   "price": 75,
+   "parts": [
+    "BURNER",
+    "TANK"
+   ]
+  },
+  {
+   "frame": 538,
+   "t": 26.9,
+   "what": "sell",
+   "slot": 0,
+   "name": "STOVE",
+   "price": 75,
+   "soldBefore": 1,
+   "load": 3,
+   "why": "value"
+  },
+  {
+   "frame": 577,
+   "t": 28.85,
+   "what": "sale-done",
+   "score": 441,
+   "earned": 135,
+   "sold": 2,
+   "load": 3,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 578,
+   "t": 28.9,
+   "what": "pick",
+   "free": 3,
+   "pile": 5,
+   "load": 3
+  },
+  {
+   "frame": 594,
+   "t": 29.7,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "FAN",
+   "price": 60,
+   "parts": [
+    "MOTOR",
+    "BLADE"
+   ]
+  },
+  {
+   "frame": 602,
+   "t": 30.1,
+   "what": "sell",
+   "slot": 0,
+   "name": "FAN",
+   "price": 60,
+   "soldBefore": 2,
+   "load": 3,
+   "why": "value"
+  },
+  {
+   "frame": 641,
+   "t": 32.05,
+   "what": "sale-done",
+   "score": 501,
+   "earned": 195,
+   "sold": 3,
+   "load": 3,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 645,
+   "t": 32.25,
+   "what": "join",
+   "a": 2,
+   "b": 7,
+   "made": "BIN",
+   "price": 40,
+   "parts": [
+    "DRUM",
+    "CASING"
+   ]
+  },
+  {
+   "frame": 653,
+   "t": 32.65,
+   "what": "sell",
+   "slot": 2,
+   "name": "BIN",
+   "price": 40,
+   "soldBefore": 3,
+   "load": 3,
+   "why": "value"
+  },
+  {
+   "frame": 692,
+   "t": 34.6,
+   "what": "sale-done",
+   "score": 601,
+   "earned": 235,
+   "sold": 4,
+   "load": 3,
+   "truck": "away",
+   "waited": 39
+  },
+  {
+   "frame": 756,
+   "t": 37.8,
+   "what": "load-start",
+   "load": 4,
+   "need": 300
+  },
+  {
+   "frame": 756,
+   "t": 37.8,
+   "what": "pick",
+   "free": 4,
+   "pile": 6,
+   "load": 4
+  },
+  {
+   "frame": 772,
+   "t": 38.6,
+   "what": "join",
+   "a": 1,
+   "b": 2,
+   "made": "CLOCK",
+   "price": 85,
+   "parts": [
+    "SPRING",
+    "GEAR"
+   ]
+  },
+  {
+   "frame": 780,
+   "t": 39,
+   "what": "sell",
+   "slot": 1,
+   "name": "CLOCK",
+   "price": 85,
+   "soldBefore": 0,
+   "load": 4,
+   "why": "value"
+  },
+  {
+   "frame": 819,
+   "t": 40.95,
+   "what": "sale-done",
+   "score": 686,
+   "earned": 85,
+   "sold": 1,
+   "load": 4,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 820,
+   "t": 41,
+   "what": "pick",
+   "free": 3,
+   "pile": 5,
+   "load": 4
+  },
+  {
+   "frame": 836,
+   "t": 41.8,
+   "what": "join",
+   "a": 2,
+   "b": 7,
+   "made": "HEATER",
+   "price": 55,
+   "parts": [
+    "CASING",
+    "COIL"
+   ]
+  },
+  {
+   "frame": 844,
+   "t": 42.2,
+   "what": "sell",
+   "slot": 2,
+   "name": "HEATER",
+   "price": 55,
+   "soldBefore": 1,
+   "load": 4,
+   "why": "value"
+  },
+  {
+   "frame": 883,
+   "t": 44.15,
+   "what": "sale-done",
+   "score": 741,
+   "earned": 140,
+   "sold": 2,
+   "load": 4,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 884,
+   "t": 44.2,
+   "what": "scrap-part",
+   "slot": 0,
+   "name": "SIEVE",
+   "load": 4
+  },
+  {
+   "frame": 923,
+   "t": 46.15,
+   "what": "sale-done",
+   "score": 744,
+   "earned": 143,
+   "sold": 3,
+   "load": 4,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 924,
+   "t": 46.2,
+   "what": "pick",
+   "free": 3,
+   "pile": 4,
+   "load": 4
+  },
+  {
+   "frame": 940,
+   "t": 47,
+   "what": "join",
+   "a": 0,
+   "b": 2,
+   "made": "FURNACE",
+   "price": 125,
+   "parts": [
+    "BURNER",
+    "GLASS"
+   ]
+  },
+  {
+   "frame": 948,
+   "t": 47.4,
+   "what": "sell",
+   "slot": 0,
+   "name": "FURNACE",
+   "price": 125,
+   "soldBefore": 3,
+   "load": 4,
+   "why": "value"
+  },
+  {
+   "frame": 987,
+   "t": 49.35,
+   "what": "sale-done",
+   "score": 869,
+   "earned": 268,
+   "sold": 4,
+   "load": 4,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 991,
+   "t": 49.55,
+   "what": "join",
+   "a": 1,
+   "b": 7,
+   "made": "LANTERN",
+   "price": 50,
+   "parts": [
+    "LAMP",
+    "CASING"
+   ]
+  },
+  {
+   "frame": 999,
+   "t": 49.95,
+   "what": "sell",
+   "slot": 1,
+   "name": "LANTERN",
+   "price": 50,
+   "soldBefore": 4,
+   "load": 4,
+   "why": "value"
+  },
+  {
+   "frame": 1038,
+   "t": 51.9,
+   "what": "sale-done",
+   "score": 1004,
+   "earned": 318,
+   "sold": 5,
+   "load": 4,
+   "truck": "away",
+   "waited": 39
+  },
+  {
+   "frame": 1102,
+   "t": 55.1,
+   "what": "load-start",
+   "load": 5,
+   "need": 400
+  },
+  {
+   "frame": 1102,
+   "t": 55.1,
+   "what": "pick",
+   "free": 4,
+   "pile": 6,
+   "load": 5
+  },
+  {
+   "frame": 1118,
+   "t": 55.9,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "GRINDER",
+   "price": 90,
+   "parts": [
+    "MOTOR",
+    "BELT"
+   ]
+  },
+  {
+   "frame": 1126,
+   "t": 56.3,
+   "what": "sell",
+   "slot": 0,
+   "name": "GRINDER",
+   "price": 90,
+   "soldBefore": 0,
+   "load": 5,
+   "why": "value"
+  },
+  {
+   "frame": 1165,
+   "t": 58.25,
+   "what": "sale-done",
+   "score": 1094,
+   "earned": 90,
+   "sold": 1,
+   "load": 5,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 1166,
+   "t": 58.3,
+   "what": "pick",
+   "free": 3,
+   "pile": 5,
+   "load": 5
+  },
+  {
+   "frame": 1182,
+   "t": 59.1,
+   "what": "join",
+   "a": 0,
+   "b": 6,
+   "made": "BOILER",
+   "price": 120,
+   "parts": [
+    "PIPE",
+    "TANK"
+   ]
+  },
+  {
+   "frame": 1190,
+   "t": 59.5,
+   "what": "sell",
+   "slot": 0,
+   "name": "BOILER",
+   "price": 120,
+   "soldBefore": 1,
+   "load": 5,
+   "why": "value"
+  },
+  {
+   "frame": 1229,
+   "t": 61.45,
+   "what": "sale-done",
+   "score": 1214,
+   "earned": 210,
+   "sold": 2,
+   "load": 5,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 1230,
+   "t": 61.5,
+   "what": "scrap-part",
+   "slot": 1,
+   "name": "VALVE",
+   "load": 5
+  },
+  {
+   "frame": 1269,
+   "t": 63.45,
+   "what": "sale-done",
+   "score": 1217,
+   "earned": 213,
+   "sold": 3,
+   "load": 5,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 1270,
+   "t": 63.5,
+   "what": "pick",
+   "free": 3,
+   "pile": 4,
+   "load": 5
+  },
+  {
+   "frame": 1286,
+   "t": 64.3,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "FAN",
+   "price": 60,
+   "parts": [
+    "MOTOR",
+    "BLADE"
+   ]
+  },
+  {
+   "frame": 1294,
+   "t": 64.7,
+   "what": "sell",
+   "slot": 0,
+   "name": "FAN",
+   "price": 60,
+   "soldBefore": 3,
+   "load": 5,
+   "why": "value"
+  },
+  {
+   "frame": 1333,
+   "t": 66.65,
+   "what": "sale-done",
+   "score": 1277,
+   "earned": 273,
+   "sold": 4,
+   "load": 5,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 1337,
+   "t": 66.85,
+   "what": "join",
+   "a": 2,
+   "b": 6,
+   "made": "BIN",
+   "price": 40,
+   "parts": [
+    "DRUM",
+    "CASING"
+   ]
+  },
+  {
+   "frame": 1345,
+   "t": 67.25,
+   "what": "sell",
+   "slot": 2,
+   "name": "BIN",
+   "price": 40,
+   "soldBefore": 4,
+   "load": 5,
+   "why": "value"
+  },
+  {
+   "frame": 1384,
+   "t": 69.2,
+   "what": "sale-done",
+   "score": 1317,
+   "earned": 313,
+   "sold": 5,
+   "load": 5,
+   "truck": "here",
+   "waited": 39
+  },
+  {
+   "frame": 1385,
+   "t": 69.25,
+   "what": "pick",
+   "free": 4,
+   "pile": 3,
+   "load": 5
+  },
+  {
+   "frame": 1401,
+   "t": 70.05,
+   "what": "join",
+   "a": 0,
+   "b": 1,
+   "made": "FURNACE",
+   "price": 125,
+   "parts": [
+    "BURNER",
+    "GLASS"
+   ]
+  },
+  {
+   "frame": 1409,
+   "t": 70.45,
+   "what": "sell",
+   "slot": 0,
+   "name": "FURNACE",
+   "price": 125,
+   "soldBefore": 5,
+   "load": 5,
+   "why": "value"
+  },
+  {
+   "frame": 1448,
+   "t": 72.4,
+   "what": "sale-done",
+   "score": 1562,
+   "earned": 438,
+   "sold": 6,
+   "load": 5,
+   "truck": "away",
+   "waited": 39
+  },
+  {
+   "frame": 1512,
+   "t": 75.6,
+   "what": "end",
+   "title": "You made the yard.",
+   "kicker": "FIVE LOADS PAID",
+   "score": "$1562",
+   "rank": "SCRAP KING — the yard is yours"
+  }
+ ]
+}

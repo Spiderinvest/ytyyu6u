@@ -1,0 +1,446 @@
+{
+ "mode": "capture",
+ "dtMs": 66.66666666666667,
+ "frames": 1958,
+ "decisions": 12,
+ "events": [
+  {
+   "frame": 2,
+   "t": 0.13,
+   "what": "play"
+  },
+  {
+   "frame": 3,
+   "t": 0.2,
+   "what": "register-open",
+   "why": "intro"
+  },
+  {
+   "frame": 47,
+   "t": 3.13,
+   "what": "register-close"
+  },
+  {
+   "frame": 78,
+   "t": 5.2,
+   "what": "guest",
+   "name": "MIRA HOLT",
+   "ask": "ASKS FOR ROOM 2 · TWO NIGHTS",
+   "room": "ROOM 2",
+   "clock": "10:40 PM",
+   "right": "0 / 12"
+  },
+  {
+   "frame": 85,
+   "t": 5.67,
+   "what": "decide",
+   "name": "MIRA HOLT",
+   "choice": "stay",
+   "right": "0 / 12",
+   "clock": "10:40 PM",
+   "score": "0"
+  },
+  {
+   "frame": 278,
+   "t": 18.53,
+   "what": "guest",
+   "name": "JUNE TALBOT",
+   "ask": "ASKS FOR ROOM 1 · ONE NIGHT",
+   "room": "ROOM 1",
+   "clock": "10:58 PM",
+   "right": "1 / 12"
+  },
+  {
+   "frame": 282,
+   "t": 18.8,
+   "what": "register-open",
+   "why": "june"
+  },
+  {
+   "frame": 304,
+   "t": 20.27,
+   "what": "register-close",
+   "why": "june"
+  },
+  {
+   "frame": 305,
+   "t": 20.33,
+   "what": "guest",
+   "name": "JUNE TALBOT",
+   "ask": "ASKS FOR ROOM 1 · ONE NIGHT",
+   "room": "ROOM 1",
+   "clock": "10:58 PM",
+   "right": "1 / 12"
+  },
+  {
+   "frame": 312,
+   "t": 20.8,
+   "what": "decide",
+   "name": "JUNE TALBOT",
+   "choice": "send",
+   "right": "1 / 12",
+   "clock": "10:58 PM",
+   "score": "100"
+  },
+  {
+   "frame": 424,
+   "t": 28.27,
+   "what": "guest",
+   "name": "IDA MERRIN",
+   "ask": "ASKS FOR ROOM 2 · ONE NIGHT",
+   "room": "ROOM 2",
+   "clock": "11:14 PM",
+   "right": "2 / 12"
+  },
+  {
+   "frame": 431,
+   "t": 28.73,
+   "what": "decide",
+   "name": "IDA MERRIN",
+   "choice": "send",
+   "right": "2 / 12",
+   "clock": "11:14 PM",
+   "score": "300"
+  },
+  {
+   "frame": 543,
+   "t": 36.2,
+   "what": "guest",
+   "name": "HARLOW VANCE",
+   "ask": "ASKS FOR ROOM 5 · ONE NIGHT",
+   "room": "ROOM 5",
+   "clock": "11:37 PM",
+   "right": "3 / 12"
+  },
+  {
+   "frame": 550,
+   "t": 36.67,
+   "what": "decide",
+   "name": "HARLOW VANCE",
+   "choice": "send",
+   "right": "3 / 12",
+   "clock": "11:37 PM",
+   "score": "600"
+  },
+  {
+   "frame": 662,
+   "t": 44.13,
+   "what": "guest",
+   "name": "NORA WICK",
+   "ask": "ASKS FOR ROOM 3 · ONE NIGHT",
+   "room": "ROOM 3",
+   "clock": "11:59 PM",
+   "right": "4 / 12"
+  },
+  {
+   "frame": 669,
+   "t": 44.6,
+   "what": "decide",
+   "name": "NORA WICK",
+   "choice": "send",
+   "right": "4 / 12",
+   "clock": "11:59 PM",
+   "score": "1000"
+  },
+  {
+   "frame": 781,
+   "t": 52.07,
+   "what": "guest",
+   "name": "BEA NOLAN",
+   "ask": "ASKS FOR ROOM 8 · THREE NIGHTS",
+   "room": "ROOM 8",
+   "clock": "12:21 AM",
+   "right": "5 / 12"
+  },
+  {
+   "frame": 788,
+   "t": 52.53,
+   "what": "decide",
+   "name": "BEA NOLAN",
+   "choice": "stay",
+   "right": "5 / 12",
+   "clock": "12:21 AM",
+   "score": "1400"
+  },
+  {
+   "frame": 981,
+   "t": 65.4,
+   "what": "guest",
+   "name": "COLE DRAKE",
+   "ask": "ASKS FOR ROOM 4 · THREE NIGHTS",
+   "room": "ROOM 4",
+   "clock": "12:48 AM",
+   "right": "6 / 12"
+  },
+  {
+   "frame": 988,
+   "t": 65.87,
+   "what": "decide",
+   "name": "COLE DRAKE",
+   "choice": "stay",
+   "right": "6 / 12",
+   "clock": "12:48 AM",
+   "score": "1800"
+  },
+  {
+   "frame": 1181,
+   "t": 78.73,
+   "what": "guest",
+   "name": "ESAU PRICE",
+   "ask": "ASKS FOR ROOM 8 · TWO NIGHTS",
+   "room": "ROOM 8",
+   "clock": "1:26 AM",
+   "right": "7 / 12"
+  },
+  {
+   "frame": 1188,
+   "t": 79.2,
+   "what": "decide",
+   "name": "ESAU PRICE",
+   "choice": "send",
+   "right": "7 / 12",
+   "clock": "1:26 AM",
+   "score": "2200"
+  },
+  {
+   "frame": 1300,
+   "t": 86.67,
+   "what": "guest",
+   "name": "OWEN RUSK",
+   "ask": "ASKS FOR ROOM 1 · ONE NIGHT",
+   "room": "ROOM 1",
+   "clock": "2:05 AM",
+   "right": "8 / 12"
+  },
+  {
+   "frame": 1307,
+   "t": 87.13,
+   "what": "decide",
+   "name": "OWEN RUSK",
+   "choice": "stay",
+   "right": "8 / 12",
+   "clock": "2:05 AM",
+   "score": "2600"
+  },
+  {
+   "frame": 1500,
+   "t": 100,
+   "what": "guest",
+   "name": "WES HALLAM",
+   "ask": "ASKS FOR ROOM 3 · ONE NIGHT",
+   "room": "ROOM 3",
+   "clock": "3:12 AM",
+   "right": "9 / 12"
+  },
+  {
+   "frame": 1507,
+   "t": 100.47,
+   "what": "decide",
+   "name": "WES HALLAM",
+   "choice": "stay",
+   "right": "9 / 12",
+   "clock": "3:12 AM",
+   "score": "3000"
+  },
+  {
+   "frame": 1700,
+   "t": 113.33,
+   "what": "guest",
+   "name": "DELLA CROSS",
+   "ask": "ASKS FOR ROOM 6 · TWO NIGHTS",
+   "room": "ROOM 6",
+   "clock": "4:31 AM",
+   "right": "10 / 12"
+  },
+  {
+   "frame": 1707,
+   "t": 113.8,
+   "what": "decide",
+   "name": "DELLA CROSS",
+   "choice": "stay",
+   "right": "10 / 12",
+   "clock": "4:31 AM",
+   "score": "3400"
+  },
+  {
+   "frame": 1900,
+   "t": 126.67,
+   "what": "guest",
+   "name": "THEO BRANT",
+   "ask": "ASKS FOR ROOM 7 · TWO NIGHTS",
+   "room": "ROOM 7",
+   "clock": "6:20 AM",
+   "right": "11 / 12"
+  },
+  {
+   "frame": 1907,
+   "t": 127.13,
+   "what": "decide",
+   "name": "THEO BRANT",
+   "choice": "send",
+   "right": "11 / 12",
+   "clock": "6:20 AM",
+   "score": "3800"
+  },
+  {
+   "frame": 1943,
+   "t": 129.53,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1944,
+   "t": 129.6,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1945,
+   "t": 129.67,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1946,
+   "t": 129.73,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1947,
+   "t": 129.8,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1948,
+   "t": 129.87,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1949,
+   "t": 129.93,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1950,
+   "t": 130,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1951,
+   "t": 130.07,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1952,
+   "t": 130.13,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1953,
+   "t": 130.2,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1954,
+   "t": 130.27,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1955,
+   "t": 130.33,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1956,
+   "t": 130.4,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1957,
+   "t": 130.47,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  },
+  {
+   "frame": 1958,
+   "t": 130.53,
+   "what": "end",
+   "title": "The night passes.",
+   "kicker": "6:20 AM · THE SUN IS NOT UP YET",
+   "rank": "A CLEAN NIGHT",
+   "right": "RIGHT 12 / 12",
+   "score": "4200"
+  }
+ ]
+}
