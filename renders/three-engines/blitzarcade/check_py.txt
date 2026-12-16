@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "seconds": 44.25,
+ "planned_seconds": 44.23,
+ "audio_rms_dbfs": -14.2,
+ "target_rms_dbfs": -13.8,
+ "voice_over_everything_db": 15.0
+}

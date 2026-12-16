@@ -1,0 +1,189 @@
+{
+  "title": "Can You Pick Just ONE?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 612,
+  "mood": "playful",
+  "root": "E",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "lab_bench",
+      "title": "CAN YOU PICK JUST ONE?",
+      "lines": [
+        "One free tool. Five minutes.",
+        "You can only pick one."
+      ],
+      "min_s": 4.4,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "scene": "tool_showcase",
+      "lines": [
+        "It is called BlockForge. Free. No card. No trial.",
+        "It gives you blocks, levels, sounds, and a publish button."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "scene": "style_choice",
+      "lines": [
+        "Step one: pick a style.",
+        "Cute? Retro? Neon? You can only pick one."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "E",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "sound",
+      "scene": "sound_choice",
+      "lines": [
+        "Step two: pick a sound pack.",
+        "Eight packs. Each one sounds better than the last."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.6,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "scene": "build_level",
+      "lines": [
+        "Step three: build a level.",
+        "Five minutes in, it already looks like a real game."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "E",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "upgrade",
+      "scene": "upgrade",
+      "lines": [
+        "Then the tool asked for one more thing.",
+        "Publish. Share. Upgrade. Pick a plan."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "Upgrade",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "unlock",
+      "scene": "unlock",
+      "lines": [
+        "The free plan was fine, until I wanted the good stuff.",
+        "Every click unlocked something else I did not have."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "E",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "money",
+      "scene": "timer_end",
+      "lines": [
+        "I spent five minutes building, then two hours picking.",
+        "The tool was free. It wanted everything else."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "free",
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "E",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

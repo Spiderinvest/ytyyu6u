@@ -1,0 +1,181 @@
+{
+ "slug": "pick-one",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1372,
+ "seconds": 45.73,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "lab_bench",
+   "from": 0,
+   "to": 132,
+   "params": {}
+  },
+  {
+   "id": "tool",
+   "scene": "tool_showcase",
+   "from": 132,
+   "to": 318,
+   "params": {}
+  },
+  {
+   "id": "style",
+   "scene": "style_choice",
+   "from": 318,
+   "to": 444,
+   "params": {}
+  },
+  {
+   "id": "sound",
+   "scene": "sound_choice",
+   "from": 444,
+   "to": 576,
+   "params": {}
+  },
+  {
+   "id": "build",
+   "scene": "build_level",
+   "from": 576,
+   "to": 715,
+   "params": {}
+  },
+  {
+   "id": "upgrade",
+   "scene": "upgrade",
+   "from": 715,
+   "to": 842,
+   "params": {}
+  },
+  {
+   "id": "unlock",
+   "scene": "unlock",
+   "from": 842,
+   "to": 1017,
+   "params": {}
+  },
+  {
+   "id": "money",
+   "scene": "timer_end",
+   "from": 1017,
+   "to": 1180,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1180,
+   "to": 1372,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 58,
+   "text": "One free tool. Five minutes.",
+   "kind": "phrase"
+  },
+  {
+   "from": 58,
+   "to": 97,
+   "text": "You can only pick one.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 132,
+   "text": "CAN YOU PICK JUST ONE?",
+   "kind": "title"
+  },
+  {
+   "from": 137,
+   "to": 227,
+   "text": "It is called BlockForge. Free. No card. No trial.",
+   "kind": "phrase"
+  },
+  {
+   "from": 227,
+   "to": 313,
+   "text": "It gives you blocks, levels, sounds, and a publish button.",
+   "kind": "phrase"
+  },
+  {
+   "from": 323,
+   "to": 369,
+   "text": "Step one: pick a style.",
+   "kind": "phrase"
+  },
+  {
+   "from": 369,
+   "to": 440,
+   "text": "Cute? Retro? Neon? You can only pick one.",
+   "kind": "phrase"
+  },
+  {
+   "from": 449,
+   "to": 499,
+   "text": "Step two: pick a sound pack.",
+   "kind": "phrase"
+  },
+  {
+   "from": 499,
+   "to": 571,
+   "text": "Eight packs. Each one sounds better than the last.",
+   "kind": "phrase"
+  },
+  {
+   "from": 581,
+   "to": 626,
+   "text": "Step three: build a level.",
+   "kind": "phrase"
+  },
+  {
+   "from": 626,
+   "to": 710,
+   "text": "Five minutes in, it already looks like a real game.",
+   "kind": "phrase"
+  },
+  {
+   "from": 720,
+   "to": 776,
+   "text": "Then the tool asked for one more thing.",
+   "kind": "phrase"
+  },
+  {
+   "from": 776,
+   "to": 838,
+   "text": "Publish. Share. Upgrade. Pick a plan.",
+   "kind": "phrase"
+  },
+  {
+   "from": 847,
+   "to": 932,
+   "text": "The free plan was fine, until I wanted the good stuff.",
+   "kind": "phrase"
+  },
+  {
+   "from": 932,
+   "to": 1012,
+   "text": "Every click unlocked something else I did not have.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1022,
+   "to": 1105,
+   "text": "I spent five minutes building, then two hours picking.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1105,
+   "to": 1175,
+   "text": "The tool was free. It wanted everything else.",
+   "kind": "phrase"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+  "title": "I Beat a Game With My Last Two Coins",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 743,
+  "mood": "playful",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "arcade_cabinet",
+      "title": "MY LAST TWO COINS",
+      "lines": [
+        "I beat a game with my last two coins.",
+        "Two coins. One game. No continues."
+      ],
+      "min_s": 4.4,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "coins",
+      "scene": "coin_slot",
+      "lines": [
+        "Two coins left in my pocket. One cabinet in the corner.",
+        "I dropped them both in."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "yard",
+      "scene": "scrap_yard",
+      "lines": [
+        "The game is Scrap King. You run a scrap yard.",
+        "Join two parts, feed the grinder, pay off the truck."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "load1",
+      "scene": "grinder",
+      "lines": [
+        "Motor plus belt makes ninety bucks.",
+        "Load one paid. The truck rolls in."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "ninety",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "scene": "combo",
+      "lines": [
+        "Then it gets fast. Fan, stove, clock, furnace.",
+        "Every load pays more than the last."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "lastload",
+      "scene": "last_load",
+      "lines": [
+        "Five loads. One last truck.",
+        "I paid it off with zero coins left."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "Five",
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "scene": "win_screen",
+      "lines": [
+        "I beat Scrap King on my last two coins.",
+        "Best two coins I ever spent."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.3,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "scene": "arcade_row",
+      "lines": [
+        "It is free to play right now at Arcade Vault.",
+        "Scrap King. Bring your own two coins."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

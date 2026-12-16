@@ -58,6 +58,7 @@ const HILITE = {
   '1': '#65d7ff', 'GOD': '#65d7ff', 'ANGEL': '#ffd166', 'TEMPLE': '#ffd166', 'LETTER': '#ffd166',
   'NIGHT': '#65d7ff', 'SLEEP': '#65d7ff', 'SLEPT': '#65d7ff', 'SWORD': '#ff8a80', 'SAVED': '#ffd166',
   'SPARK': '#ffd166', 'MORNING': '#f0c9a0', 'PRAYED': '#ffd166', 'MESSAGE': '#ff8a80', 'WON': '#ffd166',
+  '500': '#ff6b5c', 'FLOOR': '#f1b84a', 'BOSS': '#ff6b5c', 'BOSS.': '#ff6b5c', 'TOWER': '#ff6b5c', 'VOICE': '#ffd166', 'LANGUAGE': '#ffd166', 'WORD': '#ffd166', 'WRONG': '#ff8a80', 'CLIMBER': '#65d7ff', 'UP': '#65d7ff', 'TOP': '#ffd166', 'GATE': '#65d7ff', 'STAIRS': '#65d7ff', 'DOOR': '#ffd166', 'BUILD': '#ff8a80', 'UNDERSTOOD': '#ff8a80', 'EASY': '#65d7ff', 'HALFWAY': '#65d7ff', 'SHAKE': '#ff8a80', 'ONE': '#65d7ff', 'WAY': '#65d7ff', 'DOWN': '#ffd166', 'CONFUSE': '#ffd166', 'THEIR': '#ffd166', 'LET': '#ffd166', 'US': '#ffd166', 'GO': '#ffd166',
 };
 
 function drawTopHud(c, project, t) {
@@ -74,17 +75,17 @@ function drawTopHud(c, project, t) {
   // mark: split shield with lightning
   c.fillStyle = '#0b1224'; rr(c, 0, 0, 62, 62, 14); c.fill();
   c.save(); rr(c, 0, 0, 62, 62, 14); c.clip();
-  c.fillStyle = '#2e7dff'; c.fillRect(0, 0, 31, 62);
-  c.fillStyle = '#ff4757'; c.fillRect(31, 0, 31, 62);
+  c.fillStyle = '#3df0ff'; c.fillRect(0, 0, 31, 62);
+  c.fillStyle = '#ff3c9c'; c.fillRect(31, 0, 31, 62);
   c.restore();
   c.strokeStyle = '#f1b84a'; c.lineWidth = 4; rr(c, 2, 2, 58, 58, 12); c.stroke();
   c.fillStyle = '#fff6dd';
   c.beginPath(); c.moveTo(36, 10); c.lineTo(21, 33); c.lineTo(32, 33); c.lineTo(26, 53); c.lineTo(44, 27); c.lineTo(33, 27); c.closePath(); c.fill();
   c.textAlign = 'left'; c.textBaseline = 'alphabetic';
   c.fillStyle = '#ffffff'; c.font = `400 42px ${DISPLAY}`;
-  c.fillText('MIND BATTLES', 80, 36);
+  c.fillText('BLITZSTUDIOS', 80, 36);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, `ARENA STORY  ·  ${String(project.episode || 'EPISODE 02').toUpperCase()}`, 82, 65, 2.6);
+  spaced(c, `FLOOR CLIMB  ·  ${String(project.episode || 'EPISODE 03').toUpperCase()}`, 82, 65, 2.6);
   c.restore();
 
   // beat counter pill
@@ -232,7 +233,7 @@ function drawCaption(c, project, t, beat, idx) {
   c.restore();
   // kicker
   c.fillStyle = '#f1b84a'; c.font = `800 21px ${SANS}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
-  spaced(c, `BEAT ${String(idx).padStart(2, '0')}  ·  MINDBATTLES ARENA`, x0 + 8, y0 + 40, 2.4);
+  spaced(c, `BEAT ${String(idx).padStart(2, '0')}  ·  BLITZSTUDIOS ARENA`, x0 + 8, y0 + 40, 2.4);
   // caption lines
   const capFont = `400 ${size}px ${DISPLAY}`;
   c.font = capFont;
@@ -285,7 +286,7 @@ function drawFooter(c, project, t) {
     x += w + gap;
   });
   c.fillStyle = '#e8eef9'; c.font = `800 21px ${SANS}`; c.textAlign = 'left';
-  spaced(c, `${String(project.episodeShort || 'EP 02')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '185K').toUpperCase()}  ·  MINDBATTLES`, x0, y - 20, 2.0);
+  spaced(c, `${String(project.episodeShort || 'EP 03')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '500').toUpperCase()}  ·  BLITZSTUDIOS`, x0, y - 20, 2.0);
   c.textAlign = 'right'; c.fillStyle = '#aebdd8';
   c.font = `700 21px ${SANS}`;
   c.fillText(`${Math.max(0, Math.min(total, t)).toFixed(1)}s / ${total.toFixed(1)}s`, x1, y - 20);
@@ -343,12 +344,6 @@ function drawReveal(c, project, t) {
   c.fillRect(56 + shift, 74, W - 112, 3);
   c.fillRect(56 - shift, H - 104, W - 112, 3);
 
-  // brand row
-  c.fillStyle = '#fff4d8'; c.font = `400 36px ${DISPLAY}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
-  c.fillText('MIND BATTLES', 56, 128);
-  c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, String(project.episode || 'Episode 02').toUpperCase(), 300, 124, 2.8);
-
   // verse reference (plain text only, no story name)
   c.textAlign = 'center';
   c.fillStyle = '#f1b84a'; c.font = `800 44px ${SANS}`;
@@ -376,9 +371,6 @@ function drawReveal(c, project, t) {
   c.fillStyle = '#65d7ff'; c.font = `400 114px ${DISPLAY}`;
   c.fillText(String(rv.questionLine2 || ''), W / 2, qy + 252);
 
-  // footer
-  c.fillStyle = '#93a7c8'; c.font = `800 20px ${SANS}`;
-  spaced(c, `MINDBATTLES  ·  ARENA STORY  ·  ${String(project.episode || 'Episode 02').toUpperCase()}`, W / 2, H - 146, 2.6, 'center');
   c.restore();
   c.textBaseline = 'alphabetic';
 }

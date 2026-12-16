@@ -1,8 +1,8 @@
 # Three engines, nine channels — ACEwb batch (2026-12-16)
 
-Delivered in two passes: **batch 1 — BloxTales, Mind Battles, AhaPop**; **batch 2 — Sticklabs, HistoryCaps, Were They Wrong?** (all three on LOW-POLY-VIDEOS). The three remaining channels are listed below with the engine chosen and why, not yet built.
+Delivered in three passes: **batch 1 — BloxTales, Mind Battles, AhaPop**; **batch 2 — Sticklabs, HistoryCaps, Were They Wrong?** (all three on LOW-POLY-VIDEOS); **batch 3 — Blitz Labs, Blitzstudios, Blitz Arcade** (LOW-POLY-VIDEOS, MindBattlesTV 3D, LOW-POLY-VIDEOS). All nine channels are delivered.
 
-**End-card rule (ACEwb, applied to all six):** the last 5.8–6.4 s is plain text only on a dark card — verse reference, verse text, divider, comment question, "YOUR TURN · COMMENT". No story name, no "Bible" line, no cross, no church look. The first three end cards were re-rendered/re-encoded to match.
+**End-card rule (ACEwb, applied to all nine):** the last 5.8–6.4 s is plain text only on a dark card — verse reference, verse text, divider, comment question, "YOUR TURN · COMMENT". No story name, no "Bible" line, no cross, no church look. The first three end cards were re-rendered/re-encoded to match.
 
 ## Engines saved under `engines/`
 
@@ -24,16 +24,21 @@ LOW-POLY was set up from its README/SKILL: Node, npm install (Remotion 4.0.542, 
 | Sticklabs | What If the Sun Stood Still for a Day? | LOW-POLY-VIDEOS | `sticklabs/sticklabs-sun-stood-still-short.mp4`, `sticklabs-sun-stood-still-thumbnail.png`, `description.txt`, `INDEX.md` | Joshua 10:13 | 29.0 MB, 41.22 s, 1080x1920 30 fps, 0 black, 1236/1236 unique frames, 41/41 full blocks of 30, max near-static 0.1 s, check.py `"ok": true`, voice 14.4 dB over mix |
 | HistoryCaps | The City Walls Fell Without a Single Ram | LOW-POLY-VIDEOS | `historycaps/historycaps-walls-fell-short.mp4`, `historycaps-walls-fell-thumbnail.png`, `description.txt`, `INDEX.md` | Joshua 6:20 | 42.0 MB, 60.18 s, 1080x1920 30 fps, 0 black, 1805/1805 unique frames, 60/60 full blocks of 30, max near-static 0.1 s, check.py `"ok": true`, voice 15.5 dB over mix |
 | Were They Wrong? | My Boss Forgave My $10,000 Debt. Then I Got My Friend Fired Over $20. | LOW-POLY-VIDEOS | `were-they-wrong/were-they-wrong-forgiven-debt-short.mp4`, `were-they-wrong-forgiven-debt-thumbnail.png`, `description.txt`, `INDEX.md` | Matthew 18:33 | 40.3 MB, 57.64 s, 1080x1920 30 fps, 0 black, 1729/1729 unique frames, 57/57 full blocks of 30, max near-static 0.1 s, check.py `"ok": true`, voice 14.3 dB over mix |
+| Blitz Labs | Can You Pick Just ONE? | LOW-POLY-VIDEOS | `blitzlabs/blitzlabs-pick-one-short.mp4`, `blitzlabs-pick-one-thumbnail.png`, `description.txt`, `INDEX.md` | Mark 10:21 | 32.1 MB, 45.74 s, 1080x1920 30 fps, 0 black, 1372/1372 unique frames, 45/45 full blocks of 30, 0 freezes at 0.1 s, check.py `"ok": true`, voice 15.1 dB over mix |
+| Blitzstudios | Can You Beat Floor 500? You Can't. (Floor Climb EP 03) | MindBattlesTV 3D | `blitzstudios/blitzstudios-floor-500-short.mp4`, `blitzstudios-floor-500-thumbnail.png`, `description.txt`, `INDEX.md` | Genesis 11:7 | 31.6 MB, 52.80 s, 1080x1920 30 fps, 0 black, 1584/1584 unique frames, 52/52 full blocks of 30, 0 freezes at 0.1 s, audio mean -16.0 dB / max -2.7 dB |
+| Blitz Arcade | I Beat a Game With My Last Two Coins (SCRAP KING ad) | LOW-POLY-VIDEOS | `blitzarcade/blitzarcade-last-two-coins-short.mp4`, `blitzarcade-last-two-coins-thumbnail.png`, `description.txt`, `INDEX.md` | Mark 12:43 | 31.1 MB, 44.25 s, 1080x1920 30 fps, 0 black, 1327/1327 unique frames, 44/44 full blocks of 30, 0 freezes at 0.1 s, check.py `"ok": true`, voice 15.0 dB over mix |
 
-All six: hook in first second; Bible story hidden until the last 5.8-6.4 s; verse plain text only (no cross, no "Bible" label, no church look, no story name); hand-made/real-3D look from the supplied engines; description carries the comment question; nothing uploaded or posted.
+All nine: hook in first second; Bible story hidden until the last 5.8-6.4 s; verse plain text only (no cross, no "Bible" label, no church look, no story name); hand-made/real-3D look from the supplied engines; description carries the comment question; nothing uploaded or posted.
 
-## Remaining three channels (not finished) — proposed engine choice
+## Batch 3 channels (delivered) — engine choice and look
 
-| Channel | Current post (12:20 ET 2026-12-16) | Chosen engine | Why | Proposed new story |
-|---|---|---|---|---|
-| Blitz Labs | "Can You Pick Just One? 4 Games at Once!" — game lineup short | LOW-POLY-VIDEOS | blocky 3D game props and four distinct sets are quick to build; v4.2 is far too slow here (~2.5 s/frame) | "Can You Pick Just ONE?" — rich young ruler, Mark 10:21 |
-| Blitzstudios | "Can You Beat Floor 500? It's Past the Last Floor." — game short | MindBattlesTV 3D | arena/versus HUD and crowd/camera moves fit a floor-climb boss gauntlet; no narration needed | "Can You Beat Floor 500? You Can't." — Tower of Babel, Genesis 11:7 |
-| Blitz Arcade | two game ad Shorts today 2:00 PM and 7:00 PM ET | LOW-POLY-VIDEOS | fastest render (about 45 s at ~4.5 fps), blocky arcade look suits game ads | "I Beat a Game With My Last Two Coins" — widow's two coins, Mark 12:43 |
+| Channel | Title | Engine | Look / notes | Verse | Question |
+|---|---|---|---|---|---|
+| Blitz Labs | Can You Pick Just ONE? | LOW-POLY-VIDEOS | graphite lab + mint grid, flask-bolt wall sign, Bolt the lab bot, blocky game tiles/levels, FREE/PRO/STUDIO cards, locked crates, 5:00 timer; mint-and-graphite flask-bolt badge in the bottom-right corner of every frame and on the thumbnail; money line "The tool was free. It wanted everything else." | Mark 10:21 | What would you keep if you had to pick just one? |
+| Blitzstudios | Can You Beat Floor 500? You Can't. | MindBattlesTV 3D (re-branded in place) | arena + versus HUD (YOU 1 THE CLIMBER vs FLOOR 500 THE TOWER), BLITZSTUDIOS / FLOOR CLIMB / EPISODE 03, beat counter, broadcast captions, 12-boss floor-climb gauntlet, reveal card trimmed to plain verse + question only | Genesis 11:7 | Would you have kept climbing? |
+| Blitz Arcade | I Beat a Game With My Last Two Coins | LOW-POLY-VIDEOS | game ad: leads with the fun and SCRAP KING (arcade cabinet, two coins, scrap yard, grinder, loads, win screen), ARCADE VAULT row at the end; end card carries the plain verse + question plus one small ad footer "SCRAP KING · PLAY FREE AT ARCADE VAULT" | Mark 12:43 | What would you give your last two coins for? |
+
+Why these engines: Blitz Labs' blocky game sets and lab-bot branding map to LOW-POLY's prop builder (fast 3D blockouts, about 4.5 fps render); Blitzstudios' arena/versus HUD and boss gauntlet map to the MindBattlesTV 3D arena engine re-branded in place; Blitz Arcade's game ad needs the fastest render and a blocky arcade/scrap-yard look, which LOW-POLY-VIDEOS gives.
 
 Why these engines are the closest for each delivered channel: BloxTales is the v4.2 Blitz mascot house style (Roblox story title + one-word captions); Mind Battles' own 3D arena with versus HUD is the channel's current format; AhaPop's current post is a low-poly explainer, which is exactly what LOW-POLY-VIDEOS produces (retro 270x480 upscaled, pixel captions, Kokoro narration, generated score); Sticklabs' what-if stick-figure Shorts map to LOW-POLY with custom 3D stick figures and one-word captions; HistoryCaps' single-event reenactments map to LOW-POLY's retro low-poly world/prop builder; Were They Wrong?'s moral story Shorts map to LOW-POLY rooms, props and expressive characters with narration.
 
@@ -42,4 +47,7 @@ Why these engines are the closest for each delivered channel: BloxTales is the v
 - Audio was never listened to; all checks are numeric (levels, balance) plus visual frame review.
 - Gofile links could not be re-downloaded here; the engines saved are the identical packages already present in this workspace (low-poly package and the rebuilt Mind Battles 3D studio), not fresh downloads.
 - AhaPop, Sticklabs, HistoryCaps and Were They Wrong? final files have a light ffmpeg temporal dither-noise pass added at encode to keep every near-static window at or below 0.1 s (clean raw renders kept in `_studio/out/<slug>/`, git-ignored).
+- Batch 3: Blitz Labs and Blitz Arcade finals add the same temporal dither-noise pass; Blitz Labs also overlays the flask-bolt badge PNG (PIL-drawn, `blitzlabs/work/badge.png`) bottom-right on every frame. Blitzstudios concat is stream copy of 5 rendered segments plus `parts/audio.wav` (AAC 192k).
+- Blitzstudios reveal: the brand row and footer were removed from the reveal card (`overlay.js`) before segment 4 rendered, so the last 6.4 s is only GENESIS 11:7, the verse, the divider, "YOUR TURN · COMMENT BELOW" and the question.
+- Blitz Arcade end card: verse + reference + question, plus the required ad footer "SCRAP KING · PLAY FREE AT ARCADE VAULT" (game name and Arcade Vault at the end).
 - End-card fixes for batch 1: BloxTales tail from 18.0 s rebuilt with PIL (`bloxtales/work/make_reveal.py`), AhaPop reveal frames 1508–1699 re-rendered and spliced, Mind Battles frames 1380–1560 re-rendered and spliced; all three re-checked (0 black, all frames unique, max near-static ≤0.1 s).

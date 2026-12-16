@@ -373,11 +373,11 @@ export function buildArena(scene) {
     S.add(m);
     return m;
   };
-  const bannerLeft = makeBanner(2.32, 12.5, 'HEZ', 'left', '#6fd9ff', '#f1b84a');
-  const bannerRight = makeBanner(0.42, 12.5, '185K', 'right', '#ff6a5c', '#f1b84a');
+  const bannerLeft = makeBanner(2.32, 12.5, 'YOU', 'left', '#6fd9ff', '#f1b84a');
+  const bannerRight = makeBanner(0.42, 12.5, '500', 'right', '#ff6a5c', '#f1b84a');
   // blue and red pennants hanging in front of wall on both sides
   const pennantBlue = makeBanner(1.95, 12.1, '1', 'left', '#6fd9ff', '#f1b84a');
-  const pennantRed = makeBanner(0.05, 12.1, '185K', 'right', '#ff6a5c', '#f1b84a');
+  const pennantRed = makeBanner(0.05, 12.1, '500', 'right', '#ff6a5c', '#f1b84a');
 
   // brazier flames (animated)
   const flames = [];

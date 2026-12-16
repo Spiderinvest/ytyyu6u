@@ -1,0 +1,181 @@
+{
+ "slug": "last-two-coins",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1327,
+ "seconds": 44.23,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "arcade_cabinet",
+   "from": 0,
+   "to": 138,
+   "params": {}
+  },
+  {
+   "id": "coins",
+   "scene": "coin_slot",
+   "from": 138,
+   "to": 291,
+   "params": {}
+  },
+  {
+   "id": "yard",
+   "scene": "scrap_yard",
+   "from": 291,
+   "to": 461,
+   "params": {}
+  },
+  {
+   "id": "load1",
+   "scene": "grinder",
+   "from": 461,
+   "to": 591,
+   "params": {}
+  },
+  {
+   "id": "combo",
+   "scene": "combo",
+   "from": 591,
+   "to": 739,
+   "params": {}
+  },
+  {
+   "id": "lastload",
+   "scene": "last_load",
+   "from": 739,
+   "to": 859,
+   "params": {}
+  },
+  {
+   "id": "win",
+   "scene": "win_screen",
+   "from": 859,
+   "to": 988,
+   "params": {}
+  },
+  {
+   "id": "play",
+   "scene": "arcade_row",
+   "from": 988,
+   "to": 1135,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1135,
+   "to": 1327,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 69,
+   "text": "I beat a game with my last two coins.",
+   "kind": "phrase"
+  },
+  {
+   "from": 69,
+   "to": 133,
+   "text": "Two coins. One game. No continues.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 138,
+   "text": "MY LAST TWO COINS",
+   "kind": "title"
+  },
+  {
+   "from": 143,
+   "to": 244,
+   "text": "Two coins left in my pocket. One cabinet in the corner.",
+   "kind": "phrase"
+  },
+  {
+   "from": 244,
+   "to": 286,
+   "text": "I dropped them both in.",
+   "kind": "phrase"
+  },
+  {
+   "from": 296,
+   "to": 374,
+   "text": "The game is Scrap King. You run a scrap yard.",
+   "kind": "phrase"
+  },
+  {
+   "from": 374,
+   "to": 456,
+   "text": "Join two parts, feed the grinder, pay off the truck.",
+   "kind": "phrase"
+  },
+  {
+   "from": 466,
+   "to": 527,
+   "text": "Motor plus belt makes ninety bucks.",
+   "kind": "phrase"
+  },
+  {
+   "from": 527,
+   "to": 586,
+   "text": "Load one paid. The truck rolls in.",
+   "kind": "phrase"
+  },
+  {
+   "from": 596,
+   "to": 677,
+   "text": "Then it gets fast. Fan, stove, clock, furnace.",
+   "kind": "phrase"
+  },
+  {
+   "from": 677,
+   "to": 734,
+   "text": "Every load pays more than the last.",
+   "kind": "phrase"
+  },
+  {
+   "from": 744,
+   "to": 794,
+   "text": "Five loads. One last truck.",
+   "kind": "phrase"
+  },
+  {
+   "from": 794,
+   "to": 855,
+   "text": "I paid it off with zero coins left.",
+   "kind": "phrase"
+  },
+  {
+   "from": 864,
+   "to": 933,
+   "text": "I beat Scrap King on my last two coins.",
+   "kind": "phrase"
+  },
+  {
+   "from": 933,
+   "to": 983,
+   "text": "Best two coins I ever spent.",
+   "kind": "phrase"
+  },
+  {
+   "from": 993,
+   "to": 1069,
+   "text": "It is free to play right now at Arcade Vault.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1069,
+   "to": 1131,
+   "text": "Scrap King. Bring your own two coins.",
+   "kind": "phrase"
+  }
+ ]
+}
