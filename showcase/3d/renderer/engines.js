@@ -55,9 +55,10 @@ export function createEngineScene(channelId, engineId, seed, opts = {}) {
   if (!ch) throw new Error(`Unknown channel: ${channelId}`);
   const engine = getEngine(channelId, engineId);
   if (!engine) throw new Error(`Unknown engine: ${engineId} (only Roblox Shorts Engine and Low-Poly Videos are allowed)`);
+  const sceneOpts = { ...opts, channelId };
   const built = engine.kind === 'roblox-real'
-    ? createRealRobloxScene({ engine, seed, opts })
-    : createRealLowPolyScene({ engine, seed, opts });
+    ? createRealRobloxScene({ engine, seed, opts: sceneOpts })
+    : createRealLowPolyScene({ engine, seed, opts: sceneOpts });
   return {
     ...built,
     engine: engine.id,

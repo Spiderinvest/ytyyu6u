@@ -146,8 +146,8 @@ function drawLivingLight(ctx, tSec) {
   for (let i = 0; i < cols; i++) {
     const x0 = edge(i), x1 = edge(i + 1);
     const x = (x0 + x1) / 2;
-    const wave = 0.5 + 0.5 * Math.sin(x * (Math.PI * 4 / W) - tSec * 2.4);
-    const a = 0.004 + 0.036 * wave;
+    const wave = 0.5 + 0.5 * Math.sin(x * (Math.PI * 4 / W) - tSec * 3.1);
+    const a = 0.006 + 0.048 * wave;
     ctx.fillStyle = `rgba(255,255,255,${a.toFixed(4)})`;
     ctx.fillRect(x0, 0, x1 - x0, H);
   }
@@ -384,7 +384,7 @@ function drawRewatchDetail(ctx, theme, kit, tSec, duration) {
   const label = first ? 'PLANTED DETAIL · REMEMBER THIS' : 'PAYOFF · LAST 3 SECONDS';
   const text = first ? d.name : d.payoff;
   const x = 42, w = W - 84;
-  const y = first ? H * 0.43 : H * 0.235;
+  const y = first ? H * 0.43 : H * 0.14;
   const small = text.length > 52;
   ctx.font = `800 ${small ? 20 : 24}px ${SANS}`;
   let lines = wrapLines(ctx, text, w - 110);
@@ -484,13 +484,42 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
   } else if (kit) {
     bodyTop = titleY + 132;
   }
+  if (kit && kit.reveal) {
+    // Hidden-reveal rule: the story name and verse are shown only in the last seconds.
+    const rv = kit.reveal;
+    const revealY = bodyTop - (kit.outro ? 28 : 20);
+    ctx.textAlign = 'center';
+    ctx.font = `800 14px ${SANS}`;
+    ctx.fillStyle = theme.accent;
+    drawSpaced(ctx, 'THE REVEAL', W / 2, revealY, 2.2, 'center');
+    let storySize = 25;
+    ctx.font = `700 ${storySize}px ${SANS}`;
+    let storyLines = wrapLines(ctx, rv.story, W - 130);
+    while ((storyLines.length > 2 || storyLines.some((l) => ctx.measureText(l).width > W - 130)) && storySize > 19) {
+      storySize -= 1;
+      ctx.font = `700 ${storySize}px ${SANS}`;
+      storyLines = wrapLines(ctx, rv.story, W - 130);
+    }
+    ctx.fillStyle = theme.endText;
+    storyLines.forEach((line, i) => ctx.fillText(line, W / 2, revealY + 31 + i * 27));
+    const lastStoryY = revealY + 31 + (storyLines.length - 1) * 27;
+    let vy = lastStoryY + 31;
+    ctx.font = `700 18px ${SANS}`;
+    ctx.fillStyle = theme.accent;
+    ctx.fillText(rv.verse, W / 2, vy, W - 90);
+    if (rv.verse2) {
+      vy += 23;
+      ctx.fillText(rv.verse2, W / 2, vy, W - 90);
+    }
+    bodyTop = vy + 60;
+  }
   if (kit) {
     ctx.font = `800 14px ${SANS}`;
     ctx.fillStyle = theme.accent;
     ctx.textAlign = 'center';
     drawSpaced(ctx, 'YOUR TURN · COMMENT BELOW', W / 2, bodyTop - 34, 2.0, 'center');
   }
-  const clean = (kit && kit.endQuestion) || endCardLine(story);
+  const clean = (kit && ((kit.reveal && kit.reveal.question) || kit.endQuestion)) || endCardLine(story);
   let bodySize = 34;
   ctx.font = `700 ${bodySize}px ${SANS}`;
   let lines = wrapLines(ctx, clean, W - 150);
@@ -511,13 +540,93 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
   ctx.globalAlpha = 1;
 }
 
+// Clean short end: no channel wordmark, no cut number and no branded end card. In the last
+// seconds it names the Bible story and verse, then ends on the comment question.
+function drawCleanReveal(ctx, theme, kit, tSec, endAtSec) {
+  const rv = kit.reveal;
+  const a = smooth(endAtSec, endAtSec + 0.25, tSec);
+  const es = Math.max(0, tSec - endAtSec);
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.fillStyle = theme.endScrim;
+  ctx.fillRect(0, 0, W, H);
+  const bandX = ((es * 360) % (W + 520)) - 260;
+  const band = ctx.createLinearGradient(bandX - 180, 0, bandX + 180, 0);
+  band.addColorStop(0, 'rgba(255,255,255,0)');
+  band.addColorStop(0.5, theme.accent);
+  band.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.save();
+  ctx.globalAlpha = a * 0.16;
+  ctx.fillStyle = band;
+  ctx.fillRect(0, 70, W, H - 180);
+  ctx.restore();
+  ctx.fillStyle = theme.accent;
+  ctx.globalAlpha = a * 0.9;
+  const shift = Math.sin(es * 1.45) * 22;
+  ctx.fillRect(56 + shift, 94, W - 112, 3);
+  ctx.fillRect(56 - shift, H - 128, W - 112, 3);
+  ctx.globalAlpha = a;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'alphabetic';
+  let y = 505;
+  ctx.font = `800 15px ${SANS}`;
+  ctx.fillStyle = theme.accent;
+  drawSpaced(ctx, 'THE REVEAL', W / 2, y, 2.6, 'center');
+  y += 62;
+  let stSize = 60;
+  ctx.font = `400 ${stSize}px ${CONDENSED}`;
+  let stLines = wrapLines(ctx, rv.story, W - 110);
+  while ((stLines.length > 3 || stLines.some((l) => ctx.measureText(l).width > W - 110)) && stSize > 36) {
+    stSize -= 4;
+    ctx.font = `400 ${stSize}px ${CONDENSED}`;
+    stLines = wrapLines(ctx, rv.story, W - 110);
+  }
+  const stLH = Math.round(stSize * 1.06);
+  ctx.fillStyle = theme.endText;
+  stLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * stLH));
+  y += (stLines.length - 1) * stLH + 46;
+  ctx.font = `700 24px ${SANS}`;
+  ctx.fillStyle = theme.accent;
+  const vLines = wrapLines(ctx, rv.verse, W - 110);
+  vLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 31));
+  y += (vLines.length - 1) * 31;
+  if (rv.verse2) {
+    y += 32;
+    const v2 = wrapLines(ctx, rv.verse2, W - 110);
+    v2.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 29));
+    y += (v2.length - 1) * 29;
+  }
+  y += 46;
+  const barW = 80 + Math.sin(es * 2.4) * 24;
+  ctx.fillStyle = theme.accent;
+  ctx.fillRect(W / 2 - barW / 2, y - 18, barW, 5);
+  y += 20;
+  ctx.font = `800 14px ${SANS}`;
+  ctx.fillStyle = theme.accent;
+  drawSpaced(ctx, 'YOUR TURN · COMMENT BELOW', W / 2, y, 2.0, 'center');
+  y += 46;
+  let qSize = 33;
+  const q = rv.question || kit.endQuestion || '';
+  ctx.font = `700 ${qSize}px ${SANS}`;
+  let qLines = wrapLines(ctx, q, W - 130);
+  while (qLines.length > 4 && qSize > 24) {
+    qSize -= 2;
+    ctx.font = `700 ${qSize}px ${SANS}`;
+    qLines = wrapLines(ctx, q, W - 130);
+  }
+  const qLH = Math.round(qSize * 1.32);
+  ctx.fillStyle = theme.endText;
+  qLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * qLH));
+  ctx.restore();
+}
+
 export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, clean = false }) {
   const kit = CHANNEL_KIT[channelId] || null;
   // All overlay timings are in seconds, so a 2-3 minute Auto clip fades just as fast as a short one.
   const tSec = clamp(t, 0, duration);
   const u = tSec / duration;
   // The end card always lands at the end: about 12% of the clip, kept between 0.7 s and 3.2 s.
-  const endCardSec = clamp(duration * 0.12, 0.7, 3.2);
+  const endCardSec = clamp(duration * 0.12, 0.7, 4.2);
   const endAtSec = duration - endCardSec;
   ctx.save();
   // Draw in a fixed 720x1280 space and scale up to the canvas, so the same overlay works on the
@@ -536,6 +645,13 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, cl
 
   if (!clean && tSec >= endAtSec) {
     drawEndCard(ctx, theme, story, tSec, endAtSec, kit);
+    drawRewatchDetail(ctx, theme, kit, tSec, duration);
+    drawLivingLight(ctx, tSec);
+    ctx.restore();
+    return;
+  }
+  if (clean && kit && kit.reveal && tSec >= endAtSec) {
+    drawCleanReveal(ctx, theme, kit, tSec, endAtSec);
     drawRewatchDetail(ctx, theme, kit, tSec, duration);
     drawLivingLight(ctx, tSec);
     ctx.restore();

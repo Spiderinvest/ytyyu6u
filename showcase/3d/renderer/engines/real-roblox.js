@@ -35,6 +35,10 @@ const SCENE_SET = {
   house: 'house',
   road: 'road',
   stage: 'stage',
+  'bible-oldtown': 'bible-oldtown',
+  'bible-well': 'bible-well',
+  'bible-caravan': 'bible-caravan',
+  'bible-home': 'bible-home',
 };
 
 // ---------------------------------------------------------------- spec -> engine parts
@@ -146,6 +150,30 @@ function livingExposure(t) {
 export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   const scene = new T.Scene();
   const camera = new T.PerspectiveCamera(48, 9 / 16, 0.1, 2200);
+  // BloxTales tells its stories through the player's eyes: an eye-height POV camera with a
+  // small blocky forearm holding the gold bell in the bottom-right corner. The protagonist
+  // rig is hidden in first-person mode, so the viewer is the player.
+  const firstPerson = opts.channelId === 'bloxtales' || opts.firstPerson === true;
+  if (firstPerson) {
+    scene.add(camera);
+    const vm = new T.Group();
+    const addVm = (geo, color, pos, rot) => {
+      const m = new T.Mesh(geo, mat(color, 0.6));
+      m.position.set(...pos);
+      if (rot) m.rotation.set(...rot);
+      m.castShadow = false;
+      m.receiveShadow = false;
+      m.frustumCulled = false;
+      vm.add(m);
+      return m;
+    };
+    addVm(new T.BoxGeometry(0.15, 0.5, 0.17), '#2f5d9e', [0.27, -0.62, -0.86], [0.3, 0, -0.52]);
+    addVm(new T.BoxGeometry(0.115, 0.42, 0.13), '#e7b18f', [0.17, -0.35, -0.93], [0.25, 0, -0.42]);
+    const bell = addVm(new T.SphereGeometry(0.06, 12, 10), '#f2c230', [0.09, -0.255, -0.84]);
+    bell.scale.set(1, 1.08, 1);
+    addVm(new T.BoxGeometry(0.075, 0.024, 0.075), '#d8433b', [0.09, -0.195, -0.84]);
+    camera.add(vm);
+  }
 
   const w = world({ kind: 'suburb', theme: 'sunny', seed: 11 });
   scene.add(w.root);
@@ -178,7 +206,8 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   // trees, sky and ground, so the extra suburb behind and around them is never needed and its
   // merged background mesh is drawn on every frame (about a third of the Roblox render time).
   for (const o of [...w.root.children]) {
-    if (!o.isGroup || o.isLight || o.userData?.sky || o.userData?.env) continue;
+    if (o.isLight || o.userData?.sky || o.userData?.env) continue;
+    if (!firstPerson && !o.isGroup) continue;
     o.visible = false;
   }
 
@@ -216,6 +245,128 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     const car = vehicle('hatch', color);
     g.add(car);
     return car;
+  }
+
+  // ---------------------------------------------------------------- old-land sets for BloxTales Bible stories
+  function bibleGround(g, col = '#d9b373', w = 84, d = 74, z = -6) {
+    box(g, w, 0.12, d, col, 0, 0.06, z);
+    for (let i = 0; i < 22; i++) {
+      const x = ((i * 37) % 61) - 30;
+      const zz = ((i * 53) % 50) - 27;
+      const m = new T.Mesh(new T.SphereGeometry(0.3 + (i % 3) * 0.2, 8, 6), mat(i % 2 ? '#c49a5e' : '#bda77f', 0.95));
+      m.position.set(x, 0.2, zz);
+      m.scale.y = 0.45;
+      m.castShadow = true;
+      g.add(m);
+    }
+  }
+  function bibleFig(g, x, z, ry, top, pants, hair = '#2f2118') {
+    const c = Classic({ name: 'kin', top: { kind: 'tee', color: top, print: 'none', inner: top }, pants: { kind: 'plain', color: pants }, hair: { style: 'short', color: hair }, face: 'neutral', seed: 21 + Math.round(Math.abs(x * 3 + z * 5)), scale: 1.0 });
+    c.root.position.set(x, 0, z);
+    c.root.rotation.y = ry;
+    c.root.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+    g.add(c.root);
+    return c;
+  }
+  function bibleTree(g, x, z, s = 1) {
+    box(g, 0.7 * s, 7.2 * s, 0.7 * s, '#8a6238', x, 3.6 * s, z);
+    for (let i = 0; i < 7; i++) {
+      const a = (i / 7) * Math.PI * 2;
+      const leaf = box(g, 4.4 * s, 0.45 * s, 0.9 * s, i % 2 ? '#4c8f45' : '#3f7d3c', x + Math.cos(a) * 2.2 * s, 7.6 * s, z + Math.sin(a) * 2.2 * s);
+      leaf.rotation.y = -a;
+      leaf.rotation.z = 0.28;
+    }
+  }
+  function stripeCoat(g, x, y, z, ry = 0, scale = 1) {
+    const c = new T.Group();
+    c.position.set(x, y, z);
+    c.rotation.y = ry;
+    c.scale.setScalar(scale);
+    g.add(c);
+    const cols = ['#e8452c', '#f2c230', '#2f7de8', '#f4f1e8', '#7d5bd6', '#e8452c', '#f2c230', '#2f7de8'];
+    for (let i = 0; i < cols.length; i++) box(c, 3.4, 0.62, 0.28, cols[i], 0, 2.6 - i * 0.62, 0);
+    box(c, 1.1, 2.2, 0.3, '#e8452c', -2.1, 2.0, 0);
+    box(c, 1.1, 2.2, 0.3, '#2f7de8', 2.1, 2.0, 0);
+    const stain = new T.Mesh(new T.SphereGeometry(0.62, 10, 8), mat('#7d1f1a', 0.85));
+    stain.position.set(0.7, 0.7, 0.22);
+    stain.scale.set(1.1, 1.4, 0.35);
+    c.add(stain);
+    box(c, 0.16, 0.9, 0.08, '#d8322c', 0, 2.6, 0.24);
+    const bell = new T.Mesh(new T.SphereGeometry(0.22, 12, 8), mat('#f2c230', 0.35));
+    bell.position.set(0, 2.05, 0.34);
+    c.add(bell);
+    return c;
+  }
+  function camel(g, x, z, ry = 0, s = 1) {
+    const c = new T.Group();
+    c.position.set(x, 0, z);
+    c.rotation.y = ry;
+    c.scale.setScalar(s);
+    g.add(c);
+    const hide = '#b98346';
+    const dark = '#8a5f33';
+    box(c, 3.8, 1.1, 1.35, hide, 0, 2.5, 0);
+    for (const dz of [-0.32, 0.28]) {
+      const hump = new T.Mesh(new T.SphereGeometry(0.62, 10, 8), mat(hide, 0.85));
+      hump.position.set(0, 3.25, dz);
+      hump.scale.set(1.25, 1, 1);
+      hump.castShadow = true;
+      c.add(hump);
+    }
+    box(c, 0.62, 2.2, 0.62, hide, 1.95, 3.3, 0);
+    box(c, 1.25, 0.62, 0.58, hide, 2.5, 4.35, 0);
+    box(c, 0.32, 0.22, 0.72, dark, 2.58, 4.52, 0.22);
+    for (const [sx, sz] of [[-1, -1], [-1, 1], [1, -1], [1, 1]]) box(c, 0.34, 2.1, 0.34, dark, sx * 1.35, 1.05, sz * 0.45);
+    box(c, 1.7, 0.16, 1.7, '#d8322c', -0.2, 3.02, 0);
+    box(c, 1.2, 0.55, 0.5, '#f2c230', -0.2, 2.96, 0.78);
+    return c;
+  }
+  function stoneWell(g, x, z) {
+    const wg = new T.Group();
+    wg.position.set(x, 0, z);
+    g.add(wg);
+    const ring = new T.Mesh(new T.CylinderGeometry(2.1, 2.2, 2.2, 18, 1, true), mat('#9d978b', 0.95));
+    ring.position.y = 1.1;
+    ring.castShadow = true;
+    wg.add(ring);
+    const inner = new T.Mesh(new T.CylinderGeometry(1.72, 1.72, 0.15, 18), mat('#2a2925', 0.9));
+    inner.position.y = 1.95;
+    wg.add(inner);
+    const water = new T.Mesh(new T.CylinderGeometry(1.45, 1.45, 0.08, 16), mat('#3d6d86', 0.3));
+    water.position.y = 0.35;
+    wg.add(water);
+    for (const sx of [-1.9, 1.9]) box(wg, 0.32, 4.6, 0.32, '#6b4a2c', sx, 4.2, 0);
+    box(wg, 4.4, 0.3, 0.34, '#6b4a2c', 0, 6.3, 0);
+    const rope = new T.Mesh(new T.CylinderGeometry(0.06, 0.06, 3.2, 8), mat('#d9c08a', 0.9));
+    rope.position.set(0, 4.7, 0);
+    wg.add(rope);
+    box(wg, 0.9, 0.8, 0.9, '#7a5431', 0, 3.05, 0);
+    const roof = new T.Mesh(new T.ConeGeometry(3.4, 1.7, 4), mat('#8f5a3c', 0.85));
+    roof.rotation.y = Math.PI / 4;
+    roof.position.y = 7.4;
+    roof.castShadow = true;
+    wg.add(roof);
+    for (const sx of [-0.45, 0.45]) {
+      const rail = box(wg, 0.16, 4.2, 0.16, '#8a6238', 2.8 + sx, 2.0, 1.1);
+      rail.rotation.z = -0.36;
+    }
+    for (let i = 0; i < 5; i++) {
+      const rung = box(wg, 0.95, 0.14, 0.16, '#a57a46', 2.2 + i * 0.26, 0.5 + i * 0.72, 1.15);
+      rung.rotation.z = -0.36;
+    }
+    return wg;
+  }
+  function tent(g, x, z, ry = 0, col = '#d8c7a4', stripe = '#b45d3c') {
+    const t = new T.Group();
+    t.position.set(x, 0, z);
+    t.rotation.y = ry;
+    g.add(t);
+    for (const sx of [-2.4, 2.4]) box(t, 0.24, 4.4, 0.24, '#6b4a2c', sx, 2.2, 0);
+    box(t, 5.4, 0.2, 0.2, '#6b4a2c', 0, 4.35, 0);
+    const canvas1 = box(t, 6.0, 0.14, 5.4, col, 0, 3.9, -2.4);
+    canvas1.rotation.x = 0.55;
+    box(t, 6.0, 0.14, 1.1, stripe, 0, 3.85, 0.2);
+    box(t, 0.22, 3.2, 0.22, '#6b4a2c', 0, 1.6, -4.6);
   }
 
   // ================================================================ sets (static + cast)
@@ -449,6 +600,90 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     const narrator = Classic({ name: 'narrator', top: { kind: 'jacket', color: '#2f5d9e', print: 'none', inner: '#f4f1e8' }, pants: { kind: 'jeans' }, hair: { style: 'messy', color: '#3a2620' }, face: 'neutral', seed: 5, scale: 1.0 });
     g.add(narrator.root);
     return { narrator };
+  });
+
+  // ================================================================ BloxTales old-land sets
+  // OLD TOWN at (216, 0): the boy's home, the striped coat, the well in the square.
+  makeSet('bible-oldtown', 216, 0, (g) => {
+    bibleGround(g, '#d6ad70', 84, 74, -6);
+    g.add(house(-11.5, -8.5, { w: 10.5, h: 5.2, d: 8.5, wall: '#d8b182', roof: '#8d5438', turn: 0.22 }));
+    g.add(house(11.5, -9.5, { w: 10, h: 5.0, d: 8.5, wall: '#cf9c6d', roof: '#774331', turn: -0.2 }));
+    g.add(house(-12.5, 7.5, { w: 9.5, h: 4.8, d: 8, wall: '#e2c091', roof: '#9a6040', turn: 2.7 }));
+    tent(g, 12.5, 6.5, -2.4, '#e8d9ba', '#2f7de8');
+    bibleTree(g, -8.2, -4.2, 1.05);
+    bibleTree(g, 8.8, -4.5, 1.0);
+    bibleTree(g, 10.2, 9.0, 0.95);
+    stoneWell(g, 0, -5.2);
+    for (let i = 0; i < 4; i++) {
+      const jar = new T.Mesh(new T.SphereGeometry(0.55, 12, 8), mat(i % 2 ? '#b56b3c' : '#c98a4e', 0.75));
+      jar.position.set(-6.2 + i * 1.15, 0.55, 2.4);
+      jar.scale.y = 1.15;
+      jar.castShadow = true;
+      g.add(jar);
+    }
+    box(g, 1.7, 0.5, 1.1, '#8a6238', 5.4, 0.35, 1.8);
+    bibleFig(g, -4.6, -2.4, 0.35, '#2f7de8', '#5a4030');
+    bibleFig(g, 4.8, -2.2, -0.35, '#c96a3b', '#6b4a2f');
+    bibleFig(g, -3.9, -4.4, 0.25, '#7d5bd6', '#4f3b2c');
+  });
+
+  // THE WELL at (216, 72): the brothers count coins while the boy hangs in the well.
+  makeSet('bible-well', 216, 72, (g) => {
+    bibleGround(g, '#d2a86a', 84, 74, -6);
+    stoneWell(g, 0, -3.6);
+    tent(g, -10, -9, 0.3, '#e4d2b0', '#b45d3c');
+    tent(g, 10.5, -8.5, -0.3, '#dccaa6', '#2f7de8');
+    bibleTree(g, -8.5, -2, 1.0);
+    bibleTree(g, 9.0, -1.5, 1.0);
+    box(g, 1.6, 0.08, 1.2, '#e8d9ba', 4.2, 0.16, 1.6);
+    for (let i = 0; i < 6; i++) {
+      const coin = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.06, 10), mat('#f2c230', 0.3));
+      coin.position.set(3.6 + (i % 3) * 0.5, 0.24, 1.3 + Math.floor(i / 3) * 0.45);
+      g.add(coin);
+    }
+    bibleFig(g, -4.8, -1.8, 0.5, '#c96a3b', '#6b4a2f');
+    bibleFig(g, 4.8, -1.2, -0.45, '#7d5bd6', '#4f3b2c');
+    bibleFig(g, 5.6, -2.8, -0.2, '#2f7de8', '#5a4030');
+  });
+
+  // THE CARAVAN at (144, 72): traders with camels on the road.
+  makeSet('bible-caravan', 144, 72, (g) => {
+    bibleGround(g, '#cfa468', 84, 74, -6);
+    box(g, 8.4, 0.14, 48, '#c49a61', 0, 0.1, -7);
+    for (let i = 0; i < 12; i++) box(g, 0.9, 0.16, 0.6, '#b58a54', -3.6 + (i % 2) * 7.2, 0.18, -28 + i * 3.7);
+    camel(g, -2.5, -7.2, 0.18, 1.12);
+    camel(g, 2.6, -10.8, -0.14, 1.08);
+    camel(g, 0.6, -4.2, 0.05, 1.0);
+    box(g, 1.5, 1.1, 1.1, '#e8d9ba', -3.4, 1.25, -6.0);
+    box(g, 1.2, 0.9, 1.0, '#b45d3c', -3.2, 2.2, -6.2);
+    bibleFig(g, 4.9, -2.6, -0.55, '#c96a3b', '#6b4a2f');
+    bibleFig(g, -4.6, -2.0, 0.4, '#2f7de8', '#5a4030');
+    tent(g, -11, -12, 0.35, '#e4d2b0', '#b45d3c');
+    tent(g, 11.5, -13, -0.35, '#dccaa6', '#7d5bd6');
+    bibleTree(g, -9.0, -3.2, 1.0);
+    bibleTree(g, 9.4, -2.8, 1.0);
+  });
+
+  // HOME at (72, 144): the striped coat with the dark stain hangs on the line.
+  makeSet('bible-home', 72, 144, (g) => {
+    bibleGround(g, '#d9b373', 84, 74, -6);
+    g.add(house(0, -9.5, { w: 11, h: 5.5, d: 8.5, wall: '#d8b182', roof: '#8d5438', turn: 0 }));
+    tent(g, -11, -6.5, 0.4, '#e4d2b0', '#b45d3c');
+    bibleTree(g, 9.8, -4.2, 1.05);
+    bibleTree(g, -9.4, 2.0, 0.9);
+    for (const sx of [-3.5, 3.5]) box(g, 0.28, 7.2, 0.28, '#6b4a2c', sx, 3.6, -3.3);
+    box(g, 7.4, 0.16, 0.16, '#6b4a2c', 0, 7.2, -3.3);
+    stripeCoat(g, 0.7, 5.05, -3.05, 0, 0.75);
+    box(g, 1.3, 2.6, 0.22, '#e8d9ba', -2.4, 5.6, -3.1);
+    for (let i = 0; i < 3; i++) {
+      const jar = new T.Mesh(new T.SphereGeometry(0.5, 12, 8), mat(i % 2 ? '#b56b3c' : '#c98a4e', 0.75));
+      jar.position.set(3.6 + i * 1.05, 0.5, 1.2);
+      jar.scale.y = 1.15;
+      jar.castShadow = true;
+      g.add(jar);
+    }
+    bibleFig(g, -4.2, -1.8, 0.4, '#c96a3b', '#6b4a2f');
+    bibleFig(g, 4.3, -2.2, -0.4, '#7d5bd6', '#4f3b2c');
   });
 
   // ================================================================ animation helpers
@@ -868,6 +1103,107 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     }
   }
 
+  // First-person POV for BloxTales: eye-height camera on the active set, looking toward the
+  // action, with a handheld bob. The protagonist rig is hidden by update() in this mode.
+  function stageFirstPerson(sceneName, t, p, setKey, sentence) {
+    const r = R[setKey];
+    if (!r) return;
+    const text = sentence?.text || '';
+    const bob = Math.sin(t * 2.3) * 0.055 + Math.sin(t * 4.9 + 0.4) * 0.024;
+    const sway = Math.sin(t * 1.7 + 0.3) * 0.09;
+    let eye = [0, 4.9, 9.0];
+    let look = [0, 4.5, 0.4];
+    let fov = 52;
+    switch (sceneName) {
+      case 'town':
+        eye = [0.4 + Math.sin(t * 0.6) * 0.35, 4.9, 8.4];
+        look = [0, 4.7, -3.0];
+        break;
+      case 'bible-oldtown':
+        eye = [0.6 + Math.sin(t * 0.6) * 0.32, 4.8, 9.2];
+        look = [0, 4.2, -3.0];
+        fov = 52;
+        break;
+      case 'bible-well':
+        eye = [0.4 + Math.sin(t * 0.5) * 0.28, 4.8, 8.8];
+        look = [0, 2.8, -3.6];
+        fov = 52;
+        break;
+      case 'bible-caravan':
+        eye = [2.2 + Math.sin(t * 0.6) * 0.35, 4.8, 9.6];
+        look = [0, 3.4, -4.4];
+        fov = 54;
+        break;
+      case 'bible-home':
+        eye = [0.8 + Math.sin(t * 0.6) * 0.3, 4.7, 10.2];
+        look = [0.3, 4.7, -3.0];
+        fov = 48;
+        break;
+      case 'town-neighbors':
+        eye = [0.2, 4.9, 7.5];
+        look = [0, 4.2, 0.2];
+        break;
+      case 'welcome-sign':
+        eye = [1.2, 4.9, 5.8];
+        look = [0, 5.4, -5.6];
+        break;
+      case 'car-leave':
+        eye = [2.2, 4.9, 8.2];
+        look = [0, 3.8, r.car ? r.car.position.z * 0.7 : 0];
+        break;
+      case 'forest':
+        eye = [Math.sin(t * 0.9) * 0.3, 4.9, 4.2 - p * 5.2];
+        look = [0, 4.5, -9];
+        fov = 56;
+        break;
+      case 'gas-station':
+      case 'toilet-cashier':
+        eye = [-1.5, 4.9, 8.8];
+        look = [0.6, 4.8, 1.4];
+        break;
+      case 'gate-mayor':
+        eye = [-0.4, 4.9, 8.2];
+        look = /mayor|bell|how did you get here|exit/i.test(text) ? [1.2, 5.0, -1.9] : [0.4, 5.2, -4.8];
+        break;
+      case 'car-gps':
+        eye = [2.4, 4.9, 8.2];
+        look = [0, 5.0, 1.1];
+        break;
+      case 'back-seat':
+        eye = [-1.8, 5.0, 10.6];
+        look = [0.2, 4.2, 3.4];
+        break;
+      case 'dumpster':
+        eye = [1.4, 4.7, 7.6];
+        look = [0.6, 3.6, -0.6];
+        break;
+      case 'house':
+        eye = [0.8, 4.9, 7.4];
+        look = [0, 4.5, -2.0];
+        break;
+      case 'road':
+        eye = [-2.8, 4.9, 8.0];
+        look = [0, 3.7, 0.5];
+        break;
+      case 'finale':
+        eye = [0.2, 4.9, 12.0];
+        look = [0, 4.6, 0];
+        break;
+      case 'stage':
+      default:
+        eye = [0, 4.9, 9.0];
+        look = [0, 4.5, 0.4];
+        break;
+    }
+    camera.position.set(r.cx + eye[0] + sway, eye[1] + bob, r.cz + eye[2]);
+    camera.lookAt(r.cx + look[0], look[1] + bob * 0.18, r.cz + look[2]);
+    camera.fov = fov;
+    camera.updateProjectionMatrix();
+    camera.rotateZ(Math.sin(t * 1.9 + 0.2) * 0.011 + Math.sin(t * 3.7) * 0.004);
+    camera.rotateX(Math.sin(t * 2.4 + 0.7) * 0.006);
+    camera.rotateY(Math.sin(t * 1.45) * 0.009 + (p - 0.5) * 0.06);
+  }
+
   // ================================================================ plan cache + update
   let planKey = '';
   let plan = null;
@@ -878,6 +1214,15 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   }
 
   let lastSetKey = '';
+  let lastBibleScene = '';
+  // BloxTales Bible stories use the old-land sets above, chosen from the story line itself.
+  function firstPersonScene(text, prev) {
+    const t = String(text || '');
+    if (/blood|carried it home|gold bell|rang once|under my hand|looked up|nobody|must be the wind|really the wind|tell me/i.test(t)) return 'bible-home';
+    if (/caravan|traders|camels|silver|handed me over/i.test(t)) return 'bible-caravan';
+    if (/well|ladder|rope|climbed down|shouted|dust|counted coins/i.test(t)) return 'bible-well';
+    return prev || 'bible-oldtown';
+  }
   function update(t, state = {}) {
     const story = state.story ?? opts.story ?? '';
     const duration = state.duration ?? opts.duration ?? 10;
@@ -885,7 +1230,11 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     const list = p.sentences;
     let s = list[list.length - 1];
     for (let i = 0; i < list.length; i++) if (t < list[i].end - 1e-6) { s = list[i]; break; }
-    const sceneName = SCENE_SET[s.scene] ? s.scene : 'stage';
+    let sceneName = SCENE_SET[s.scene] ? s.scene : 'stage';
+    if (firstPerson) {
+      sceneName = firstPersonScene(s.text, lastBibleScene);
+      lastBibleScene = sceneName;
+    }
     const setKey = SCENE_SET[sceneName];
     // Tell the engine's own renderShot() that this is a new shot (it holds hidden objects out
     // for the whole shot; without a new shot id it would keep every hidden set hidden).
@@ -909,6 +1258,11 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     const local = Math.min(1, Math.max(0, (t - s.start) / Math.max(1e-4, s.duration)));
     const localT = Math.max(0, t - s.start);
     stage(sceneName, t, localT, local, s);
+    if (firstPerson) {
+      const rr = R[setKey];
+      if (rr && rr.narrator) rr.narrator.root.visible = false;
+      stageFirstPerson(sceneName, t, local, setKey, s);
+    }
     // Living shot: slow camera drift, handheld bob and a soft light shimmer, continuous at any t,
     // so the picture keeps moving even when the shot's own camera settles.
     camera.position.x += Math.sin(t * 0.63 + 0.3) * 0.18 + Math.sin(t * 2.1 + 0.4) * 0.06;

@@ -74,3 +74,42 @@ New stories only, rendered with the channel scripts, mascots, narrator lines, pl
 Stills checked at 0.5 s, 45 s and D-2 s for every file: each branded clip shows the channel wordmark, mascot badge, narrator pill, emotion-named hook in the first second, planted-detail card, captions and branded end card with the payoff, end question and comment prompt. Each clean short keeps the hook, narrator line, planted detail, captions, payoff and end question, with no channel wordmark, no cut number, no mascot/signature stamp and no branded end card.
 
 Render time on the cloud browser, batch of 3 with the branded pass and the clean 1080x1920 pass: about 70 minutes. Holds are near-still frames only; no frame repeats in any file.
+
+## Bible hidden-reveal batch + short repairs (v32, 16 Dec 2026)
+
+New rule: every video is a Bible story or Bible-related, and the viewer works it out only at the end. No Bible words or Bible names in the title or first half. The last 4.2 s of each new video name the story and verse on screen, then end on a comment question. Old Brainrot Town main files for the four channels were replaced by these new videos. Deploy: preview site `v32e` (not production). No upload or post.
+
+| Channel | Title | Bible story | Verse | Branded file | Short file | Length |
+|---|---|---|---|---|---|---|
+| BloxTales | My Brothers Sold Me for Twenty Silver Coins (Roblox Story) | Joseph Sold by His Brothers | Genesis 37:28 | `bloxtales.mp4` | `bloxtales-short.mp4` | 93.00 s |
+| Blitz Labs | Raw Test 7% vs Result 40%: 300 Throws | A Number Pattern in the Bible | Genesis 7:12, 7:2, 49:28; Judges 7:6 | `blitzlabs.mp4` | `blitzlabs-short.mp4` | 98.00 s |
+| Were They Wrong? | We Put Stones on the Table for Her. Then My Grandfather Stood Up | The Woman Caught in Adultery | John 8:1-11 | `weretheywrong.mp4` | `weretheywrong-short.mp4` | 122.00 s |
+| AhaPop | Pop Fact 41: Why a Rainbow Is a Circle | The Rainbow Covenant | Genesis 9:13 | `ahapop.mp4` | `ahapop-short.mp4` | 28.00 s |
+
+| Check | BloxTales | BloxTales short | Blitz Labs | Blitz Labs short | Were They Wrong? | WTW short | AhaPop | AhaPop short |
+|---|---|---|---|---|---|---|---|---|
+| Video | 720x1280, H.264 Constrained Baseline, 30 fps | 1080x1920, H.264 High, 30 fps | 720x1280, H.264 Constrained Baseline, 30 fps | 1080x1920, H.264 High, 30 fps | 720x1280, H.264 Constrained Baseline, 30 fps | 1080x1920, H.264 High, 30 fps | 720x1280, H.264 Constrained Baseline, 30 fps | 1080x1920, H.264 High, 30 fps |
+| Frames / duration | 2790 / 93.00 s | 2790 / 93.00 s | 2940 / 98.00 s | 2940 / 98.00 s | 3660 / 122.00 s | 3660 / 122.00 s | 840 / 28.00 s | 840 / 28.00 s |
+| Bytes | 30,821,366 | 53,918,645 | 32,424,072 | 56,782,415 | 40,367,074 | 70,699,348 | 9,282,978 | 16,243,322 |
+| Sound | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz | Opus stereo 48 kHz |
+| Unique frames (framemd5) | 2790 of 2790 | 2790 of 2790 | 2940 of 2940 | 2940 of 2940 | 3660 of 3660 | 3660 of 3660 | 840 of 840 | 840 of 840 |
+| Black frames | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Near-still holds, freezedetect n=0.003 d=0.1 | 0 over 0.1 s (7 at 0.1 s) | 0 over 0.1 s (12 at 0.1 s) | 0 over 0.1 s (1 at 0.1 s) | 0 over 0.1 s (8 at 0.1 s) | 0 over 0.1 s (3 at 0.1 s) | 0 over 0.1 s (8 at 0.1 s) | 0 events | 0 over 0.1 s (1 at 0.1 s) |
+
+- BloxTales: first-person POV camera with blocky forearm and gold bell; dedicated sandy old-land sets (old town, well, caravan with camels, home with the striped coat); keeps the "IT MUST BE THE WIND" beat and ends on the reveal and question. No Bible word or name in title, thumbnail or first half.
+- Blitz Labs: raw test 7% next to result 40%, 300 throws and 12 cups in the title and test card; numbers turn into 40, 7, 12, 300 at the reveal with verses.
+- Were They Wrong?: Judge Cleo case with stones, Mia, Sam and grandfather Dan; reveal names the woman caught in adultery and John 8:1-11, then the verdict question.
+- AhaPop: 28.00 s (within 25-30 s), real rainbow shape fact, "bow in the cloud" clue, then the Rainbow Covenant and Genesis 9:13.
+- Stills checked at hook, middle and end for all eight files. New videos show the reveal story, verse and debate question on both the branded end card and the clean short. Clean shorts have no channel wordmark, cut number, mascot or branded end card.
+
+### Short-file hold repairs (clean short only)
+
+Only the two clean short files were replaced. Branded `sticklabs.mp4` and `historycaps.mp4` were not touched.
+
+| File | Length / frames | Bytes | Old hold | New check |
+|---|---|---|---|---|
+| `sticklabs-short.mp4` | 97.00 s / 2910 | 56,213,531 | 1 at 0.133 s (19.83-19.97 s) | 0 over 0.1 s (1 event at 0.100 s); 2910 unique frames; 0 black |
+| `historycaps-short.mp4` | 93.00 s / 2790 | 53,864,545 | 1 at 0.133 s (20.00-20.13 s) | 0 freeze events; 2790 unique frames; 0 black |
+
+Both repaired files are 1080x1920 H.264 High, 30 fps, with Opus stereo 48 kHz audio, no reveal card (old kit has no reveal metadata) and no channel branding.
+- Code changes in this batch: stronger living camera motion in the Low-Poly engine, stronger/faster overlay light wave, reveal rendering in branded end card and clean short (`drawCleanReveal`), BloxTales first-person camera and old-land sets, and `?shortonly=1` repair mode.

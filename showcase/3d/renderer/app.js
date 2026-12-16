@@ -45,6 +45,9 @@ const LONG_MIN = 60;
 const LONG_MAX = 90;
 const LONG_DEFAULT = 60;
 const LONG_WARN = 240;
+// Repair mode (?shortonly=1): render only the clean 1080x1920 short pass for a job. It is used
+// to re-render a short file without touching the branded 720x1280 file.
+const SHORT_ONLY = new URLSearchParams(location.search).has('shortonly');
 const AUTO_MIN = 5;
 const clampLength = (sec) => {
   const n = Number(sec);
@@ -330,6 +333,7 @@ function normalizeJob(raw) {
     story,
     duration,
     auto,
+    cleanOnly: raw.cleanOnly === true,
     status,
     error: status === 'failed' ? String(raw.error || 'Render failed.') : '',
     clipId: raw.clipId ? String(raw.clipId) : '',
@@ -907,6 +911,7 @@ async function addJobFromDraft() {
     job.story = story;
     job.duration = duration;
     job.auto = auto;
+    job.cleanOnly = SHORT_ONLY;
     job.status = 'queued';
     job.error = '';
     job.clipId = '';
@@ -927,6 +932,7 @@ async function addJobFromDraft() {
     story,
     duration,
     auto,
+    cleanOnly: SHORT_ONLY,
     status: 'queued',
     error: '',
     clipId: '',
@@ -1206,19 +1212,23 @@ function renderRecent() {
   }
   recentList.innerHTML = state.recent
     .map((rec) => {
-      const url = ensureUrl(rec);
+      const hasBranded = !!rec.blob;
+      const url = hasBranded ? ensureUrl(rec) : '';
       const poster = rec.poster ? `<img src="${rec.poster}" alt="">` : `<span class="poster-fallback">${esc((rec.channelName || 'R')[0])}</span>`;
       const chLine = [rec.channelName || 'Render', rec.engineName, `${Number(rec.duration).toFixed(1)} s`].filter(Boolean).join(' · ').toUpperCase();
+      const meta = hasBranded
+        ? `${esc((rec.ext || 'mp4').toUpperCase())} · ${mb(rec.size)} MB · ${esc(whenLabel(rec.createdAt))}`
+        : `SHORT ONLY · ${esc(whenLabel(rec.createdAt))}`;
       return `<div class="recent-item" data-id="${esc(rec.id)}">
         <button class="poster" type="button" data-act="play" aria-label="Play saved render">${poster}</button>
         <div class="ri-main">
           <div class="ri-ch">${esc(chLine)}</div>
           <div class="ri-title">${esc(rec.title)}</div>
-          <div class="ri-meta">${esc((rec.ext || 'mp4').toUpperCase())} · ${mb(rec.size)} MB · ${esc(whenLabel(rec.createdAt))}</div>
+          <div class="ri-meta">${meta}</div>
         </div>
         <div class="ri-actions">
-          <button class="mini" type="button" data-act="play">Play</button>
-          <a class="mini save" data-act="save" href="${url}" download="${esc(fileName(rec))}">Download</a>
+          ${hasBranded ? `<button class="mini" type="button" data-act="play">Play</button>
+          <a class="mini save" data-act="save" href="${url}" download="${esc(fileName(rec))}">Download</a>` : ''}
           ${rec.shortBlob ? `<a class="mini save" data-act="shortsave" href="${ensureShortUrl(rec)}" download="${esc(shortFileName(rec))}">Short 1080×1920</a>` : ''}
         </div>
       </div>`;
@@ -1472,6 +1482,7 @@ function renderOneJob(job, ctx) {
         const D = job.duration;
         const totalFrames = Math.round(D * FPS);
         const ch = CHANNELS[job.channelId];
+        const cleanOnly = job.cleanOnly === true;
 
         state.videoMode = false;
         state.rendering = true;
@@ -1506,54 +1517,59 @@ function renderOneJob(job, ctx) {
         // Warm the scene once before the export clock starts. This first draw is not a frame in the file.
         drawFrame(scene, 0, D, story, cut, job.channelId);
 
-        statusText.textContent = `Staging job ${ctx.index + 1} of ${ctx.total}: music and MP4 encoder…`;
-        writer = await openMp4Writer({ width: W, height: H, fps: FPS, duration: D, channelId: job.channelId, music: engine.music || {} });
-
-        state.rendering = true;
-        setBadge('RENDERING', true);
-        const t0 = performance.now();
         let poster = '';
-        const jobNo = state.batch ? `Job ${state.batch.index + 1} of ${state.batch.total} · ` : '';
-        prevLabel.textContent = state.batch ? `Rendering job ${state.batch.index + 1} of ${state.batch.total}` : 'Rendering';
+        let blob = null;
+        if (cleanOnly) {
+          poster = makePoster();
+        } else {
+          statusText.textContent = `Staging job ${ctx.index + 1} of ${ctx.total}: music and MP4 encoder…`;
+          writer = await openMp4Writer({ width: W, height: H, fps: FPS, duration: D, channelId: job.channelId, music: engine.music || {} });
 
-        // Fixed-clock render: frame i is drawn at exactly i / FPS seconds. No real clock is used
-        // for timing, so every step is drawn once, in order, and no frame is dropped or repeated.
-        for (let i = 0; i < totalFrames; i++) {
-          if (settled) return;
-          const t = i / FPS;
-          drawFrame(scene, t, D, story, cut, job.channelId);
-          if (!poster && t >= 1.05) poster = makePoster();
-          await writer.addFrame(i, outCanvas);
+          state.rendering = true;
+          setBadge('RENDERING', true);
+          const t0 = performance.now();
+          const jobNo = state.batch ? `Job ${state.batch.index + 1} of ${state.batch.total} · ` : '';
+          prevLabel.textContent = state.batch ? `Rendering job ${state.batch.index + 1} of ${state.batch.total}` : 'Rendering';
 
-          const logical = i + 1;
-          const p = Math.min(100, Math.round((logical / totalFrames) * 100));
-          pctEl.textContent = `${p}%`;
-          barFill.style.width = `${p}%`;
-          barFill.parentElement.setAttribute('aria-valuenow', String(p));
-          frameEl.textContent = `${pad(logical)} / ${totalFrames}`;
-          const elapsed = (performance.now() - t0) / 1000;
-          const remain = Math.max(0, D - elapsed);
-          timeEl.textContent = remain > 0.2 ? `${remain.toFixed(1)} s left` : 'Encoding…';
-          statusText.textContent = `${jobNo}Rendering frame ${pad(logical)} of ${totalFrames}…`;
-          if (state.batch) {
-            state.batch.currentElapsed = elapsed;
-            const fillEl = queueList.querySelector('.queue-item.running .qi-mini-fill');
-            if (fillEl) fillEl.style.width = `${p}%`;
-            const stEl = queueList.querySelector('.queue-item.running .qi-state-text');
-            if (stEl) stEl.textContent = `Rendering · frame ${pad(logical)} of ${totalFrames}`;
-            updateBatchStatusUI();
+          // Fixed-clock render: frame i is drawn at exactly i / FPS seconds. No real clock is used
+          // for timing, so every step is drawn once, in order, and no frame is dropped or repeated.
+          for (let i = 0; i < totalFrames; i++) {
+            if (settled) return;
+            const t = i / FPS;
+            drawFrame(scene, t, D, story, cut, job.channelId);
+            if (!poster && t >= 1.05) poster = makePoster();
+            await writer.addFrame(i, outCanvas);
+
+            const logical = i + 1;
+            const p = Math.min(100, Math.round((logical / totalFrames) * 100));
+            pctEl.textContent = `${p}%`;
+            barFill.style.width = `${p}%`;
+            barFill.parentElement.setAttribute('aria-valuenow', String(p));
+            frameEl.textContent = `${pad(logical)} / ${totalFrames}`;
+            const elapsed = (performance.now() - t0) / 1000;
+            const remain = Math.max(0, D - elapsed);
+            timeEl.textContent = remain > 0.2 ? `${remain.toFixed(1)} s left` : 'Encoding…';
+            statusText.textContent = `${jobNo}Rendering frame ${pad(logical)} of ${totalFrames}…`;
+            if (state.batch) {
+              state.batch.currentElapsed = elapsed;
+              const fillEl = queueList.querySelector('.queue-item.running .qi-mini-fill');
+              if (fillEl) fillEl.style.width = `${p}%`;
+              const stEl = queueList.querySelector('.queue-item.running .qi-state-text');
+              if (stEl) stEl.textContent = `Rendering · frame ${pad(logical)} of ${totalFrames}`;
+              updateBatchStatusUI();
+            }
+            // let the page show progress and keep encoder callbacks flowing; MessageChannel is not
+            // throttled in background tabs, so a render keeps full speed when another tab is open.
+            if ((i & 3) === 3) await new Promise((r) => { const ch = new MessageChannel(); ch.port1.onmessage = () => { ch.port1.close(); r(); }; ch.port2.postMessage(0); });
           }
-          // let the page show progress and keep encoder callbacks flowing; MessageChannel is not
-          // throttled in background tabs, so a render keeps full speed when another tab is open.
-          if ((i & 3) === 3) await new Promise((r) => { const ch = new MessageChannel(); ch.port1.onmessage = () => { ch.port1.close(); r(); }; ch.port2.postMessage(0); });
-        }
 
-        if (!poster) poster = makePoster();
-        timeEl.textContent = 'Encoding MP4…';
-        statusText.textContent = `Encoding MP4${state.batch ? ` ${state.batch.index + 1} of ${state.batch.total}` : ''}…`;
-        const blob = await writer.finish();
-        writer = null;
-        if (!blob || !blob.size) throw new Error('The MP4 encoder produced an empty file.');
+          if (!poster) poster = makePoster();
+          timeEl.textContent = 'Encoding MP4…';
+          statusText.textContent = `Encoding MP4${state.batch ? ` ${state.batch.index + 1} of ${state.batch.total}` : ''}…`;
+          blob = await writer.finish();
+          writer = null;
+          if (!blob || !blob.size) throw new Error('The MP4 encoder produced an empty file.');
+        }
 
         // Clean share file: one 1080x1920 MP4 with no channel watermark and no branded end text.
         // It keeps the story captions, the hook and the rewatch detail so the same file can go
@@ -1593,7 +1609,8 @@ function renderOneJob(job, ctx) {
           blob,
           mime: 'video/mp4',
           ext: 'mp4',
-          size: blob.size,
+          size: blob ? blob.size : 0,
+          shortOnly: cleanOnly,
           shortBlob,
           shortSize: shortBlob.size,
           shortMime: 'video/mp4',
@@ -1755,7 +1772,7 @@ async function startBatch() {
     updateQueueNote(true);
   }, 6000);
 
-  if (lastClip) {
+  if (lastClip && lastClip.blob) {
     const rec = state.recent.find((r) => r.id === lastClip.id) || lastClip;
     showSavedClip(rec);
   } else {

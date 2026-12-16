@@ -718,13 +718,13 @@ function sceneStory(ctx, params) {
     // so no patch of the picture stays still even when the shot's own camera settles.
     const cam = ctx.camera;
     if (cam) {
-      cam.position.x += Math.sin(t * 0.63 + 0.4) * 0.16 + Math.sin(t * 1.9 + 0.5) * 0.05;
-      cam.position.y += Math.sin(t * 0.81 + 1.1) * 0.11 + Math.sin(t * 2.7 + 0.2) * 0.04;
-      cam.position.z += Math.cos(t * 0.47 + 0.2) * 0.12;
-      cam.rotateZ(Math.sin(t * 1.25 + 0.1) * 0.013 + Math.sin(t * 2.9 + 1.3) * 0.004);
-      cam.rotateX(Math.sin(t * 1.55 + 0.7) * 0.0075);
-      cam.rotateY(Math.sin(t * 0.95 + 0.3) * 0.0085 + localT * 0.022);
-      cam.position.x += localT * 0.11;
+      cam.position.x += Math.sin(t * 1.75 + 0.4) * 0.23 + Math.sin(t * 4.3 + 0.5) * 0.075;
+      cam.position.y += Math.sin(t * 1.35 + 1.1) * 0.16 + Math.sin(t * 3.9 + 0.2) * 0.06;
+      cam.position.z += Math.cos(t * 1.15 + 0.2) * 0.16;
+      cam.rotateZ(Math.sin(t * 1.9 + 0.1) * 0.020 + Math.sin(t * 4.6 + 1.3) * 0.007);
+      cam.rotateX(Math.sin(t * 2.1 + 0.7) * 0.012);
+      cam.rotateY(Math.sin(t * 1.45 + 0.3) * 0.013 + localT * 0.032);
+      cam.position.x += localT * 0.17;
     }
     if (sun) sun.intensity = sunBaseIntensity * (1 + 0.06 * Math.sin(t * 1.5 + 0.2) + 0.03 * Math.sin(t * 3.1 + 0.4));
   }
