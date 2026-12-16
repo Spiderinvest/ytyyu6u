@@ -1,0 +1,10 @@
+project/node_modules/
+project/out/
+project/stills/
+project/voice/
+project/models/
+project/.fk-gl
+*.part.mp4
+*.picture.mp4
+check/*.png
+checks-out/

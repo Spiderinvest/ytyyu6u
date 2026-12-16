@@ -1,0 +1,1040 @@
+{
+  "title": "I Bet My Whole Team on the Giant and Lost Everything (Roblox Story)",
+  "format": "vertical",
+  "genre": "action",
+  "fps": 30,
+  "captions": true,
+  "keys": [
+    "giant",
+    "money",
+    "champion",
+    "forty",
+    "Milo",
+    "sling",
+    "five",
+    "stones",
+    "forehead",
+    "empty",
+    "wind"
+  ],
+  "caption": {
+    "words": 1,
+    "keyColors": [
+      "#ffd21f"
+    ],
+    "keyCase": "upper"
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.55
+  },
+  "seed": 9271,
+  "pace": "cinematic action beat plus a 5-7 s plain-text reveal card at the end",
+  "make": {
+    "purse": [
+      {
+        "shape": "box",
+        "color": "#7a4a2a",
+        "size": 1.15
+      },
+      {
+        "shape": "box",
+        "color": "#e0ad3c",
+        "size": 0.28,
+        "at": [
+          0,
+          0.55,
+          0.52
+        ]
+      }
+    ],
+    "bread": [
+      {
+        "shape": "ball",
+        "color": "#c98a4b",
+        "size": 1.15
+      },
+      {
+        "shape": "ball",
+        "color": "#e0b070",
+        "size": 0.55,
+        "at": [
+          0,
+          0.38,
+          0.2
+        ]
+      }
+    ],
+    "cheese": [
+      {
+        "shape": "box",
+        "color": "#f2c94c",
+        "size": 1
+      }
+    ],
+    "stone": [
+      {
+        "shape": "ball",
+        "color": "#a8adb5",
+        "size": 0.9
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the narrator: he bet his whole team on the giant",
+      "personality": "cocky"
+    },
+    {
+      "name": "milo",
+      "preset": "brother",
+      "why": "his little brother, the kid with the sling and five stones",
+      "personality": "brave"
+    },
+    {
+      "name": "friend",
+      "preset": "kid",
+      "why": "the teammate who hides in the tent",
+      "personality": "nervous"
+    },
+    {
+      "name": "rival",
+      "preset": "bully",
+      "why": "the rival crew's captain who takes the bet",
+      "personality": "smug"
+    },
+    {
+      "name": "rival2",
+      "preset": "bully",
+      "why": "the second rival who runs with him",
+      "personality": "mean"
+    }
+  ],
+  "places": [
+    {
+      "name": "the valley",
+      "lines": [
+        "1-18"
+      ],
+      "build": "world:hills",
+      "theme": "sunny",
+      "seed": 314
+    }
+  ],
+  "beats": [
+    {
+      "line": "I bet my whole team on the giant, and I lost everything.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid grins wide and holds up a fat purse at the giant across the valley",
+          "has": [
+            {
+              "thing": "giant",
+              "at": [
+                0,
+                -10
+              ],
+              "mood": "stand"
+            },
+            {
+              "thing": "title card"
+            }
+          ]
+        },
+        {
+          "on": "the",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "lost",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid's grin drops as he stares at his empty hand"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The rival crew sent a champion, and our whole team hid in the tents.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "friend"
+          ],
+          "face": {
+            "me": "scared",
+            "friend": "shock"
+          },
+          "does": "the huge champion stomps down the valley while the kids dive behind the tents",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "shout"
+            },
+            "camp tents"
+          ]
+        },
+        {
+          "on": "champion",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "the kid peeks out from behind a tent at the towering champion",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "shout"
+            }
+          ]
+        },
+        {
+          "on": "whole",
+          "frame": "medium",
+          "who": [
+            "friend"
+          ],
+          "face": {
+            "friend": "scream"
+          },
+          "does": "the teammate yanks the tent flap shut and hides inside"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 3
+    },
+    {
+      "line": "For forty mornings the giant stood in the valley and shouted across the river.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the giant raises his spear and bellows across the valley while the kid covers his ears",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "shout"
+            }
+          ]
+        },
+        {
+          "on": "giant",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me yells, arms up"
+        },
+        {
+          "on": "shouted",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "teeth"
+          },
+          "does": "the kid grits his teeth as the giant's roar shakes the grass"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 3
+    },
+    {
+      "line": "He was twice my height, with a spear like a fence post and a shield like a door.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid stands still and cranes his neck way back at the giant towering over him",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "stand"
+            }
+          ]
+        },
+        {
+          "on": "height",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "spear",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the giant slams his fence-post spear on the ground beside the kid",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "point"
+            }
+          ]
+        },
+        {
+          "on": "shield",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "the kid's jaw drops as the giant's door-sized shield blocks the sun",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "point"
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "So I put all my money on the giant.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "rival"
+          ],
+          "face": {
+            "me": "smirk",
+            "rival": "smirk"
+          },
+          "does": "the kid slaps the heavy purse into the rival's open hand"
+        },
+        {
+          "on": "money",
+          "frame": "face",
+          "who": [
+            "rival"
+          ],
+          "face": {
+            "rival": "grin"
+          },
+          "does": "the rival grins and pockets the purse",
+          "has": [
+            {
+              "thing": "purse",
+              "owner": "rival",
+              "hold": true
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Then my little brother Milo walked in with bread and cheese.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "smile"
+          },
+          "does": "little Milo walks up the valley holding out a bread roll and a lump of cheese",
+          "has": [
+            {
+              "thing": "bread",
+              "hold": true
+            },
+            {
+              "thing": "cheese",
+              "at": "front",
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "Milo",
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "happy"
+          },
+          "does": "Milo holds the bread and cheese out with a big smile"
+        },
+        {
+          "on": "bread",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid squints at Milo's snacks and crosses his arms"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "He heard the giant shout and asked why nobody was going out.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "determined"
+          },
+          "does": "Milo turns and points up at the giant with a frown"
+        },
+        {
+          "on": "asked",
+          "frame": "face",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "oh"
+          },
+          "does": "Milo looks straight at the kid with wide eyes and asks a question"
+        },
+        {
+          "on": "was",
+          "frame": "low",
+          "who": [
+            "milo"
+          ],
+          "does": "Milo yells, arms up"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I laughed at him. He was a kid with a sling and five smooth stones in a pouch.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "milo"
+          ],
+          "face": {
+            "me": "laugh"
+          },
+          "does": "the kid laughs and points at little Milo"
+        },
+        {
+          "on": "was",
+          "frame": "medium",
+          "who": [
+            "milo",
+            "me"
+          ],
+          "does": "Milo recoils, shocked"
+        },
+        {
+          "on": "sling",
+          "frame": "face",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "determined"
+          },
+          "does": "Milo holds up a leather sling with a fierce face"
+        },
+        {
+          "on": "stones",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me laughs"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 4
+    },
+    {
+      "line": "Milo walked down to the river and picked up five smooth stones.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "determined"
+          },
+          "does": "Milo marches down the valley toward the giant",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "laugh"
+            }
+          ]
+        },
+        {
+          "on": "down",
+          "frame": "low",
+          "who": [
+            "milo"
+          ],
+          "does": "Milo lifts it over the head"
+        },
+        {
+          "on": "picked",
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "cool"
+          },
+          "does": "Milo crouches by the stones and picks up a smooth stone",
+          "has": [
+            {
+              "thing": "stone",
+              "hold": true
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The giant laughed so hard his shield shook. He told Milo to come closer.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "milo"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the giant doubles over laughing and his huge shield shakes",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "laugh"
+            }
+          ]
+        },
+        {
+          "on": "shield",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me argues, arms waving"
+        },
+        {
+          "on": "told",
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "stare"
+          },
+          "does": "the giant waves Milo forward with one curling finger while Milo stands small",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "point"
+            }
+          ]
+        },
+        {
+          "on": "come",
+          "frame": "low",
+          "who": [
+            "milo"
+          ],
+          "does": "Milo recoils, shocked"
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 4
+    },
+    {
+      "line": "Milo put one stone in his sling and ran straight at the giant.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "determined"
+          },
+          "does": "Milo loads one stone into his sling, eyes locked on the giant"
+        },
+        {
+          "on": "stone",
+          "frame": "face",
+          "who": [
+            "milo"
+          ],
+          "does": "Milo steps up and spins the loaded sling beside his head",
+          "face": {
+            "milo": "determined"
+          }
+        },
+        {
+          "on": "ran",
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "shout"
+          },
+          "does": "Milo sprints at the giant swinging the sling over his head",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "laugh"
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The stone hit the giant right in the forehead. He fell face down in the dirt.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "teeth"
+          },
+          "does": "Milo whips the sling and a stone flies across the valley",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "point"
+            }
+          ]
+        },
+        {
+          "on": "giant",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "forehead",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "fell",
+          "frame": "wide",
+          "who": [
+            "milo"
+          ],
+          "face": {
+            "milo": "determined"
+          },
+          "does": "the giant topples face down in the dirt and kicks up a cloud of dust",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "fall"
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The rival crew dropped their spears and ran.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "rival",
+            "rival2"
+          ],
+          "face": {
+            "rival": "scream",
+            "rival2": "scared"
+          },
+          "does": "the rivals throw down their spears and sprint away over the hill",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "down"
+            }
+          ]
+        },
+        {
+          "on": "ran",
+          "frame": "medium",
+          "who": [
+            "rival"
+          ],
+          "face": {
+            "rival": "scream"
+          },
+          "does": "the rival runs for his life with his arms flailing"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "I stood there with my empty purse. I had bet everything on the giant.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid turns his purse upside down and shakes it, nothing comes out",
+          "has": [
+            {
+              "thing": "purse",
+              "owner": "me",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "empty",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "the kid stares at the empty purse with tears in his eyes"
+        },
+        {
+          "on": "bet",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid slumps alone near the fallen giant",
+          "has": [
+            {
+              "thing": "giant",
+              "mood": "down"
+            }
+          ]
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 3
+    },
+    {
+      "line": "The pouch had five stones that morning. One was gone.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "insert",
+          "who": [
+            "thing"
+          ],
+          "thing": "stone pouch",
+          "does": "the open pouch with only four smooth stones left inside",
+          "has": [
+            {
+              "thing": "stone pouch",
+              "count": 4,
+              "owner": "me"
+            }
+          ]
+        },
+        {
+          "on": "morning",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "the kid points at the four stones left in the pouch and frowns",
+          "face": {
+            "me": "sad"
+          }
+        },
+        {
+          "on": "gone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "oh"
+          },
+          "does": "the kid stares at the pouch and goes still"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The wind moved the tent flap. It must be the wind. It must be the wind!",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the kid looks at the tent flap fluttering in the wind and swallows hard",
+          "has": [
+            "camp tents"
+          ]
+        },
+        {
+          "on": "flap",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "does": "the kid stares at the flapping tent and whispers, eyes wide",
+          "has": [
+            {
+              "thing": "wind text"
+            }
+          ],
+          "face": {
+            "me": "shock"
+          }
+        },
+        {
+          "on": "must",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "the kid backs away from the tent flap as the wind blows past",
+          "has": [
+            {
+              "thing": "wind text"
+            }
+          ],
+          "face": {
+            "me": "shock"
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 3
+    },
+    {
+      "line": "This is not just an old story. It is yours too.",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card",
+              "part": "1"
+            }
+          ]
+        },
+        {
+          "on": "story",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card",
+              "part": "1"
+            }
+          ],
+          "face": {
+            "me": "neutral"
+          }
+        },
+        {
+          "on": "yours",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card",
+              "part": "1"
+            }
+          ],
+          "face": {
+            "me": "neutral"
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Was this just a story, or is it for you too?",
+      "place": "the valley",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card",
+              "part": "2"
+            }
+          ]
+        },
+        {
+          "on": "story",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card",
+              "part": "2"
+            }
+          ],
+          "face": {
+            "me": "neutral"
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town",
+      "holds": 2
+    }
+  ]
+}
