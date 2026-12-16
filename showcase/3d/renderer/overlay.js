@@ -466,7 +466,7 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
   ctx.font = `400 ${titleSize}px ${CONDENSED}`;
   ctx.fillStyle = theme.endText;
   ctx.textAlign = 'left';
-  const titleY = H * 0.365 + Math.sin(es * 1.4) * 4.5;
+  const titleY = H * ((kit && kit.reveal) ? 0.335 : 0.365) + Math.sin(es * 1.4) * 4.5;
   drawSpaced(ctx, theme.wordmark, W / 2 + Math.sin(es * 1.05) * 5.0, titleY, Math.max(2, titleSize * 0.045), 'center');
 
   // accent bar breathes and sways under the title
@@ -485,13 +485,15 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
     bodyTop = titleY + 132;
   }
   if (kit && kit.reveal) {
-    // Hidden-reveal rule: the story name and verse are shown only in the last seconds.
+    // Hidden-reveal rule: story name, verse reference, verse text and the gospel are shown
+    // only on the end card, together with the comment question.
     const rv = kit.reveal;
-    const revealY = bodyTop - (kit.outro ? 28 : 20);
     ctx.textAlign = 'center';
+    let y = bodyTop - (kit.outro ? 26 : 20);
     ctx.font = `800 14px ${SANS}`;
     ctx.fillStyle = theme.accent;
-    drawSpaced(ctx, 'THE REVEAL', W / 2, revealY, 2.2, 'center');
+    drawSpaced(ctx, 'THE REVEAL', W / 2, y, 2.2, 'center');
+    y += 32;
     let storySize = 25;
     ctx.font = `700 ${storySize}px ${SANS}`;
     let storyLines = wrapLines(ctx, rv.story, W - 130);
@@ -501,17 +503,49 @@ function drawEndCard(ctx, theme, story, tSec, endAtSec, kit) {
       storyLines = wrapLines(ctx, rv.story, W - 130);
     }
     ctx.fillStyle = theme.endText;
-    storyLines.forEach((line, i) => ctx.fillText(line, W / 2, revealY + 31 + i * 27));
-    const lastStoryY = revealY + 31 + (storyLines.length - 1) * 27;
-    let vy = lastStoryY + 31;
-    ctx.font = `700 18px ${SANS}`;
+    storyLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 27));
+    y += (storyLines.length - 1) * 27 + 30;
+    ctx.font = `700 19px ${SANS}`;
     ctx.fillStyle = theme.accent;
-    ctx.fillText(rv.verse, W / 2, vy, W - 90);
+    const vLines = wrapLines(ctx, rv.verse, W - 100);
+    vLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 23));
+    y += (vLines.length - 1) * 23;
     if (rv.verse2) {
-      vy += 23;
-      ctx.fillText(rv.verse2, W / 2, vy, W - 90);
+      y += 23;
+      wrapLines(ctx, rv.verse2, W - 100).forEach((line, i) => ctx.fillText(line, W / 2, y + i * 23));
     }
-    bodyTop = vy + 60;
+    if (rv.verseText) {
+      y += 27;
+      let vSize = 17;
+      const vtText = `\u201C${rv.verseText}\u201D`;
+      ctx.font = `600 ${vSize}px ${SANS}`;
+      let vt = wrapLines(ctx, vtText, W - 120);
+      while (vt.length > 3 && vSize > 14) {
+        vSize -= 1;
+        ctx.font = `600 ${vSize}px ${SANS}`;
+        vt = wrapLines(ctx, vtText, W - 120);
+      }
+      const vLH = Math.round(vSize * 1.28);
+      ctx.fillStyle = theme.cardText || theme.endText;
+      vt.slice(0, 3).forEach((line, i) => ctx.fillText(line, W / 2, y + i * vLH));
+      y += (Math.min(vt.length, 3) - 1) * vLH;
+    }
+    if (rv.gospel) {
+      y += 29;
+      let gSize = 18;
+      ctx.font = `700 ${gSize}px ${SANS}`;
+      let gLines = wrapLines(ctx, rv.gospel, W - 130);
+      while (gLines.length > 3 && gSize > 14) {
+        gSize -= 1;
+        ctx.font = `700 ${gSize}px ${SANS}`;
+        gLines = wrapLines(ctx, rv.gospel, W - 130);
+      }
+      const gLH = Math.round(gSize * 1.28);
+      ctx.fillStyle = theme.endText;
+      gLines.slice(0, 4).forEach((line, i) => ctx.fillText(line, W / 2, y + i * gLH));
+      y += (Math.min(gLines.length, 4) - 1) * gLH;
+    }
+    bodyTop = y + 44;
   }
   if (kit) {
     ctx.font = `800 14px ${SANS}`;
@@ -568,12 +602,12 @@ function drawCleanReveal(ctx, theme, kit, tSec, endAtSec) {
   ctx.globalAlpha = a;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'alphabetic';
-  let y = 505;
+  let y = 360;
   ctx.font = `800 15px ${SANS}`;
   ctx.fillStyle = theme.accent;
   drawSpaced(ctx, 'THE REVEAL', W / 2, y, 2.6, 'center');
-  y += 62;
-  let stSize = 60;
+  y += 60;
+  let stSize = 58;
   ctx.font = `400 ${stSize}px ${CONDENSED}`;
   let stLines = wrapLines(ctx, rv.story, W - 110);
   while ((stLines.length > 3 || stLines.some((l) => ctx.measureText(l).width > W - 110)) && stSize > 36) {
@@ -584,37 +618,68 @@ function drawCleanReveal(ctx, theme, kit, tSec, endAtSec) {
   const stLH = Math.round(stSize * 1.06);
   ctx.fillStyle = theme.endText;
   stLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * stLH));
-  y += (stLines.length - 1) * stLH + 46;
-  ctx.font = `700 24px ${SANS}`;
+  y += (stLines.length - 1) * stLH + 44;
+  ctx.font = `700 23px ${SANS}`;
   ctx.fillStyle = theme.accent;
   const vLines = wrapLines(ctx, rv.verse, W - 110);
-  vLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 31));
-  y += (vLines.length - 1) * 31;
+  vLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 30));
+  y += (vLines.length - 1) * 30;
   if (rv.verse2) {
-    y += 32;
+    y += 30;
     const v2 = wrapLines(ctx, rv.verse2, W - 110);
     v2.forEach((line, i) => ctx.fillText(line, W / 2, y + i * 29));
     y += (v2.length - 1) * 29;
   }
-  y += 46;
+  if (rv.verseText) {
+    y += 34;
+    let vSize = 21;
+    const vtText = `\u201C${rv.verseText}\u201D`;
+    ctx.font = `600 ${vSize}px ${SANS}`;
+    let vt = wrapLines(ctx, vtText, W - 110);
+    while (vt.length > 3 && vSize > 16) {
+      vSize -= 1;
+      ctx.font = `600 ${vSize}px ${SANS}`;
+      vt = wrapLines(ctx, vtText, W - 110);
+    }
+    const vLH = Math.round(vSize * 1.3);
+    ctx.fillStyle = theme.cardText || theme.endText;
+    vt.slice(0, 3).forEach((line, i) => ctx.fillText(line, W / 2, y + i * vLH));
+    y += (Math.min(vt.length, 3) - 1) * vLH;
+  }
+  if (rv.gospel) {
+    y += 36;
+    let gSize = 22;
+    ctx.font = `700 ${gSize}px ${SANS}`;
+    let gLines = wrapLines(ctx, rv.gospel, W - 120);
+    while (gLines.length > 4 && gSize > 17) {
+      gSize -= 1;
+      ctx.font = `700 ${gSize}px ${SANS}`;
+      gLines = wrapLines(ctx, rv.gospel, W - 120);
+    }
+    const gLH = Math.round(gSize * 1.3);
+    ctx.fillStyle = theme.endText;
+    gLines.slice(0, 5).forEach((line, i) => ctx.fillText(line, W / 2, y + i * gLH));
+    y += (Math.min(gLines.length, 5) - 1) * gLH;
+  }
+  y += 44;
   const barW = 80 + Math.sin(es * 2.4) * 24;
   ctx.fillStyle = theme.accent;
   ctx.fillRect(W / 2 - barW / 2, y - 18, barW, 5);
-  y += 20;
+  y += 22;
   ctx.font = `800 14px ${SANS}`;
   ctx.fillStyle = theme.accent;
   drawSpaced(ctx, 'YOUR TURN · COMMENT BELOW', W / 2, y, 2.0, 'center');
-  y += 46;
-  let qSize = 33;
+  y += 44;
+  let qSize = 31;
   const q = rv.question || kit.endQuestion || '';
   ctx.font = `700 ${qSize}px ${SANS}`;
   let qLines = wrapLines(ctx, q, W - 130);
-  while (qLines.length > 4 && qSize > 24) {
+  while (qLines.length > 3 && qSize > 24) {
     qSize -= 2;
     ctx.font = `700 ${qSize}px ${SANS}`;
     qLines = wrapLines(ctx, q, W - 130);
   }
-  const qLH = Math.round(qSize * 1.32);
+  const qLH = Math.round(qSize * 1.3);
   ctx.fillStyle = theme.endText;
   qLines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * qLH));
   ctx.restore();
@@ -625,8 +690,11 @@ export function drawOverlay(ctx, theme, { t, duration, story, cut, channelId, cl
   // All overlay timings are in seconds, so a 2-3 minute Auto clip fades just as fast as a short one.
   const tSec = clamp(t, 0, duration);
   const u = tSec / duration;
-  // The end card always lands at the end: about 12% of the clip, kept between 0.7 s and 3.2 s.
-  const endCardSec = clamp(duration * 0.12, 0.7, 4.2);
+  // The end card always lands at the end. Reveal kits get the final 5-8 seconds; older kits keep
+  // their original short end card.
+  const endCardSec = (kit && kit.reveal && kit.reveal.gospel)
+    ? clamp(duration * 0.12, 5, 8)
+    : clamp(duration * 0.12, 0.7, 4.2);
   const endAtSec = duration - endCardSec;
   ctx.save();
   // Draw in a fixed 720x1280 space and scale up to the canvas, so the same overlay works on the

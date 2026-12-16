@@ -39,6 +39,9 @@ const SCENE_SET = {
   'bible-well': 'bible-well',
   'bible-caravan': 'bible-caravan',
   'bible-home': 'bible-home',
+  'bible-prodigal-home': 'bible-prodigal-home',
+  'bible-prodigal-city': 'bible-prodigal-city',
+  'bible-prodigal-pigs': 'bible-prodigal-pigs',
 };
 
 // ---------------------------------------------------------------- spec -> engine parts
@@ -686,6 +689,121 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
     bibleFig(g, 4.3, -2.2, -0.4, '#7d5bd6', '#4f3b2c');
   });
 
+  function lantern(g, x, y, z, col = '#ffd88a') {
+    box(g, 0.09, 2.2, 0.09, '#3a2a1c', x, y + 1.1, z);
+    const bulb = new T.Mesh(new T.SphereGeometry(0.36, 14, 10), mat(col, 0.4));
+    bulb.position.set(x, y, z);
+    bulb.material.emissive = new T.Color(col);
+    bulb.material.emissiveIntensity = 1.5;
+    g.add(bulb);
+    const shade = new T.Mesh(new T.ConeGeometry(0.54, 0.42, 10), mat('#3b2b1e', 0.7));
+    shade.position.set(x, y + 0.44, z);
+    shade.castShadow = true;
+    g.add(shade);
+  }
+  function pig(g, x, z, ry = 0, s = 1) {
+    const p = new T.Group();
+    p.position.set(x, 0, z);
+    p.rotation.y = ry;
+    p.scale.setScalar(s);
+    g.add(p);
+    box(p, 1.7, 0.95, 1.0, '#e59aa0', 0, 0.95, 0);
+    box(p, 0.75, 0.68, 0.66, '#eaa6ab', 0.98, 1.0, 0);
+    box(p, 0.32, 0.26, 0.42, '#d98088', 1.42, 0.92, 0);
+    for (const sx of [-0.55, 0.55]) for (const sz of [-0.3, 0.3]) box(p, 0.26, 0.5, 0.26, '#d98a90', sx, 0.25, sz);
+    for (const sz of [-0.24, 0.24]) box(p, 0.2, 0.26, 0.12, '#d47c84', 1.05, 1.38, sz);
+    box(p, 0.16, 0.16, 0.16, '#e59aa0', -0.9, 1.05, 0);
+    return p;
+  }
+
+  // PRODIGAL HOME at (72, 216): the gate, the lit porch lamp and Dad's good coat.
+  makeSet('bible-prodigal-home', 72, 216, (g) => {
+    bibleGround(g, '#d9b373', 84, 74, -6);
+    box(g, 4.4, 0.12, 28, '#c9a46e', 0, 0.14, 3.0);
+    g.add(house(0, -10.5, { w: 12, h: 5.8, d: 9, wall: '#dcb585', roof: '#8d5438', turn: 0 }));
+    box(g, 5.6, 2.7, 0.28, '#5e3d26', 0, 2.2, -6.2);
+    box(g, 6.4, 0.36, 4.0, '#b57a4a', 0, 5.9, -4.6);
+    for (const sx of [-3.5, 3.5]) box(g, 0.34, 5.6, 0.34, '#6b4a2c', sx, 2.8, 0.8);
+    box(g, 7.6, 0.28, 0.34, '#6b4a2c', 0, 5.55, 0.8);
+    box(g, 0.28, 0.28, 2.4, '#6b4a2c', 2.0, 5.2, 1.9);
+    lantern(g, 3.5, 6.25, 0.8, '#ffd88a');
+    const coat = new T.Group();
+    coat.position.set(-2.4, 4.4, 0.35);
+    g.add(coat);
+    box(coat, 1.5, 2.3, 0.34, '#2f6fb5', 0, 0, 0);
+    box(coat, 0.5, 1.9, 0.36, '#2f6fb5', -1.0, -0.15, 0);
+    box(coat, 0.5, 1.9, 0.36, '#2f6fb5', 1.0, -0.15, 0);
+    box(coat, 1.56, 0.2, 0.38, '#f2c230', 0, 0.25, 0);
+    box(coat, 0.5, 0.42, 0.38, '#e9e2d2', 0, 1.2, 0);
+    box(g, 1.3, 2.6, 0.22, '#e8d9ba', 6.8, 4.4, -7.5);
+    bibleTree(g, -9.4, -4.0, 1.05);
+    for (let i = 0; i < 2; i++) {
+      const jar = new T.Mesh(new T.SphereGeometry(0.5, 10, 7), mat(i % 2 ? '#b56b3c' : '#c98a4e', 0.75));
+      jar.position.set(5.0 + i * 1.05, 0.5, 1.6);
+      jar.scale.y = 1.15;
+      g.add(jar);
+    }
+    bibleFig(g, 0.5, -1.4, -0.12, '#e9e2d2', '#5a4030', '#6b6b6b');
+    bibleFig(g, 3.2, -5.4, -0.25, '#c96a3b', '#6b4a2f', '#2f2118');
+  });
+
+  // PRODIGAL CITY at (144, 216): bright stalls, lanterns and a party that eats the bag.
+  makeSet('bible-prodigal-city', 144, 216, (g) => {
+    bibleGround(g, '#cfa76d', 84, 74, -6);
+    box(g, 6.4, 0.14, 36, '#c49a61', 0, 0.12, 0);
+    g.add(house(-12.5, -14.0, { w: 10, h: 5.4, d: 8.5, wall: '#e2b98a', roof: '#8d5438', turn: 0.3 }));
+    tent(g, -7.6, -8.8, 0.35, '#f2c230', '#e8452c');
+    tent(g, 8.2, -9.2, -0.35, '#f4f1e8', '#2f7de8');
+    tent(g, 10.9, -2.2, -0.55, '#7d5bd6', '#f2c230');
+    box(g, 3.0, 0.24, 1.6, '#8a5a2c', 0, 1.2, 0.4);
+    for (const sx of [-1.2, 1.2]) box(g, 0.2, 0.95, 0.2, '#6b4a2c', sx, 0.5, 0.4);
+    for (let i = 0; i < 6; i++) {
+      const coin = new T.Mesh(new T.CylinderGeometry(0.19, 0.19, 0.07, 8), mat('#f2c230', 0.3));
+      coin.position.set(-0.8 + (i % 3) * 0.62, 1.37 + (i % 2) * 0.05, 0.1 + Math.floor(i / 3) * 0.38);
+      g.add(coin);
+    }
+    lantern(g, -4.8, 7.2, -4.0, '#ffe08a');
+    lantern(g, 4.8, 7.2, -4.0, '#ffd0a0');
+    bibleFig(g, -2.6, 0.7, 0.25, '#e8452c', '#4f3b2c', '#2f2118');
+    bibleFig(g, 2.3, 0.5, -0.25, '#2f7de8', '#5a4030', '#4a2f1e');
+    bibleFig(g, 4.5, -1.8, -0.4, '#f2c230', '#4f3b2c', '#2f2118');
+    bibleTree(g, -10.4, -6.6, 1.0);
+  });
+
+  // PRODIGAL PIGS at (216, 216): the food stall, the mud pen and the dropped bread.
+  makeSet('bible-prodigal-pigs', 216, 216, (g) => {
+    bibleGround(g, '#b58e5d', 84, 74, -6);
+    box(g, 17.5, 0.1, 13, '#8d6c46', 0, 0.14, -2.2);
+    for (const x of [-8, 0, 8]) box(g, 0.26, 2.3, 0.26, '#6b4a2c', x, 1.15, -8.4);
+    for (const y of [0.9, 1.8]) box(g, 16.4, 0.22, 0.18, '#8a6238', 0, y, -8.4);
+    for (const sx of [-8.2, 8.2]) {
+      for (const z of [-5.2, 1.6]) box(g, 0.26, 2.2, 0.26, '#6b4a2c', sx, 1.1, z);
+      for (const y of [0.9, 1.7]) box(g, 0.18, 0.22, 8.2, '#8a6238', sx, y, -3.4);
+    }
+    pig(g, -3.6, -3.6, 0.5, 1.0);
+    pig(g, -0.4, -5.4, 0.2, 1.12);
+    pig(g, 3.6, -4.2, -0.4, 1.0);
+    box(g, 3.8, 0.78, 1.3, '#7a5431', 0.8, 0.52, -1.5);
+    box(g, 3.3, 0.2, 0.86, '#3b2b1f', 0.8, 0.9, -1.5);
+    for (let i = 0; i < 3; i++) box(g, 0.32, 0.16, 0.28, i % 2 ? '#e6c76e' : '#c98a4e', 0.0 + i * 0.55, 1.02, -1.5);
+    tent(g, 9.3, -7.6, -0.4, '#f0e2c2', '#b45d3c');
+    box(g, 3.4, 0.22, 1.5, '#8a5a2c', 7.6, 1.3, -3.6);
+    for (const sx of [-1.25, 1.25]) box(g, 0.18, 1.25, 0.18, '#6b4a2c', 7.6 + sx, 0.66, -3.6);
+    for (let i = 0; i < 2; i++) {
+      const loaf = new T.Mesh(new T.SphereGeometry(0.3, 8, 6), mat('#d99a4e', 0.8));
+      loaf.position.set(6.9 + i * 0.9, 1.58, -3.6);
+      loaf.scale.set(1.3, 0.7, 0.9);
+      g.add(loaf);
+    }
+    box(g, 2.8, 0.16, 1.5, '#d8bd7a', -4.9, 0.24, 1.6);
+    box(g, 0.8, 0.42, 0.5, '#c9a76a', -5.7, 0.5, 1.6);
+    const coin = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 0.07, 10), mat('#f2c230', 0.3));
+    coin.position.set(-1.6, 0.23, 2.1);
+    g.add(coin);
+    bibleTree(g, -10.4, -5.0, 1.0);
+    bibleFig(g, 8.7, -5.6, -0.35, '#c96a3b', '#6b4a2f', '#2f2118');
+  });
+
   // ================================================================ animation helpers
   function rigShow(C, x, y, z, ry) {
     C.root.visible = true;
@@ -1139,6 +1257,21 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
         look = [0.3, 4.7, -3.0];
         fov = 48;
         break;
+      case 'bible-prodigal-home':
+        eye = [0.7 + Math.sin(t * 0.6) * 0.32, 4.8, 10.6];
+        look = [0.4, 4.7, -3.2];
+        fov = 50;
+        break;
+      case 'bible-prodigal-city':
+        eye = [1.0 + Math.sin(t * 0.55) * 0.36, 4.9, 10.0];
+        look = [0, 4.3, -3.4];
+        fov = 54;
+        break;
+      case 'bible-prodigal-pigs':
+        eye = [-1.2 + Math.sin(t * 0.55) * 0.32, 4.5, 10.2];
+        look = [0.3, 2.5, -2.8];
+        fov = 54;
+        break;
       case 'town-neighbors':
         eye = [0.2, 4.9, 7.5];
         look = [0, 4.2, 0.2];
@@ -1218,10 +1351,10 @@ export function createRealRobloxScene({ engine, seed = 7, opts = {} } = {}) {
   // BloxTales Bible stories use the old-land sets above, chosen from the story line itself.
   function firstPersonScene(text, prev) {
     const t = String(text || '');
-    if (/blood|carried it home|gold bell|rang once|under my hand|looked up|nobody|must be the wind|really the wind|tell me/i.test(t)) return 'bible-home';
-    if (/caravan|traders|camels|silver|handed me over/i.test(t)) return 'bible-caravan';
-    if (/well|ladder|rope|climbed down|shouted|dust|counted coins/i.test(t)) return 'bible-well';
-    return prev || 'bible-oldtown';
+    if (/city was|paid for every|party|stranger|money ran out|doors closed/i.test(t)) return 'bible-prodigal-city';
+    if (/walked home|porch light|dad saw me|good coat|wrapped|brother Sam|doorway|my son|lost|found|must be the wind|gate|left him standing|share of everything|house, then at me|watched from the porch|practiced a speech/i.test(t)) return 'bible-prodigal-home';
+    if (/pigs|food stall|dropped|piece of bread|one coin/i.test(t)) return 'bible-prodigal-pigs';
+    return prev || 'bible-prodigal-home';
   }
   function update(t, state = {}) {
     const story = state.story ?? opts.story ?? '';

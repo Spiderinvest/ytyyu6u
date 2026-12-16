@@ -1,0 +1,186 @@
+{
+  "decisions": [
+    {
+      "name": "MIRA HOLT",
+      "choice": "stay",
+      "at": 71.8,
+      "waited": 40.02
+    },
+    {
+      "name": "JUNE TALBOT",
+      "choice": "send",
+      "at": 121.47,
+      "waited": 40.14
+    },
+    {
+      "name": "IDA MERRIN",
+      "choice": "send",
+      "at": 178.48,
+      "waited": 40.27
+    },
+    {
+      "name": "HARLOW VANCE",
+      "choice": "send",
+      "at": 235.6,
+      "waited": 40.23
+    },
+    {
+      "name": "BEA NOLAN",
+      "choice": "stay",
+      "at": 292.53,
+      "waited": 40.07
+    },
+    {
+      "name": "WES HALLAM",
+      "choice": "stay",
+      "at": 362.53,
+      "waited": 40.31
+    },
+    {
+      "name": "NORA WICK",
+      "choice": "send",
+      "at": 432.84,
+      "waited": 40.22
+    },
+    {
+      "name": "ESAU PRICE",
+      "choice": "send",
+      "at": 489.94,
+      "waited": 40.26
+    },
+    {
+      "name": "COLE DRAKE",
+      "choice": "stay",
+      "at": 546.93,
+      "waited": 40.23
+    },
+    {
+      "name": "DELLA CROSS",
+      "choice": "stay",
+      "at": 617.89,
+      "waited": 40.08
+    },
+    {
+      "name": "THEO BRANT",
+      "choice": "send",
+      "at": 687.96,
+      "waited": 40.12
+    },
+    {
+      "name": "OWEN RUSK",
+      "choice": "stay",
+      "at": 745.84,
+      "waited": 40.1
+    }
+  ],
+  "guestLog": [
+    {
+      "name": "MIRA HOLT",
+      "at": 31.77
+    },
+    {
+      "name": "JUNE TALBOT",
+      "at": 81.32
+    },
+    {
+      "name": "IDA MERRIN",
+      "at": 138.21
+    },
+    {
+      "name": "HARLOW VANCE",
+      "at": 195.36
+    },
+    {
+      "name": "BEA NOLAN",
+      "at": 252.46
+    },
+    {
+      "name": "WES HALLAM",
+      "at": 322.23
+    },
+    {
+      "name": "NORA WICK",
+      "at": 392.61
+    },
+    {
+      "name": "ESAU PRICE",
+      "at": 449.68
+    },
+    {
+      "name": "COLE DRAKE",
+      "at": 506.7
+    },
+    {
+      "name": "DELLA CROSS",
+      "at": 577.8
+    },
+    {
+      "name": "THEO BRANT",
+      "at": 647.85
+    },
+    {
+      "name": "OWEN RUSK",
+      "at": 705.74
+    }
+  ],
+  "stopAt": 778.4097000000002,
+  "endSeenAt": 764.1498000000001,
+  "beats": [
+    {
+      "at": 28.029200000000188,
+      "what": "play-clicked"
+    },
+    {
+      "at": 71.8,
+      "what": "decide stay MIRA HOLT"
+    },
+    {
+      "at": 121.47,
+      "what": "decide send JUNE TALBOT"
+    },
+    {
+      "at": 178.48,
+      "what": "decide send IDA MERRIN"
+    },
+    {
+      "at": 235.6,
+      "what": "decide send HARLOW VANCE"
+    },
+    {
+      "at": 292.53,
+      "what": "decide stay BEA NOLAN"
+    },
+    {
+      "at": 362.53,
+      "what": "decide stay WES HALLAM"
+    },
+    {
+      "at": 432.84,
+      "what": "decide send NORA WICK"
+    },
+    {
+      "at": 489.94,
+      "what": "decide send ESAU PRICE"
+    },
+    {
+      "at": 546.93,
+      "what": "decide stay COLE DRAKE"
+    },
+    {
+      "at": 617.89,
+      "what": "decide stay DELLA CROSS"
+    },
+    {
+      "at": 687.96,
+      "what": "decide send THEO BRANT"
+    },
+    {
+      "at": 745.84,
+      "what": "decide stay OWEN RUSK"
+    },
+    {
+      "at": 764.1498000000001,
+      "what": "end-screen"
+    }
+  ]
+}
