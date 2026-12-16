@@ -1,0 +1,192 @@
+{
+  "title": "What If the Sun Stood Still for a Day?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 771,
+  "mood": "wonder",
+  "root": "C",
+  "music_gain": 0.46,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "field_dawn",
+      "lines": [
+        "What if the sun stopped moving?",
+        "Not set. Not slowed. Stopped."
+      ],
+      "min_s": 4.2,
+      "word_y": "high",
+      "ambience": "birds",
+      "amb_gain": 0.22,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "scene": "field_dawn",
+      "lines": [
+        "You wake up. The sun is already climbing.",
+        "Everything looks normal."
+      ],
+      "word_y": "low",
+      "ambience": "birds",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "playful",
+        "root": "C",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "stops",
+      "scene": "sun_stop",
+      "lines": [
+        "Then at noon, it just stops.",
+        "It hangs there, high above you."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "mystery",
+        "root": "C",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "stops",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "scene": "waiting",
+      "lines": [
+        "One hour passes. It has not moved.",
+        "Two hours. Still noon.",
+        "Your phone says evening. The sky says noon."
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "crowd",
+      "scene": "crowd",
+      "lines": [
+        "People climb on boxes to stare at it.",
+        "Did it break? Did it forget to set?"
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "leader",
+      "scene": "hill",
+      "lines": [
+        "Then someone remembers an old story.",
+        "A man on a hill raised his hand to the sun."
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "heroic",
+        "root": "C",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "battle",
+      "scene": "battle",
+      "lines": [
+        "He did not ask for a longer day.",
+        "He asked for time to win a battle."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "tense",
+        "root": "C",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.6,
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "id": "victory",
+      "scene": "victory",
+      "lines": [
+        "And the sun stayed up for them.",
+        "All day. All night. Until the battle was won."
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "heroic",
+        "root": "C",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "C",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

@@ -13,3 +13,4 @@
 - **Reveal:** starts at 46.0 s (last 6.0 s of 52.0 s); verse wrapped as plain text.
 - **Notes / caveats:** audio not listened to (numeric checks only); score is generated in code (no narration voice, same as ep01); crowd mesh shows 450 instanced figures while HUD text states 185,000.
 - **Do not reuse:** new story; does not reuse Elijah / Mount Carmel.
+- **End-card update (2026-12-16, ACEwb rule):** the reveal from 46.0 s (last 6.0 s) was re-rendered as plain text only — "2 KINGS 19:35", the verse, divider, "YOUR TURN · COMMENT BELOW", question "Who fought that battle?" — episode chip, story name and gospel line removed; re-encoded and re-checked (31.0 MB, 52.00 s, 0 black, 1560/1560 unique, 52/52 blocks of 30, max near-static <0.1 s).

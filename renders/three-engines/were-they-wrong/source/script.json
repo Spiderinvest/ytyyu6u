@@ -1,0 +1,168 @@
+{
+  "title": "My Boss Forgave My $10,000 Debt. Then I Got My Friend Fired Over $20.",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 515,
+  "mood": "uneasy",
+  "root": "A",
+  "music_gain": 0.44,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_michael",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "office_desk",
+      "title": "HE FORGAVE ME $10,000",
+      "lines": [
+        "My boss forgave my ten thousand dollar debt.",
+        "Then I got my friend fired over twenty dollars."
+      ],
+      "min_s": 4.6,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "mistake",
+      "scene": "me_desk",
+      "lines": [
+        "A mistake at work cost the company ten thousand dollars.",
+        "I waited outside my boss's office, sure I was fired."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "mercy",
+      "scene": "boss_paper",
+      "lines": [
+        "Instead, he tore up the paper.",
+        "He said, 'You're worth more than a number. Start again.'"
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "favor",
+      "scene": "favor",
+      "lines": [
+        "Two weeks later, my friend Dan asked for a favor.",
+        "Approve a twenty dollar expense. Just this once."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "receipt",
+      "scene": "receipt",
+      "lines": [
+        "It was against the rules. The receipt did not match.",
+        "I said no. He filed it anyway."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "flagged",
+      "scene": "flagged",
+      "lines": [
+        "It got flagged. As his approver, it landed on my desk.",
+        "I could have covered for him. One small lie."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "reported",
+      "scene": "report",
+      "lines": [
+        "I didn't. I reported it.",
+        "Dan was fired that same afternoon."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "fired",
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "scene": "night",
+      "lines": [
+        "His kid's birthday was that weekend.",
+        "My boss forgave me ten thousand. I could not forgive twenty."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.18,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "A",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

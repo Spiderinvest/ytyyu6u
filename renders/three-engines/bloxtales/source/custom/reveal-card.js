@@ -15,24 +15,19 @@ export default {
     ctx.restore()
     const fade = Math.min(1, Math.max(0, te) / 0.3)
     ctx.save(); ctx.globalAlpha = fade; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
-    const cx = W / 2; let y = H * 0.255
+    const cx = W / 2; let y = H * 0.30
     const wrap = (text, font, maxW) => { ctx.font = font; const words = String(text).split(/\s+/), out = []; let cur = ''; for (const w of words) { const tst = cur ? cur + ' ' + w : w; if (ctx.measureText(tst).width > maxW && cur) { out.push(cur); cur = w } else cur = tst } if (cur) out.push(cur); return out }
     const rule = (yy) => { ctx.fillStyle = 'rgba(227,179,74,0.55)'; ctx.fillRect(cx - 70 * s, yy, 140 * s, 3 * s) }
-    ctx.font = `${Math.round(70 * s)}px "Lilita One", sans-serif`; ctx.fillStyle = cream
-    ctx.fillText('Elisha and the Axe', cx, y); y += 84 * s
-    ctx.font = `800 ${Math.round(38 * s)}px "Montserrat", sans-serif`; ctx.fillStyle = gold
-    ctx.fillText('2 Kings 6:6', cx, y); y += 58 * s
-    const vFont = `600 ${Math.round(34 * s)}px "Montserrat", sans-serif`
-    for (const ln of wrap('“He cut a stick and threw it there, and made the iron float.”', vFont, 880 * s)) { ctx.font = vFont; ctx.fillStyle = soft; ctx.fillText(ln, cx, y); y += 48 * s }
-    y += 20 * s; rule(y); y += 38 * s
-    const gFont = `700 ${Math.round(35 * s)}px "Montserrat", sans-serif`
-    for (const ln of wrap('We lost what we could never get back, and we cannot save ourselves. Jesus went down into death for us, rose again, and lifts us out.', gFont, 880 * s)) { ctx.font = gFont; ctx.fillStyle = cream; ctx.fillText(ln, cx, y); y += 50 * s }
+    ctx.font = `800 ${Math.round(44 * s)}px "Montserrat", sans-serif`; ctx.fillStyle = gold
+    ctx.fillText('2 KINGS 6:6', cx, y); y += 78 * s
+    const vFont = `600 ${Math.round(40 * s)}px "Montserrat", sans-serif`
+    for (const ln of wrap('“He cut a stick and threw it there, and made the iron float.”', vFont, 900 * s)) { ctx.font = vFont; ctx.fillStyle = soft; ctx.fillText(ln, cx, y); y += 56 * s }
     if (String(part) === '2') {
-      y += 18 * s; rule(y); y += 34 * s
-      ctx.font = `800 ${Math.round(27 * s)}px "Montserrat", sans-serif`; ctx.fillStyle = gold
-      ctx.fillText('Y O U R   T U R N', cx, y); y += 48 * s
-      const qFont = `800 ${Math.round(46 * s)}px "Montserrat", sans-serif`
-      for (const ln of wrap('What have you lost that only God could bring back?', qFont, 900 * s)) { ctx.font = qFont; ctx.fillStyle = cream; ctx.fillText(ln, cx, y); y += 58 * s }
+      y += 26 * s; rule(y); y += 44 * s
+      ctx.font = `800 ${Math.round(28 * s)}px "Montserrat", sans-serif`; ctx.fillStyle = gold
+      ctx.fillText('Y O U R   T U R N', cx, y); y += 54 * s
+      const qFont = `800 ${Math.round(50 * s)}px "Montserrat", sans-serif`
+      for (const ln of wrap('What have you lost that only God could bring back?', qFont, 900 * s)) { ctx.font = qFont; ctx.fillStyle = cream; ctx.fillText(ln, cx, y); y += 62 * s }
     }
     ctx.restore()
   },

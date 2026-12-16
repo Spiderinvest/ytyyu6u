@@ -347,71 +347,34 @@ function drawReveal(c, project, t) {
   c.fillStyle = '#fff4d8'; c.font = `400 36px ${DISPLAY}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
   c.fillText('MIND BATTLES', 56, 128);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, `${String(project.episode || 'Episode 02').toUpperCase()}  ·  THE STORY BEHIND THE BATTLE`, 300, 124, 2.2);
+  spaced(c, String(project.episode || 'Episode 02').toUpperCase(), 300, 124, 2.8);
 
-  // clue payoff chip
-  const chipY = 172, chipH = 86;
-  c.fillStyle = 'rgba(20,16,10,0.82)'; rr(c, 56, chipY, W - 112, chipH, 20); c.fill();
-  c.strokeStyle = '#f1b84a'; c.lineWidth = 3; rr(c, 56, chipY, W - 112, chipH, 20); c.stroke();
-  c.save(); c.translate(104, chipY + chipH / 2); c.rotate(Math.PI / 4);
-  c.fillStyle = '#f1b84a'; rr(c, -17, -17, 34, 34, 6); c.fill();
-  c.restore();
-  c.fillStyle = '#f1b84a'; c.font = `800 19px ${SANS}`; c.textAlign = 'left';
-  spaced(c, 'CLUE YOU MISSED', 138, chipY + 31, 2.4);
-  c.fillStyle = '#fff4d8'; c.font = `700 32px ${SANS}`;
-  c.fillText(String(rv.payoff || ''), 138, chipY + 67, W - 210);
+  // verse reference (plain text only, no story name)
+  c.textAlign = 'center';
+  c.fillStyle = '#f1b84a'; c.font = `800 44px ${SANS}`;
+  spaced(c, String(rv.verseRef || '').toUpperCase(), W / 2, 470, 4.0, 'center');
 
-  // eyebrow
+  // verse text, wrapped, plain
   c.textAlign = 'center';
-  c.fillStyle = '#f1b84a'; c.font = `800 24px ${SANS}`;
-  spaced(c, 'THE REVEAL', W / 2, 316, 4.0, 'center');
-
-  // story name (two lines for a strong poster look)
-  c.textAlign = 'center';
-  c.fillStyle = '#fff7e6'; c.font = `400 124px ${DISPLAY}`;
-  c.fillText(String(rv.storyLine1 || rv.story || ''), W / 2, 428);
-  if (rv.storyLine2) {
-    c.fillStyle = '#ffd166'; c.font = `400 124px ${DISPLAY}`;
-    c.fillText(rv.storyLine2, W / 2, 550);
-  }
-
-  // verse reference
-  c.textAlign = 'center';
-  c.fillStyle = '#ff6b5c'; c.font = `800 40px ${SANS}`;
-  spaced(c, String(rv.verseRef || rv.verse || '').toUpperCase(), W / 2, 628, 3.2, 'center');
-  // verse line (wrapped, plain text)
-  c.textAlign = 'center';
-  c.fillStyle = '#ffffff'; c.font = `400 48px ${DISPLAY}`;
-  const vLines = wrapWords(c, `\u201C${rv.verseText || ''}\u201D`, W - 130);
-  let vy = 700;
-  vLines.forEach((line) => { c.fillText(line, W / 2, vy); vy += 54; });
+  c.fillStyle = '#ffffff'; c.font = `400 62px ${DISPLAY}`;
+  const vLines = wrapWords(c, `\u201C${rv.verseText || ''}\u201D`, W - 140);
+  let vy = 580;
+  vLines.forEach((line) => { c.fillText(line, W / 2, vy); vy += 72; });
 
   // divider
-  const divY = vy + 6;
+  const divY = vy + 16;
   const barW = 110 + Math.sin(es * 2.6) * 34;
   c.fillStyle = '#f1b84a'; c.fillRect(W / 2 - barW / 2, divY, barW, 6);
 
-  // gospel (plain, 2 sentences)
-  c.textAlign = 'center';
-  c.font = `700 38px ${SANS}`;
-  const gLines = wrapWords(c, rv.gospel || '', W - 150);
-  const gLH = 50;
-  let gy = divY + 70;
-  gLines.forEach((line) => {
-    c.fillStyle = '#f2f5fb';
-    c.fillText(line, W / 2, gy, W - 130);
-    gy += gLH;
-  });
-
   // comment section
-  const qy = Math.max(gy + 30, 1060);
-  c.fillStyle = '#f1b84a'; c.font = `800 25px ${SANS}`;
+  const qy = 1190;
+  c.fillStyle = '#f1b84a'; c.font = `800 26px ${SANS}`;
   spaced(c, 'YOUR TURN  ·  COMMENT BELOW', W / 2, qy, 3.2, 'center');
   c.textAlign = 'center';
-  c.fillStyle = '#fff7e6'; c.font = `400 98px ${DISPLAY}`;
-  c.fillText(String(rv.questionLine1 || 'Who do you think'), W / 2, qy + 108);
-  c.fillStyle = '#65d7ff'; c.font = `400 108px ${DISPLAY}`;
-  c.fillText(String(rv.questionLine2 || 'really won?'), W / 2, qy + 224);
+  c.fillStyle = '#fff7e6'; c.font = `400 104px ${DISPLAY}`;
+  c.fillText(String(rv.questionLine1 || ''), W / 2, qy + 120);
+  c.fillStyle = '#65d7ff'; c.font = `400 114px ${DISPLAY}`;
+  c.fillText(String(rv.questionLine2 || ''), W / 2, qy + 252);
 
   // footer
   c.fillStyle = '#93a7c8'; c.font = `800 20px ${SANS}`;

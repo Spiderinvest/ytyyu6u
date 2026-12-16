@@ -1,0 +1,181 @@
+{
+ "slug": "forgiven-debt",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1729,
+ "seconds": 57.63,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "office_desk",
+   "from": 0,
+   "to": 188,
+   "params": {}
+  },
+  {
+   "id": "mistake",
+   "scene": "me_desk",
+   "from": 188,
+   "to": 422,
+   "params": {}
+  },
+  {
+   "id": "mercy",
+   "scene": "boss_paper",
+   "from": 422,
+   "to": 582,
+   "params": {}
+  },
+  {
+   "id": "favor",
+   "scene": "favor",
+   "from": 582,
+   "to": 795,
+   "params": {}
+  },
+  {
+   "id": "receipt",
+   "scene": "receipt",
+   "from": 795,
+   "to": 986,
+   "params": {}
+  },
+  {
+   "id": "flagged",
+   "scene": "flagged",
+   "from": 986,
+   "to": 1196,
+   "params": {}
+  },
+  {
+   "id": "reported",
+   "scene": "report",
+   "from": 1196,
+   "to": 1332,
+   "params": {}
+  },
+  {
+   "id": "alone",
+   "scene": "night",
+   "from": 1332,
+   "to": 1537,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1537,
+   "to": 1729,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 89,
+   "text": "My boss forgave my ten thousand dollar debt.",
+   "kind": "phrase"
+  },
+  {
+   "from": 89,
+   "to": 183,
+   "text": "Then I got my friend fired over twenty dollars.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 188,
+   "text": "HE FORGAVE ME $10,000",
+   "kind": "title"
+  },
+  {
+   "from": 193,
+   "to": 304,
+   "text": "A mistake at work cost the company ten thousand dollars.",
+   "kind": "phrase"
+  },
+  {
+   "from": 304,
+   "to": 417,
+   "text": "I waited outside my boss's office, sure I was fired.",
+   "kind": "phrase"
+  },
+  {
+   "from": 427,
+   "to": 486,
+   "text": "Instead, he tore up the paper.",
+   "kind": "phrase"
+  },
+  {
+   "from": 486,
+   "to": 578,
+   "text": "He said, 'You're worth more than a number. Start again.'",
+   "kind": "phrase"
+  },
+  {
+   "from": 587,
+   "to": 686,
+   "text": "Two weeks later, my friend Dan asked for a favor.",
+   "kind": "phrase"
+  },
+  {
+   "from": 686,
+   "to": 790,
+   "text": "Approve a twenty dollar expense. Just this once.",
+   "kind": "phrase"
+  },
+  {
+   "from": 800,
+   "to": 906,
+   "text": "It was against the rules. The receipt did not match.",
+   "kind": "phrase"
+  },
+  {
+   "from": 906,
+   "to": 982,
+   "text": "I said no. He filed it anyway.",
+   "kind": "phrase"
+  },
+  {
+   "from": 991,
+   "to": 1104,
+   "text": "It got flagged. As his approver, it landed on my desk.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1104,
+   "to": 1191,
+   "text": "I could have covered for him. One small lie.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1201,
+   "to": 1258,
+   "text": "I didn't. I reported it.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1258,
+   "to": 1327,
+   "text": "Dan was fired that same afternoon.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1337,
+   "to": 1406,
+   "text": "His kid's birthday was that weekend.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1406,
+   "to": 1533,
+   "text": "My boss forgave me ten thousand. I could not forgive twenty.",
+   "kind": "phrase"
+  }
+ ]
+}

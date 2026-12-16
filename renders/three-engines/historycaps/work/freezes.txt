@@ -1,0 +1,1 @@
+frame=  167 fps=0.0 q=-0.0 size=N/A time=00:00:05.56 bitrate=N/A speed=11.1x    [freezedetect @ 0x749ad8002240] lavfi.freezedetect.freeze_start: 8

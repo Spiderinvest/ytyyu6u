@@ -345,13 +345,12 @@ export const scenes = {
       p.position.set(0, y, 0);
       return p;
     };
-    line('Daniel 5', 3.85, { fg: '#f3efe6', font: 'bold 92px sans-serif', pw: 5.4, ph: 1.0, w: 700, h: 130 });
-    line('DANIEL 5:27', 2.95, { fg: '#e3b34a', font: 'bold 46px sans-serif', pw: 4.4, ph: 0.5, w: 700, h: 80 });
-    line('"Tekel: You have been weighed', 2.05, { fg: '#d8d4c8', font: 'bold 42px sans-serif', pw: 5.6, ph: 0.56, w: 1000, h: 100 });
-    line('on the scales and found wanting."', 1.45, { fg: '#d8d4c8', font: 'bold 42px sans-serif', pw: 5.6, ph: 0.56, w: 1000, h: 100 });
-    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: '#e3b34a' }), [0, 0.92, 0.02]));
-    line('What does your life weigh?', -0.05, { fg: '#f3efe6', font: 'bold 54px sans-serif', pw: 5.6, ph: 0.72, w: 1000, h: 128 });
-    line('Y O U R   T U R N   ·   C O M M E N T', -0.92, { fg: '#e3b34a', font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
+    line('DANIEL 5:27', 2.75, { fg: '#e3b34a', font: 'bold 48px sans-serif', pw: 4.6, ph: 0.52, w: 700, h: 80 });
+    line('"Tekel: You have been weighed', 1.8, { fg: '#e8e4d8', font: 'bold 44px sans-serif', pw: 5.6, ph: 0.58, w: 1000, h: 100 });
+    line('on the scales and found wanting."', 1.16, { fg: '#e8e4d8', font: 'bold 44px sans-serif', pw: 5.6, ph: 0.58, w: 1000, h: 100 });
+    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: '#e3b34a' }), [0, 0.5, 0.02]));
+    line('What does your life weigh?', -0.55, { fg: '#f3efe6', font: 'bold 54px sans-serif', pw: 5.6, ph: 0.72, w: 1000, h: 128 });
+    line('Y O U R   T U R N   ·   C O M M E N T', -1.42, { fg: '#e3b34a', font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
     const dust = ctx.particles({ count: 60, area: [7, 9, 2], center: [0, 0, 1.5], velocity: [0.04, 0.12, 0], color: '#ffe6a8', size: 0.025, opacity: 0.35, additive: true });
     return (t, p) => {
       dust(t);

@@ -1,0 +1,174 @@
+{
+  "title": "The City Walls Fell Without a Single Ram",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 904,
+  "mood": "wonder",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_onyx",
+    "rate": -3
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "city_wide",
+      "title": "NO RAM. NO SIEGE.",
+      "lines": [
+        "Nobody had a battering ram.",
+        "Not one ladder. Not one siege tower."
+      ],
+      "min_s": 4.4,
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "scene": "gates",
+      "lines": [
+        "The city sat behind double stone walls.",
+        "Then an old man gave a strange battle plan."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "mystery",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "march",
+      "scene": "march",
+      "lines": [
+        "No swords. No shouting. No engines of war.",
+        "Just footsteps, trumpets, and a golden box on poles."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "days",
+      "scene": "days",
+      "lines": [
+        "Walk around it once a day. For six days. Say nothing.",
+        "Day one. The walls just watched.",
+        "Day two. Day three. Still nothing."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "seven",
+      "scene": "march",
+      "lines": [
+        "On day six, they circled it six times.",
+        "One more day. Seven trips around."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "shout",
+      "scene": "shout",
+      "lines": [
+        "On day seven, the priests blew their horns.",
+        "Then the whole crowd shouted with one voice."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "heroic",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.3,
+          "gain": 0.32
+        },
+        {
+          "name": "impact",
+          "on": "shouted",
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "scene": "collapse",
+      "lines": [
+        "And the walls came down.",
+        "Not pushed. Not rammed. Just down."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "down",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "id": "taken",
+      "scene": "taken",
+      "lines": [
+        "The city was taken that same hour.",
+        "The plan never made sense. Until it worked."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "heroic",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+ "slug": "walls-fell",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1805,
+ "seconds": 60.17,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "city_wide",
+   "from": 0,
+   "to": 169,
+   "params": {}
+  },
+  {
+   "id": "city",
+   "scene": "gates",
+   "from": 169,
+   "to": 368,
+   "params": {}
+  },
+  {
+   "id": "march",
+   "scene": "march",
+   "from": 368,
+   "to": 601,
+   "params": {}
+  },
+  {
+   "id": "days",
+   "scene": "days",
+   "from": 601,
+   "to": 888,
+   "params": {}
+  },
+  {
+   "id": "seven",
+   "scene": "march",
+   "from": 888,
+   "to": 1074,
+   "params": {}
+  },
+  {
+   "id": "shout",
+   "scene": "shout",
+   "from": 1074,
+   "to": 1264,
+   "params": {}
+  },
+  {
+   "id": "fall",
+   "scene": "collapse",
+   "from": 1264,
+   "to": 1422,
+   "params": {}
+  },
+  {
+   "id": "taken",
+   "scene": "taken",
+   "from": 1422,
+   "to": 1613,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1613,
+   "to": 1805,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 78,
+   "text": "Nobody had a battering ram.",
+   "kind": "phrase"
+  },
+  {
+   "from": 78,
+   "to": 164,
+   "text": "Not one ladder. Not one siege tower.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 169,
+   "text": "NO RAM. NO SIEGE.",
+   "kind": "title"
+  },
+  {
+   "from": 174,
+   "to": 268,
+   "text": "The city sat behind double stone walls.",
+   "kind": "phrase"
+  },
+  {
+   "from": 268,
+   "to": 363,
+   "text": "Then an old man gave a strange battle plan.",
+   "kind": "phrase"
+  },
+  {
+   "from": 373,
+   "to": 479,
+   "text": "No swords. No shouting. No engines of war.",
+   "kind": "phrase"
+  },
+  {
+   "from": 479,
+   "to": 596,
+   "text": "Just footsteps, trumpets, and a golden box on poles.",
+   "kind": "phrase"
+  },
+  {
+   "from": 606,
+   "to": 722,
+   "text": "Walk around it once a day. For six days. Say nothing.",
+   "kind": "phrase"
+  },
+  {
+   "from": 722,
+   "to": 803,
+   "text": "Day one. The walls just watched.",
+   "kind": "phrase"
+  },
+  {
+   "from": 803,
+   "to": 883,
+   "text": "Day two. Day three. Still nothing.",
+   "kind": "phrase"
+  },
+  {
+   "from": 893,
+   "to": 989,
+   "text": "On day six, they circled it six times.",
+   "kind": "phrase"
+  },
+  {
+   "from": 989,
+   "to": 1069,
+   "text": "One more day. Seven trips around.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1079,
+   "to": 1168,
+   "text": "On day seven, the priests blew their horns.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1168,
+   "to": 1259,
+   "text": "Then the whole crowd shouted with one voice.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1269,
+   "to": 1332,
+   "text": "And the walls came down.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1332,
+   "to": 1417,
+   "text": "Not pushed. Not rammed. Just down.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1427,
+   "to": 1510,
+   "text": "The city was taken that same hour.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1510,
+   "to": 1608,
+   "text": "The plan never made sense. Until it worked.",
+   "kind": "phrase"
+  }
+ ]
+}
