@@ -12,6 +12,7 @@ import * as THREE from 'three';
 import { buildStickman, pose as poseStickman, handWorld } from '../src/stickman.js';
 import { buildStudio, STAGE } from '../src/studio.js';
 import { buildBloxTales, buildAhaPop } from './channels-extra.js';
+import { CHANNEL_KIT } from './channel-kit.js';
 
 const TAU = Math.PI * 2;
 const W = 720;
@@ -1217,6 +1218,16 @@ export const CHANNELS = {
     build: buildAhaPop,
   },
 };
+
+// Upgrade pass: every channel gets its own next-video script, narrator line, signature stamp,
+// mascot and rewatch detail. The full script is the first preset so it is the default next video.
+for (const [id, ch] of Object.entries(CHANNELS)) {
+  const kit = CHANNEL_KIT[id];
+  if (!kit) continue;
+  ch.kit = kit;
+  ch.script = kit.script;
+  ch.presets = [kit.script, ...ch.presets.slice(0, 2)];
+}
 
 export function createChannelScene(id, seed, opts = {}) {
   const ch = CHANNELS[id];

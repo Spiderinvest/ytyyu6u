@@ -32,6 +32,8 @@ function prepareStoryModels(engineId, story, duration) {
 
 const W = 720;
 const H = 1280;
+const SHORT_W = 1080;
+const SHORT_H = 1920;
 const FPS = 30;
 const MAX_STORY = 8000;
 const DB_NAME = 'renderer-studio-db';
@@ -208,6 +210,11 @@ function fileName(rec) {
   const title = slug(rec.title) || 'clip';
   return `${rec.channelId || 'render'}-${title}${eng}-${stamp(rec.createdAt)}.${rec.ext || 'mp4'}`;
 }
+function shortFileName(rec) {
+  const raw = `${rec.channelId || 'video'}-${rec.title || ''}`.toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48).replace(/-$/, '');
+  return `${raw || 'video'}-short.mp4`;
+}
 function whenLabel(ts) {
   const diff = Date.now() - ts;
   if (diff < 60000) return 'just now';
@@ -357,12 +364,14 @@ function frameHash(n, k) {
   return x - Math.floor(x);
 }
 
-function drawFrame(scene, t, D, story, cut, channelId) {
+function drawFrame(scene, t, D, story, cut, channelId, clean = false) {
   renderer.toneMappingExposure = scene.exposure ?? 1.12;
   scene.update(t, { duration: D, story });
+  const cw = outCtx.canvas.width || W;
+  const ch = outCtx.canvas.height || H;
 
   if (scene.customDraw) {
-    // the engine renders its own 9:16 frame and the 2D canvas upscales it to 720x1280
+    // the engine renders its own 9:16 frame and the 2D canvas upscales it to the output size
     scene.customDraw({ outCtx, t, duration: D, story });
   } else {
     // a hair of stop-motion camera jitter, so no two frames sit on a perfect rail
@@ -372,10 +381,10 @@ function drawFrame(scene, t, D, story, cut, channelId) {
     scene.camera.rotation.z += (frameHash(n, 11) - 0.5) * 0.003;
 
     renderer.render(scene.scene, scene.camera);
-    outCtx.drawImage(glCanvas, 0, 0, W, H);
+    outCtx.drawImage(glCanvas, 0, 0, cw, ch);
   }
   const theme = CHANNELS[channelId]?.theme || scene.theme;
-  drawOverlay(outCtx, theme, { t, duration: D, story, cut });
+  drawOverlay(outCtx, theme, { t, duration: D, story, cut, channelId, clean });
 }
 
 function makePoster() {
@@ -434,7 +443,10 @@ function renderEngines() {
 function renderChips() {
   const presets = CHANNELS[state.draft.channelId]?.presets || [];
   chipsEl.innerHTML = presets
-    .map((p) => `<button class="chip${p === storyEl.value.trim() ? ' on' : ''}" data-text="${esc(p)}" type="button">${esc(p)}</button>`)
+    .map((p) => {
+      const label = p.length > 96 ? `${p.slice(0, 93)}…` : p;
+      return `<button class="chip${p === storyEl.value.trim() ? ' on' : ''}" data-text="${esc(p)}" title="${esc(p)}" type="button">${esc(label)}</button>`;
+    })
     .join('');
 }
 
@@ -722,6 +734,17 @@ function ensureUrl(rec) {
     }
   }
   return rec.url;
+}
+
+function ensureShortUrl(rec) {
+  if (!rec.shortUrl && rec.shortBlob) {
+    try {
+      rec.shortUrl = URL.createObjectURL(rec.shortBlob);
+    } catch {
+      rec.shortUrl = '';
+    }
+  }
+  return rec.shortUrl;
 }
 
 function jobStatusLine(job) {
@@ -1143,6 +1166,21 @@ function downloadAllBatch() {
         document.body.appendChild(a);
         a.click();
         a.remove();
+        const surl = rec.shortBlob ? ensureShortUrl(rec) : '';
+        if (surl) {
+          setTimeout(() => {
+            try {
+              const sa = document.createElement('a');
+              sa.href = surl;
+              sa.download = shortFileName(rec);
+              sa.rel = 'noopener';
+              sa.style.display = 'none';
+              document.body.appendChild(sa);
+              sa.click();
+              sa.remove();
+            } catch {}
+          }, 120);
+        }
       } catch (err) {
         console.warn('[Renderer] download failed', err);
       }
@@ -1181,6 +1219,7 @@ function renderRecent() {
         <div class="ri-actions">
           <button class="mini" type="button" data-act="play">Play</button>
           <a class="mini save" data-act="save" href="${url}" download="${esc(fileName(rec))}">Download</a>
+          ${rec.shortBlob ? `<a class="mini save" data-act="shortsave" href="${ensureShortUrl(rec)}" download="${esc(shortFileName(rec))}">Short 1080×1920</a>` : ''}
         </div>
       </div>`;
     })
@@ -1211,6 +1250,10 @@ async function addRecent(rec) {
     mime: rec.mime,
     ext: rec.ext,
     size: rec.size,
+    shortBlob: rec.shortBlob || null,
+    shortSize: rec.shortSize || 0,
+    shortMime: rec.shortMime || 'video/mp4',
+    shortExt: rec.shortExt || 'mp4',
     createdAt: rec.createdAt,
     duration: rec.duration,
     frames: rec.frames,
@@ -1403,12 +1446,14 @@ function renderOneJob(job, ctx) {
   return new Promise((resolve) => {
     let settled = false;
     let writer = null;
+    let cleanWriter = null;
     const settle = (result) => {
       if (settled) return;
       settled = true;
       state.rendering = false;
       if (state.render) state.render = null;
       try { writer?.cancel?.(); } catch {}
+      try { cleanWriter?.cancel?.(); } catch {}
       resolve(result);
     };
     const fail = (reason) => settle({ ok: false, reason: reason || 'Render failed.' });
@@ -1510,6 +1555,34 @@ function renderOneJob(job, ctx) {
         writer = null;
         if (!blob || !blob.size) throw new Error('The MP4 encoder produced an empty file.');
 
+        // Clean share file: one 1080x1920 MP4 with no channel watermark and no branded end text.
+        // It keeps the story captions, the hook and the rewatch detail so the same file can go
+        // to TikTok and Reels.
+        statusText.textContent = 'Encoding clean 1080×1920 short…';
+        setBadge('CLEAN SHORT', true);
+        outCanvas.width = SHORT_W;
+        outCanvas.height = SHORT_H;
+        cleanWriter = await openMp4Writer({ width: SHORT_W, height: SHORT_H, fps: FPS, duration: D, channelId: job.channelId, music: engine.music || {} });
+        for (let i = 0; i < totalFrames; i++) {
+          if (settled) return;
+          const t = i / FPS;
+          drawFrame(scene, t, D, story, cut, job.channelId, true);
+          await cleanWriter.addFrame(i, outCanvas);
+          if ((i & 15) === 15) {
+            const p2 = Math.min(100, Math.round(((i + 1) / totalFrames) * 100));
+            pctEl.textContent = `${p2}%`;
+            barFill.style.width = `${p2}%`;
+            frameEl.textContent = `${pad(i + 1)} / ${totalFrames}`;
+            statusText.textContent = `Clean 1080×1920 short · frame ${pad(i + 1)} of ${totalFrames}…`;
+          }
+          if ((i & 3) === 3) await new Promise((r) => { const chn = new MessageChannel(); chn.port1.onmessage = () => { chn.port1.close(); r(); }; chn.port2.postMessage(0); });
+        }
+        const shortBlob = await cleanWriter.finish();
+        cleanWriter = null;
+        outCanvas.width = W;
+        outCanvas.height = H;
+        if (!shortBlob || !shortBlob.size) throw new Error('The clean short encoder produced an empty file.');
+
         const out = {
           id: `r-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
           channelId: job.channelId,
@@ -1521,6 +1594,10 @@ function renderOneJob(job, ctx) {
           mime: 'video/mp4',
           ext: 'mp4',
           size: blob.size,
+          shortBlob,
+          shortSize: shortBlob.size,
+          shortMime: 'video/mp4',
+          shortExt: 'mp4',
           createdAt: Date.now(),
           duration: D,
           frames: totalFrames,
@@ -1533,6 +1610,8 @@ function renderOneJob(job, ctx) {
         settle({ ok: true, clip: out });
       } catch (err) {
         try { writer?.cancel?.(); } catch {}
+        try { cleanWriter?.cancel?.(); } catch {}
+        try { outCanvas.width = W; outCanvas.height = H; } catch {}
         try { if (scene) disposeScene(scene); } catch {}
         fail(err && err.message ? err.message : 'Render failed.');
       }

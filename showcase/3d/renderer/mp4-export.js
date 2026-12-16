@@ -38,11 +38,17 @@ export async function openMp4Writer({ width, height, fps, duration, channelId, m
   let firstError = null;
   const fail = (err) => { if (!firstError) firstError = err; };
 
-  const videoConfigs = [
-    { codec: 'avc1.42001f', width, height, bitrate: 2_500_000, framerate: fps, latencyMode: 'quality', avc: { format: 'avc' } },
-    { codec: 'avc1.4d401f', width, height, bitrate: 2_500_000, framerate: fps, avc: { format: 'avc' } },
-    { codec: 'avc1.42001f', width, height, bitrate: 2_500_000, framerate: fps, avc: { format: 'avc' } },
-  ];
+  // 720x1280 fits Level 3.1 (avc1.42001f). The clean 1080x1920 short needs a Level 4.0 profile:
+  // 1080x1920 is 8160 macroblocks, above the Level 3.1 limit of 3600.
+  const big = width * height > 1280 * 720;
+  const bitrate = big ? 4_500_000 : 2_500_000;
+  const codecs = big
+    ? ['avc1.640028', 'avc1.4d4028', 'avc1.420028', 'avc1.640032', 'avc1.42001f']
+    : ['avc1.42001f', 'avc1.4d401f', 'avc1.42001e'];
+  const videoConfigs = codecs.map((codec, i) => ({
+    codec, width, height, bitrate, framerate: fps,
+    ...(i === 0 ? { latencyMode: 'quality', avc: { format: 'avc' } } : { avc: { format: 'avc' } }),
+  }));
   let vcfg = null;
   for (const cfg of videoConfigs) {
     try {
