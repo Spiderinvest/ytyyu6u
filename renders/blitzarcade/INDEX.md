@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–09
+# Blitz Arcade — Ad Shorts 01–11
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All nine are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All eleven are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,20 @@ All nine are entertainment first, ad second: a real winning run from the live ga
 | Length | 33.93 s (1018 frames) | 40.60 s (1218 frames) |
 | File size | 29.51 MB | 35.43 MB |
 | Verse | James 1:5 | Luke 16:10 |
+
+### Shorts 10–11 — next two scripts from the same pack
+
+| | Short 10 | Short 11 |
+| --- | --- | --- |
+| Game | **BLITZ STUDIOS** (all three games) | **THE VACANCY** |
+| Script | Ad 30 “Blitz Studios Story Trailer” (30 s) | Ad 02 “I Got Fired on My First Night” (20 s) |
+| Title | **Blitz Studios Story Trailer** | **I Got Fired on My First Night** |
+| Final MP4 | `renders/blitzarcade/blitz-studios-story-trailer-ad-short.mp4` | `renders/blitzarcade/fired-on-first-night-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/blitz-studios-story-trailer-thumbnail.png` | `renders/blitzarcade/fired-on-first-night-thumbnail.png` |
+| Title + description | `renders/blitzarcade/blitz-studios-story-trailer-description.md` | `renders/blitzarcade/fired-on-first-night-description.md` |
+| Length | 46.90 s (1407 frames) | 37.20 s (1116 frames) |
+| File size | 40.76 MB | 32.35 MB |
+| Verse | 2 Corinthians 5:17 | Titus 3:5 |
 
 ---
 
@@ -216,6 +230,44 @@ All nine are entertainment first, ad second: a real winning run from the live ga
 
 ---
 
+## Short 10 — BLITZ STUDIOS: "Blitz Studios Story Trailer" (Ad 30)
+
+**Hook (first second):** "Some stories begin with a simple job." The Last Mart CLOCK IN card and the empty store at night.
+
+**Story (real gameplay, from the three existing live-page captures):** Beat 1 (0–5 s) quiet convenience store at night, rain and ambient music: the opening store, shelves and the 3:17 clock. Beat 2 (5–10 s) motel reception desk: the lobby, a guest at the desk, Guest 12 Theo Brant. Beat 3 (10–15 s) impossible puzzle world: the glowing door room, the eye-wall and the door that is only real from one spot, walking on the wall. Beat 4 (15–21 s) fast montage of all three games with a cinematic rise: Pell, Theo, the eye room, Marla, the register, a door in the impossible room, the radio, a guest, the wall walk. Beat 5 (21–26 s) strong moments: Marla's door question, the empty desk, the wall walk, June at the glass, the ending card. Beat 6 (26–30 s) hand-made Blitz Studios logo board: "Blitz Studios. Play something different."
+
+**Hidden beat (planted, not explained):** "Three worlds. Three original experiences." and "Play something different." The reveal says it: "Three worlds. Three original experiences. One Creator makes all things new. The old has gone. The new is here."
+
+**Reveal (30.00–46.89 s):**
+- **Three worlds. Three original experiences. One Creator makes all things new.**
+- Verse: **2 Corinthians 5:17** — *"Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!"*
+- Gospel: "God loves to make things new. Not just new games. A new heart. Jesus gave his life on the cross and rose again, so anyone who trusts him starts over."
+- Question: **"What needs to be made new in you?"**
+- End card (on screen for the whole reveal): **BLITZ STUDIOS [bolt logo] · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/**
+
+**Script + capture:** six VO lines from Ad 30 as written (`audio/vo_trailer.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03 and 06), story 30.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames`, `capture-vacancy/frames` and `capture-dimension/frames` (no new capture).
+
+---
+
+## Short 11 — THE VACANCY: "I Got Fired on My First Night" (Ad 02)
+
+**Hook (first second):** "I lasted exactly ONE night at this motel." The empty lobby with the player at the night desk, 10:40 PM.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** "My boss said to follow the rules." A guest (Mira Holt) walks up to the desk, then Guest 12 Theo Brant. "I thought I was doing everything right." The register list "Names that did not check out", Theo at the desk with his card, the choice prompt. "Apparently, I was NOT." The empty desk after the call and the game's own ending card "The night passes." under a hand-made "FIRED." stamp, with a horror sting. "The Vacancy. I wouldn't survive another shift." The lobby and the ending card.
+
+**Hidden beat (planted, not explained):** "follow the rules", "I thought I was doing everything right", "Apparently, I was NOT." The reveal says it: "I followed the rules. I did everything right. Good rules can't save me. Grace can."
+
+**Reveal (19.30–37.19 s):**
+- **I followed the rules. I did everything right. Good rules can't save me. Grace can.**
+- Verse: **Titus 3:5** — *"He saved us, not because of righteous things we had done, but because of his mercy."*
+- Gospel: "I can never do enough to earn it. God saved us because of his mercy, not because of good things we had done. Jesus gave his life on the cross and rose again, so I can stop earning."
+- Question: **"What are you trying to earn?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** five VO lines from Ad 02 as written (`audio/vo_fired.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08 and 09), story 19.3 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no bad-ending frames, so the bad outcome is told with the captured empty desk and ending card plus the hand-made stamp and sting.
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -251,6 +303,17 @@ All nine are entertainment first, ad second: a real winning run from the live ga
 | Unique frames per 30-frame scene block | 33 full blocks, min 30, max 30; last partial 28 / 28 | 40 full blocks, min 30, max 30; last partial 18 / 18 |
 | Audio level (`volumedetect`) | mean -16.3 dB, max -0.6 dB | mean -16.0 dB, max -0.6 dB |
 
+| Check | Short 10 STORY TRAILER | Short 11 FIRED |
+| --- | --- | --- |
+| Container | 46.90 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 37.20 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 40.76 MB (under 50 MB) | 32.35 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1407 / 1407 | 1116 / 1116 |
+| Unique frames per 30-frame scene block | 46 full blocks, min 30, max 30; last partial 27 / 27 | 37 full blocks, min 30, max 30; last partial 6 / 6 |
+| Audio level (`volumedetect`) | mean -15.5 dB, max -0.7 dB | mean -14.9 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
@@ -258,10 +321,10 @@ Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/
 ## How it is built (this chat's own pipeline, no renderer site)
 
 1. **Capture** — `capture/scrap_capture.mjs`, `capture/vacancy_capture.mjs`, `capture/wd_capture.mjs`, `capture/lc_capture.mjs`: Puppeteer + headless Chrome on the live Arcade Vault game pages. Fixed-step RAF, full-page JPEG screenshots at 30 fps. Fonts are installed from `fonts/` with `fontconfig-fonts.conf` so the canvas/DOM text renders in headless Chrome.
-2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
-3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–09: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
+2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`, `audio/vo_trailer.json`, `audio/vo_fired.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
+3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–11: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
 4. **Sound** — procedural music and SFX synthesised in numpy inside the same scripts (junk groove / noir ticking bed / 116 BPM puzzle-box synth / 80 BPM rain-and-clock noir, plus phone rings, bells, cash, trombone, fanfare, heartbeats, reveal chimes), VO placed on the beat, music ducked under VO, soft-clipped master.
-5. **Thumbnails** — `make_thumbs.py` builds all nine 1280x720 PNGs from the captured frames and the same hand-made layers.
+5. **Thumbnails** — `make_thumbs.py` builds all eleven 1280x720 PNGs from the captured frames and the same hand-made layers.
 6. **Checks** — `checks.sh` + `blocks.awk`.
 
 Rebuild:
@@ -279,6 +342,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_guest.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_inspect.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_store.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_fired.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -289,6 +354,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py brain render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py guest render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py inspect render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py store render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py fired render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -307,3 +374,4 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 10–11 follow the same pattern**: the 30 s Ad 30 and 20 s Ad 02 scripts keep their VO lines as written and near-script timings (story 30.0 s and 19.3 s; the trailer's six beats are held at 5/5/5/6/5/4 s by `min_dur`), then the standing reveal card runs ~17 s for the trailer and the rest of Short 11 to 37.2 s. No new live capture was made; Short 10 reuses all three existing captures (and adds a hand-made Blitz Studios logo board and end-card bolt logo), Short 11 reuses THE VACANCY capture. Short 11's end card and footer show the game link `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`; Short 10 shows the root link. The verses 2 Corinthians 5:17 and Titus 3:5 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7, James 1:5, Luke 16:10 is reused).

@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+8%",
+ "pitch": "-4Hz",
+ "outdir": "trailer",
+ "lines": [
+  { "id": "t01", "text": "Some stories begin with a simple job.", "rate": "+6%" },
+  { "id": "t02", "text": "Some begin with a guest you shouldn't admit.", "rate": "+6%" },
+  { "id": "t03", "text": "And some begin when reality stops making sense.", "rate": "+8%" },
+  { "id": "t04", "text": "Three worlds. Three original experiences.", "rate": "+8%" },
+  { "id": "t05", "text": "Mystery. Horror. The impossible.", "rate": "+4%" },
+  { "id": "t06", "text": "Blitz Studios. Play something different.", "rate": "+4%" },
+  { "id": "r1", "text": "Three worlds. Three original experiences. One Creator makes all things new. The old has gone. The new is here.", "rate": "+12%" },
+  { "id": "r2", "text": "God loves to make things new. Not just new games. A new heart. Jesus gave his life on the cross and rose again, so anyone who trusts him starts over.", "rate": "+22%" },
+  { "id": "r3", "text": "What needs to be made new in you?", "rate": "+8%" }
+ ]
+}

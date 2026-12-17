@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "fired",
+ "lines": [
+  { "id": "f01", "text": "I lasted exactly ONE night at this motel.", "rate": "+8%" },
+  { "id": "f02", "text": "My boss said to follow the rules.", "rate": "+8%" },
+  { "id": "f03", "text": "I thought I was doing everything right.", "rate": "+10%" },
+  { "id": "f04", "text": "Apparently, I was NOT.", "rate": "+2%" },
+  { "id": "f05", "text": "The Vacancy. I wouldn't survive another shift.", "rate": "+8%" },
+  { "id": "r1", "text": "I followed the rules. I did everything right. But right is not enough. God saves me because of his mercy, not because of my record.", "rate": "+12%" },
+  { "id": "r2", "text": "I can never do enough to earn it. God saved us because of his mercy, not because of good things we had done. Jesus gave his life on the cross and rose again, so I can stop trying to earn it.", "rate": "+24%" },
+  { "id": "r3", "text": "What are you trying to earn?", "rate": "+8%" }
+ ]
+}

@@ -6,6 +6,8 @@ with the standing reveal card):
   guest    THE VACANCY        Ad 01 "The Guest You Shouldn't Admit"
   inspect  THE VACANCY        Ad 08 "The 5-Second Inspection"
   store    THE LAST CUSTOMER  Ad 29 "One Store. Six Nights."
+  trailer  BLITZ STUDIOS      Ad 30 "Blitz Studios Story Trailer" (all three games)
+  fired    THE VACANCY        Ad 02 "I Got Fired on My First Night"
 
 Usage:
   python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
@@ -37,6 +39,48 @@ RED = (200, 34, 30)
 TEAL = (24, 122, 112)
 ORANGE = (229, 91, 43)
 MINT = (111, 240, 196)
+
+GAME_FRAMES = {
+    'customer': (os.path.join(ROOT, 'capture-customer', 'frames'), 3153),
+    'vacancy': (os.path.join(ROOT, 'capture-vacancy', 'frames'), 1957),
+    'dimension': (os.path.join(ROOT, 'capture-dimension', 'frames'), 2038),
+}
+
+
+def _clip(game, src, crop, **kw):
+    gdir, gmax = GAME_FRAMES[game]
+    d = dict(game=game, src=src, crop=crop, gdir=gdir, gmax=gmax)
+    d.update(kw)
+    return d
+
+
+def make_bg_studio():
+    rng = np.random.default_rng(51)
+    base = np.zeros((H, W, 3), np.float32)
+    base[:] = (18, 18, 26)
+    yy, xx = np.mgrid[0:H, 0:W]
+    d = np.sqrt(((xx - W * 0.5) / (W * 0.75)) ** 2 + ((yy - H * 0.36) / (H * 0.55)) ** 2)
+    spot = np.clip(1.5 - 0.95 * d ** 2, 0.25, 1.5)
+    base[..., 0] *= spot * 1.04
+    base[..., 1] *= spot * 0.98
+    base[..., 2] *= spot * 0.9
+    base += rng.normal(0, 3.5, (H, W, 1))
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def make_bg_studio_reveal():
+    rng = np.random.default_rng(53)
+    base = np.zeros((H, W, 3), np.float32)
+    base[:] = (22, 20, 28)
+    yy, xx = np.mgrid[0:H, 0:W]
+    d = np.sqrt(((xx - W * 0.5) / (W * 0.8)) ** 2 + ((yy - H * 0.45) / (H * 0.7)) ** 2)
+    spot = np.clip(1.25 - 0.55 * d ** 2, 0.45, 1.25)
+    base[..., 0] *= spot * 1.05
+    base[..., 1] *= spot * 0.98
+    base[..., 2] *= spot * 0.96
+    base += rng.normal(0, 3.0, (H, W, 1))
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
 
 # ------------------------------------------------------------------ ad configs
 ADS = {
@@ -310,6 +354,131 @@ ADS = {
         ],
         beat_sfx=[(3, 'heartbeat', 2.7, 0.34), (4, 'whoosh', 0.8, 0.28), (5, 'bell', 1.6, 0.18)],
     ),
+    'trailer': dict(
+        game='BLITZ STUDIOS', style='trailer',
+        frames_dir=GAME_FRAMES['customer'][0], max_frame=GAME_FRAMES['customer'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'trailer'),
+        out=os.path.join(ROOT, 'blitz-studios-story-trailer-ad-short.mp4'),
+        bg=C.make_bg_store, bg_rev=make_bg_studio_reveal,
+        beat_bgs=[C.make_bg_store, V.make_bg_vac, D.make_bg_draft, make_bg_studio, make_bg_studio, make_bg_studio],
+        beat_rain=[C.draw_rain, V.draw_rain, None, None, None, None],
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 80, 62), footer_bg=(14, 14, 20),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/',
+        hdr_sub='STORY TRAILER', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(16, 15, 22), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='bolt', logo_beat=5, end_logo=True,
+        verse="“Therefore, if anyone is in Christ,\nthe new creation has come:\nThe old has gone, the new is here!”",
+        verse_size=44, verse_ls=62, verse_ref='2 CORINTHIANS 5:17',
+        compact="THREE WORLDS  ·  ONE CREATOR  ·  ALL NEW",
+        r1a="THREE WORLDS. THREE ORIGINAL EXPERIENCES.", r1b="ONE CREATOR MAKES ALL THINGS NEW.", r1c="WHAT IF YOU COULD START OVER?",
+        gospel=["God loves to make things new.", "Not just new games. A new heart.", "Jesus gave his life on the cross",
+                "and rose again, so anyone who trusts him", "starts over."],
+        gospel_hl=(0, 2, 4),
+        question="WHAT NEEDS TO BE MADE NEW IN YOU?",
+        end_name="BLITZ STUDIOS", end_name_size=86,
+        end_bg=(16, 15, 22), end_name_col=YELLOW,
+        beats=[
+            dict(vo='t01', min_dur=5.0, head="SOME STORIES BEGIN WITH A SIMPLE JOB.", hl=(5, 6), head_size=74,
+                 card=("THE LAST CUSTOMER", "LAST MART · ROUTE 9 · NIGHT SHIFT", "A SIMPLE JOB", TEAL),
+                 stamp=("NIGHT SHIFT", TEAL, 1.7), punch="A SIMPLE JOB.",
+                 strip=("THE LAST CUSTOMER", "A SIMPLE JOB"),
+                 clips=[_clip('customer', (2, 22), (960, 520, 1600)), _clip('customer', (24, 46), (960, 500, 1640)),
+                        _clip('customer', (46, 70), (960, 480, 1500))]),
+            dict(vo='t02', min_dur=5.0, head="SOME BEGIN WITH A GUEST YOU SHOULDN'T ADMIT.", hl=(4, 5, 6, 7), head_size=62,
+                 card=("THE VACANCY", "THE NIGHT DESK · TWELVE GUESTS", "DON'T LET HIM IN", RED),
+                 stamp=("GUEST 12", RED, 2.0), punch="A GUEST YOU SHOULDN'T ADMIT.",
+                 strip=("THE VACANCY", "GUEST 12"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (86, 110), (640, 360, 1100)),
+                        _clip('vacancy', (1897, 1911), (590, 330, 1000))]),
+            dict(vo='t03', min_dur=5.0, head="AND SOME BEGIN WHEN REALITY STOPS MAKING SENSE.", hl=(5, 6, 7), head_size=64,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "REALITY BREAKS", ORANGE),
+                 stamp=("IMPOSSIBLE", ORANGE, 2.0), punch="REALITY STOPS MAKING SENSE.",
+                 strip=("WRONG DIMENSION", "IMPOSSIBLE"),
+                 clips=[_clip('dimension', (30, 58), (960, 540, 1600)), _clip('dimension', (1478, 1512), (960, 540, 1500)),
+                        _clip('dimension', (1864, 1902), (960, 540, 1500))]),
+            dict(vo='t04', min_dur=6.0, head="THREE WORLDS. THREE ORIGINAL EXPERIENCES.", hl=(0, 1, 2, 3, 4), head_size=70,
+                 card=("THREE WORLDS", "THE LAST CUSTOMER · THE VACANCY · WRONG DIMENSION", "THREE ORIGINAL EXPERIENCES", INK),
+                 stamp=("3 WORLDS", YELLOW, 2.2), punch="THREE ORIGINAL EXPERIENCES.",
+                 strip=("3 GAMES · 1 STUDIO", "THREE WORLDS"),
+                 clips=[_clip('customer', (362, 396), (960, 540, 1600)), _clip('vacancy', (1898, 1911), (600, 340, 1000)),
+                        _clip('dimension', (62, 128), (960, 540, 1500)), _clip('customer', (506, 530), (960, 540, 1600)),
+                        _clip('vacancy', (10, 38), (640, 400, 760)), _clip('dimension', (1592, 1630), (960, 480, 1700)),
+                        _clip('customer', (643, 656), (700, 660, 1500)), _clip('vacancy', (86, 110), (640, 360, 1100)),
+                        _clip('dimension', (1902, 1966), (960, 540, 1500))]),
+            dict(vo='t05', min_dur=5.0, head="MYSTERY. HORROR. THE IMPOSSIBLE.", hl=(0, 1, 3), head_size=78,
+                 card=("THE MOMENTS", "THE DOOR · THE GLASS · THE WALL", "MYSTERY. HORROR. THE IMPOSSIBLE.", RED),
+                 stamp=("3 WORLDS", RED, 2.0), punch="MYSTERY. HORROR. THE IMPOSSIBLE.",
+                 strip=("ONE STUDIO", "THREE WORLDS"),
+                 clips=[_clip('customer', (584, 600), (760, 640, 1500)), _clip('vacancy', (1912, 1926), (640, 360, 1000)),
+                        _clip('dimension', (1902, 1966), (960, 540, 1500)), _clip('customer', (2748, 2768), (1120, 470, 1500)),
+                        _clip('customer', (3086, 3112), (960, 520, 1340))]),
+            dict(vo='t06', min_dur=4.0, head="BLITZ STUDIOS. PLAY SOMETHING DIFFERENT.", hl=(0, 1, 3, 4), head_size=70,
+                 card=("BLITZ STUDIOS", "THREE ORIGINAL GAMES · ONE STUDIO", "PLAY SOMETHING DIFFERENT", TEAL),
+                 stamp=("ORIGINAL", TEAL, 1.6), punch="PLAY SOMETHING DIFFERENT.",
+                 strip=("BLITZ STUDIOS", "PLAY SOMETHING DIFFERENT"),
+                 clips=[_clip('customer', (3086, 3112), (960, 520, 1340))]),
+        ],
+        beat_sfx=[(1, 'heartbeat', 1.2, 0.32), (3, 'whoosh', 1.2, 0.34), (4, 'heartbeat', 0.5, 0.4),
+                  (4, 'whoosh', 2.6, 0.3), (5, 'fanfare', 1.7, 0.3)],
+    ),
+    'fired': dict(
+        game='THE VACANCY', style='fired',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'fired'),
+        out=os.path.join(ROOT, 'fired-on-first-night-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='NIGHT ONE', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='rules',
+        verse="“He saved us, not because of righteous\nthings we had done,\nbut because of his mercy.”",
+        verse_size=42, verse_ls=60, verse_ref='TITUS 3:5',
+        compact="RULES  ·  FAILURE  ·  GRACE",
+        r1a="I FOLLOWED THE RULES. I DID EVERYTHING RIGHT.", r1b="GOOD RULES CAN'T SAVE ME. GRACE CAN.", r1c="SOUND FAMILIAR?",
+        gospel=["I can never do enough to earn it.", "God saved us because of his mercy,", "not because of good things we had done.",
+                "Jesus gave his life on the cross", "and rose again, so I can stop earning."],
+        gospel_hl=(0, 3, 4),
+        question="WHAT ARE YOU TRYING TO EARN?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='f01', min_dur=3.0, head="I LASTED EXACTLY ONE NIGHT AT THIS MOTEL.", hl=(3, 4), head_size=68,
+                 card=("NIGHT ONE", "THE NIGHT DESK · 10:40 PM", "I LASTED ONE NIGHT", RED),
+                 stamp=("ONE NIGHT", RED, 1.35), punch="ONE NIGHT. THAT'S IT.",
+                 strip=("THE VACANCY · NIGHT ONE", "ONE NIGHT"),
+                 clips=[_clip('vacancy', (54, 77), (640, 360, 1180), crop2=(628, 336, 980)),
+                        _clip('vacancy', (60, 77), (660, 360, 900), crop2=(650, 350, 700))]),
+            dict(vo='f02', min_dur=3.2, head="MY BOSS SAID TO FOLLOW THE RULES.", hl=(4, 5, 6), head_size=74,
+                 card=("THE RULES", "CHECK THE BOOK · CHECK THE GLASS", "FOLLOW THE RULES", INK),
+                 stamp=("THE RULES", TEAL, 1.5), punch="FOLLOW THE RULES.",
+                 strip=("THE RULES", "FOLLOW THEM"),
+                 clips=[_clip('vacancy', (78, 106), (640, 360, 1180), crop2=(632, 344, 960)),
+                        _clip('vacancy', (1897, 1911), (590, 330, 1080))]),
+            dict(vo='f03', min_dur=4.5, head="I THOUGHT I WAS DOING EVERYTHING RIGHT.", hl=(5, 6), head_size=66,
+                 card=("THE INSPECTION", "THE BOOK · THE GLASS · THE PHONE", "DOING IT RIGHT", TEAL),
+                 stamp=("BY THE BOOK", TEAL, 2.2), punch="EVERYTHING BY THE BOOK.",
+                 strip=("INSPECT · CHECK · DECIDE", "BY THE BOOK"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1899, 1911), (590, 330, 1080)),
+                        _clip('vacancy', (1905, 1912), (600, 330, 900))]),
+            dict(vo='f04', min_dur=4.2, head="APPARENTLY, I WAS NOT.", hl=(3,), head_size=88,
+                 card=("THE OUTCOME", "GUEST GONE · SHIFT OVER", "APPARENTLY NOT", RED),
+                 stamp=("FIRED.", RED, 1.15), punch="APPARENTLY, I WAS NOT.",
+                 strip=("NIGHT ONE", "FIRED."),
+                 clips=[_clip('vacancy', (1912, 1932), (640, 360, 1000)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+            dict(vo='f05', min_dur=4.4, head="THE VACANCY. I WOULDN'T SURVIVE ANOTHER SHIFT.", hl=(0, 1), head_size=66,
+                 card=("THE VACANCY", "NIGHT ONE · TWELVE GUESTS", "WOULDN'T SURVIVE ANOTHER SHIFT", TEAL),
+                 stamp=("SHIFT 2?", TEAL, 1.55), punch="I WOULDN'T SURVIVE ANOTHER SHIFT.",
+                 strip=("THE VACANCY", "ANOTHER SHIFT?"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (3, 'heartbeat', 0.55, 0.4), (3, 'whoosh', 0.15, 0.26),
+                  (4, 'bell', 1.6, 0.18)],
+    ),
 }
 
 STATE = {}
@@ -406,6 +575,35 @@ def doodle_magnifier(w=300, h=330):
     return layer
 
 
+def doodle_bolt(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    pts = [(178, 22), (86, 172), (148, 172), (112, 306), (222, 138), (158, 138)]
+    d.polygon(pts, fill=YELLOW + (255,), outline=CREAM + (255,))
+    pts2 = [(int(px * w / 300), int(py * h / 330)) for (px, py) in pts]
+    d.line(pts2 + [pts2[0]], fill=CREAM + (255,), width=9)
+    for (x0, y0, x1, y1) in [(40, 60, 66, 84), (238, 74, 264, 50), (228, 232, 258, 256), (36, 258, 64, 282)]:
+        d.line([(x0, y0), (x1, y1)], fill=CREAM, width=7)
+    return layer
+
+
+def doodle_rules(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    x0, y0, x1, y1 = 62, 26, 258, 300
+    d.rounded_rectangle([x0, y0, x1, y1], radius=10, fill=(246, 236, 214, 245), outline=CREAM, width=8)
+    d.rectangle([x0 + 30, y0 - 12, x1 - 30, y0 + 20], fill=(70, 62, 52, 255))
+    d.text(((x0 + x1) / 2, y0 + 58), "RULES", font=font('marker', 40), fill=INK, anchor='mm')
+    for i in range(3):
+        yy = y0 + 106 + i * 42
+        d.line([(x0 + 24, yy), (x1 - 24, yy)], fill=INK, width=6)
+        d.line([(x0 + 28, yy - 8), (x0 + 42, yy + 4), (x0 + 60, yy - 20)], fill=TEAL, width=6)
+    d.line([(x0 + 96, y1 - 60), (x1 - 34, y1 - 14)], fill=RED, width=11)
+    d.line([(x1 - 34, y1 - 60), (x0 + 96, y1 - 14)], fill=RED, width=11)
+    d.text((282, 306), "NO.", font=font('marker', 44), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
 def doodle_checklist(w=320, h=330):
     layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -426,6 +624,8 @@ def build_assets(S):
     A = {}
     A['bg'] = cfg['bg']()
     A['bg_reveal'] = cfg['bg_rev']()
+    if cfg.get('beat_bgs'):
+        A['beat_bgs'] = [fn() for fn in cfg['beat_bgs']]
 
     # header
     hdr = Image.new('RGBA', (W, 110), (0, 0, 0, 0))
@@ -444,9 +644,10 @@ def build_assets(S):
     # footer
     strip, sp = torn_paper(1040, 96, cfg['footer_bg'], seed=141, edge=6, pad=14, shadow_alpha=0.55)
     d = ImageDraw.Draw(strip)
+    url = cfg.get('url', 'https://arcade-vault-rzi4mf.freebuff.site/')
     d.text((strip.width / 2, sp + 28), cfg['game'] + "  ·  PLAY FREE AT ARCADE VAULT", font=font('marker', 34),
            fill=cfg['cream'], anchor='mm')
-    d.text((strip.width / 2, sp + 68), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 30),
+    d.text((strip.width / 2, sp + 68), url, font=font('type', 26 if len(url) > 40 else 30),
            fill=cfg['accent'], anchor='mm')
     A['footer'] = strip
     A['footer_pos'] = (20, 1782)
@@ -491,6 +692,10 @@ def build_assets(S):
         A['doodle'] = doodle_magnifier()
     elif cfg['doodle'] == 'checklist':
         A['doodle'] = doodle_checklist()
+    elif cfg['doodle'] == 'bolt':
+        A['doodle'] = doodle_bolt()
+    elif cfg['doodle'] == 'rules':
+        A['doodle'] = doodle_rules()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -542,9 +747,23 @@ def build_assets(S):
     d = ImageDraw.Draw(ec)
     d.text((ec.width / 2, ep + 62), cfg['end_name'], font=font('anton', cfg['end_name_size']), fill=cfg['end_name_col'], anchor='mm')
     d.text((ec.width / 2, ep + 150), "Play free at Arcade Vault", font=font('marker', 52), fill=CREAM, anchor='mm')
-    d.text((ec.width / 2, ep + 222), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 34), fill=CREAM, anchor='mm')
+    d.text((ec.width / 2, ep + 222), url, font=font('type', 30 if len(url) > 40 else 34), fill=CREAM, anchor='mm')
+    if cfg.get('end_logo'):
+        ec.alpha_composite(doodle_bolt(110, 124), (ep + 6, ep + 16))
     A['end_card'] = ec
     A['end_pos'] = (540 - ec.width / 2, 1556 - ep)
+
+    if cfg.get('logo_beat') is not None:
+        board, bp = torn_paper(1000, 562, (16, 15, 22), seed=199, edge=10, pad=16, shadow_alpha=0.6)
+        d = ImageDraw.Draw(board)
+        d.rectangle([bp + 18, bp + 18, board.width - bp - 18, board.height - bp - 18], outline=(244, 234, 210, 110), width=4)
+        bolt = doodle_bolt(210, 228)
+        blit(board, bolt, board.width / 2 - 105, bp + 34)
+        d = ImageDraw.Draw(board)
+        d.text((board.width / 2, bp + 334), "BLITZ STUDIOS", font=font('anton', 104), fill=YELLOW, anchor='mm')
+        d.text((board.width / 2, bp + 418), "THREE ORIGINAL GAMES", font=font('marker', 42), fill=CREAM, anchor='mm')
+        d.text((board.width / 2, bp + 478), "PLAY SOMETHING DIFFERENT", font=font('type', 32), fill=(190, 170, 140), anchor='mm')
+        A['logo_board'] = board
 
     if cfg.get('countdown'):
         cd = cfg['countdown']
@@ -564,11 +783,13 @@ def current_beat(S, t):
 _cache = {'key': None, 'idx': -1, 'img': None}
 
 
-def load_src(S, idx):
-    idx = max(0, min(S['cfg']['max_frame'], int(idx)))
-    k = (S['cfg']['frames_dir'], idx)
+def load_src(S, idx, gdir=None, gmax=None):
+    gdir = gdir or S['cfg']['frames_dir']
+    gmax = S['cfg']['max_frame'] if gmax is None else gmax
+    idx = max(0, min(gmax, int(idx)))
+    k = (gdir, idx)
     if _cache['key'] != k:
-        _cache['img'] = Image.open(os.path.join(S['cfg']['frames_dir'], f'f_{idx:05d}.jpg')).convert('RGB')
+        _cache['img'] = Image.open(os.path.join(gdir, f'f_{idx:05d}.jpg')).convert('RGB')
         _cache['key'] = k
     return _cache['img']
 
@@ -580,18 +801,26 @@ def clip_for(b, t):
             a, bb = c['src']
             idx = int(round(a + (bb - 1 - a) * u))
             crop = tuple(lerp(c['crop'][k], c['crop2'][k], u) for k in range(3))
-            return idx, crop
+            return idx, crop, c.get('gdir'), c.get('gmax')
     c = b['clips'][-1]
-    return c['src'][0], c['crop']
+    return c['src'][0], c['crop'], c.get('gdir'), c.get('gmax')
 
 
 def compose_gameplay(S, A, t):
     cfg, BEATS = S['cfg'], S['BEATS']
     b = current_beat(S, t)
-    canvas = A['bg'].copy()
-    if cfg['style'] in ('clock', 'guest', 'store'):
+    bi = BEATS.index(b)
+    if cfg.get('beat_bgs'):
+        canvas = A['beat_bgs'][bi].copy()
+    else:
+        canvas = A['bg'].copy()
+    if cfg.get('beat_rain'):
+        rfn = cfg['beat_rain'][bi]
+        if rfn:
+            rfn(canvas, t)
+    elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] == 'inspect':
+    elif cfg['style'] in ('inspect', 'fired'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -602,12 +831,16 @@ def compose_gameplay(S, A, t):
             shake_x = amp * math.sin(dt * 90)
             shake_y = amp * math.cos(dt * 70)
 
-    idx, crop = clip_for(b, t)
-    src = load_src(S, idx)
-    grade = (1.05, 1.05) if cfg['style'] == 'brain' else (1.04, 1.02)
-    ang = -0.7 if cfg['style'] == 'brain' else 0.7
-    panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
-    blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
+    if cfg.get('logo_beat') is not None and b is BEATS[cfg['logo_beat']]:
+        lb = A['logo_board']
+        blit(canvas, lb, 540 - lb.width / 2 + shake_x, 632 - lb.height / 2 + shake_y)
+    else:
+        idx, crop, gdir, gmax = clip_for(b, t)
+        src = load_src(S, idx, gdir, gmax)
+        grade = (1.05, 1.05) if cfg['style'] == 'brain' else (1.04, 1.02)
+        ang = -0.7 if cfg['style'] == 'brain' else 0.7
+        panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
+        blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
     if cfg['style'] == 'clock':
         C.flicker_tube(canvas, t)
     blit(canvas, A['header'], 0, 0)
@@ -785,12 +1018,12 @@ def build_audio(S, A):
     else:
         # rainy noir bed: clock/store = 80 BPM Dm/Bb/Gm/A (Short 04 family), guest = 76 BPM Am/F/Dm/E (Short 02 family),
         # inspect = 96 BPM ticking countdown bed
-        if style in ('clock', 'store'):
+        if style in ('clock', 'store', 'trailer'):
             bpm, prog, high = 80.0, [(38, [50, 53, 57, 60]), (46, [53, 58, 62, 65]), (43, [55, 58, 62, 65]), (45, [57, 61, 64, 67])], [74, 70, 73, 69]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 96.0 if style == 'inspect' else 76.0
+            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else 76.0)
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)
@@ -833,6 +1066,15 @@ def build_audio(S, A):
                 m = high[(bar // 2) % 4]
                 s = osc(midi(m), 2.2 * beat, 'sine', vibrato=0.006, vib_rate=4.0) * adsr(int(2.2 * beat * SR), 0.4, 0.3, 0.5, 0.6)
                 mus.add(s, t_bar + 2.0 * beat, 0.05, 0.35)
+    if style == 'trailer':
+        # cinematic rise under the montage (beats 4-5)
+        t_rise = BEATS[3]['t0']
+        span = max(0.5, R1_T - t_rise)
+        tr = np.arange(int(span * SR), dtype=np.float32) / SR
+        pad = (osc(midi(62), span, 'soft') + 0.7 * osc(midi(69), span, 'soft')
+               + 0.5 * osc(midi(74), span, 'sine', vibrato=0.004, vib_rate=4.5)) * 0.10
+        pad *= (tr / span) ** 1.6
+        mus.add(pad, t_rise, 1.0, 0.2)
     tt = np.arange(mus.n, dtype=np.float32) / SR
     fade = np.clip((end_groove - tt) / 0.7, 0, 1)
     mus.buf *= fade[:, None]
