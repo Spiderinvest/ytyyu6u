@@ -8,6 +8,8 @@ with the standing reveal card):
   store    THE LAST CUSTOMER  Ad 29 "One Store. Six Nights."
   trailer  BLITZ STUDIOS      Ad 30 "Blitz Studios Story Trailer" (all three games)
   fired    THE VACANCY        Ad 02 "I Got Fired on My First Night"
+  mirror   THE VACANCY        Ad 03 "Don't Trust the Mirror"
+  door     WRONG DIMENSION    Ad 12 "The Door Is Right There"
 
 Usage:
   python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
@@ -479,6 +481,108 @@ ADS = {
         beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (3, 'heartbeat', 0.55, 0.4), (3, 'whoosh', 0.15, 0.26),
                   (4, 'bell', 1.6, 0.18)],
     ),
+    'mirror': dict(
+        game='THE VACANCY', style='mirror',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'mirror'),
+        out=os.path.join(ROOT, 'dont-trust-the-mirror-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='HORROR HOOK', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='mirror',
+        verse="“There is a way that appears to be right,\nbut in the end it leads to death.”",
+        verse_size=46, verse_ls=64, verse_ref='PROVERBS 14:12',
+        compact="THE MIRROR  ·  THE APPEARANCE  ·  THE TRUTH",
+        r1a="THE MIRROR SHOWED A NORMAL GUEST.", r1b="SOMETHING WAS PRETENDING. SIN DOES TOO.", r1c="SOUND FAMILIAR?",
+        gospel=["Sin can look normal. It can smile.", "But it leads to death.", "Jesus took that road for us.",
+                "He gave his life on the cross", "and rose again, so we can walk his way."],
+        gospel_hl=(0, 2, 3),
+        question="WHAT LOOKS RIGHT BUT IS NOT?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='m01', min_dur=2.6, head="WHATEVER YOU DO... DON'T TRUST THE MIRROR.", hl=(5, 6, 7), head_size=60,
+                 card=("THE GLASS", "THE MOTEL LOBBY · 10:40 PM", "DON'T TRUST THE MIRROR", RED),
+                 stamp=("DON'T.", RED, 1.1), punch="DON'T TRUST THE MIRROR.",
+                 strip=("THE VACANCY · 10:40 PM", "DON'T TRUST IT"),
+                 clips=[_clip('vacancy', (58, 78), (890, 270, 620), crop2=(880, 260, 520))]),
+            dict(vo='m02', min_dur=4.0, head="SOMETHING HERE IS PRETENDING TO BE NORMAL.", hl=(5, 6, 7), head_size=62,
+                 card=("THE GUEST", "MIRA HOLT · ASKS FOR ROOM 2", "PRETENDING TO BE NORMAL", INK),
+                 stamp=("NORMAL?", TEAL, 1.8), punch="SOMETHING IS PRETENDING.",
+                 strip=("GUEST 01 / 12", "PRETENDING"),
+                 clips=[_clip('vacancy', (82, 98), (640, 360, 1100), crop2=(640, 350, 900)),
+                        _clip('vacancy', (108, 132), (760, 340, 900)),
+                        _clip('vacancy', (186, 214), (890, 270, 700))]),
+            dict(vo='m03', min_dur=4.4, head="AND THE LONGER YOU LOOK...", hl=(4, 5), head_size=78,
+                 card=("THE CLUE", "THE BOOK · THE GLASS · THE GUEST", "LOOK LONGER", TEAL),
+                 stamp=("LOOK.", TEAL, 2.2), punch="THE LONGER YOU LOOK...",
+                 strip=("THE BOOK · THE GLASS", "LOOK LONGER"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1898, 1911), (590, 330, 1000)),
+                        _clip('vacancy', (1912, 1930), (640, 360, 1000))]),
+            dict(vo='m04', min_dur=4.0, head="THE VACANCY. CHECK IN IF YOU DARE.", hl=(0, 1), head_size=72,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT", "CHECK IN IF YOU DARE", RED),
+                 stamp=("DARE.", RED, 1.35), punch="CHECK IN IF YOU DARE.",
+                 strip=("THE VACANCY", "CHECK IN IF YOU DARE"),
+                 clips=[_clip('vacancy', (1898, 1911), (600, 330, 760), crop2=(600, 330, 560)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.35, 0.34), (2, 'heartbeat', 0.5, 0.36), (3, 'whoosh', 0.1, 0.34),
+                  (3, 'heartbeat', 0.55, 0.42), (3, 'bell', 1.5, 0.18)],
+    ),
+    'door': dict(
+        game='WRONG DIMENSION', style='door',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'door'),
+        out=os.path.join(ROOT, 'the-door-is-right-there-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='PUZZLE CHALLENGE', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='door',
+        verse="“I am the door. Whoever enters through me\nwill be saved.”",
+        verse_size=48, verse_ls=64, verse_ref='JOHN 10:9',
+        compact="THE DOOR  ·  THE GAP  ·  THE WAY IN",
+        r1a="THE DOOR WAS RIGHT THERE. I COULDN'T REACH IT.", r1b="JESUS IS THE DOOR. HE OPENS THE WAY.", r1c="SOUND FAMILIAR?",
+        gospel=["I can't reach God on my own.", "Jesus is the door.", "He gave his life on the cross",
+                "and rose again, so everyone", "who enters through him is saved."],
+        gospel_hl=(0, 1, 3),
+        question="HAVE YOU WALKED THROUGH THE DOOR?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='d01', min_dur=2.8, head="THE DOOR IS RIGHT THERE.", hl=(3, 4), head_size=88,
+                 card=("ROOM 01 · THE GAP", "THE EXIT IS ACROSS THE GAP", "RIGHT THERE.", ORANGE),
+                 stamp=("RIGHT THERE", ORANGE, 1.15), punch="THE DOOR IS RIGHT THERE.",
+                 strip=("ROOM 01 / 15", "THE GAP"),
+                 clips=[_clip('dimension', (26, 44), (960, 540, 1200), crop2=(960, 520, 900))]),
+            dict(vo='d02', min_dur=3.2, head="BUT I CAN'T REACH IT.", hl=(4,), head_size=88,
+                 card=("THE GAP", "WALK FORWARD · NO WAY ACROSS", "CAN'T REACH IT", INK),
+                 stamp=("NO WAY", RED, 1.3), punch="I CAN'T REACH IT.",
+                 strip=("ROOM 01 / 15", "NO WAY ACROSS"),
+                 clips=[_clip('dimension', (60, 92), (960, 540, 1400), crop2=(960, 560, 1100)),
+                        _clip('dimension', (92, 114), (960, 540, 1200))]),
+            dict(vo='d03', min_dur=4.4, head="WAIT... I CAN JUST DO THIS?", hl=(4, 5), head_size=82,
+                 card=("ROOM 13 · AROUND THE ROOM", "THE WALL IS THE FLOOR", "A NEW ANGLE", MINT),
+                 stamp=("CLICK.", MINT, 1.6), punch="I CAN JUST DO THIS?",
+                 strip=("ROOM 13 / 15", "A NEW ANGLE"),
+                 clips=[_clip('dimension', (1473, 1479), (960, 540, 1400)), _clip('dimension', (1498, 1512), (960, 540, 1500)),
+                        _clip('dimension', (1748, 1766), (960, 540, 1400))]),
+            dict(vo='d04', min_dur=4.4, head="WRONG DIMENSION. CAN YOU SOLVE IT?", hl=(0, 1), head_size=74,
+                 card=("ROOM 15 · WRONG DIMENSION", "WALKING ON THE WALL", "CAN YOU SOLVE IT?", TEAL),
+                 stamp=("15 / 15", TEAL, 1.7), punch="CAN YOU SOLVE IT?",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[_clip('dimension', (1864, 1902), (960, 540, 1500)), _clip('dimension', (1902, 1926), (960, 540, 1500)),
+                        _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(2, 'click', 1.25, 0.42), (3, 'fanfare', 1.7, 0.3), (3, 'chime', 0.95, 0.17)],
+    ),
 }
 
 STATE = {}
@@ -604,6 +708,21 @@ def doodle_rules(w=320, h=330):
     return layer
 
 
+def doodle_mirror(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cx, cy, rx, ry = 150, 132, 84, 108
+    d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(36, 44, 54, 235), outline=CREAM, width=12)
+    d.ellipse([cx - rx + 20, cy - ry + 20, cx + rx - 20, cy + ry - 20], outline=(120, 100, 80), width=4)
+    d.arc([cx - rx + 30, cy - ry + 30, cx + rx - 30, cy + ry - 30], 200, 262, fill=CREAM, width=8)
+    d.line([(cx - 26, cy - 46), (cx + 10, cy - 6), (cx - 8, cy + 30), (cx + 34, cy + 62)], fill=RED, width=7)
+    d.line([(cx + 10, cy - 6), (cx + 44, cy - 26)], fill=RED, width=5)
+    d.line([(cx - 8, cy + 30), (cx - 42, cy + 44)], fill=RED, width=5)
+    d.rounded_rectangle([cx - 15, cy + ry - 6, cx + 15, cy + ry + 78], radius=10, fill=TEAL, outline=CREAM, width=7)
+    d.text((cx + 96, 286), "LIE?", font=font('marker', 44), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
 def doodle_checklist(w=320, h=330):
     layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -696,6 +815,8 @@ def build_assets(S):
         A['doodle'] = doodle_bolt()
     elif cfg['doodle'] == 'rules':
         A['doodle'] = doodle_rules()
+    elif cfg['doodle'] == 'mirror':
+        A['doodle'] = doodle_mirror()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -820,7 +941,7 @@ def compose_gameplay(S, A, t):
             rfn(canvas, t)
     elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] in ('inspect', 'fired'):
+    elif cfg['style'] in ('inspect', 'fired', 'mirror'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -974,7 +1095,7 @@ def build_audio(S, A):
     end_groove = R1_T + 0.15
     style = cfg['style']
 
-    if style == 'brain':
+    if style in ('brain', 'door'):
         # 116 BPM puzzle-box synth (same family as Short 03)
         bpm = 116.0
         beat = 60.0 / bpm
@@ -1023,7 +1144,7 @@ def build_audio(S, A):
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else 76.0)
+            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (84.0 if style == 'mirror' else 76.0))
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)
@@ -1117,7 +1238,9 @@ def build_audio(S, A):
         if kind == 'heartbeat':
             sfx.add(sfx_heartbeat(), tb, gain, 0.0)
         elif kind == 'bell':
-            sfx.add(sfx_bell(659.3 if style in ('guest', 'inspect') else 880.0, 1.0), tb, gain, 0.0)
+            sfx.add(sfx_bell(659.3 if style in ('guest', 'inspect', 'mirror') else 880.0, 1.0), tb, gain, 0.0)
+        elif kind == 'click':
+            sfx.add(sfx_click(int(tb * 10) % 99), tb, gain, 0.0)
         elif kind == 'whoosh':
             sfx.add(sfx_whoosh(0.4, int(tb * 10) % 99), tb, gain, 0.0)
         elif kind == 'fanfare':

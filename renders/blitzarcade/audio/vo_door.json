@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "door",
+ "lines": [
+  { "id": "d01", "text": "The door is RIGHT THERE.", "rate": "+4%" },
+  { "id": "d02", "text": "But I can't reach it.", "rate": "+6%" },
+  { "id": "d03", "text": "Wait... I can just do THIS?", "rate": "+6%" },
+  { "id": "d04", "text": "Wrong Dimension. Can you solve it?", "rate": "+8%" },
+  { "id": "r1", "text": "The door was right there. But I could not reach it. I tried harder. Nothing worked. Then Jesus said: I am the door.", "rate": "+12%" },
+  { "id": "r2", "text": "I cannot reach God by my own effort. Jesus is the door. He gave his life on the cross and rose again, so everyone who enters through him is saved.", "rate": "+22%" },
+  { "id": "r3", "text": "Have you walked through the door?", "rate": "+8%" }
+ ]
+}

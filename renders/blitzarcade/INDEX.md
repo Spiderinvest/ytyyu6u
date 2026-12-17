@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–11
+# Blitz Arcade — Ad Shorts 01–13
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All eleven are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All thirteen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,20 @@ All eleven are entertainment first, ad second: a real winning run from the live 
 | Length | 46.90 s (1407 frames) | 37.20 s (1116 frames) |
 | File size | 40.76 MB | 32.35 MB |
 | Verse | 2 Corinthians 5:17 | Titus 3:5 |
+
+### Shorts 12–13 — next two scripts from the same pack
+
+| | Short 12 | Short 13 |
+| --- | --- | --- |
+| Game | **THE VACANCY** | **WRONG DIMENSION** |
+| Script | Ad 03 “Don't Trust the Mirror” (15 s) | Ad 12 “The Door Is Right There” (15 s) |
+| Title | **Don't Trust the Mirror** | **The Door Is Right There** |
+| Final MP4 | `renders/blitzarcade/dont-trust-the-mirror-ad-short.mp4` | `renders/blitzarcade/the-door-is-right-there-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/dont-trust-the-mirror-thumbnail.png` | `renders/blitzarcade/the-door-is-right-there-thumbnail.png` |
+| Title + description | `renders/blitzarcade/dont-trust-the-mirror-description.md` | `renders/blitzarcade/the-door-is-right-there-description.md` |
+| Length | 33.70 s (1011 frames) | 31.00 s (930 frames) |
+| File size | 29.40 MB | 27.17 MB |
+| Verse | Proverbs 14:12 | John 10:9 |
 
 ---
 
@@ -268,6 +282,44 @@ All eleven are entertainment first, ad second: a real winning run from the live 
 
 ---
 
+## Short 12 — THE VACANCY: "Don't Trust the Mirror" (Ad 03)
+
+**Hook (first second):** "Whatever you do... don't trust the mirror." The motel lobby glass above the night desk at 10:40 PM.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–2.6 s) the lobby window/glass over the desk, card "THE GLASS · DON'T TRUST THE MIRROR". Beat 2 (2.6–6.6 s) something pretending to be normal: Mira Holt at the desk with her name card, her walking away, the empty lobby. Beat 3 (6.6–11.0 s) the longer you look: the register list "Names that did not check out", Guest 12 Theo Brant at the desk, the empty desk after the call. Beat 4 (11.0–15.0 s) the horror reveal and title: Theo at the desk pushing in, the game's ending card "The night passes." under a "DARE." stamp, with heartbeat, whoosh and bell sting: "The Vacancy. Check in if you dare."
+
+**Hidden beat (planted, not explained):** "Something here is pretending to be normal" and "the longer you look". The reveal says it: "The mirror showed a normal guest. Something was pretending. Sin does too."
+
+**Reveal (15.00–33.70 s):**
+- **The mirror showed a normal guest. Something was pretending. Sin does too.**
+- Verse: **Proverbs 14:12** — *"There is a way that appears to be right, but in the end it leads to death."*
+- Gospel: "Sin can look normal. It can smile. But it leads to death. Jesus took that road for us. He gave his life on the cross and rose again, so we can walk his way."
+- Question: **"What looks right but is not?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** four VO lines from Ad 03 as written (`audio/vo_mirror.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09 and 11), story 15.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no motel-room mirror (the game is played at the reception desk), so the "mirror" is the lobby glass, framed by the caption card; no gameplay was faked.
+
+---
+
+## Short 13 — WRONG DIMENSION: "The Door Is Right There" (Ad 12)
+
+**Hook (first second):** "The door is RIGHT THERE." Room 01, the glowing exit door across the gap.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–2.8 s) the exit door across the gap. Beat 2 (2.8–6.0 s) walking forward, the bridge and the arch door, no way across. Beat 3 (6.0–10.4 s) the camera turns and the room aligns: the Room 13 eye mark on the wall, the floating eye in the dark, the door in the wall, with a real click. Beat 4 (10.4–14.8 s) the Room 15 wall walk and the game's ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15": "Wrong Dimension. Can you solve it?"
+
+**Hidden beat (planted, not explained):** "The door is RIGHT THERE. But I can't reach it... Wait... I can just do THIS?" The reveal says it: "The door was right there. I couldn't reach it. Jesus is the door. He opens the way."
+
+**Reveal (14.80–31.00 s):**
+- **The door was right there. I couldn't reach it. Jesus is the door. He opens the way.**
+- Verse: **John 10:9** — *"I am the door. Whoever enters through me will be saved."*
+- Gospel: "I can't reach God on my own. Jesus is the door. He gave his life on the cross and rose again, so everyone who enters through him is saved."
+- Question: **"Have you walked through the door?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** four VO lines from Ad 12 as written (`audio/vo_door.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06 and 10), story 14.8 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; the live `lookOk()` quirk noted under Short 03 still applies to that capture).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -314,6 +366,17 @@ All eleven are entertainment first, ad second: a real winning run from the live 
 | Unique frames per 30-frame scene block | 46 full blocks, min 30, max 30; last partial 27 / 27 | 37 full blocks, min 30, max 30; last partial 6 / 6 |
 | Audio level (`volumedetect`) | mean -15.5 dB, max -0.7 dB | mean -14.9 dB, max -0.6 dB |
 
+| Check | Short 12 MIRROR | Short 13 THE DOOR |
+| --- | --- | --- |
+| Container | 33.70 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 31.00 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.2 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 191 kb/s |
+| File size | 29.40 MB (under 50 MB) | 27.17 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1011 / 1011 | 930 / 930 |
+| Unique frames per 30-frame scene block | 33 full blocks, min 30, max 30; last partial 21 / 21 | 31 full blocks, min 30, max 30; no partial block |
+| Audio level (`volumedetect`) | mean -15.9 dB, max -0.6 dB | mean -16.0 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
@@ -321,10 +384,10 @@ Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/
 ## How it is built (this chat's own pipeline, no renderer site)
 
 1. **Capture** — `capture/scrap_capture.mjs`, `capture/vacancy_capture.mjs`, `capture/wd_capture.mjs`, `capture/lc_capture.mjs`: Puppeteer + headless Chrome on the live Arcade Vault game pages. Fixed-step RAF, full-page JPEG screenshots at 30 fps. Fonts are installed from `fonts/` with `fontconfig-fonts.conf` so the canvas/DOM text renders in headless Chrome.
-2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`, `audio/vo_trailer.json`, `audio/vo_fired.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
-3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–11: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
+2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`, `audio/vo_trailer.json`, `audio/vo_fired.json`, `audio/vo_mirror.json`, `audio/vo_door.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
+3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–13: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
 4. **Sound** — procedural music and SFX synthesised in numpy inside the same scripts (junk groove / noir ticking bed / 116 BPM puzzle-box synth / 80 BPM rain-and-clock noir, plus phone rings, bells, cash, trombone, fanfare, heartbeats, reveal chimes), VO placed on the beat, music ducked under VO, soft-clipped master.
-5. **Thumbnails** — `make_thumbs.py` builds all eleven 1280x720 PNGs from the captured frames and the same hand-made layers.
+5. **Thumbnails** — `make_thumbs.py` builds all thirteen 1280x720 PNGs from the captured frames and the same hand-made layers.
 6. **Checks** — `checks.sh` + `blocks.awk`.
 
 Rebuild:
@@ -344,6 +407,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_store.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_fired.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_mirror.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_door.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -356,6 +421,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py inspect render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py store render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py fired render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py mirror render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py door render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -374,4 +441,5 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 12–13 follow the same pattern**: the 15 s Ad 03 and Ad 12 scripts keep their VO lines as written and beat timings near the script (story 15.0 s and 14.8 s), then the standing reveal card runs ~16–19 s. No new live capture was made; Short 12 reuses THE VACANCY capture (the lobby glass stands in for the "mirror", because the game is played at the reception desk) and Short 13 reuses the WRONG DIMENSION capture. Short 12's revelation is one beat of a 15 s hook, extended by the reveal card; its end card and footer show `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`, and Short 13's show `https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`. The verses Proverbs 14:12 and John 10:9 are new to the series (none of the eleven earlier verses is reused).
 - **Shorts 10–11 follow the same pattern**: the 30 s Ad 30 and 20 s Ad 02 scripts keep their VO lines as written and near-script timings (story 30.0 s and 19.3 s; the trailer's six beats are held at 5/5/5/6/5/4 s by `min_dur`), then the standing reveal card runs ~17 s for the trailer and the rest of Short 11 to 37.2 s. No new live capture was made; Short 10 reuses all three existing captures (and adds a hand-made Blitz Studios logo board and end-card bolt logo), Short 11 reuses THE VACANCY capture. Short 11's end card and footer show the game link `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`; Short 10 shows the root link. The verses 2 Corinthians 5:17 and Titus 3:5 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7, James 1:5, Luke 16:10 is reused).

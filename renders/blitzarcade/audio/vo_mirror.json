@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "mirror",
+ "lines": [
+  { "id": "m01", "text": "Whatever you do... don't trust the mirror.", "rate": "+4%" },
+  { "id": "m02", "text": "Something here is pretending to be normal.", "rate": "+8%" },
+  { "id": "m03", "text": "And the longer you look...", "rate": "+2%" },
+  { "id": "m04", "text": "The Vacancy. Check in if you dare.", "rate": "+6%" },
+  { "id": "r1", "text": "The mirror showed a normal guest. But something was pretending. Sin does the same. It looks right. It feels safe. And it leads to death.", "rate": "+12%" },
+  { "id": "r2", "text": "Sin can look normal. It can smile and fit in. But it leads to death. Jesus took that road for us. He gave his life on the cross and rose again, so we can walk his way.", "rate": "+24%" },
+  { "id": "r3", "text": "What looks right but is not?", "rate": "+8%" }
+ ]
+}
