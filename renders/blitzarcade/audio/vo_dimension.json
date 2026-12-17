@@ -1,0 +1,78 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+18%",
+ "pitch": "+2Hz",
+ "outdir": "dimension",
+ "lines": [
+  {
+   "id": "d01",
+   "text": "I tried to beat fifteen rooms by staring at walls.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d02",
+   "text": "Room one. Stand on the eye. Look at the seam. The bridge shows up.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d03",
+   "text": "Stairs from nowhere. Two bridges. Fine. I'm a genius.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d04",
+   "text": "Chapter two: doors. This one is only real from the right spot.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d05",
+   "text": "Small door. Trapdoor. Corner door. The way out is behind me?",
+   "rate": "+20%"
+  },
+  {
+   "id": "d06",
+   "text": "Then the rooms stop agreeing with gravity.",
+   "rate": "+16%"
+  },
+  {
+   "id": "d07",
+   "text": "Look at the arrow. The wall becomes the floor. I am walking on the ceiling.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d08",
+   "text": "Upside-down door. I opened it from the ceiling.",
+   "rate": "+18%"
+  },
+  {
+   "id": "d09",
+   "text": "Room fifteen. Wrong Dimension. Walking on the wall, through a hole in the floor.",
+   "rate": "+20%"
+  },
+  {
+   "id": "d10",
+   "text": "And the door opens. Fifteen for fifteen. I found the way out.",
+   "rate": "+18%"
+  },
+  {
+   "id": "d11",
+   "text": "One rule the whole time. Trust the view before the bridge is there.",
+   "rate": "+14%"
+  },
+  {
+   "id": "r1",
+   "text": "That's faith. Trusting the view before the bridge shows up.",
+   "rate": "+12%"
+  },
+  {
+   "id": "r2",
+   "text": "Jesus asks us to follow him before we see the whole road. He gave his life on the cross and rose again, so everyone who trusts him can walk with him.",
+   "rate": "+22%"
+  },
+  {
+   "id": "r3",
+   "text": "What has God asked you to trust him with?",
+   "rate": "+8%"
+  }
+ ]
+}

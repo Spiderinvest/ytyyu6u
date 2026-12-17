@@ -13,7 +13,7 @@ import wave
 import edge_tts
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-FF = os.path.join(ROOT, '..', '..', 'engine-packages', 'ffm', 'node_modules', 'ffmpeg-static', 'ffmpeg')
+FF = os.path.join(ROOT, '..', '..', 'showcase', '3d', 'node_modules', 'ffmpeg-static', 'ffmpeg')
 
 
 async def synth(job, outdir, ff):

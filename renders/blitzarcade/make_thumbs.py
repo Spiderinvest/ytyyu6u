@@ -122,6 +122,91 @@ def make_vacancy():
     print(p, out.size)
 
 
+def draft_bg():
+    rng = np.random.default_rng(23)
+    base = np.zeros((TH, TW, 3), np.float32)
+    base[:] = (38, 35, 78)
+    yy, xx = np.mgrid[0:TH, 0:TW]
+    fine = ((xx % 32 == 0) | (yy % 32 == 0)).astype(np.float32)
+    heavy = ((xx % 160 == 0) | (yy % 160 == 0)).astype(np.float32)
+    base += fine[..., None] * 9.0 + heavy[..., None] * 9.0
+    d = np.sqrt(((xx - TW / 2) / (TW * 0.66)) ** 2 + ((yy - TH / 2) / (TH * 0.62)) ** 2)
+    base *= np.clip(1.18 - 0.42 * d ** 2, 0.6, 1.18)[..., None]
+    base += rng.normal(0, 3.0, (TH, TW, 1))
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def store_bg():
+    rng = np.random.default_rng(37)
+    base = np.zeros((TH, TW, 3), np.float32)
+    base[:] = (16, 22, 34)
+    yy, xx = np.mgrid[0:TH, 0:TW]
+    d1 = np.sqrt(((xx - 200) / 560.0) ** 2 + ((yy - 110) / 520.0) ** 2)
+    g1 = np.clip(1.35 - 0.6 * d1 ** 2, 0.35, 1.35)
+    base[..., 0] *= g1 * 0.98
+    base[..., 1] *= g1 * 1.06
+    base[..., 2] *= g1 * 1.00
+    d2 = np.sqrt(((xx - 1000) / 420.0) ** 2 + ((yy - 420) / 460.0) ** 2)
+    g2 = np.clip(1.22 - 0.6 * d2 ** 2, 0.4, 1.22)
+    base[..., 0] *= g2 * 1.05
+    base[..., 1] *= g2 * 0.94
+    base[..., 2] *= g2 * 0.84
+    base += rng.normal(0, 3.0, (TH, TW, 1))
+    return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def make_dimension():
+    canvas = draft_bg()
+    tp = tape(300, 54, color=(254, 246, 228), alpha=238, seed=33).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(canvas, tp, 36, 30)
+    d = ImageDraw.Draw(canvas)
+    d.text((36 + 150, 30 + 27), "BLITZ ARCADE", font=font('archivo', 27), fill=INK, anchor='mm')
+    head = marker_block("I BEAT 15 ROOMS\nBY STARING AT\nWALLS.", 60, CREAM, YELLOW, 600, seed=5)
+    blit(canvas, head, 24, 104)
+    d = ImageDraw.Draw(canvas)
+    d.text((44, 408), "WRONG DIMENSION", font=font('anton', 74), fill=YELLOW, stroke_width=5, stroke_fill=INK)
+    d.text((52, 522), "Play free at Arcade Vault", font=font('marker', 40), fill=CREAM)
+    d.text((52, 588), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 26), fill=(224, 210, 180))
+    src = Image.open(os.path.join(ROOT, 'capture-dimension', 'frames', 'f_00600.jpg')).convert('RGB')
+    panel = make_panel(src, (960, 540, 1500), 620, 349, angle=-2.0, seed=25, border=12, pad=24, paper=(238, 226, 200), grade=(1.06, 1.08))
+    blit_scaled(canvas, panel, 930, 290)
+    st = stamp_layer("15 / 15", (111, 240, 196), 78, 'archivo', seed=29, angle=-8)
+    blit_scaled(canvas, st, 1100, 596)
+    st2 = stamp_layer("WALL=FLOOR", (255, 210, 92), 32, 'archivo', seed=31, angle=6)
+    blit_scaled(canvas, st2, 840, 566)
+    out = canvas.convert('RGB')
+    p = os.path.join(ROOT, 'wrong-dimension-thumbnail.png')
+    out.save(p, 'PNG', optimize=True)
+    print(p, out.size)
+
+
+def make_customer():
+    canvas = store_bg()
+    tp = tape(300, 54, color=(20, 18, 16), alpha=235, seed=13).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(canvas, tp, 36, 30)
+    d = ImageDraw.Draw(canvas)
+    d.text((36 + 150, 30 + 27), "BLITZ ARCADE", font=font('archivo', 27), fill=CREAM, anchor='mm')
+    head = marker_block("SIX NIGHTS.\nONE CLOCK STUCK\nAT 3:17.", 50, CREAM, YELLOW, 600, seed=6)
+    blit(canvas, head, 24, 104)
+    d = ImageDraw.Draw(canvas)
+    d.text((44, 412), "THE LAST CUSTOMER", font=font('anton', 70), fill=YELLOW, stroke_width=5, stroke_fill=INK)
+    d.text((52, 524), "Play free at Arcade Vault", font=font('marker', 40), fill=CREAM)
+    d.text((52, 590), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 26), fill=(190, 170, 140))
+    src = Image.open(os.path.join(ROOT, 'capture-customer', 'frames', 'f_02758.jpg')).convert('RGB')
+    panel = make_panel(src, (960, 540, 1920), 620, 349, angle=2.0, seed=35, border=12, pad=24, grade=(1.06, 1.04))
+    blit_scaled(canvas, panel, 930, 290)
+    st = stamp_layer("3:17", RED, 84, 'archivo', seed=39, angle=-8)
+    blit_scaled(canvas, st, 1085, 590)
+    st2 = stamp_layer("OPEN.", TEAL, 56, 'archivo', seed=41, angle=6)
+    blit_scaled(canvas, st2, 760, 570)
+    out = canvas.convert('RGB')
+    p = os.path.join(ROOT, 'the-last-customer-thumbnail.png')
+    out.save(p, 'PNG', optimize=True)
+    print(p, out.size)
+
+
 if __name__ == '__main__':
     make_scrap()
     make_vacancy()
+    make_dimension()
+    make_customer()

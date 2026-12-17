@@ -1,0 +1,2385 @@
+{
+ "mode": "dry",
+ "dtMs": 33.333333333333336,
+ "seed": 5,
+ "frames": 3154,
+ "events": [
+  {
+   "frame": 24,
+   "t": 0.8,
+   "what": "clock-in"
+  },
+  {
+   "frame": 26,
+   "t": 0.87,
+   "what": "night-start",
+   "night": 1,
+   "clock": "2:40"
+  },
+  {
+   "frame": 26,
+   "t": 0.87,
+   "what": "line",
+   "night": 1,
+   "who": "radio",
+   "text": "Rain through the night, clearing by Thursday. Route 9 stays closed at the reservoir bend."
+  },
+  {
+   "frame": 36,
+   "t": 1.2,
+   "what": "line",
+   "night": 1,
+   "who": "radio",
+   "text": "Deputies are still asking anyone who was near the Last Mart last Tuesday to come forward."
+  },
+  {
+   "frame": 46,
+   "t": 1.53,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "The clock above the shelves says 3:17. It has said 3:17 all week."
+  },
+  {
+   "frame": 56,
+   "t": 1.87,
+   "what": "line",
+   "night": 1,
+   "who": "you",
+   "text": "Last Tuesday. One week."
+  },
+  {
+   "frame": 103,
+   "t": 3.43,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Evening. Quiet one."
+  },
+  {
+   "frame": 111,
+   "t": 3.7,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "He waits with his hand on the counter."
+  },
+  {
+   "frame": 114,
+   "t": 3.8,
+   "what": "ask",
+   "night": 1,
+   "prompt": "He waits with his hand on the counter.",
+   "choices": [
+    "“Quiet enough.”",
+    "“You’re up late.”",
+    "Say nothing."
+   ]
+  },
+  {
+   "frame": 119,
+   "t": 3.97,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“Quiet enough.”",
+   "prompt": "He waits with his hand on the counter."
+  },
+  {
+   "frame": 120,
+   "t": 4,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "It's the rain. Keeps the honest ones home."
+  },
+  {
+   "frame": 128,
+   "t": 4.27,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Milk. The paper. And a silver scratch card for the missus."
+  },
+  {
+   "frame": 141,
+   "t": 4.7,
+   "what": "scan",
+   "night": 1,
+   "item": "milk",
+   "who": "PELL"
+  },
+  {
+   "frame": 145,
+   "t": 4.83,
+   "what": "scan",
+   "night": 1,
+   "item": "paper",
+   "who": "PELL"
+  },
+  {
+   "frame": 149,
+   "t": 4.97,
+   "what": "scan",
+   "night": 1,
+   "item": "card",
+   "who": "PELL"
+  },
+  {
+   "frame": 152,
+   "t": 5.07,
+   "what": "pay",
+   "night": 1,
+   "who": "PELL",
+   "pay": "cash",
+   "total": 529
+  },
+  {
+   "frame": 157,
+   "t": 5.23,
+   "what": "change",
+   "night": 1,
+   "who": "PELL",
+   "change": 471
+  },
+  {
+   "frame": 158,
+   "t": 5.27,
+   "what": "order-done",
+   "night": 1,
+   "who": "PELL",
+   "served": 1,
+   "tips": 50
+  },
+  {
+   "frame": 180,
+   "t": 6,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Cold out. The door sticks since the rain. Give it a shoulder if it fights you."
+  },
+  {
+   "frame": 190,
+   "t": 6.33,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Your clock’s stopped."
+  },
+  {
+   "frame": 198,
+   "t": 6.6,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "He nods at the wall clock."
+  },
+  {
+   "frame": 201,
+   "t": 6.7,
+   "what": "ask",
+   "night": 1,
+   "prompt": "He nods at the wall clock.",
+   "choices": [
+    "“It’s been like that all week.”",
+    "“I keep meaning to fix it.”",
+    "“It’s not stopped.”"
+   ]
+  },
+  {
+   "frame": 206,
+   "t": 6.87,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“It’s been like that all week.”",
+   "prompt": "He nods at the wall clock."
+  },
+  {
+   "frame": 207,
+   "t": 6.9,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Three seventeen. That’s a bad hour to be stuck at."
+  },
+  {
+   "frame": 217,
+   "t": 7.23,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "You’re the new one, aren’t you? The other girl left in a hurry."
+  },
+  {
+   "frame": 227,
+   "t": 7.57,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "The paper bag is still in his hand."
+  },
+  {
+   "frame": 230,
+   "t": 7.67,
+   "what": "ask",
+   "night": 1,
+   "prompt": "The paper bag is still in his hand.",
+   "choices": [
+    "“I’ve been here a month.”",
+    "“What other girl?”",
+    "“I don’t ask.”"
+   ]
+  },
+  {
+   "frame": 235,
+   "t": 7.83,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“I’ve been here a month.”",
+   "prompt": "The paper bag is still in his hand."
+  },
+  {
+   "frame": 236,
+   "t": 7.87,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "A month. Then you were on the night it happened."
+  },
+  {
+   "frame": 246,
+   "t": 8.2,
+   "what": "line",
+   "night": 1,
+   "who": "pell",
+   "text": "Mind the door."
+  },
+  {
+   "frame": 331,
+   "t": 11.03,
+   "what": "line",
+   "night": 1,
+   "who": "dib",
+   "text": "Is Aunt June working tonight?"
+  },
+  {
+   "frame": 339,
+   "t": 11.3,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "He is dripping on the mat. He does not come past it."
+  },
+  {
+   "frame": 342,
+   "t": 11.4,
+   "what": "ask",
+   "night": 1,
+   "prompt": "He is dripping on the mat. He does not come past it.",
+   "choices": [
+    "“Who’s your aunt?”",
+    "“No.”",
+    "“Not tonight.”"
+   ]
+  },
+  {
+   "frame": 347,
+   "t": 11.57,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“Who’s your aunt?”",
+   "prompt": "He is dripping on the mat. He does not come past it."
+  },
+  {
+   "frame": 348,
+   "t": 11.6,
+   "what": "line",
+   "night": 1,
+   "who": "dib",
+   "text": "June. She works at the desk place. She comes here at three. Every night."
+  },
+  {
+   "frame": 358,
+   "t": 11.93,
+   "what": "line",
+   "night": 1,
+   "who": "dib",
+   "text": "Two dollars forty. One silver card, please."
+  },
+  {
+   "frame": 369,
+   "t": 12.3,
+   "what": "scan",
+   "night": 1,
+   "item": "card",
+   "who": "DIB"
+  },
+  {
+   "frame": 370,
+   "t": 12.33,
+   "what": "pay",
+   "night": 1,
+   "who": "DIB",
+   "pay": "cash",
+   "total": 200
+  },
+  {
+   "frame": 375,
+   "t": 12.5,
+   "what": "change",
+   "night": 1,
+   "who": "DIB",
+   "change": 40
+  },
+  {
+   "frame": 376,
+   "t": 12.53,
+   "what": "order-done",
+   "night": 1,
+   "who": "DIB",
+   "served": 2,
+   "tips": 100
+  },
+  {
+   "frame": 398,
+   "t": 13.27,
+   "what": "line",
+   "night": 1,
+   "who": "dib",
+   "text": "I was going to get a soda too. I’m forty cents short."
+  },
+  {
+   "frame": 408,
+   "t": 13.6,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "He counts the coins twice."
+  },
+  {
+   "frame": 411,
+   "t": 13.7,
+   "what": "ask",
+   "night": 1,
+   "prompt": "He counts the coins twice.",
+   "choices": [
+    "“Take the soda. On me.”",
+    "“You can pay me next time.”",
+    "“Not tonight.”"
+   ]
+  },
+  {
+   "frame": 416,
+   "t": 13.87,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“Take the soda. On me.”",
+   "prompt": "He counts the coins twice."
+  },
+  {
+   "frame": 417,
+   "t": 13.9,
+   "what": "line",
+   "night": 1,
+   "who": "dib",
+   "text": "For real? Aunt June says you’re all right."
+  },
+  {
+   "frame": 503,
+   "t": 16.77,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "Black coffee. Pack of mints."
+  },
+  {
+   "frame": 514,
+   "t": 17.13,
+   "what": "scan",
+   "night": 1,
+   "item": "coffee",
+   "who": "MARLA"
+  },
+  {
+   "frame": 518,
+   "t": 17.27,
+   "what": "scan",
+   "night": 1,
+   "item": "mints",
+   "who": "MARLA"
+  },
+  {
+   "frame": 520,
+   "t": 17.33,
+   "what": "pay",
+   "night": 1,
+   "who": "MARLA",
+   "pay": "cash",
+   "total": 248
+  },
+  {
+   "frame": 525,
+   "t": 17.5,
+   "what": "change",
+   "night": 1,
+   "who": "MARLA",
+   "change": 252
+  },
+  {
+   "frame": 526,
+   "t": 17.53,
+   "what": "order-done",
+   "night": 1,
+   "who": "MARLA",
+   "served": 3,
+   "tips": 150
+  },
+  {
+   "frame": 548,
+   "t": 18.27,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "You see anything on the road tonight?"
+  },
+  {
+   "frame": 556,
+   "t": 18.53,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "She does not look at the glass. She looks at your hands."
+  },
+  {
+   "frame": 559,
+   "t": 18.63,
+   "what": "ask",
+   "night": 1,
+   "prompt": "She does not look at the glass. She looks at your hands.",
+   "choices": [
+    "“Just rain.”",
+    "“Like what?”",
+    "“The road’s closed.”"
+   ]
+  },
+  {
+   "frame": 564,
+   "t": 18.8,
+   "what": "choose",
+   "night": 1,
+   "pick": 0,
+   "text": "“Just rain.”",
+   "prompt": "She does not look at the glass. She looks at your hands."
+  },
+  {
+   "frame": 565,
+   "t": 18.83,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "Rain’s enough."
+  },
+  {
+   "frame": 573,
+   "t": 19.1,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "You keep this door locked after three?"
+  },
+  {
+   "frame": 581,
+   "t": 19.37,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "Her left hand is in her pocket. There is a bandage at the wrist."
+  },
+  {
+   "frame": 584,
+   "t": 19.47,
+   "what": "ask",
+   "night": 1,
+   "prompt": "Her left hand is in her pocket. There is a bandage at the wrist.",
+   "choices": [
+    "“Store policy.”",
+    "“It’s open.”",
+    "“Why?”"
+   ]
+  },
+  {
+   "frame": 589,
+   "t": 19.63,
+   "what": "choose",
+   "night": 1,
+   "pick": 1,
+   "text": "“It’s open.”",
+   "prompt": "Her left hand is in her pocket. There is a bandage at the wrist."
+  },
+  {
+   "frame": 590,
+   "t": 19.67,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "It shouldn’t be."
+  },
+  {
+   "frame": 598,
+   "t": 19.93,
+   "what": "line",
+   "night": 1,
+   "who": "marla",
+   "text": "Night, then."
+  },
+  {
+   "frame": 643,
+   "t": 21.43,
+   "what": "line",
+   "night": 1,
+   "who": "radio",
+   "text": "One week since the hit and run at the reservoir bend. The woman, June Alvi, was thirty-four."
+  },
+  {
+   "frame": 656,
+   "t": 21.87,
+   "what": "line",
+   "night": 1,
+   "who": "you",
+   "text": "June Alvi."
+  },
+  {
+   "frame": 664,
+   "t": 22.13,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "You look at the glass. Nobody there."
+  },
+  {
+   "frame": 672,
+   "t": 22.4,
+   "what": "line",
+   "night": 1,
+   "who": "narr",
+   "text": "The clock says 3:17."
+  },
+  {
+   "frame": 717,
+   "t": 23.9,
+   "what": "night-card",
+   "next": 1,
+   "clock": "3:16"
+  },
+  {
+   "frame": 750,
+   "t": 25,
+   "what": "next-night",
+   "night": 1
+  },
+  {
+   "frame": 752,
+   "t": 25.07,
+   "what": "night-start",
+   "night": 2,
+   "clock": "2:31"
+  },
+  {
+   "frame": 752,
+   "t": 25.07,
+   "what": "line",
+   "night": 2,
+   "who": "radio",
+   "text": "A witness is believed to have been inside the Last Mart at the time of the collision."
+  },
+  {
+   "frame": 802,
+   "t": 26.73,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "Coffee. Black. And a bear claw, if they’re not fossilised."
+  },
+  {
+   "frame": 815,
+   "t": 27.17,
+   "what": "scan",
+   "night": 2,
+   "item": "coffee",
+   "who": "DEPUTY HALE"
+  },
+  {
+   "frame": 819,
+   "t": 27.3,
+   "what": "scan",
+   "night": 2,
+   "item": "bearclaw",
+   "who": "DEPUTY HALE"
+  },
+  {
+   "frame": 821,
+   "t": 27.37,
+   "what": "pay",
+   "night": 2,
+   "who": "DEPUTY HALE",
+   "pay": "card",
+   "total": 374
+  },
+  {
+   "frame": 822,
+   "t": 27.4,
+   "what": "order-done",
+   "night": 2,
+   "who": "DEPUTY HALE",
+   "served": 4,
+   "tips": 200
+  },
+  {
+   "frame": 844,
+   "t": 28.13,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "You were on shift last Tuesday."
+  },
+  {
+   "frame": 852,
+   "t": 28.4,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "He stirs the coffee without looking at it."
+  },
+  {
+   "frame": 855,
+   "t": 28.5,
+   "what": "ask",
+   "night": 2,
+   "prompt": "He stirs the coffee without looking at it.",
+   "choices": [
+    "“I was.”",
+    "“Who’s asking?”",
+    "“I don’t remember.”"
+   ]
+  },
+  {
+   "frame": 860,
+   "t": 28.67,
+   "what": "choose",
+   "night": 2,
+   "pick": 0,
+   "text": "“I was.”",
+   "prompt": "He stirs the coffee without looking at it."
+  },
+  {
+   "frame": 861,
+   "t": 28.7,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "Then you saw something. Or you didn’t."
+  },
+  {
+   "frame": 869,
+   "t": 28.97,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "June Alvi. Thirty-four. Hit at three seventeen, a hundred feet from your door. Driver kept going."
+  },
+  {
+   "frame": 882,
+   "t": 29.4,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "He puts his cup down. The rain fills the pause."
+  },
+  {
+   "frame": 885,
+   "t": 29.5,
+   "what": "ask",
+   "night": 2,
+   "prompt": "He puts his cup down. The rain fills the pause.",
+   "choices": [
+    "“A dark pickup. One headlight out.”",
+    "“I didn’t see anything.”",
+    "“I was in the back.”"
+   ]
+  },
+  {
+   "frame": 890,
+   "t": 29.67,
+   "what": "choose",
+   "night": 2,
+   "pick": 0,
+   "text": "“A dark pickup. One headlight out.”",
+   "prompt": "He puts his cup down. The rain fills the pause."
+  },
+  {
+   "frame": 891,
+   "t": 29.7,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "A pickup. One light. That’s more than we’ve had all week."
+  },
+  {
+   "frame": 901,
+   "t": 30.03,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "He writes it down. He writes it slowly."
+  },
+  {
+   "frame": 909,
+   "t": 30.3,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "That monitor’s been looping for a week. You know that?"
+  },
+  {
+   "frame": 919,
+   "t": 30.63,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "The little screen under the till shows the door, over and over."
+  },
+  {
+   "frame": 922,
+   "t": 30.73,
+   "what": "ask",
+   "night": 2,
+   "prompt": "The little screen under the till shows the door, over and over.",
+   "choices": [
+    "“I know.”",
+    "“It’s broken.”",
+    "“I don’t watch it.”"
+   ]
+  },
+  {
+   "frame": 927,
+   "t": 30.9,
+   "what": "choose",
+   "night": 2,
+   "pick": 0,
+   "text": "“I know.”",
+   "prompt": "The little screen under the till shows the door, over and over."
+  },
+  {
+   "frame": 928,
+   "t": 30.93,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "Then you know it shows the door. Not the road."
+  },
+  {
+   "frame": 938,
+   "t": 31.27,
+   "what": "line",
+   "night": 2,
+   "who": "hale",
+   "text": "If you remember, call. It doesn’t have to be tonight."
+  },
+  {
+   "frame": 1026,
+   "t": 34.2,
+   "what": "line",
+   "night": 2,
+   "who": "nell",
+   "text": "Ice. The big bag. And a phone charger, if you’ve got one that isn’t rubbish."
+  },
+  {
+   "frame": 1039,
+   "t": 34.63,
+   "what": "scan",
+   "night": 2,
+   "item": "ice",
+   "who": "NELL"
+  },
+  {
+   "frame": 1043,
+   "t": 34.77,
+   "what": "scan",
+   "night": 2,
+   "item": "charger",
+   "who": "NELL"
+  },
+  {
+   "frame": 1045,
+   "t": 34.83,
+   "what": "pay",
+   "night": 2,
+   "who": "NELL",
+   "pay": "card",
+   "total": 1098
+  },
+  {
+   "frame": 1046,
+   "t": 34.87,
+   "what": "order-done",
+   "night": 2,
+   "who": "NELL",
+   "served": 5,
+   "tips": 250
+  },
+  {
+   "frame": 1068,
+   "t": 35.6,
+   "what": "line",
+   "night": 2,
+   "who": "nell",
+   "text": "I’m at the clinic. We had her come in. The woman from the crossing."
+  },
+  {
+   "frame": 1078,
+   "t": 35.93,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "She is still in her scrubs. Her shift ended an hour ago."
+  },
+  {
+   "frame": 1081,
+   "t": 36.03,
+   "what": "ask",
+   "night": 2,
+   "prompt": "She is still in her scrubs. Her shift ended an hour ago.",
+   "choices": [
+    "“June Alvi.”",
+    "“I heard it on the radio.”",
+    "“I’m sorry.”"
+   ]
+  },
+  {
+   "frame": 1086,
+   "t": 36.2,
+   "what": "choose",
+   "night": 2,
+   "pick": 0,
+   "text": "“June Alvi.”",
+   "prompt": "She is still in her scrubs. Her shift ended an hour ago."
+  },
+  {
+   "frame": 1087,
+   "t": 36.23,
+   "what": "line",
+   "night": 2,
+   "who": "nell",
+   "text": "You knew her."
+  },
+  {
+   "frame": 1095,
+   "t": 36.5,
+   "what": "line",
+   "night": 2,
+   "who": "nell",
+   "text": "She had a scratch card in her coat. Silver. They put it in the property bag. Her sister keeps asking if it won."
+  },
+  {
+   "frame": 1108,
+   "t": 36.93,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "She picks at the label on the ice bag."
+  },
+  {
+   "frame": 1111,
+   "t": 37.03,
+   "what": "ask",
+   "night": 2,
+   "prompt": "She picks at the label on the ice bag.",
+   "choices": [
+    "“Did it?”",
+    "“Her sister?”",
+    "“That’s a strange thing to keep.”"
+   ]
+  },
+  {
+   "frame": 1116,
+   "t": 37.2,
+   "what": "choose",
+   "night": 2,
+   "pick": 0,
+   "text": "“Did it?”",
+   "prompt": "She picks at the label on the ice bag."
+  },
+  {
+   "frame": 1117,
+   "t": 37.23,
+   "what": "line",
+   "night": 2,
+   "who": "nell",
+   "text": "Nobody’s scratched it. It’s evidence."
+  },
+  {
+   "frame": 1162,
+   "t": 38.73,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "A dark pickup rolls past the glass and does not stop."
+  },
+  {
+   "frame": 1172,
+   "t": 39.07,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "One headlight is out. The good one catches the door."
+  },
+  {
+   "frame": 1182,
+   "t": 39.4,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "The tape jumps. It always jumps at the same place."
+  },
+  {
+   "frame": 1192,
+   "t": 39.73,
+   "what": "line",
+   "night": 2,
+   "who": "narr",
+   "text": "For one frame, there is a person at the door."
+  },
+  {
+   "frame": 1237,
+   "t": 41.23,
+   "what": "night-card",
+   "next": 2,
+   "clock": "3:17"
+  },
+  {
+   "frame": 1270,
+   "t": 42.33,
+   "what": "next-night",
+   "night": 2
+  },
+  {
+   "frame": 1272,
+   "t": 42.4,
+   "what": "night-start",
+   "night": 3,
+   "clock": "2:22"
+  },
+  {
+   "frame": 1272,
+   "t": 42.4,
+   "what": "line",
+   "night": 3,
+   "who": "radio",
+   "text": "June Alvi’s family have asked anyone with information to come forward."
+  },
+  {
+   "frame": 1282,
+   "t": 42.73,
+   "what": "line",
+   "night": 3,
+   "who": "radio",
+   "text": "A silver scratch card bought at the Last Mart that night is still with the family."
+  },
+  {
+   "frame": 1332,
+   "t": 44.4,
+   "what": "line",
+   "night": 3,
+   "who": "marla",
+   "text": "Coffee. Mints. And super glue, if you’ve got it."
+  },
+  {
+   "frame": 1345,
+   "t": 44.83,
+   "what": "scan",
+   "night": 3,
+   "item": "coffee",
+   "who": "MARLA"
+  },
+  {
+   "frame": 1349,
+   "t": 44.97,
+   "what": "scan",
+   "night": 3,
+   "item": "mints",
+   "who": "MARLA"
+  },
+  {
+   "frame": 1353,
+   "t": 45.1,
+   "what": "scan",
+   "night": 3,
+   "item": "glue",
+   "who": "MARLA"
+  },
+  {
+   "frame": 1356,
+   "t": 45.2,
+   "what": "pay",
+   "night": 3,
+   "who": "MARLA",
+   "pay": "cash",
+   "total": 597
+  },
+  {
+   "frame": 1361,
+   "t": 45.37,
+   "what": "change",
+   "night": 3,
+   "who": "MARLA",
+   "change": 403
+  },
+  {
+   "frame": 1362,
+   "t": 45.4,
+   "what": "order-done",
+   "night": 3,
+   "who": "MARLA",
+   "served": 6,
+   "tips": 300
+  },
+  {
+   "frame": 1384,
+   "t": 46.13,
+   "what": "line",
+   "night": 3,
+   "who": "marla",
+   "text": "You ever do something you can’t take back?"
+  },
+  {
+   "frame": 1392,
+   "t": 46.4,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "She is looking at the counter, not at you."
+  },
+  {
+   "frame": 1395,
+   "t": 46.5,
+   "what": "ask",
+   "night": 3,
+   "prompt": "She is looking at the counter, not at you.",
+   "choices": [
+    "“Yes.”",
+    "“No.”",
+    "“Depends what it was.”"
+   ]
+  },
+  {
+   "frame": 1400,
+   "t": 46.67,
+   "what": "choose",
+   "night": 3,
+   "pick": 0,
+   "text": "“Yes.”",
+   "prompt": "She is looking at the counter, not at you."
+  },
+  {
+   "frame": 1401,
+   "t": 46.7,
+   "what": "line",
+   "night": 3,
+   "who": "marla",
+   "text": "Then you know it doesn’t get smaller."
+  },
+  {
+   "frame": 1409,
+   "t": 46.97,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "Through the glass, her pickup is idling under the lamp."
+  },
+  {
+   "frame": 1412,
+   "t": 47.07,
+   "what": "ask",
+   "night": 3,
+   "prompt": "Through the glass, her pickup is idling under the lamp.",
+   "choices": [
+    "“That light’s cracked.”",
+    "“Sorry. Long night.”",
+    "“Why the glue?”"
+   ]
+  },
+  {
+   "frame": 1417,
+   "t": 47.23,
+   "what": "choose",
+   "night": 3,
+   "pick": 0,
+   "text": "“That light’s cracked.”",
+   "prompt": "Through the glass, her pickup is idling under the lamp."
+  },
+  {
+   "frame": 1418,
+   "t": 47.27,
+   "what": "line",
+   "night": 3,
+   "who": "marla",
+   "text": "Don’t look at my truck."
+  },
+  {
+   "frame": 1426,
+   "t": 47.53,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "She takes the glue and leaves the mints on the counter."
+  },
+  {
+   "frame": 1504,
+   "t": 50.13,
+   "what": "line",
+   "night": 3,
+   "who": "dib",
+   "text": "Did Aunt June leave a ticket here? The silver one. She buys one every night."
+  },
+  {
+   "frame": 1514,
+   "t": 50.47,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "He is trying not to look at the drawer."
+  },
+  {
+   "frame": 1517,
+   "t": 50.57,
+   "what": "ask",
+   "night": 3,
+   "prompt": "He is trying not to look at the drawer.",
+   "choices": [
+    "“Let me look.”",
+    "“No. Nothing here.”",
+    "“You should ask your mum.”"
+   ]
+  },
+  {
+   "frame": 1522,
+   "t": 50.73,
+   "what": "choose",
+   "night": 3,
+   "pick": 0,
+   "text": "“Let me look.”",
+   "prompt": "He is trying not to look at the drawer."
+  },
+  {
+   "frame": 1523,
+   "t": 50.77,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "In the drawer, under the receipt roll, a silver card. The receipt says J. ALVI, 3:16."
+  },
+  {
+   "frame": 1533,
+   "t": 51.1,
+   "what": "line",
+   "night": 3,
+   "who": "dib",
+   "text": "That’s hers. She plays the same numbers every week."
+  },
+  {
+   "frame": 1543,
+   "t": 51.43,
+   "what": "line",
+   "night": 3,
+   "who": "dib",
+   "text": "She was going to scratch it with me. She promised."
+  },
+  {
+   "frame": 1590,
+   "t": 53,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "The monitor shows the door. The door shows the road."
+  },
+  {
+   "frame": 1600,
+   "t": 53.33,
+   "what": "line",
+   "night": 3,
+   "who": "narr",
+   "text": "Nobody there. The lock is where you left it."
+  },
+  {
+   "frame": 1608,
+   "t": 53.6,
+   "what": "line",
+   "night": 3,
+   "who": "you",
+   "text": "The door was locked. It’s always locked after three."
+  },
+  {
+   "frame": 1655,
+   "t": 55.17,
+   "what": "night-card",
+   "next": 3,
+   "clock": "3:17"
+  },
+  {
+   "frame": 1688,
+   "t": 56.27,
+   "what": "next-night",
+   "night": 3
+  },
+  {
+   "frame": 1690,
+   "t": 56.33,
+   "what": "night-start",
+   "night": 4,
+   "clock": "2:08"
+  },
+  {
+   "frame": 1690,
+   "t": 56.33,
+   "what": "line",
+   "night": 4,
+   "who": "radio",
+   "text": "And tonight’s winning numbers: seven, fourteen, twenty-two, thirty-one, forty-four. Bonus, nine."
+  },
+  {
+   "frame": 1703,
+   "t": 56.77,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "Seven, fourteen, twenty-two, thirty-one, forty-four, nine."
+  },
+  {
+   "frame": 1713,
+   "t": 57.1,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "You have seen those numbers. They are written on the card in the drawer."
+  },
+  {
+   "frame": 1763,
+   "t": 58.77,
+   "what": "line",
+   "night": 4,
+   "who": "dib",
+   "text": "Those are her numbers. Aunt June’s numbers. She plays them every week."
+  },
+  {
+   "frame": 1773,
+   "t": 59.1,
+   "what": "line",
+   "night": 4,
+   "who": "dib",
+   "text": "Is the ticket still here?"
+  },
+  {
+   "frame": 1781,
+   "t": 59.37,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He is out of breath. The rain is running off his hood."
+  },
+  {
+   "frame": 1784,
+   "t": 59.47,
+   "what": "ask",
+   "night": 4,
+   "prompt": "He is out of breath. The rain is running off his hood.",
+   "choices": [
+    "“Show him the ticket.”",
+    "“It’s not here.”",
+    "“It belongs to your family.”"
+   ]
+  },
+  {
+   "frame": 1789,
+   "t": 59.63,
+   "what": "choose",
+   "night": 4,
+   "pick": 0,
+   "text": "“Show him the ticket.”",
+   "prompt": "He is out of breath. The rain is running off his hood."
+  },
+  {
+   "frame": 1790,
+   "t": 59.67,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "You put the card on the counter. Silver. J. ALVI, 3:16."
+  },
+  {
+   "frame": 1800,
+   "t": 60,
+   "what": "line",
+   "night": 4,
+   "who": "dib",
+   "text": "That’s it. That’s hers."
+  },
+  {
+   "frame": 1808,
+   "t": 60.27,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He holds out his hand."
+  },
+  {
+   "frame": 1811,
+   "t": 60.37,
+   "what": "ask",
+   "night": 4,
+   "prompt": "He holds out his hand.",
+   "choices": [
+    "“Let him scratch it.”",
+    "“Not yet. It’s evidence.”",
+    "“I’ll give it to her.”"
+   ]
+  },
+  {
+   "frame": 1816,
+   "t": 60.53,
+   "what": "choose",
+   "night": 4,
+   "pick": 0,
+   "text": "“Let him scratch it.”",
+   "prompt": "He holds out his hand."
+  },
+  {
+   "frame": 1817,
+   "t": 60.57,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He scratches the silver off with his thumbnail, one row at a time."
+  },
+  {
+   "frame": 1827,
+   "t": 60.9,
+   "what": "line",
+   "night": 4,
+   "who": "dib",
+   "text": "Five hundred. Five hundred dollars."
+  },
+  {
+   "frame": 1835,
+   "t": 61.17,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He does not shout it. He says it the way you say a prayer."
+  },
+  {
+   "frame": 1845,
+   "t": 61.5,
+   "what": "line",
+   "night": 4,
+   "who": "dib",
+   "text": "She said we’d go to the coast."
+  },
+  {
+   "frame": 1931,
+   "t": 64.37,
+   "what": "line",
+   "night": 4,
+   "who": "pell",
+   "text": "Milk. Paper. No card tonight. The missus passed in the spring."
+  },
+  {
+   "frame": 1941,
+   "t": 64.7,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He says it plainly, the way he says everything."
+  },
+  {
+   "frame": 1944,
+   "t": 64.8,
+   "what": "ask",
+   "night": 4,
+   "prompt": "He says it plainly, the way he says everything.",
+   "choices": [
+    "“I’m sorry.”",
+    "“Then why the card, before?”",
+    "Say nothing."
+   ]
+  },
+  {
+   "frame": 1949,
+   "t": 64.97,
+   "what": "choose",
+   "night": 4,
+   "pick": 0,
+   "text": "“I’m sorry.”",
+   "prompt": "He says it plainly, the way he says everything."
+  },
+  {
+   "frame": 1950,
+   "t": 65,
+   "what": "line",
+   "night": 4,
+   "who": "pell",
+   "text": "Don’t be. She had a good run."
+  },
+  {
+   "frame": 1961,
+   "t": 65.37,
+   "what": "scan",
+   "night": 4,
+   "item": "milk",
+   "who": "PELL"
+  },
+  {
+   "frame": 1965,
+   "t": 65.5,
+   "what": "scan",
+   "night": 4,
+   "item": "paper",
+   "who": "PELL"
+  },
+  {
+   "frame": 1967,
+   "t": 65.57,
+   "what": "pay",
+   "night": 4,
+   "who": "PELL",
+   "pay": "cash",
+   "total": 329
+  },
+  {
+   "frame": 1972,
+   "t": 65.73,
+   "what": "change",
+   "night": 4,
+   "who": "PELL",
+   "change": 671
+  },
+  {
+   "frame": 1973,
+   "t": 65.77,
+   "what": "order-done",
+   "night": 4,
+   "who": "PELL",
+   "served": 7,
+   "tips": 350
+  },
+  {
+   "frame": 1995,
+   "t": 66.5,
+   "what": "line",
+   "night": 4,
+   "who": "pell",
+   "text": "The woman who used to come in at three. June. She always parked across the road. Said the light was better on that side."
+  },
+  {
+   "frame": 2008,
+   "t": 66.93,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "He folds the paper under his arm."
+  },
+  {
+   "frame": 2011,
+   "t": 67.03,
+   "what": "ask",
+   "night": 4,
+   "prompt": "He folds the paper under his arm.",
+   "choices": [
+    "“So she crossed the road.”",
+    "“The light?”",
+    "“You knew her.”"
+   ]
+  },
+  {
+   "frame": 2016,
+   "t": 67.2,
+   "what": "choose",
+   "night": 4,
+   "pick": 0,
+   "text": "“So she crossed the road.”",
+   "prompt": "He folds the paper under his arm."
+  },
+  {
+   "frame": 2017,
+   "t": 67.23,
+   "what": "line",
+   "night": 4,
+   "who": "pell",
+   "text": "Every night. With her coffee in one hand."
+  },
+  {
+   "frame": 2062,
+   "t": 68.73,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "The tubes go out. The fridge keeps its own small light."
+  },
+  {
+   "frame": 2072,
+   "t": 69.07,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "In the glass, behind you, the door is closed. Someone is standing at it."
+  },
+  {
+   "frame": 2082,
+   "t": 69.4,
+   "what": "line",
+   "night": 4,
+   "who": "you",
+   "text": "The door was locked."
+  },
+  {
+   "frame": 2090,
+   "t": 69.67,
+   "what": "line",
+   "night": 4,
+   "who": "narr",
+   "text": "The lights come back. The glass is empty."
+  },
+  {
+   "frame": 2135,
+   "t": 71.17,
+   "what": "night-card",
+   "next": 4,
+   "clock": "3:17"
+  },
+  {
+   "frame": 2168,
+   "t": 72.27,
+   "what": "next-night",
+   "night": 4
+  },
+  {
+   "frame": 2170,
+   "t": 72.33,
+   "what": "night-start",
+   "night": 5,
+   "clock": "2:27"
+  },
+  {
+   "frame": 2170,
+   "t": 72.33,
+   "what": "line",
+   "night": 5,
+   "who": "radio",
+   "text": "Deputies have asked the owner of a silver pickup to come forward."
+  },
+  {
+   "frame": 2220,
+   "t": 74,
+   "what": "line",
+   "night": 5,
+   "who": "hale",
+   "text": "Marla Voss. Dark pickup, one headlight. The fuel station camera got the plate."
+  },
+  {
+   "frame": 2230,
+   "t": 74.33,
+   "what": "line",
+   "night": 5,
+   "who": "hale",
+   "text": "She works the coast run. She’s been through here every night this week."
+  },
+  {
+   "frame": 2240,
+   "t": 74.67,
+   "what": "line",
+   "night": 5,
+   "who": "hale",
+   "text": "Coffee. Black."
+  },
+  {
+   "frame": 2251,
+   "t": 75.03,
+   "what": "scan",
+   "night": 5,
+   "item": "coffee",
+   "who": "DEPUTY HALE"
+  },
+  {
+   "frame": 2252,
+   "t": 75.07,
+   "what": "pay",
+   "night": 5,
+   "who": "DEPUTY HALE",
+   "pay": "card",
+   "total": 149
+  },
+  {
+   "frame": 2253,
+   "t": 75.1,
+   "what": "order-done",
+   "night": 5,
+   "who": "DEPUTY HALE",
+   "served": 8,
+   "tips": 400
+  },
+  {
+   "frame": 2275,
+   "t": 75.83,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "He drinks it standing. He does not sit down any more."
+  },
+  {
+   "frame": 2278,
+   "t": 75.93,
+   "what": "ask",
+   "night": 5,
+   "prompt": "He drinks it standing. He does not sit down any more.",
+   "choices": [
+    "“Ask the pickup outside.”",
+    "“I’ve told you everything.”"
+   ]
+  },
+  {
+   "frame": 2283,
+   "t": 76.1,
+   "what": "choose",
+   "night": 5,
+   "pick": 0,
+   "text": "“Ask the pickup outside.”",
+   "prompt": "He drinks it standing. He does not sit down any more."
+  },
+  {
+   "frame": 2284,
+   "t": 76.13,
+   "what": "line",
+   "night": 5,
+   "who": "hale",
+   "text": "What pickup?"
+  },
+  {
+   "frame": 2370,
+   "t": 79,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "Black coffee. Mints."
+  },
+  {
+   "frame": 2378,
+   "t": 79.27,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "She puts her keys on the counter before she pays."
+  },
+  {
+   "frame": 2391,
+   "t": 79.7,
+   "what": "scan",
+   "night": 5,
+   "item": "coffee",
+   "who": "MARLA"
+  },
+  {
+   "frame": 2395,
+   "t": 79.83,
+   "what": "scan",
+   "night": 5,
+   "item": "mints",
+   "who": "MARLA"
+  },
+  {
+   "frame": 2397,
+   "t": 79.9,
+   "what": "pay",
+   "night": 5,
+   "who": "MARLA",
+   "pay": "cash",
+   "total": 248
+  },
+  {
+   "frame": 2402,
+   "t": 80.07,
+   "what": "change",
+   "night": 5,
+   "who": "MARLA",
+   "change": 252
+  },
+  {
+   "frame": 2403,
+   "t": 80.1,
+   "what": "order-done",
+   "night": 5,
+   "who": "MARLA",
+   "served": 9,
+   "tips": 450
+  },
+  {
+   "frame": 2425,
+   "t": 80.83,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "You know."
+  },
+  {
+   "frame": 2433,
+   "t": 81.1,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "The keys are still on the counter."
+  },
+  {
+   "frame": 2436,
+   "t": 81.2,
+   "what": "ask",
+   "night": 5,
+   "prompt": "The keys are still on the counter.",
+   "choices": [
+    "“I know.”",
+    "“Know what?”",
+    "“Why did you come back?”"
+   ]
+  },
+  {
+   "frame": 2441,
+   "t": 81.37,
+   "what": "choose",
+   "night": 5,
+   "pick": 0,
+   "text": "“I know.”",
+   "prompt": "The keys are still on the counter."
+  },
+  {
+   "frame": 2442,
+   "t": 81.4,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "I looked back. You were in the window. You saw me."
+  },
+  {
+   "frame": 2452,
+   "t": 81.73,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "She says it the way you would read a number off a receipt."
+  },
+  {
+   "frame": 2462,
+   "t": 82.07,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "It was raining. I’d been driving since noon. I looked at the radio. Then I felt it."
+  },
+  {
+   "frame": 2472,
+   "t": 82.4,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "I stopped a hundred feet on. I looked back. You were standing in the window with your hand on the door."
+  },
+  {
+   "frame": 2485,
+   "t": 82.83,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "The coffee goes cold in front of her."
+  },
+  {
+   "frame": 2488,
+   "t": 82.93,
+   "what": "ask",
+   "night": 5,
+   "prompt": "The coffee goes cold in front of her.",
+   "choices": [
+    "“You should have stopped.”",
+    "“I should have opened the door.”",
+    "Say nothing."
+   ]
+  },
+  {
+   "frame": 2493,
+   "t": 83.1,
+   "what": "choose",
+   "night": 5,
+   "pick": 1,
+   "text": "“I should have opened the door.”",
+   "prompt": "The coffee goes cold in front of her."
+  },
+  {
+   "frame": 2494,
+   "t": 83.13,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "You saw me."
+  },
+  {
+   "frame": 2502,
+   "t": 83.4,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "It is not an accusation. It is the first true thing either of you has said."
+  },
+  {
+   "frame": 2512,
+   "t": 83.73,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "Her keys are within reach of your hand."
+  },
+  {
+   "frame": 2515,
+   "t": 83.83,
+   "what": "ask",
+   "night": 5,
+   "prompt": "Her keys are within reach of your hand.",
+   "choices": [
+    "“Call the deputy.”",
+    "“Let her finish.”",
+    "“Go. Now.”"
+   ]
+  },
+  {
+   "frame": 2520,
+   "t": 84,
+   "what": "choose",
+   "night": 5,
+   "pick": 1,
+   "text": "“Let her finish.”",
+   "prompt": "Her keys are within reach of your hand."
+  },
+  {
+   "frame": 2521,
+   "t": 84.03,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "I have a daughter in Coalford. She thinks I’m a good driver."
+  },
+  {
+   "frame": 2531,
+   "t": 84.37,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "I keep thinking if I say it out loud, it will stop being mine."
+  },
+  {
+   "frame": 2541,
+   "t": 84.7,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "She waits for you to decide what happens next."
+  },
+  {
+   "frame": 2551,
+   "t": 85.03,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "The phone is under the counter. The deputy’s card is beside it."
+  },
+  {
+   "frame": 2554,
+   "t": 85.13,
+   "what": "ask",
+   "night": 5,
+   "prompt": "The phone is under the counter. The deputy’s card is beside it.",
+   "choices": [
+    "“Call him.”",
+    "“Leave. I won’t call.”"
+   ]
+  },
+  {
+   "frame": 2559,
+   "t": 85.3,
+   "what": "choose",
+   "night": 5,
+   "pick": 1,
+   "text": "“Leave. I won’t call.”",
+   "prompt": "The phone is under the counter. The deputy’s card is beside it."
+  },
+  {
+   "frame": 2560,
+   "t": 85.33,
+   "what": "line",
+   "night": 5,
+   "who": "marla",
+   "text": "If you change your mind, I’ll be at the reservoir lot until six."
+  },
+  {
+   "frame": 2570,
+   "t": 85.67,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "She leaves the mints. She always leaves the mints."
+  },
+  {
+   "frame": 2617,
+   "t": 87.23,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "The phone was right there. It has been right there all week."
+  },
+  {
+   "frame": 2627,
+   "t": 87.57,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "The monitor shows the door. A figure is holding a cup."
+  },
+  {
+   "frame": 2637,
+   "t": 87.9,
+   "what": "line",
+   "night": 5,
+   "who": "narr",
+   "text": "You have never seen her face. You know the cup."
+  },
+  {
+   "frame": 2684,
+   "t": 89.47,
+   "what": "night-card",
+   "next": 5,
+   "clock": "3:17"
+  },
+  {
+   "frame": 2717,
+   "t": 90.57,
+   "what": "next-night",
+   "night": 5
+  },
+  {
+   "frame": 2719,
+   "t": 90.63,
+   "what": "night-start",
+   "night": 6,
+   "clock": "3:09"
+  },
+  {
+   "frame": 2719,
+   "t": 90.63,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The store is empty. The radio is not playing. The rain has stopped."
+  },
+  {
+   "frame": 2729,
+   "t": 90.97,
+   "what": "line",
+   "night": 6,
+   "who": "you",
+   "text": "Six nights."
+  },
+  {
+   "frame": 2737,
+   "t": 91.23,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The second hand moves. It has not moved in a week."
+  },
+  {
+   "frame": 2747,
+   "t": 91.57,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "It reaches 3:17 and stops."
+  },
+  {
+   "frame": 2755,
+   "t": 91.83,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "A woman is standing at the glass. She is not knocking."
+  },
+  {
+   "frame": 2765,
+   "t": 92.17,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "She is wet through. She is holding nothing."
+  },
+  {
+   "frame": 2773,
+   "t": 92.43,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The door. The lock is under your hand."
+  },
+  {
+   "frame": 2776,
+   "t": 92.53,
+   "what": "ask",
+   "night": 6,
+   "prompt": "The door. The lock is under your hand.",
+   "choices": [
+    "Unlock the door.",
+    "Keep it locked."
+   ]
+  },
+  {
+   "frame": 2781,
+   "t": 92.7,
+   "what": "choose",
+   "night": 6,
+   "pick": 0,
+   "text": "Unlock the door.",
+   "prompt": "The door. The lock is under your hand."
+  },
+  {
+   "frame": 2822,
+   "t": 94.07,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Hi, Wren."
+  },
+  {
+   "frame": 2830,
+   "t": 94.33,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Sorry about the floor. I’m dripping."
+  },
+  {
+   "frame": 2838,
+   "t": 94.6,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "She stands at the counter. She does not look at the drawer."
+  },
+  {
+   "frame": 2841,
+   "t": 94.7,
+   "what": "ask",
+   "night": 6,
+   "prompt": "She stands at the counter. She does not look at the drawer.",
+   "choices": [
+    "“June.”",
+    "“We’re closed.”",
+    "Say nothing."
+   ]
+  },
+  {
+   "frame": 2846,
+   "t": 94.87,
+   "what": "choose",
+   "night": 6,
+   "pick": 0,
+   "text": "“June.”",
+   "prompt": "She stands at the counter. She does not look at the drawer."
+  },
+  {
+   "frame": 2847,
+   "t": 94.9,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "You remember."
+  },
+  {
+   "frame": 2855,
+   "t": 95.17,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Coffee. Two sugars. And a silver card."
+  },
+  {
+   "frame": 2866,
+   "t": 95.53,
+   "what": "scan",
+   "night": 6,
+   "item": "coffee",
+   "who": "JUNE"
+  },
+  {
+   "frame": 2870,
+   "t": 95.67,
+   "what": "scan",
+   "night": 6,
+   "item": "card",
+   "who": "JUNE"
+  },
+  {
+   "frame": 2872,
+   "t": 95.73,
+   "what": "pay",
+   "night": 6,
+   "who": "JUNE",
+   "pay": "cash",
+   "total": 349
+  },
+  {
+   "frame": 2877,
+   "t": 95.9,
+   "what": "change",
+   "night": 6,
+   "who": "JUNE",
+   "change": 51
+  },
+  {
+   "frame": 2878,
+   "t": 95.93,
+   "what": "order-done",
+   "night": 6,
+   "who": "JUNE",
+   "served": 10,
+   "tips": 500
+  },
+  {
+   "frame": 2900,
+   "t": 96.67,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "You never fixed the clock."
+  },
+  {
+   "frame": 2908,
+   "t": 96.93,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "She wraps both hands round the cup."
+  },
+  {
+   "frame": 2911,
+   "t": 97.03,
+   "what": "ask",
+   "night": 6,
+   "prompt": "She wraps both hands round the cup.",
+   "choices": [
+    "“It stopped the night you did.”",
+    "“I didn’t want it to move.”",
+    "“I’m sorry.”"
+   ]
+  },
+  {
+   "frame": 2916,
+   "t": 97.2,
+   "what": "choose",
+   "night": 6,
+   "pick": 1,
+   "text": "“I didn’t want it to move.”",
+   "prompt": "She wraps both hands round the cup."
+  },
+  {
+   "frame": 2917,
+   "t": 97.23,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Neither did I."
+  },
+  {
+   "frame": 2925,
+   "t": 97.5,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Why didn’t you open the door?"
+  },
+  {
+   "frame": 2933,
+   "t": 97.77,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The rain is loud on the glass. She waits."
+  },
+  {
+   "frame": 2936,
+   "t": 97.87,
+   "what": "ask",
+   "night": 6,
+   "prompt": "The rain is loud on the glass. She waits.",
+   "choices": [
+    "“I was afraid.”",
+    "“I told myself it wasn’t real.”",
+    "“The sign said closed.”",
+    "“I don’t know.”",
+    "“I didn’t see you.”"
+   ]
+  },
+  {
+   "frame": 2941,
+   "t": 98.03,
+   "what": "choose",
+   "night": 6,
+   "pick": 0,
+   "text": "“I was afraid.”",
+   "prompt": "The rain is loud on the glass. She waits."
+  },
+  {
+   "frame": 2942,
+   "t": 98.07,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Of what? Me?"
+  },
+  {
+   "frame": 2950,
+   "t": 98.33,
+   "what": "line",
+   "night": 6,
+   "who": "you",
+   "text": "Of what I’d see."
+  },
+  {
+   "frame": 2958,
+   "t": 98.6,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "I’m not here to forgive you. I just wanted to know."
+  },
+  {
+   "frame": 2968,
+   "t": 98.93,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "I bought a card that night. Did it win?"
+  },
+  {
+   "frame": 2976,
+   "t": 99.2,
+   "what": "line",
+   "night": 6,
+   "who": "you",
+   "text": "It won. Dib scratched it. Five hundred."
+  },
+  {
+   "frame": 2984,
+   "t": 99.47,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Good. He’ll waste it on soda."
+  },
+  {
+   "frame": 2992,
+   "t": 99.73,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "Tell him the coast is better in September. The water’s warmer."
+  },
+  {
+   "frame": 3002,
+   "t": 100.07,
+   "what": "line",
+   "night": 6,
+   "who": "june",
+   "text": "The door sticks. Give it a shoulder."
+  },
+  {
+   "frame": 3010,
+   "t": 100.33,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "She drinks the coffee. All of it. Then she puts the cup down."
+  },
+  {
+   "frame": 3057,
+   "t": 101.9,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The chime rings once. The glass closes."
+  },
+  {
+   "frame": 3065,
+   "t": 102.17,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The clock is still at 3:17, but the rain has stopped again."
+  },
+  {
+   "frame": 3075,
+   "t": 102.5,
+   "what": "line",
+   "night": 6,
+   "who": "narr",
+   "text": "The sign is by the door. The light is in your hand."
+  },
+  {
+   "frame": 3078,
+   "t": 102.6,
+   "what": "ask",
+   "night": 6,
+   "prompt": "The sign is by the door. The light is in your hand.",
+   "choices": [
+    "Turn the sign. Go home.",
+    "Keep the light on."
+   ]
+  },
+  {
+   "frame": 3083,
+   "t": 102.77,
+   "what": "choose",
+   "night": 6,
+   "pick": 1,
+   "text": "Keep the light on.",
+   "prompt": "The sign is by the door. The light is in your hand."
+  },
+  {
+   "frame": 3084,
+   "t": 102.8,
+   "what": "ending",
+   "title": "THE LIGHT ON",
+   "ending": "open",
+   "flags": {
+    "hale": "truck",
+    "soda": "given",
+    "ticketSeen": true,
+    "ticket": "scratched",
+    "marla": "spooked",
+    "justice": "released",
+    "door": "open",
+    "truth": "afraid",
+    "gaveTicket": null,
+    "stay": true,
+    "coffee": false
+   },
+   "served": 10,
+   "tips": 500
+  }
+ ]
+}

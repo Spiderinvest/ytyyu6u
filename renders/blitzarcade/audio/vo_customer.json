@@ -1,0 +1,83 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+12%",
+ "pitch": "-2Hz",
+ "outdir": "customer",
+ "lines": [
+  {
+   "id": "c01",
+   "text": "Six nights at the Last Mart. One clock stuck at three seventeen.",
+   "rate": "+10%"
+  },
+  {
+   "id": "c02",
+   "text": "Pell wants milk, paper, and a card. Scan, cash, change.",
+   "rate": "+20%"
+  },
+  {
+   "id": "c03",
+   "text": "The kid is forty cents short for a soda. On the house.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c04",
+   "text": "Marla asks if I lock the door after three. It's open.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c05",
+   "text": "Radio: a woman was hit outside at three seventeen. June Alvi.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c06",
+   "text": "The deputy comes in. Dark pickup. One headlight out.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c07",
+   "text": "Nell says June's scratch card is still in the drawer.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c08",
+   "text": "Dib scratches it. Five hundred dollars.",
+   "rate": "+16%"
+  },
+  {
+   "id": "c09",
+   "text": "Night six, three seventeen. She's at the glass. I unlock the door.",
+   "rate": "+16%"
+  },
+  {
+   "id": "c10",
+   "text": "Why didn't I open it that night? I was afraid. Of what I'd see.",
+   "rate": "+18%"
+  },
+  {
+   "id": "c11",
+   "text": "She leaves. The rain stops. I keep the light on.",
+   "rate": "+14%"
+  },
+  {
+   "id": "c12",
+   "text": "One thing bugged me. The door only opens from the inside.",
+   "rate": "+12%"
+  },
+  {
+   "id": "r1",
+   "text": "Somebody is waiting at your door too.",
+   "rate": "+8%"
+  },
+  {
+   "id": "r2",
+   "text": "Jesus does not force the lock. He knocks. He gave his life on the cross and rose again, so you can open the door.",
+   "rate": "+24%"
+  },
+  {
+   "id": "r3",
+   "text": "What door are you keeping locked?",
+   "rate": "+6%"
+  }
+ ]
+}

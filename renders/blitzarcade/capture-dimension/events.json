@@ -1,0 +1,1769 @@
+{
+ "mode": "capture",
+ "dtMs": 33.333333333333336,
+ "frames": 2039,
+ "from": 0,
+ "to": 14,
+ "events": [
+  {
+   "frame": 22,
+   "t": 0.73,
+   "what": "play"
+  },
+  {
+   "frame": 22,
+   "t": 0.73,
+   "what": "room-start",
+   "room": 1,
+   "id": "the-gap",
+   "name": "THE GAP",
+   "pos": [
+    0,
+    0,
+    4.5
+   ]
+  },
+  {
+   "frame": 34,
+   "t": 1.13,
+   "what": "walk-to-align",
+   "room": 1,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    2.6
+   ],
+   "from": [
+    0,
+    0,
+    4.5
+   ]
+  },
+  {
+   "frame": 44,
+   "t": 1.47,
+   "what": "at-mark",
+   "room": 1,
+   "step": 0,
+   "pos": [
+    0,
+    0,
+    3.349999999999999
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 44,
+   "t": 1.47,
+   "what": "view-latched",
+   "room": 1,
+   "step": 0,
+   "kind": "align",
+   "id": "bridge",
+   "gravity": "down"
+  },
+  {
+   "frame": 54,
+   "t": 1.8,
+   "what": "goal-walk",
+   "room": 1,
+   "pos": [
+    0,
+    0,
+    -6.2
+   ],
+   "from": [
+    0,
+    0,
+    3.349999999999999
+   ]
+  },
+  {
+   "frame": 129,
+   "t": 4.3,
+   "what": "goal-reached",
+   "room": 1,
+   "pos": [
+    0,
+    0,
+    -5.236666666666679
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 129,
+   "t": 4.3,
+   "what": "room-clear",
+   "room": 1,
+   "name": "THE GAP",
+   "time": 3.53
+  },
+  {
+   "frame": 145,
+   "t": 4.83,
+   "what": "next-room"
+  },
+  {
+   "frame": 145,
+   "t": 4.83,
+   "what": "room-start",
+   "room": 2,
+   "id": "two-halves",
+   "name": "TWO HALVES",
+   "pos": [
+    -1.4,
+    0,
+    4.8
+   ]
+  },
+  {
+   "frame": 157,
+   "t": 5.23,
+   "what": "walk-to-align",
+   "room": 2,
+   "step": 0,
+   "spot": [
+    -2.7,
+    0,
+    2.8
+   ],
+   "from": [
+    -1.4,
+    0,
+    4.8
+   ]
+  },
+  {
+   "frame": 171,
+   "t": 5.7,
+   "what": "at-mark",
+   "room": 2,
+   "step": 0,
+   "pos": [
+    -2.2774312444586156,
+    0,
+    3.4501057777559723
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 171,
+   "t": 5.7,
+   "what": "view-latched",
+   "room": 2,
+   "step": 0,
+   "kind": "align",
+   "id": "bridge",
+   "gravity": "down"
+  },
+  {
+   "frame": 181,
+   "t": 6.03,
+   "what": "goal-walk",
+   "room": 2,
+   "pos": [
+    0,
+    0,
+    -7.2
+   ],
+   "from": [
+    -2.2774312444586156,
+    0,
+    3.4501057777559723
+   ]
+  },
+  {
+   "frame": 267,
+   "t": 8.9,
+   "what": "goal-reached",
+   "room": 2,
+   "pos": [
+    -0.20128317566533985,
+    0,
+    -6.258725870502416
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 267,
+   "t": 8.9,
+   "what": "room-clear",
+   "room": 2,
+   "name": "TWO HALVES",
+   "time": 4.03
+  },
+  {
+   "frame": 283,
+   "t": 9.43,
+   "what": "next-room"
+  },
+  {
+   "frame": 283,
+   "t": 9.43,
+   "what": "room-start",
+   "room": 3,
+   "id": "stairs-from-nowhere",
+   "name": "STAIRS FROM NOWHERE",
+   "pos": [
+    0,
+    0,
+    4.6
+   ]
+  },
+  {
+   "frame": 295,
+   "t": 9.83,
+   "what": "walk-to-align",
+   "room": 3,
+   "step": 0,
+   "spot": [
+    1.8,
+    0,
+    1.9
+   ],
+   "from": [
+    0,
+    0,
+    4.6
+   ]
+  },
+  {
+   "frame": 316,
+   "t": 10.53,
+   "what": "at-mark",
+   "room": 3,
+   "step": 0,
+   "pos": [
+    1.3396009738839294,
+    0,
+    2.590598539174105
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 316,
+   "t": 10.53,
+   "what": "view-latched",
+   "room": 3,
+   "step": 0,
+   "kind": "align",
+   "id": "stairs",
+   "gravity": "down"
+  },
+  {
+   "frame": 326,
+   "t": 10.87,
+   "what": "goal-walk",
+   "room": 3,
+   "pos": [
+    0,
+    1.8,
+    -6.2
+   ],
+   "from": [
+    1.3396009738839294,
+    0,
+    2.590598539174105
+   ]
+  },
+  {
+   "frame": 395,
+   "t": 13.17,
+   "what": "goal-reached",
+   "room": 3,
+   "pos": [
+    0.14996054172384127,
+    1.8,
+    -5.215943594614348
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 395,
+   "t": 13.17,
+   "what": "room-clear",
+   "room": 3,
+   "name": "STAIRS FROM NOWHERE",
+   "time": 3.7
+  },
+  {
+   "frame": 411,
+   "t": 13.7,
+   "what": "next-room"
+  },
+  {
+   "frame": 411,
+   "t": 13.7,
+   "what": "room-start",
+   "room": 4,
+   "id": "small-giant",
+   "name": "SMALL GIANT",
+   "pos": [
+    0,
+    0,
+    5.1
+   ]
+  },
+  {
+   "frame": 423,
+   "t": 14.1,
+   "what": "walk-to-align",
+   "room": 4,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    3.3
+   ],
+   "from": [
+    0,
+    0,
+    5.1
+   ]
+  },
+  {
+   "frame": 432,
+   "t": 14.4,
+   "what": "at-mark",
+   "room": 4,
+   "step": 0,
+   "pos": [
+    0,
+    0,
+    4.065000000000006
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 432,
+   "t": 14.4,
+   "what": "view-latched",
+   "room": 4,
+   "step": 0,
+   "kind": "align",
+   "id": "small-giant",
+   "gravity": "down"
+  },
+  {
+   "frame": 442,
+   "t": 14.73,
+   "what": "goal-walk",
+   "room": 4,
+   "pos": [
+    0,
+    0,
+    -8.2
+   ],
+   "from": [
+    0,
+    0,
+    4.065000000000006
+   ]
+  },
+  {
+   "frame": 541,
+   "t": 18.03,
+   "what": "goal-reached",
+   "room": 4,
+   "pos": [
+    0,
+    0,
+    -7.204999999999998
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 541,
+   "t": 18.03,
+   "what": "room-clear",
+   "room": 4,
+   "name": "SMALL GIANT",
+   "time": 4.3
+  },
+  {
+   "frame": 557,
+   "t": 18.57,
+   "what": "next-room"
+  },
+  {
+   "frame": 557,
+   "t": 18.57,
+   "what": "room-start",
+   "room": 5,
+   "id": "two-bridges",
+   "name": "TWO BRIDGES",
+   "pos": [
+    0.6,
+    0,
+    4.8
+   ]
+  },
+  {
+   "frame": 569,
+   "t": 18.97,
+   "what": "walk-to-align",
+   "room": 5,
+   "step": 0,
+   "spot": [
+    1.9,
+    0,
+    3.1
+   ],
+   "from": [
+    0.6,
+    0,
+    4.8
+   ]
+  },
+  {
+   "frame": 581,
+   "t": 19.37,
+   "what": "at-mark",
+   "room": 5,
+   "step": 0,
+   "pos": [
+    1.438281148447699,
+    0,
+    3.7037861904914795
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 581,
+   "t": 19.37,
+   "what": "view-latched",
+   "room": 5,
+   "step": 0,
+   "kind": "align",
+   "id": "bridge-a",
+   "gravity": "down"
+  },
+  {
+   "frame": 591,
+   "t": 19.7,
+   "what": "walk-to-align",
+   "room": 5,
+   "step": 1,
+   "spot": [
+    -2.2,
+    0,
+    -1.3
+   ],
+   "from": [
+    1.438281148447699,
+    0,
+    3.7037861904914795
+   ]
+  },
+  {
+   "frame": 638,
+   "t": 21.27,
+   "what": "at-mark",
+   "room": 5,
+   "step": 1,
+   "pos": [
+    -1.7403091089468625,
+    0,
+    -0.6677797732789861
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 638,
+   "t": 21.27,
+   "what": "view-latched",
+   "room": 5,
+   "step": 1,
+   "kind": "align",
+   "id": "bridge-b",
+   "gravity": "down"
+  },
+  {
+   "frame": 648,
+   "t": 21.6,
+   "what": "goal-walk",
+   "room": 5,
+   "pos": [
+    0,
+    0,
+    -10.2
+   ],
+   "from": [
+    -1.7403091089468625,
+    0,
+    -0.6677797732789861
+   ]
+  },
+  {
+   "frame": 724,
+   "t": 24.13,
+   "what": "goal-reached",
+   "room": 5,
+   "pos": [
+    -0.17746817969179193,
+    0,
+    -9.22795097528323
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 724,
+   "t": 24.13,
+   "what": "room-clear",
+   "room": 5,
+   "name": "TWO BRIDGES",
+   "time": 5.53
+  },
+  {
+   "frame": 740,
+   "t": 24.67,
+   "what": "next-room"
+  },
+  {
+   "frame": 740,
+   "t": 24.67,
+   "what": "room-start",
+   "room": 6,
+   "id": "painted-door",
+   "name": "PAINTED DOOR",
+   "pos": [
+    0,
+    0,
+    4.6
+   ]
+  },
+  {
+   "frame": 752,
+   "t": 25.07,
+   "what": "walk-to-align",
+   "room": 6,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    2.8
+   ],
+   "from": [
+    0,
+    0.03,
+    4.6
+   ]
+  },
+  {
+   "frame": 761,
+   "t": 25.37,
+   "what": "at-mark",
+   "room": 6,
+   "step": 0,
+   "pos": [
+    0,
+    0.03,
+    3.5650000000000004
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 761,
+   "t": 25.37,
+   "what": "view-latched",
+   "room": 6,
+   "step": 0,
+   "kind": "align",
+   "id": "door",
+   "gravity": "down"
+  },
+  {
+   "frame": 771,
+   "t": 25.7,
+   "what": "goal-walk",
+   "room": 6,
+   "pos": [
+    0,
+    0,
+    -6.2
+   ],
+   "from": [
+    0,
+    0.03,
+    3.5650000000000004
+   ]
+  },
+  {
+   "frame": 848,
+   "t": 28.27,
+   "what": "goal-reached",
+   "room": 6,
+   "pos": [
+    0,
+    0.03,
+    -5.213333333333346
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 848,
+   "t": 28.27,
+   "what": "room-clear",
+   "room": 6,
+   "name": "PAINTED DOOR",
+   "time": 3.57
+  },
+  {
+   "frame": 864,
+   "t": 28.8,
+   "what": "next-room"
+  },
+  {
+   "frame": 864,
+   "t": 28.8,
+   "what": "room-start",
+   "room": 7,
+   "id": "small-door",
+   "name": "SMALL DOOR",
+   "pos": [
+    -2.3,
+    0,
+    4.9
+   ]
+  },
+  {
+   "frame": 876,
+   "t": 29.2,
+   "what": "walk-to-align",
+   "room": 7,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    4.7
+   ],
+   "from": [
+    -2.3,
+    0,
+    4.9
+   ]
+  },
+  {
+   "frame": 889,
+   "t": 29.63,
+   "what": "at-mark",
+   "room": 7,
+   "step": 0,
+   "pos": [
+    -0.8106203206474539,
+    0,
+    4.7704887235345685
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 889,
+   "t": 29.63,
+   "what": "view-latched",
+   "room": 7,
+   "step": 0,
+   "kind": "align",
+   "id": "smalldoor",
+   "gravity": "down"
+  },
+  {
+   "frame": 899,
+   "t": 29.97,
+   "what": "goal-walk",
+   "room": 7,
+   "pos": [
+    0,
+    0,
+    -6.2
+   ],
+   "from": [
+    -0.8106203206474539,
+    0,
+    4.7704887235345685
+   ]
+  },
+  {
+   "frame": 986,
+   "t": 32.87,
+   "what": "goal-reached",
+   "room": 7,
+   "pos": [
+    -0.07283432960157958,
+    0,
+    -5.207124149777666
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 986,
+   "t": 32.87,
+   "what": "room-clear",
+   "room": 7,
+   "name": "SMALL DOOR",
+   "time": 4.03
+  },
+  {
+   "frame": 1002,
+   "t": 33.4,
+   "what": "next-room"
+  },
+  {
+   "frame": 1002,
+   "t": 33.4,
+   "what": "room-start",
+   "room": 8,
+   "id": "look-down",
+   "name": "LOOK DOWN",
+   "pos": [
+    -2.2,
+    0,
+    4.2
+   ]
+  },
+  {
+   "frame": 1014,
+   "t": 33.8,
+   "what": "walk-to-align",
+   "room": 8,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    2.6
+   ],
+   "from": [
+    -2.2,
+    0,
+    4.2
+   ]
+  },
+  {
+   "frame": 1031,
+   "t": 34.37,
+   "what": "at-mark",
+   "room": 8,
+   "step": 0,
+   "pos": [
+    -0.6189209551872646,
+    0,
+    3.050124331045274
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 1031,
+   "t": 34.37,
+   "what": "view-latched",
+   "room": 8,
+   "step": 0,
+   "kind": "align",
+   "id": "trapdoor",
+   "gravity": "down"
+  },
+  {
+   "frame": 1041,
+   "t": 34.7,
+   "what": "goal-walk",
+   "room": 8,
+   "pos": [
+    0,
+    -4,
+    -3.2
+   ],
+   "from": [
+    -0.6189209551872646,
+    0,
+    3.050124331045274
+   ]
+  },
+  {
+   "frame": 1091,
+   "t": 36.37,
+   "what": "goal-reached",
+   "room": 8,
+   "pos": [
+    -0.07248917269095972,
+    -4,
+    -2.2158711396651096
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1091,
+   "t": 36.37,
+   "what": "room-clear",
+   "room": 8,
+   "name": "LOOK DOWN",
+   "time": 2.93
+  },
+  {
+   "frame": 1107,
+   "t": 36.9,
+   "what": "next-room"
+  },
+  {
+   "frame": 1107,
+   "t": 36.9,
+   "what": "room-start",
+   "room": 9,
+   "id": "corner-door",
+   "name": "CORNER DOOR",
+   "pos": [
+    -2.2,
+    0,
+    2.6
+   ]
+  },
+  {
+   "frame": 1119,
+   "t": 37.3,
+   "what": "walk-to-align",
+   "room": 9,
+   "step": 0,
+   "spot": [
+    1.8,
+    0,
+    -1.8
+   ],
+   "from": [
+    -2.2,
+    0,
+    2.6
+   ]
+  },
+  {
+   "frame": 1163,
+   "t": 38.77,
+   "what": "at-mark",
+   "room": 9,
+   "step": 0,
+   "pos": [
+    1.230632630601062,
+    0,
+    -1.171335406215891
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 1163,
+   "t": 38.77,
+   "what": "view-latched",
+   "room": 9,
+   "step": 0,
+   "kind": "align",
+   "id": "corner",
+   "gravity": "down"
+  },
+  {
+   "frame": 1173,
+   "t": 39.1,
+   "what": "goal-walk",
+   "room": 9,
+   "pos": [
+    4,
+    0,
+    -5.2
+   ],
+   "from": [
+    1.230632630601062,
+    0,
+    -1.171335406215891
+   ]
+  },
+  {
+   "frame": 1207,
+   "t": 40.23,
+   "what": "goal-reached",
+   "room": 9,
+   "pos": [
+    3.4455759205621517,
+    0,
+    -4.3934661022393025
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1207,
+   "t": 40.23,
+   "what": "room-clear",
+   "room": 9,
+   "name": "CORNER DOOR",
+   "time": 3.3
+  },
+  {
+   "frame": 1223,
+   "t": 40.77,
+   "what": "next-room"
+  },
+  {
+   "frame": 1223,
+   "t": 40.77,
+   "what": "room-start",
+   "room": 10,
+   "id": "look-back",
+   "name": "LOOK BACK",
+   "pos": [
+    0,
+    0,
+    4.5
+   ]
+  },
+  {
+   "frame": 1235,
+   "t": 41.17,
+   "what": "walk-to-align",
+   "room": 10,
+   "step": 0,
+   "spot": [
+    -2.4,
+    0,
+    2.6
+   ],
+   "from": [
+    0,
+    0,
+    4.5
+   ]
+  },
+  {
+   "frame": 1255,
+   "t": 41.83,
+   "what": "at-mark",
+   "room": 10,
+   "step": 0,
+   "pos": [
+    -1.8033053962620502,
+    0,
+    3.072383227959204
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 1255,
+   "t": 41.83,
+   "what": "view-latched",
+   "room": 10,
+   "step": 0,
+   "kind": "align",
+   "id": "door1",
+   "gravity": "down"
+  },
+  {
+   "frame": 1265,
+   "t": 42.17,
+   "what": "walk-to-align",
+   "room": 10,
+   "step": 1,
+   "spot": [
+    1.8,
+    0,
+    -3.6
+   ],
+   "from": [
+    -1.8033053962620502,
+    0,
+    3.072383227959204
+   ]
+  },
+  {
+   "frame": 1324,
+   "t": 44.13,
+   "what": "at-mark",
+   "room": 10,
+   "step": 1,
+   "pos": [
+    1.4203021047727238,
+    0,
+    -2.8978376041858755
+   ],
+   "gravity": "down",
+   "tries": 0
+  },
+  {
+   "frame": 1324,
+   "t": 44.13,
+   "what": "view-latched",
+   "room": 10,
+   "step": 1,
+   "kind": "align",
+   "id": "door2",
+   "gravity": "down"
+  },
+  {
+   "frame": 1334,
+   "t": 44.47,
+   "what": "goal-walk",
+   "room": 10,
+   "pos": [
+    6.3,
+    0,
+    -1.3
+   ],
+   "from": [
+    1.4203021047727238,
+    0,
+    -2.8978376041858755
+   ]
+  },
+  {
+   "frame": 1379,
+   "t": 45.97,
+   "what": "goal-reached",
+   "room": 10,
+   "pos": [
+    5.324610261860479,
+    0,
+    -1.4965242207865552
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1379,
+   "t": 45.97,
+   "what": "room-clear",
+   "room": 10,
+   "name": "LOOK BACK",
+   "time": 5.17
+  },
+  {
+   "frame": 1395,
+   "t": 46.5,
+   "what": "next-room"
+  },
+  {
+   "frame": 1395,
+   "t": 46.5,
+   "what": "room-start",
+   "room": 11,
+   "id": "fall-sideways",
+   "name": "FALL SIDEWAYS",
+   "pos": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1407,
+   "t": 46.9,
+   "what": "walk-to-grav",
+   "room": 11,
+   "step": 0,
+   "spot": [
+    -1.6,
+    0,
+    1.4
+   ],
+   "from": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1428,
+   "t": 47.6,
+   "what": "at-mark",
+   "room": 11,
+   "step": 0,
+   "pos": [
+    -1.33960097388393,
+    0.26,
+    1.7905985391740986
+   ],
+   "gravity": "north",
+   "tries": 0
+  },
+  {
+   "frame": 1428,
+   "t": 47.6,
+   "what": "view-latched",
+   "room": 11,
+   "step": 0,
+   "kind": "grav",
+   "id": null,
+   "gravity": "down"
+  },
+  {
+   "frame": 1438,
+   "t": 47.93,
+   "what": "goal-walk",
+   "room": 11,
+   "pos": [
+    -0.4,
+    2.2,
+    -5
+   ],
+   "from": [
+    -1.33960097388393,
+    0.26,
+    0.41282076139632073
+   ]
+  },
+  {
+   "frame": 1451,
+   "t": 48.37,
+   "what": "goal-reached",
+   "room": 11,
+   "pos": [
+    -0.7378731595060425,
+    1.5592383159830345,
+    -5
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1451,
+   "t": 48.37,
+   "what": "room-clear",
+   "room": 11,
+   "name": "FALL SIDEWAYS",
+   "time": 1.83
+  },
+  {
+   "frame": 1467,
+   "t": 48.9,
+   "what": "next-room"
+  },
+  {
+   "frame": 1467,
+   "t": 48.9,
+   "what": "room-start",
+   "room": 12,
+   "id": "sideways",
+   "name": "SIDEWAYS",
+   "pos": [
+    0.6,
+    0,
+    3.4
+   ]
+  },
+  {
+   "frame": 1479,
+   "t": 49.3,
+   "what": "walk-to-grav",
+   "room": 12,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    2.2
+   ],
+   "from": [
+    0.6,
+    0,
+    3.4
+   ]
+  },
+  {
+   "frame": 1487,
+   "t": 49.57,
+   "what": "at-mark",
+   "room": 12,
+   "step": 0,
+   "pos": [
+    0.2134977888434916,
+    0.26,
+    2.5715779779893047
+   ],
+   "gravity": "east",
+   "tries": 0
+  },
+  {
+   "frame": 1487,
+   "t": 49.57,
+   "what": "view-latched",
+   "room": 12,
+   "step": 0,
+   "kind": "grav",
+   "id": null,
+   "gravity": "down"
+  },
+  {
+   "frame": 1497,
+   "t": 49.9,
+   "what": "walk-to-grav",
+   "room": 12,
+   "step": 1,
+   "spot": [
+    4,
+    2,
+    1
+   ],
+   "from": [
+    1.6801644555101583,
+    0.26,
+    2.5715779779893047
+   ]
+  },
+  {
+   "frame": 1514,
+   "t": 50.47,
+   "what": "at-mark",
+   "room": 12,
+   "step": 1,
+   "pos": [
+    3.74,
+    1.6908888888888889,
+    1.2359056986347572
+   ],
+   "gravity": "ceiling",
+   "tries": 0
+  },
+  {
+   "frame": 1514,
+   "t": 50.47,
+   "what": "view-latched",
+   "room": 12,
+   "step": 1,
+   "kind": "grav",
+   "id": null,
+   "gravity": "east"
+  },
+  {
+   "frame": 1524,
+   "t": 50.8,
+   "what": "goal-walk",
+   "room": 12,
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "from": [
+    3.74,
+    3.2464444444444447,
+    1.2359056986347572
+   ]
+  },
+  {
+   "frame": 1550,
+   "t": 51.67,
+   "what": "goal-reached",
+   "room": 12,
+   "pos": [
+    0.9373933848639056,
+    5,
+    0.3097673332127828
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1550,
+   "t": 51.67,
+   "what": "room-clear",
+   "room": 12,
+   "name": "SIDEWAYS",
+   "time": 2.73
+  },
+  {
+   "frame": 1566,
+   "t": 52.2,
+   "what": "next-room"
+  },
+  {
+   "frame": 1566,
+   "t": 52.2,
+   "what": "room-start",
+   "room": 13,
+   "id": "around-the-room",
+   "name": "AROUND THE ROOM",
+   "pos": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1578,
+   "t": 52.6,
+   "what": "walk-to-grav",
+   "room": 13,
+   "step": 0,
+   "spot": [
+    1.6,
+    0,
+    2.2
+   ],
+   "from": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1594,
+   "t": 53.13,
+   "what": "at-mark",
+   "room": 13,
+   "step": 0,
+   "pos": [
+    1.276933680400726,
+    0.26,
+    2.487695949228896
+   ],
+   "gravity": "east",
+   "tries": 0
+  },
+  {
+   "frame": 1594,
+   "t": 53.13,
+   "what": "view-latched",
+   "room": 13,
+   "step": 0,
+   "kind": "grav",
+   "id": null,
+   "gravity": "down"
+  },
+  {
+   "frame": 1604,
+   "t": 53.47,
+   "what": "walk-to-grav",
+   "room": 13,
+   "step": 1,
+   "spot": [
+    4,
+    2,
+    0.4
+   ],
+   "from": [
+    2.743600347067393,
+    0.26,
+    2.487695949228896
+   ]
+  },
+  {
+   "frame": 1624,
+   "t": 54.13,
+   "what": "at-mark",
+   "room": 13,
+   "step": 1,
+   "pos": [
+    3.74,
+    1.7109711162858001,
+    0.7120058594918247
+   ],
+   "gravity": "ceiling",
+   "tries": 0
+  },
+  {
+   "frame": 1624,
+   "t": 54.13,
+   "what": "view-latched",
+   "room": 13,
+   "step": 1,
+   "kind": "grav",
+   "id": null,
+   "gravity": "east"
+  },
+  {
+   "frame": 1634,
+   "t": 54.47,
+   "what": "walk-to-grav",
+   "room": 13,
+   "step": 2,
+   "spot": [
+    0.2,
+    5,
+    0.8
+   ],
+   "from": [
+    3.74,
+    3.177637782952467,
+    0.7120058594918247
+   ]
+  },
+  {
+   "frame": 1661,
+   "t": 55.37,
+   "what": "at-mark",
+   "room": 13,
+   "step": 2,
+   "pos": [
+    0.6391421905901999,
+    4.74,
+    0.7856431448955035
+   ],
+   "gravity": "south",
+   "tries": 0
+  },
+  {
+   "frame": 1661,
+   "t": 55.37,
+   "what": "view-latched",
+   "room": 13,
+   "step": 2,
+   "kind": "grav",
+   "id": null,
+   "gravity": "ceiling"
+  },
+  {
+   "frame": 1671,
+   "t": 55.7,
+   "what": "goal-walk",
+   "room": 13,
+   "pos": [
+    -0.4,
+    2.2,
+    5
+   ],
+   "from": [
+    0.6391421905901999,
+    4.74,
+    2.1634209226732812
+   ]
+  },
+  {
+   "frame": 1687,
+   "t": 56.23,
+   "what": "goal-reached",
+   "room": 13,
+   "pos": [
+    -0.028541953548136448,
+    3.1079637479177453,
+    5
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1687,
+   "t": 56.23,
+   "what": "room-clear",
+   "room": 13,
+   "name": "AROUND THE ROOM",
+   "time": 4
+  },
+  {
+   "frame": 1703,
+   "t": 56.77,
+   "what": "next-room"
+  },
+  {
+   "frame": 1703,
+   "t": 56.77,
+   "what": "room-start",
+   "room": 14,
+   "id": "upside-down-door",
+   "name": "UPSIDE-DOWN DOOR",
+   "pos": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1715,
+   "t": 57.17,
+   "what": "walk-to-grav",
+   "room": 14,
+   "step": 0,
+   "spot": [
+    -1.2,
+    0,
+    1.2
+   ],
+   "from": [
+    0,
+    0,
+    3.8
+   ]
+  },
+  {
+   "frame": 1736,
+   "t": 57.87,
+   "what": "at-mark",
+   "room": 14,
+   "step": 0,
+   "pos": [
+    -1.0120254985701183,
+    1.682,
+    1.6072780864314118
+   ],
+   "gravity": "ceiling",
+   "tries": 0
+  },
+  {
+   "frame": 1736,
+   "t": 57.87,
+   "what": "view-latched",
+   "room": 14,
+   "step": 0,
+   "kind": "grav",
+   "id": null,
+   "gravity": "down"
+  },
+  {
+   "frame": 1746,
+   "t": 58.2,
+   "what": "walk-to-align",
+   "room": 14,
+   "step": 1,
+   "spot": [
+    0.8,
+    5,
+    -1.6
+   ],
+   "from": [
+    -1.0120254985701183,
+    3.059777777777778,
+    1.6072780864314118
+   ]
+  },
+  {
+   "frame": 1771,
+   "t": 59.03,
+   "what": "at-mark",
+   "room": 14,
+   "step": 1,
+   "pos": [
+    0.4021754482635844,
+    5,
+    -0.8958520903621665
+   ],
+   "gravity": "ceiling",
+   "tries": 0
+  },
+  {
+   "frame": 1771,
+   "t": 59.03,
+   "what": "view-latched",
+   "room": 14,
+   "step": 1,
+   "kind": "align",
+   "id": "door",
+   "gravity": "ceiling"
+  },
+  {
+   "frame": 1781,
+   "t": 59.37,
+   "what": "goal-walk",
+   "room": 14,
+   "pos": [
+    6.2,
+    5,
+    -1.6
+   ],
+   "from": [
+    0.4021754482635844,
+    5,
+    -0.8958520903621665
+   ]
+  },
+  {
+   "frame": 1824,
+   "t": 60.8,
+   "what": "goal-reached",
+   "room": 14,
+   "pos": [
+    5.234996735524644,
+    5,
+    -1.4828000010330575
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1824,
+   "t": 60.8,
+   "what": "room-clear",
+   "room": 14,
+   "name": "UPSIDE-DOWN DOOR",
+   "time": 4
+  },
+  {
+   "frame": 1840,
+   "t": 61.33,
+   "what": "next-room"
+  },
+  {
+   "frame": 1840,
+   "t": 61.33,
+   "what": "room-start",
+   "room": 15,
+   "id": "wrong-dimension",
+   "name": "WRONG DIMENSION",
+   "pos": [
+    0,
+    0,
+    3.9
+   ]
+  },
+  {
+   "frame": 1852,
+   "t": 61.73,
+   "what": "walk-to-grav",
+   "room": 15,
+   "step": 0,
+   "spot": [
+    0,
+    0,
+    2.2
+   ],
+   "from": [
+    0,
+    0,
+    3.9
+   ]
+  },
+  {
+   "frame": 1863,
+   "t": 62.1,
+   "what": "at-mark",
+   "room": 15,
+   "step": 0,
+   "pos": [
+    0.0029629629629631675,
+    0.26,
+    2.6349999999999927
+   ],
+   "gravity": "east",
+   "tries": 0
+  },
+  {
+   "frame": 1863,
+   "t": 62.1,
+   "what": "view-latched",
+   "room": 15,
+   "step": 0,
+   "kind": "grav",
+   "id": null,
+   "gravity": "down"
+  },
+  {
+   "frame": 1873,
+   "t": 62.43,
+   "what": "walk-to-grav",
+   "room": 15,
+   "step": 1,
+   "spot": [
+    4,
+    2,
+    0.4
+   ],
+   "from": [
+    1.4696296296296298,
+    0.26,
+    2.6349999999999927
+   ]
+  },
+  {
+   "frame": 1894,
+   "t": 63.13,
+   "what": "at-mark",
+   "room": 15,
+   "step": 1,
+   "pos": [
+    3.74,
+    1.722966351834668,
+    0.7213174861331761
+   ],
+   "gravity": "ceiling",
+   "tries": 0
+  },
+  {
+   "frame": 1894,
+   "t": 63.13,
+   "what": "view-latched",
+   "room": 15,
+   "step": 1,
+   "kind": "grav",
+   "id": null,
+   "gravity": "east"
+  },
+  {
+   "frame": 1904,
+   "t": 63.47,
+   "what": "walk-to-grav",
+   "room": 15,
+   "step": 2,
+   "spot": [
+    -0.6,
+    5,
+    -1
+   ],
+   "from": [
+    3.74,
+    3.189633018501335,
+    0.7213174861331761
+   ]
+  },
+  {
+   "frame": 1941,
+   "t": 64.7,
+   "what": "at-mark",
+   "room": 15,
+   "step": 2,
+   "pos": [
+    -0.21796590335324137,
+    4.74,
+    -0.8362381224501532
+   ],
+   "gravity": "north",
+   "tries": 0
+  },
+  {
+   "frame": 1941,
+   "t": 64.7,
+   "what": "view-latched",
+   "room": 15,
+   "step": 2,
+   "kind": "grav",
+   "id": null,
+   "gravity": "ceiling"
+  },
+  {
+   "frame": 1951,
+   "t": 65.03,
+   "what": "goal-walk",
+   "room": 15,
+   "pos": [
+    0,
+    2.05,
+    -5.5
+   ],
+   "from": [
+    -0.21796590335324137,
+    4.74,
+    -2.3029047891168197
+   ]
+  },
+  {
+   "frame": 1968,
+   "t": 65.6,
+   "what": "goal-reached",
+   "room": 15,
+   "pos": [
+    -0.08076235672899544,
+    2.8719348431356986,
+    -5.5
+   ],
+   "mode": "results"
+  },
+  {
+   "frame": 1968,
+   "t": 65.6,
+   "what": "room-clear",
+   "room": 15,
+   "name": "WRONG DIMENSION",
+   "time": 4.23
+  },
+  {
+   "frame": 1984,
+   "t": 66.13,
+   "what": "ending",
+   "done": 15,
+   "unlocked": 14
+  }
+ ]
+}

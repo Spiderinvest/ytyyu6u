@@ -11,7 +11,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FONTS_DIR = os.path.join(ROOT, 'fonts')
-FF = os.path.abspath(os.path.join(ROOT, '..', '..', 'engine-packages', 'ffm', 'node_modules', 'ffmpeg-static', 'ffmpeg'))
+FF = os.path.abspath(os.path.join(ROOT, '..', '..', 'showcase', '3d', 'node_modules', 'ffmpeg-static', 'ffmpeg'))
 
 W, H, FPS = 1080, 1920, 30
 
