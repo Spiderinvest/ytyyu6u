@@ -54,11 +54,11 @@ function beatAt(project, t) {
 }
 
 const HILITE = {
-  '185,000': '#ff6b5c', '185K': '#ff6b5c', 'ASSYRIA': '#ff6b5c', 'HEZEKIAH': '#65d7ff', 'HEZEKIAH\'S': '#65d7ff',
-  '1': '#65d7ff', 'GOD': '#65d7ff', 'ANGEL': '#ffd166', 'TEMPLE': '#ffd166', 'LETTER': '#ffd166',
-  'NIGHT': '#65d7ff', 'SLEEP': '#65d7ff', 'SLEPT': '#65d7ff', 'SWORD': '#ff8a80', 'SAVED': '#ffd166',
-  'SPARK': '#ffd166', 'MORNING': '#f0c9a0', 'PRAYED': '#ffd166', 'MESSAGE': '#ff8a80', 'WON': '#ffd166',
-  '500': '#ff6b5c', 'FLOOR': '#f1b84a', 'BOSS': '#ff6b5c', 'BOSS.': '#ff6b5c', 'TOWER': '#ff6b5c', 'VOICE': '#ffd166', 'LANGUAGE': '#ffd166', 'WORD': '#ffd166', 'WRONG': '#ff8a80', 'CLIMBER': '#65d7ff', 'UP': '#65d7ff', 'TOP': '#ffd166', 'GATE': '#65d7ff', 'STAIRS': '#65d7ff', 'DOOR': '#ffd166', 'BUILD': '#ff8a80', 'UNDERSTOOD': '#ff8a80', 'EASY': '#65d7ff', 'HALFWAY': '#65d7ff', 'SHAKE': '#ff8a80', 'ONE': '#65d7ff', 'WAY': '#65d7ff', 'DOWN': '#ffd166', 'CONFUSE': '#ffd166', 'THEIR': '#ffd166', 'LET': '#ffd166', 'US': '#ffd166', 'GO': '#ffd166',
+  '3': '#65d7ff', 'THREE': '#65d7ff', 'MEN': '#65d7ff', 'MAN': '#65d7ff', 'GOD': '#ffd166', 'OUR': '#ffd166', 'SAVE': '#ffd166', 'US': '#ffd166', 'EVEN': '#ffd166', 'IF': '#ffd166', 'NOT': '#ffd166', 'STANDING': '#65d7ff', 'STOOD': '#65d7ff', 'WILL': '#65d7ff', 'NOT.': '#65d7ff', 'BOW': '#ffd166', 'BOW.': '#ffd166', 'BOWED': '#ff8a80', 'BOWED.': '#ff8a80',
+  'FURNACE': '#ff6b5c', 'FURNACE.': '#ff6b5c', 'KING': '#ff6b5c', 'GOLD': '#ffd166', 'GOLD.': '#ffd166', 'STATUE': '#ff8a80', 'HUGE': '#ffd166', 'HUGE.': '#ffd166', 'MUSIC': '#65d7ff', 'PLAYED': '#65d7ff', 'ONE': '#ff6b5c', 'CHANCE': '#ffd166', 'CHANCE.': '#ffd166', 'BURN': '#ff6b5c', 'BURN.': '#ff6b5c', 'WOULD': '#65d7ff', 'THEY': '#65d7ff', 'THEIR': '#ffd166',
+  '7X': '#ff6b5c', 'SEVEN': '#ff6b5c', 'TIMES': '#ff6b5c', 'HOTTER': '#ff6b5c', 'HOTTER.': '#ff6b5c', 'FLAMES': '#ff6b5c', 'ROARED': '#ff6b5c', 'ROARED.': '#ff6b5c', 'LOST': '#ff8a80', 'IT': '#ff8a80', 'IT.': '#ff8a80', 'SO': '#ffd166', 'HOT': '#ff6b5c', 'KILLED': '#ff8a80', 'GUARDS': '#ff6b5c', 'GUARDS.': '#ff6b5c',
+  'FIRE': '#ff6b5c', 'FIRE.': '#ff6b5c', 'FIRE,': '#ff6b5c', 'FELL': '#ff8a80', 'INTO': '#ff8a80', 'TIED': '#ff8a80', 'UP': '#ff8a80', 'UP.': '#ff8a80', 'LOOKED': '#65d7ff', 'IN': '#65d7ff', 'IN.': '#65d7ff', 'COUNTED': '#ffd166', 'FOUR': '#ffd166', 'MAN': '#ffd166', 'NO': '#65d7ff', 'ROPES': '#ff8a80', 'ROPES.': '#ff8a80', 'BURN': '#ff6b5c', 'SMELL': '#ff8a80', 'SMELL.': '#ff8a80', 'ONE': '#ffd166', 'HAIR': '#ff8a80', 'SINGED': '#ff8a80', 'SINGED.': '#ff8a80',
+  'CALLED': '#ffd166', 'THEM': '#65d7ff', 'OUT': '#65d7ff', 'OUT.': '#65d7ff', 'THEN': '#ffd166', 'HE': '#ffd166', 'BLESSED': '#ffd166', 'GOD.': '#ffd166', 'BUILT': '#ff8a80',
 };
 
 function drawTopHud(c, project, t) {
@@ -85,7 +85,7 @@ function drawTopHud(c, project, t) {
   c.fillStyle = '#ffffff'; c.font = `400 42px ${DISPLAY}`;
   c.fillText('BLITZSTUDIOS', 80, 36);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, `FLOOR CLIMB  ·  ${String(project.episode || 'EPISODE 03').toUpperCase()}`, 82, 65, 2.6);
+  spaced(c, `FURNACE  ·  ${String(project.episode || 'EPISODE 04').toUpperCase()}`, 82, 65, 2.6);
   c.restore();
 
   // beat counter pill
@@ -286,7 +286,7 @@ function drawFooter(c, project, t) {
     x += w + gap;
   });
   c.fillStyle = '#e8eef9'; c.font = `800 21px ${SANS}`; c.textAlign = 'left';
-  spaced(c, `${String(project.episodeShort || 'EP 03')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '500').toUpperCase()}  ·  BLITZSTUDIOS`, x0, y - 20, 2.0);
+  spaced(c, `${String(project.episodeShort || 'EP 04')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '500').toUpperCase()}  ·  BLITZSTUDIOS`, x0, y - 20, 2.0);
   c.textAlign = 'right'; c.fillStyle = '#aebdd8';
   c.font = `700 21px ${SANS}`;
   c.fillText(`${Math.max(0, Math.min(total, t)).toFixed(1)}s / ${total.toFixed(1)}s`, x1, y - 20);

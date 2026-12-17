@@ -54,11 +54,13 @@ function beatAt(project, t) {
 }
 
 const HILITE = {
-  '185,000': '#ff6b5c', '185K': '#ff6b5c', 'ASSYRIA': '#ff6b5c', 'HEZEKIAH': '#65d7ff', 'HEZEKIAH\'S': '#65d7ff',
-  '1': '#65d7ff', 'GOD': '#65d7ff', 'ANGEL': '#ffd166', 'TEMPLE': '#ffd166', 'LETTER': '#ffd166',
-  'NIGHT': '#65d7ff', 'SLEEP': '#65d7ff', 'SLEPT': '#65d7ff', 'SWORD': '#ff8a80', 'SAVED': '#ffd166',
-  'SPARK': '#ffd166', 'MORNING': '#f0c9a0', 'PRAYED': '#ffd166', 'MESSAGE': '#ff8a80', 'WON': '#ffd166',
-  '500': '#ff6b5c', 'FLOOR': '#f1b84a', 'BOSS': '#ff6b5c', 'BOSS.': '#ff6b5c', 'TOWER': '#ff6b5c', 'VOICE': '#ffd166', 'LANGUAGE': '#ffd166', 'WORD': '#ffd166', 'WRONG': '#ff8a80', 'CLIMBER': '#65d7ff', 'UP': '#65d7ff', 'TOP': '#ffd166', 'GATE': '#65d7ff', 'STAIRS': '#65d7ff', 'DOOR': '#ffd166', 'BUILD': '#ff8a80', 'UNDERSTOOD': '#ff8a80', 'EASY': '#65d7ff', 'HALFWAY': '#65d7ff', 'SHAKE': '#ff8a80', 'ONE': '#65d7ff', 'WAY': '#65d7ff', 'DOWN': '#ffd166', 'CONFUSE': '#ffd166', 'THEIR': '#ffd166', 'LET': '#ffd166', 'US': '#ffd166', 'GO': '#ffd166',
+  '1': '#65d7ff', 'GOD': '#65d7ff', 'LORD': '#ffd166', 'GIDEON': '#65d7ff', 'GIDEON\'S': '#65d7ff', '300': '#65d7ff', 'MEN': '#65d7ff', 'MAN': '#65d7ff',
+  '32,000': '#ff6b5c', '32000': '#ff6b5c', '135,000': '#ff6b5c', '135K': '#ff6b5c', 'MIDIAN': '#ff6b5c', 'MIDIANITES': '#ff6b5c', 'ENEMIES': '#ff6b5c', 'ENEMY': '#ff6b5c', 'CAMP': '#ff6b5c',
+  '22,000': '#ff8a80', '22000': '#ff8a80', '10,000': '#ffd166', '10000': '#ffd166', 'TOO': '#ffd166', 'MANY': '#ffd166', 'MANY.': '#ffd166', 'SCARED': '#ff8a80', 'HOME': '#65d7ff', 'STAYED': '#65d7ff',
+  'WATER': '#65d7ff', 'DRINK': '#65d7ff', 'LAPPED': '#65d7ff', 'DOGS': '#ff8a80', 'KEEP': '#ffd166', 'ONLY': '#ffd166', 'THEM': '#65d7ff', 'THEM.': '#65d7ff',
+  'NIGHT': '#65d7ff', 'DREAM': '#ffd166', 'SOLDIER': '#ff8a80', 'BREAD': '#ffd166', 'LOAF': '#ffd166', 'TENT': '#ff8a80', 'FELL': '#ff8a80', 'CAMP.': '#ff6b5c',
+  'TRUMPET': '#ffd166', 'TRUMPETS': '#ffd166', 'JAR': '#ffd166', 'TORCHES': '#ffd166', 'TORCH': '#ffd166', 'BLAZED': '#ffd166', 'BLEW': '#ffd166', 'MIDNIGHT': '#65d7ff',
+  'DARK': '#65d7ff', 'TURNED': '#ff8a80', 'SWORDS': '#ff8a80', 'WON': '#ffd166', 'WON.': '#ffd166', 'STRENGTH': '#ff8a80', 'NOT': '#ffd166', 'BY': '#ffd166', 'WORSHIPPED': '#ffd166', 'PLAN': '#ffd166', 'SHOWED': '#65d7ff', 'UP': '#65d7ff', 'SAID': '#ffd166', 'STILL': '#ffd166', 'WATCH': '#ffd166', 'AGAINST': '#ff6b5c',
 };
 
 function drawTopHud(c, project, t) {
@@ -75,17 +77,17 @@ function drawTopHud(c, project, t) {
   // mark: split shield with lightning
   c.fillStyle = '#0b1224'; rr(c, 0, 0, 62, 62, 14); c.fill();
   c.save(); rr(c, 0, 0, 62, 62, 14); c.clip();
-  c.fillStyle = '#3df0ff'; c.fillRect(0, 0, 31, 62);
-  c.fillStyle = '#ff3c9c'; c.fillRect(31, 0, 31, 62);
+  c.fillStyle = '#2e7dff'; c.fillRect(0, 0, 31, 62);
+  c.fillStyle = '#ff4757'; c.fillRect(31, 0, 31, 62);
   c.restore();
   c.strokeStyle = '#f1b84a'; c.lineWidth = 4; rr(c, 2, 2, 58, 58, 12); c.stroke();
   c.fillStyle = '#fff6dd';
   c.beginPath(); c.moveTo(36, 10); c.lineTo(21, 33); c.lineTo(32, 33); c.lineTo(26, 53); c.lineTo(44, 27); c.lineTo(33, 27); c.closePath(); c.fill();
   c.textAlign = 'left'; c.textBaseline = 'alphabetic';
   c.fillStyle = '#ffffff'; c.font = `400 42px ${DISPLAY}`;
-  c.fillText('BLITZSTUDIOS', 80, 36);
+  c.fillText('MIND BATTLES', 80, 36);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, `FLOOR CLIMB  ·  ${String(project.episode || 'EPISODE 03').toUpperCase()}`, 82, 65, 2.6);
+  spaced(c, `ARENA STORY  ·  ${String(project.episode || 'EPISODE 03').toUpperCase()}`, 82, 65, 2.6);
   c.restore();
 
   // beat counter pill
@@ -233,7 +235,7 @@ function drawCaption(c, project, t, beat, idx) {
   c.restore();
   // kicker
   c.fillStyle = '#f1b84a'; c.font = `800 21px ${SANS}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
-  spaced(c, `BEAT ${String(idx).padStart(2, '0')}  ·  BLITZSTUDIOS ARENA`, x0 + 8, y0 + 40, 2.4);
+  spaced(c, `BEAT ${String(idx).padStart(2, '0')}  ·  MINDBATTLES ARENA`, x0 + 8, y0 + 40, 2.4);
   // caption lines
   const capFont = `400 ${size}px ${DISPLAY}`;
   c.font = capFont;
@@ -286,7 +288,7 @@ function drawFooter(c, project, t) {
     x += w + gap;
   });
   c.fillStyle = '#e8eef9'; c.font = `800 21px ${SANS}`; c.textAlign = 'left';
-  spaced(c, `${String(project.episodeShort || 'EP 03')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '500').toUpperCase()}  ·  BLITZSTUDIOS`, x0, y - 20, 2.0);
+  spaced(c, `${String(project.episodeShort || 'EP 03')}  ·  ${String(project.actors?.[0]?.score ?? '1').toUpperCase()} VS ${String(project.actors?.[1]?.score ?? '500').toUpperCase()}  ·  MINDBATTLES`, x0, y - 20, 2.0);
   c.textAlign = 'right'; c.fillStyle = '#aebdd8';
   c.font = `700 21px ${SANS}`;
   c.fillText(`${Math.max(0, Math.min(total, t)).toFixed(1)}s / ${total.toFixed(1)}s`, x1, y - 20);

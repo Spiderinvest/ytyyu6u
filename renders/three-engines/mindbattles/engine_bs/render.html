@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mind Battles — headless render page</title>
+<style>
+  @font-face { font-family: 'Anton'; src: url('./vendor/fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'Inter'; src: url('./vendor/fonts/Inter.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: 'Montserrat'; src: url('./vendor/fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+  html, body { margin: 0; background: #060912; }
+  canvas { display: block; width: 540px; height: 960px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script type="module" src="./src/render.js"></script>
+</body>
+</html>
