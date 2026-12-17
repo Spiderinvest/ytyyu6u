@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "ceiling",
+ "lines": [
+  { "id": "c01", "text": "In this game, the floor is the ceiling.", "rate": "+4%" },
+  { "id": "c02", "text": "The stairs go nowhere.", "rate": "+4%" },
+  { "id": "c03", "text": "The walls make no sense.", "rate": "+6%" },
+  { "id": "c04", "text": "And somehow... it ALL works.", "rate": "+2%" },
+  { "id": "c05", "text": "Wrong Dimension. Welcome to the impossible.", "rate": "+8%" },
+  { "id": "r1", "text": "The floor is the ceiling. The stairs go nowhere. The walls make no sense. And somehow it all works. God's kingdom runs like that too: the first become last.", "rate": "+12%" },
+  { "id": "r2", "text": "God does not rank people like we do. The proud are sent home and the humble are lifted. Jesus put himself last. He gave his life on the cross and rose again, so the last can be first with him.", "rate": "+22%" },
+  { "id": "r3", "text": "Have you ever felt last?", "rate": "+8%" }
+ ]
+}

@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–13
+# Blitz Arcade — Ad Shorts 01–15
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All thirteen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All fifteen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -70,6 +70,20 @@ All thirteen are entertainment first, ad second: a real winning run from the liv
 | Length | 33.70 s (1011 frames) | 31.00 s (930 frames) |
 | File size | 29.40 MB | 27.17 MB |
 | Verse | Proverbs 14:12 | John 10:9 |
+
+### Shorts 14–15 — next two scripts from the same pack
+
+| | Short 14 | Short 15 |
+| --- | --- | --- |
+| Game | **THE VACANCY** | **WRONG DIMENSION** |
+| Script | Ad 04 “Your Job Is to Judge People” (20 s) | Ad 13 “The Floor Is the Ceiling” (20 s) |
+| Title | **Your Job Is to Judge People** | **The Floor Is the Ceiling** |
+| Final MP4 | `renders/blitzarcade/your-job-is-to-judge-people-ad-short.mp4` | `renders/blitzarcade/the-floor-is-the-ceiling-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/your-job-is-to-judge-people-thumbnail.png` | `renders/blitzarcade/the-floor-is-the-ceiling-thumbnail.png` |
+| Title + description | `renders/blitzarcade/your-job-is-to-judge-people-description.md` | `renders/blitzarcade/the-floor-is-the-ceiling-description.md` |
+| Length | 36.83 s (1105 frames) | 39.87 s (1196 frames) |
+| File size | 32.02 MB | 34.69 MB |
+| Verse | Matthew 7:1-2 | Mark 10:31 |
 
 ---
 
@@ -320,6 +334,44 @@ All thirteen are entertainment first, ad second: a real winning run from the liv
 
 ---
 
+## Short 14 — THE VACANCY: "Your Job Is to Judge People" (Ad 04)
+
+**Hook (first second):** "Your job is to judge people." Guest 12, Theo Brant, at the night desk.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–2.6 s) Guest 12 at reception, name card "THEO BRANT · ROOM 7 · TWO NIGHTS". Beat 2 (2.6–5.8 s) the guest at the desk: "Not their personality." Beat 3 (5.8–9.8 s) the clues: the register list "Names that did not check out", the desk, the name card: "Whether they belong here." Beat 4 (9.8–14.4 s) inspect and choose: Theo at the desk, the name card, the empty desk after the call, under a "WRONG?" stamp: "One wrong decision could ruin everything." Beat 5 (14.4–19.6 s) the game title: Theo at the desk and the ending card "The night passes.": "The Vacancy. Think you can do better than me?"
+
+**Hidden beat (planted, not explained):** "Your job is to judge people", "Whether they belong here", "One wrong decision could ruin everything." The reveal says it: "I judged every guest. One wrong call ruins it. I need mercy too. Jesus took the judgment."
+
+**Reveal (19.60–36.83 s):**
+- **I judged every guest. One wrong call ruins it. I need mercy too. Jesus took the judgment.**
+- Verse: **Matthew 7:1-2** — *"Do not judge, or you too will be judged. For in the same way you judge others, you will be judged."*
+- Gospel: "I judge by what I see. But I have made wrong choices too. God is the judge, and He is fair. Jesus took my judgment on the cross and rose again, so I can be shown mercy."
+- Question: **"Who needs your mercy today?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** five VO lines from Ad 04 as written (`audio/vo_judge.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09, 11 and 12), story 19.6 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source).
+
+---
+
+## Short 15 — WRONG DIMENSION: "The Floor Is the Ceiling" (Ad 13)
+
+**Hook (first second):** "In this game, the floor is the ceiling." The yellow room with the eye mark on the ceiling and the striped doors.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–2.6 s) the room with the ceiling eye mark and striped doors: "the floor is the ceiling". Beat 2 (2.6–6.2 s) strange geometry: the glowing door on an empty platform, the door on a ledge, the ramp room with stars: "The stairs go nowhere." Beat 3 (6.2–10.2 s) the camera turns: the blue door frame, the red door frame, the gold ceiling room: "The walls make no sense." Beat 4 (10.2–15.0 s) geometry aligns with a whoosh and chime: the Room 13 eye mark, the floating eye in the dark, the red doors on the wall, the wall walk: "And somehow... it ALL works." Beat 5 (15.0–20.0 s) the title: the wall walk and the game's ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15": "Wrong Dimension. Welcome to the impossible."
+
+**Hidden beat (planted, not explained):** "The floor is the ceiling", "The walls make no sense", "And somehow... it ALL works." The reveal says it: "The floor is the ceiling. It all works. God's way is upside down: the last first."
+
+**Reveal (20.00–39.87 s):**
+- **The floor is the ceiling. It all works. God's way is upside down: the last first.**
+- Verse: **Mark 10:31** — *"But many who are first will be last, and the last first."*
+- Gospel: "God does not rank like I do. The proud go home. The humble are lifted. Jesus put himself last. He gave his life on the cross and rose again, so the last can be first."
+- Question: **"Have you ever felt last?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** five VO lines from Ad 13 as written (`audio/vo_ceiling.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06, 10 and 13), story 20.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; the live `lookOk()` quirk noted under Short 03 still applies to that capture).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -377,6 +429,17 @@ All thirteen are entertainment first, ad second: a real winning run from the liv
 | Unique frames per 30-frame scene block | 33 full blocks, min 30, max 30; last partial 21 / 21 | 31 full blocks, min 30, max 30; no partial block |
 | Audio level (`volumedetect`) | mean -15.9 dB, max -0.6 dB | mean -16.0 dB, max -0.6 dB |
 
+| Check | Short 14 JUDGE | Short 15 THE CEILING |
+| --- | --- | --- |
+| Container | 36.83 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 39.87 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 191 kb/s |
+| File size | 32.02 MB (under 50 MB) | 34.69 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1105 / 1105 | 1196 / 1196 |
+| Unique frames per 30-frame scene block | 36 full blocks, min 30, max 30; last partial 25 / 25 | 39 full blocks, min 30, max 30; last partial 26 / 26 |
+| Audio level (`volumedetect`) | mean -15.8 dB, max -0.6 dB | mean -16.5 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
@@ -384,10 +447,10 @@ Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/
 ## How it is built (this chat's own pipeline, no renderer site)
 
 1. **Capture** — `capture/scrap_capture.mjs`, `capture/vacancy_capture.mjs`, `capture/wd_capture.mjs`, `capture/lc_capture.mjs`: Puppeteer + headless Chrome on the live Arcade Vault game pages. Fixed-step RAF, full-page JPEG screenshots at 30 fps. Fonts are installed from `fonts/` with `fontconfig-fonts.conf` so the canvas/DOM text renders in headless Chrome.
-2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`, `audio/vo_trailer.json`, `audio/vo_fired.json`, `audio/vo_mirror.json`, `audio/vo_door.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
-3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–13: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
+2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`, `audio/vo_trailer.json`, `audio/vo_fired.json`, `audio/vo_mirror.json`, `audio/vo_door.json`, `audio/vo_judge.json`, `audio/vo_ceiling.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
+3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–15: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
 4. **Sound** — procedural music and SFX synthesised in numpy inside the same scripts (junk groove / noir ticking bed / 116 BPM puzzle-box synth / 80 BPM rain-and-clock noir, plus phone rings, bells, cash, trombone, fanfare, heartbeats, reveal chimes), VO placed on the beat, music ducked under VO, soft-clipped master.
-5. **Thumbnails** — `make_thumbs.py` builds all thirteen 1280x720 PNGs from the captured frames and the same hand-made layers.
+5. **Thumbnails** — `make_thumbs.py` builds all fifteen 1280x720 PNGs from the captured frames and the same hand-made layers.
 6. **Checks** — `checks.sh` + `blocks.awk`.
 
 Rebuild:
@@ -409,6 +472,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_fired.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_mirror.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_door.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_judge.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_ceiling.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -423,6 +488,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py fired render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py mirror render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py door render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py judge render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py ceiling render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -441,5 +508,6 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 14–15 follow the same pattern**: the 20 s Ad 04 and Ad 13 scripts keep their VO lines as written and beat timings near the script (story 19.6 s and 20.0 s), then the standing reveal card runs ~17–20 s. No new live capture was made; Short 14 reuses THE VACANCY capture and Short 15 reuses the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/` and `.../games/wrong-dimension/`). The verses Matthew 7:1-2 and Mark 10:31 are new to the series (none of the thirteen earlier verses is reused).
 - **Shorts 12–13 follow the same pattern**: the 15 s Ad 03 and Ad 12 scripts keep their VO lines as written and beat timings near the script (story 15.0 s and 14.8 s), then the standing reveal card runs ~16–19 s. No new live capture was made; Short 12 reuses THE VACANCY capture (the lobby glass stands in for the "mirror", because the game is played at the reception desk) and Short 13 reuses the WRONG DIMENSION capture. Short 12's revelation is one beat of a 15 s hook, extended by the reveal card; its end card and footer show `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`, and Short 13's show `https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`. The verses Proverbs 14:12 and John 10:9 are new to the series (none of the eleven earlier verses is reused).
 - **Shorts 10–11 follow the same pattern**: the 30 s Ad 30 and 20 s Ad 02 scripts keep their VO lines as written and near-script timings (story 30.0 s and 19.3 s; the trailer's six beats are held at 5/5/5/6/5/4 s by `min_dur`), then the standing reveal card runs ~17 s for the trailer and the rest of Short 11 to 37.2 s. No new live capture was made; Short 10 reuses all three existing captures (and adds a hand-made Blitz Studios logo board and end-card bolt logo), Short 11 reuses THE VACANCY capture. Short 11's end card and footer show the game link `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`; Short 10 shows the root link. The verses 2 Corinthians 5:17 and Titus 3:5 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7, James 1:5, Luke 16:10 is reused).

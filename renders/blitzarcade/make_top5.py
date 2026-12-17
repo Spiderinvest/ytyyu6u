@@ -10,6 +10,8 @@ with the standing reveal card):
   fired    THE VACANCY        Ad 02 "I Got Fired on My First Night"
   mirror   THE VACANCY        Ad 03 "Don't Trust the Mirror"
   door     WRONG DIMENSION    Ad 12 "The Door Is Right There"
+  judge    THE VACANCY        Ad 04 "Your Job Is to Judge People"
+  ceiling  WRONG DIMENSION    Ad 13 "The Floor Is the Ceiling"
 
 Usage:
   python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
@@ -583,6 +585,118 @@ ADS = {
         ],
         beat_sfx=[(2, 'click', 1.25, 0.42), (3, 'fanfare', 1.7, 0.3), (3, 'chime', 0.95, 0.17)],
     ),
+    'judge': dict(
+        game='THE VACANCY', style='judge',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'judge'),
+        out=os.path.join(ROOT, 'your-job-is-to-judge-people-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='INTERACTIVE', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='gavel',
+        verse="“Do not judge, or you too will be judged.\nFor in the same way you judge others,\nyou will be judged.”",
+        verse_size=42, verse_ls=60, verse_ref='MATTHEW 7:1-2',
+        compact="JUDGE  ·  MERCY  ·  THE HEART",
+        r1a="I JUDGED EVERY GUEST. ONE WRONG CALL RUINS IT.", r1b="I NEED MERCY TOO. JESUS TOOK THE JUDGMENT.", r1c="SOUND FAMILIAR?",
+        gospel=["I judge by what I see.", "But I have made wrong choices too.", "God is the judge, and He is fair.",
+                "Jesus took my judgment on the cross", "and rose again, so I can be shown mercy."],
+        gospel_hl=(0, 2, 3),
+        question="WHO NEEDS YOUR MERCY TODAY?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='j01', min_dur=2.6, head="YOUR JOB IS TO JUDGE PEOPLE.", hl=(4, 5), head_size=78,
+                 card=("GUEST 12", "THEO BRANT · THE NIGHT DESK", "JUDGE HIM.", RED),
+                 stamp=("YOUR JOB", RED, 1.15), punch="YOUR JOB IS TO JUDGE PEOPLE.",
+                 strip=("THE VACANCY · GUEST 12", "JUDGE HIM"),
+                 clips=[_clip('vacancy', (1898, 1911), (600, 340, 1080), crop2=(592, 332, 920))]),
+            dict(vo='j02', min_dur=3.2, head="NOT THEIR PERSONALITY.", hl=(2,), head_size=84,
+                 card=("THE GUEST", "THEO BRANT · ROOM 7 · TWO NIGHTS", "NOT HIS PERSONALITY", INK),
+                 stamp=("LOOK.", TEAL, 1.3), punch="NOT THEIR PERSONALITY.",
+                 strip=("GUEST 12", "NOT PERSONALITY"),
+                 clips=[_clip('vacancy', (1900, 1906), (610, 320, 900), crop2=(605, 318, 640)),
+                        _clip('vacancy', (1902, 1908), (620, 360, 980))]),
+            dict(vo='j03', min_dur=4.0, head="WHETHER THEY BELONG HERE.", hl=(2, 3), head_size=78,
+                 card=("THE CLUES", "THE BOOK · THE GLASS · THE NAME CARD", "DO THEY BELONG?", RED),
+                 stamp=("SURE?", RED, 1.9), punch="DO THEY BELONG HERE?",
+                 strip=("THE BOOK · THE GLASS", "DO THEY BELONG?"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1904, 1910), (610, 400, 820)),
+                        _clip('vacancy', (1900, 1911), (590, 330, 1000))]),
+            dict(vo='j04', min_dur=4.6, head="ONE WRONG DECISION COULD RUIN EVERYTHING.", hl=(1, 2), head_size=58,
+                 card=("THE CHOICE", "STAY · OR LIFT THE PHONE", "ONE WRONG DECISION", INK),
+                 stamp=("WRONG?", RED, 2.2), punch="ONE WRONG DECISION.",
+                 strip=("INSPECT · JUDGE · CHOOSE", "ONE WRONG DECISION"),
+                 clips=[_clip('vacancy', (1898, 1911), (600, 340, 980)), _clip('vacancy', (1905, 1912), (620, 360, 900)),
+                        _clip('vacancy', (1912, 1928), (640, 360, 1000))]),
+            dict(vo='j05', min_dur=5.2, head="THE VACANCY. THINK YOU CAN DO BETTER THAN ME?", hl=(0, 1), head_size=60,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT · ONE JOB", "CAN YOU DO BETTER?", TEAL),
+                 stamp=("BETTER?", TEAL, 1.8), punch="THINK YOU CAN DO BETTER THAN ME?",
+                 strip=("THE VACANCY", "DO BETTER THAN ME"),
+                 clips=[_clip('vacancy', (1898, 1911), (590, 330, 1080)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (3, 'whoosh', 0.15, 0.3), (3, 'heartbeat', 0.55, 0.38),
+                  (4, 'bell', 1.7, 0.18)],
+    ),
+    'ceiling': dict(
+        game='WRONG DIMENSION', style='ceiling',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'ceiling'),
+        out=os.path.join(ROOT, 'the-floor-is-the-ceiling-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='SURREAL GAMEPLAY', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='stairs',
+        verse="“But many who are first will be last,\nand the last first.”",
+        verse_size=48, verse_ls=64, verse_ref='MARK 10:31',
+        compact="UPSIDE DOWN  ·  THE FIRST  ·  THE LAST",
+        r1a="THE FLOOR IS THE CEILING. IT ALL WORKS.", r1b="GOD'S WAY IS UPSIDE DOWN: THE LAST FIRST.", r1c="SOUND FAMILIAR?",
+        gospel=["God does not rank like I do.", "The proud go home. The humble are lifted.", "Jesus put himself last.",
+                "He gave his life on the cross", "and rose again, so the last can be first."],
+        gospel_hl=(0, 2, 3),
+        question="HAVE YOU EVER FELT LAST?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='c01', min_dur=2.6, head="IN THIS GAME, THE FLOOR IS THE CEILING.", hl=(4, 7), head_size=62,
+                 card=("WRONG DIMENSION", "THE FLOOR IS THE CEILING", "LOOK UP", ORANGE),
+                 stamp=("FLOOR?", ORANGE, 1.2), punch="THE FLOOR IS THE CEILING.",
+                 strip=("WRONG DIMENSION", "FLOOR = CEILING"),
+                 clips=[_clip('dimension', (1138, 1156), (960, 500, 1400), crop2=(960, 470, 1100))]),
+            dict(vo='c02', min_dur=3.6, head="THE STAIRS GO NOWHERE.", hl=(4,), head_size=86,
+                 card=("STRANGE GEOMETRY", "PLATFORMS · RAMPS · NO FLOOR", "NOWHERE TO GO", INK),
+                 stamp=("NOWHERE", MINT, 1.7), punch="THE STAIRS GO NOWHERE.",
+                 strip=("ROOMS 02–06 / 15", "GO NOWHERE"),
+                 clips=[_clip('dimension', (176, 208), (960, 560, 1450)), _clip('dimension', (240, 266), (960, 540, 1300)),
+                        _clip('dimension', (420, 462), (960, 540, 1400))]),
+            dict(vo='c03', min_dur=4.0, head="THE WALLS MAKE NO SENSE.", hl=(4,), head_size=82,
+                 card=("THE WALLS", "DOOR FRAMES · STRIPES · UPSIDE DOWN", "NO SENSE", ORANGE),
+                 stamp=("NO SENSE", ORANGE, 2.1), punch="THE WALLS MAKE NO SENSE.",
+                 strip=("ROOMS 07–12 / 15", "NO SENSE"),
+                 clips=[_clip('dimension', (778, 800), (960, 540, 1400)), _clip('dimension', (898, 930), (960, 540, 1400)),
+                        _clip('dimension', (1014, 1034), (960, 540, 1450))]),
+            dict(vo='c04', min_dur=4.8, head="AND SOMEHOW... IT ALL WORKS.", hl=(4, 5), head_size=82,
+                 card=("THE ALIGNMENT", "EYE MARK · WALL FLOOR · DOORS", "IT ALL WORKS", MINT),
+                 stamp=("WORKS.", MINT, 2.3), punch="IT ALL WORKS.",
+                 strip=("ROOM 13–15 / 15", "IT ALL WORKS"),
+                 clips=[_clip('dimension', (1472, 1477), (960, 540, 1400)), _clip('dimension', (1499, 1512), (960, 540, 1500)),
+                        _clip('dimension', (1864, 1896), (960, 540, 1450)), _clip('dimension', (1910, 1930), (960, 540, 1450))]),
+            dict(vo='c05', min_dur=5.0, head="WRONG DIMENSION. WELCOME TO THE IMPOSSIBLE.", hl=(0, 1), head_size=64,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "WELCOME TO THE IMPOSSIBLE", TEAL),
+                 stamp=("15 / 15", TEAL, 1.7), punch="WELCOME TO THE IMPOSSIBLE.",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[_clip('dimension', (1864, 1896), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(1, 'whoosh', 1.0, 0.3), (2, 'whoosh', 0.8, 0.3), (3, 'whoosh', 0.15, 0.38),
+                  (3, 'chime', 1.3, 0.2), (4, 'fanfare', 1.8, 0.3)],
+    ),
 }
 
 STATE = {}
@@ -723,6 +837,42 @@ def doodle_mirror(w=300, h=330):
     return layer
 
 
+def doodle_gavel(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # sound block
+    d.rounded_rectangle([74, 246, 226, 292], radius=12, fill=(150, 96, 52, 255), outline=CREAM, width=7)
+    d.line([(96, 258), (204, 258)], fill=(230, 200, 160), width=5)
+    # handle and head, tilted
+    d.line([(150, 238), (150, 150)], fill=TEAL, width=22)
+    d.line([(150, 238), (150, 150)], fill=CREAM, width=5)
+    d.polygon([(62, 96), (238, 122), (228, 172), (52, 146)], fill=YELLOW + (255,), outline=CREAM + (255,))
+    d.line([(62, 96), (238, 122), (228, 172), (52, 146), (62, 96)], fill=CREAM, width=8)
+    d.line([(104, 104), (96, 152)], fill=INK, width=5)
+    d.line([(198, 118), (190, 166)], fill=INK, width=5)
+    # impact lines
+    for (x0, y0, x1, y1) in [(40, 216, 66, 232), (260, 214, 236, 230), (250, 178, 276, 166)]:
+        d.line([(x0, y0), (x1, y1)], fill=CREAM, width=7)
+    d.text((150, 314), "GUILTY?", font=font('marker', 34), fill=RED, anchor='mm', stroke_width=3, stroke_fill=INK)
+    return layer
+
+
+def doodle_stairs(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # staircase going up to the right, then flipping over
+    pts = [(36, 286), (36, 240), (84, 240), (84, 194), (132, 194), (132, 148), (180, 148), (180, 102), (228, 102)]
+    d.line(pts, fill=CREAM, width=12)
+    for i, (x, y) in enumerate([(60, 240), (108, 194), (156, 148), (204, 102)]):
+        d.line([(x, y), (x, y - 34)], fill=CREAM, width=8)
+    # upside-down dashed arrow
+    d.line([(246, 60), (246, 150)], fill=YELLOW, width=10)
+    d.polygon([(218, 132), (274, 132), (246, 178)], fill=YELLOW + (255,))
+    d.arc([40, 40, 250, 140], 200, 350, fill=RED, width=8)
+    d.text((150, 310), "UPSIDE DOWN", font=font('marker', 30), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
 def doodle_checklist(w=320, h=330):
     layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -817,6 +967,10 @@ def build_assets(S):
         A['doodle'] = doodle_rules()
     elif cfg['doodle'] == 'mirror':
         A['doodle'] = doodle_mirror()
+    elif cfg['doodle'] == 'gavel':
+        A['doodle'] = doodle_gavel()
+    elif cfg['doodle'] == 'stairs':
+        A['doodle'] = doodle_stairs()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -941,7 +1095,7 @@ def compose_gameplay(S, A, t):
             rfn(canvas, t)
     elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] in ('inspect', 'fired', 'mirror'):
+    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -1095,7 +1249,7 @@ def build_audio(S, A):
     end_groove = R1_T + 0.15
     style = cfg['style']
 
-    if style in ('brain', 'door'):
+    if style in ('brain', 'door', 'ceiling'):
         # 116 BPM puzzle-box synth (same family as Short 03)
         bpm = 116.0
         beat = 60.0 / bpm
@@ -1144,7 +1298,7 @@ def build_audio(S, A):
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (84.0 if style == 'mirror' else 76.0))
+            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (90.0 if style == 'judge' else (84.0 if style == 'mirror' else 76.0)))
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)

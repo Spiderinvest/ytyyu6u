@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "judge",
+ "lines": [
+  { "id": "j01", "text": "Your job is to judge people.", "rate": "+4%" },
+  { "id": "j02", "text": "Not their personality.", "rate": "+6%" },
+  { "id": "j03", "text": "Whether they belong here.", "rate": "+8%" },
+  { "id": "j04", "text": "One wrong decision could ruin everything.", "rate": "+8%" },
+  { "id": "j05", "text": "The Vacancy. Think you can do better than me?", "rate": "+8%" },
+  { "id": "r1", "text": "Every guest I judged. I looked at the clues. But I have made wrong choices too. One wrong decision could ruin everything.", "rate": "+12%" },
+  { "id": "r2", "text": "I judge by what I see. God is the judge, and He is fair. I have made wrong choices too. Jesus took my judgment on the cross and rose again, so I can be shown mercy.", "rate": "+24%" },
+  { "id": "r3", "text": "Who needs your mercy today?", "rate": "+8%" }
+ ]
+}
