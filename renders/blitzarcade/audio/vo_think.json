@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "think",
+ "lines": [
+  { "id": "n01", "text": "Stop thinking normally.", "rate": "+2%" },
+  { "id": "n02", "text": "The obvious solution won't work.", "rate": "+6%" },
+  { "id": "n03", "text": "You need to look at the room differently.", "rate": "+8%" },
+  { "id": "n04", "text": "THAT'S what I was missing.", "rate": "+4%" },
+  { "id": "n05", "text": "Wrong Dimension. Think differently.", "rate": "+6%" },
+  { "id": "r1", "text": "Stop thinking normally. The obvious way did not work. I needed to look at the room differently. God offers a new way to think too.", "rate": "+12%" },
+  { "id": "r2", "text": "The world says look out for yourself. God says let him renew your mind. Jesus gave his life on the cross and rose again, so I can stop thinking like everyone else and start thinking like him.", "rate": "+24%" },
+  { "id": "r3", "text": "What thought do you need to change?", "rate": "+8%" }
+ ]
+}

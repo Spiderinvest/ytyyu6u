@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "worst",
+ "lines": [
+  { "id": "w01", "text": "Welcome to the WORST motel in existence.", "rate": "+4%" },
+  { "id": "w02", "text": "Bad lighting.", "rate": "+2%" },
+  { "id": "w03", "text": "Stranger guests.", "rate": "+4%" },
+  { "id": "w04", "text": "And apparently, a receptionist who makes terrible decisions.", "rate": "+8%" },
+  { "id": "w05", "text": "The Vacancy. Five stars? Absolutely not.", "rate": "+6%" },
+  { "id": "r1", "text": "Worst motel ever. Bad lighting. Terrible decisions. And I am the worst of all. Jesus came to save sinners like me.", "rate": "+14%" },
+  { "id": "r2", "text": "I am not too far gone. Jesus came for sinners. He gave his life on the cross and rose again, so even the worst can come home.", "rate": "+26%" },
+  { "id": "r3", "text": "What makes you think you are too far gone?", "rate": "+8%" }
+ ]
+}

@@ -12,6 +12,8 @@ with the standing reveal card):
   door     WRONG DIMENSION    Ad 12 "The Door Is Right There"
   judge    THE VACANCY        Ad 04 "Your Job Is to Judge People"
   ceiling  WRONG DIMENSION    Ad 13 "The Floor Is the Ceiling"
+  worst    THE VACANCY        Ad 05 "The Worst Motel Ever"
+  think    WRONG DIMENSION    Ad 14 "Stop Thinking Normally"
 
 Usage:
   python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
@@ -697,6 +699,117 @@ ADS = {
         beat_sfx=[(1, 'whoosh', 1.0, 0.3), (2, 'whoosh', 0.8, 0.3), (3, 'whoosh', 0.15, 0.38),
                   (3, 'chime', 1.3, 0.2), (4, 'fanfare', 1.8, 0.3)],
     ),
+    'worst': dict(
+        game='THE VACANCY', style='worst',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'worst'),
+        out=os.path.join(ROOT, 'the-worst-motel-ever-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='COMEDY · SUSPENSE', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='onestar',
+        verse="“Here is a trustworthy saying that deserves\nfull acceptance: Christ Jesus came into the world\nto save sinners—of whom I am the worst.”",
+        verse_size=34, verse_ls=50, verse_ref='1 TIMOTHY 1:15',
+        compact="WORST MOTEL  ·  WORST OF ME  ·  GRACE",
+        r1a="THE WORST MOTEL EVER. TERRIBLE DECISIONS.", r1b="I AM THE WORST. JESUS CAME FOR ME.", r1c="SOUND FAMILIAR?",
+        gospel=["I am the worst. And Jesus came for me.", "He did not come for perfect people.", "He came into the world to save sinners.",
+                "He gave his life on the cross", "and rose again, so I can come home."],
+        gospel_hl=(0, 2, 3),
+        question="WHAT MAKES YOU THINK YOU'RE TOO FAR GONE?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='w01', min_dur=2.6, head="WELCOME TO THE WORST MOTEL IN EXISTENCE.", hl=(3,), head_size=62,
+                 card=("THE VACANCY", "OPEN ALL NIGHT · ROUTE 9", "THE WORST MOTEL EVER", RED),
+                 stamp=("WORST.", RED, 1.15), punch="THE WORST MOTEL IN EXISTENCE.",
+                 strip=("THE VACANCY · MOTEL", "THE WORST"),
+                 clips=[_clip('vacancy', (54, 76), (880, 250, 640), crop2=(872, 240, 540))]),
+            dict(vo='w02', min_dur=4.0, head="BAD LIGHTING.", hl=(0, 1), head_size=100,
+                 card=("THE LOBBY", "EMPTY · ONE BUZZING LIGHT", "BAD LIGHTING", INK),
+                 stamp=("FLICKER.", TEAL, 1.3), punch="BAD LIGHTING.",
+                 strip=("THE LOBBY", "BAD LIGHTING"),
+                 clips=[_clip('vacancy', (186, 214), (640, 360, 1180)), _clip('vacancy', (54, 76), (640, 360, 1100)),
+                        _clip('vacancy', (216, 240), (640, 360, 1100))]),
+            dict(vo='w03', min_dur=4.0, head="STRANGER GUESTS.", hl=(1,), head_size=92,
+                 card=("THE GUESTS", "MIRA HOLT · THEO BRANT", "STRANGER GUESTS", RED),
+                 stamp=("STRANGE.", RED, 1.5), punch="STRANGER GUESTS.",
+                 strip=("GUESTS 01 & 12", "STRANGER"),
+                 clips=[_clip('vacancy', (78, 100), (640, 360, 1080)), _clip('vacancy', (100, 118), (700, 350, 1000)),
+                        _clip('vacancy', (1898, 1911), (590, 330, 1080))]),
+            dict(vo='w04', min_dur=4.6, head="AND APPARENTLY, A RECEPTIONIST WHO MAKES TERRIBLE DECISIONS.", hl=(6, 7), head_size=48,
+                 card=("THE RECEPTIONIST", "INSPECT · JUDGE · CHOOSE", "TERRIBLE DECISIONS", RED),
+                 stamp=("TERRIBLE.", RED, 2.2), punch="TERRIBLE DECISIONS.",
+                 strip=("INSPECTING GUEST 12", "TERRIBLE DECISIONS"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1900, 1906), (610, 320, 760)),
+                        _clip('vacancy', (1904, 1910), (610, 400, 820)), _clip('vacancy', (1912, 1928), (640, 360, 1000))]),
+            dict(vo='w05', min_dur=4.6, head="THE VACANCY. FIVE STARS? ABSOLUTELY NOT.", hl=(0, 1), head_size=64,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT · NO STARS", "FIVE STARS? ABSOLUTELY NOT.", INK),
+                 stamp=("ONE STAR", RED, 1.75), punch="FIVE STARS? ABSOLUTELY NOT.",
+                 strip=("THE VACANCY", "FIVE STARS? NO"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1898, 1911), (580, 330, 1080)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.28), (1, 'whoosh', 0.1, 0.26), (2, 'bell', 1.5, 0.18),
+                  (3, 'whoosh', 0.12, 0.28), (4, 'bell', 1.7, 0.18)],
+    ),
+    'think': dict(
+        game='WRONG DIMENSION', style='think',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'think'),
+        out=os.path.join(ROOT, 'stop-thinking-normally-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='BRAIN TEASER', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='think',
+        verse="“Do not conform to the pattern of this world,\nbut be transformed by the renewing of your mind.”",
+        verse_size=38, verse_ls=56, verse_ref='ROMANS 12:2',
+        compact="A NEW VIEW  ·  A NEW MIND  ·  LOOK AGAIN",
+        r1a="STOP THINKING NORMALLY. LOOK AGAIN.", r1b="GOD OFFERS A BRAND NEW WAY TO THINK.", r1c="SOUND FAMILIAR?",
+        gospel=["The world says look out for yourself.", "God says let him renew your mind.", "Jesus gave his life on the cross",
+                "and rose again, so I can think", "like him instead of like everyone else."],
+        gospel_hl=(0, 2, 3),
+        question="WHAT THOUGHT DO YOU NEED TO CHANGE?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='n01', min_dur=2.6, head="STOP THINKING NORMALLY.", hl=(2, 3), head_size=84,
+                 card=("ROOM 01 · THE GAP", "A DOOR · A GAP · AN EYE MARK", "STOP THINKING NORMALLY", ORANGE),
+                 stamp=("STOP.", ORANGE, 1.15), punch="STOP THINKING NORMALLY.",
+                 strip=("ROOM 01 / 15", "STOP THINKING"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300))]),
+            dict(vo='n02', min_dur=3.8, head="THE OBVIOUS SOLUTION WON'T WORK.", hl=(1, 2), head_size=68,
+                 card=("THE OBVIOUS WAY", "WALK FORWARD · NO BRIDGE", "IT WON'T WORK", INK),
+                 stamp=("NOPE.", RED, 1.6), punch="THE OBVIOUS WAY WON'T WORK.",
+                 strip=("ROOM 01 · THE GAP", "WON'T WORK"),
+                 clips=[_clip('dimension', (60, 92), (960, 540, 1400)), _clip('dimension', (92, 128), (960, 540, 1300))]),
+            dict(vo='n03', min_dur=4.6, head="YOU NEED TO LOOK AT THE ROOM DIFFERENTLY.", hl=(6, 7), head_size=56,
+                 card=("ROOM 13–14 / 15", "THE WALL IS THE FLOOR", "LOOK DIFFERENTLY", TEAL),
+                 stamp=("LOOK AGAIN", MINT, 2.2), punch="LOOK AT THE ROOM DIFFERENTLY.",
+                 strip=("ROOM 13–14 / 15", "LOOK AGAIN"),
+                 clips=[_clip('dimension', (1472, 1477), (960, 540, 1400)), _clip('dimension', (1499, 1512), (960, 540, 1500)),
+                        _clip('dimension', (1748, 1766), (960, 540, 1400)), _clip('dimension', (1770, 1816), (960, 540, 1500))]),
+            dict(vo='n04', min_dur=4.6, head="THAT'S WHAT I WAS MISSING.", hl=(0,), head_size=78,
+                 card=("ROOM 15 · WRONG DIMENSION", "THE PATH LINES UP", "THAT'S WHAT I WAS MISSING", MINT),
+                 stamp=("THERE.", MINT, 1.4), punch="THAT'S WHAT I WAS MISSING.",
+                 strip=("ROOM 15 / 15", "IT LINES UP"),
+                 clips=[_clip('dimension', (1870, 1896), (960, 540, 1450)), _clip('dimension', (1902, 1926), (960, 540, 1450)),
+                        _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+            dict(vo='n05', min_dur=4.6, head="WRONG DIMENSION. THINK DIFFERENTLY.", hl=(0, 1), head_size=74,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "THINK DIFFERENTLY", TEAL),
+                 stamp=("THINK.", TEAL, 1.6), punch="THINK DIFFERENTLY.",
+                 strip=("WRONG DIMENSION", "THINK DIFFERENTLY"),
+                 clips=[_clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(1, 'whoosh', 1.2, 0.3), (3, 'chime', 0.5, 0.26), (3, 'fanfare', 1.3, 0.26), (4, 'fanfare', 1.8, 0.3)],
+    ),
 }
 
 STATE = {}
@@ -873,6 +986,50 @@ def doodle_stairs(w=300, h=330):
     return layer
 
 
+def _star(d, cx, cy, r, fill, outline=CREAM, w=6):
+    pts = []
+    for i in range(10):
+        a = -math.pi / 2 + i * math.pi / 5
+        rr = r if i % 2 == 0 else r * 0.45
+        pts.append((cx + math.cos(a) * rr, cy + math.sin(a) * rr))
+    d.polygon(pts, fill=fill)
+    d.line(pts + [pts[0]], fill=outline, width=w)
+
+
+def doodle_worst(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.rounded_rectangle([26, 46, 294, 206], radius=14, fill=(246, 236, 214, 245), outline=CREAM, width=8)
+    for i in range(5):
+        cx = 56 + i * 52
+        if i == 0:
+            _star(d, cx, 112, 24, YELLOW + (255,))
+        else:
+            _star(d, cx, 112, 24, (60, 56, 50, 255))
+            d.line([(cx - 16, 96), (cx + 16, 128)], fill=RED, width=8)
+            d.line([(cx + 16, 96), (cx - 16, 128)], fill=RED, width=8)
+    d.text((160, 176), "ONE STAR", font=font('marker', 40), fill=RED, anchor='mm')
+    d.text((160, 256), "ABSOLUTELY NOT.", font=font('marker', 30), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    d.line([(44, 292), (276, 292)], fill=CREAM, width=6)
+    return layer
+
+
+def doodle_think(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cx, cy, r = 150, 150, 74
+    for ang in range(-150, 151, 30):
+        a = math.radians(ang)
+        d.line([(cx + math.cos(a) * (r + 22), cy - 14 + math.sin(a) * (r + 22)),
+                (cx + math.cos(a) * (r + 44), cy - 14 + math.sin(a) * (r + 44))], fill=CREAM, width=8)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 211, 61, 235), outline=CREAM, width=10)
+    d.line([(cx - 24, cy - 20), (cx - 8, cy + 4), (cx - 26, cy + 26)], fill=INK, width=7)
+    d.line([(cx + 24, cy - 20), (cx + 8, cy + 4), (cx + 26, cy + 26)], fill=INK, width=7)
+    d.rounded_rectangle([cx - 26, cy + r - 6, cx + 26, cy + r + 54], radius=10, fill=(120, 100, 80, 255), outline=CREAM, width=8)
+    d.text((cx, 310), "THINK AGAIN", font=font('marker', 32), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
 def doodle_checklist(w=320, h=330):
     layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -971,6 +1128,10 @@ def build_assets(S):
         A['doodle'] = doodle_gavel()
     elif cfg['doodle'] == 'stairs':
         A['doodle'] = doodle_stairs()
+    elif cfg['doodle'] == 'onestar':
+        A['doodle'] = doodle_worst()
+    elif cfg['doodle'] == 'think':
+        A['doodle'] = doodle_think()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -1095,7 +1256,7 @@ def compose_gameplay(S, A, t):
             rfn(canvas, t)
     elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge'):
+    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge', 'worst'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -1116,7 +1277,7 @@ def compose_gameplay(S, A, t):
         ang = -0.7 if cfg['style'] == 'brain' else 0.7
         panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
         blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
-    if cfg['style'] == 'clock':
+    if cfg['style'] in ('clock', 'worst'):
         C.flicker_tube(canvas, t)
     blit(canvas, A['header'], 0, 0)
 
@@ -1249,7 +1410,7 @@ def build_audio(S, A):
     end_groove = R1_T + 0.15
     style = cfg['style']
 
-    if style in ('brain', 'door', 'ceiling'):
+    if style in ('brain', 'door', 'ceiling', 'think'):
         # 116 BPM puzzle-box synth (same family as Short 03)
         bpm = 116.0
         beat = 60.0 / bpm
@@ -1298,7 +1459,7 @@ def build_audio(S, A):
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (90.0 if style == 'judge' else (84.0 if style == 'mirror' else 76.0)))
+            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (104.0 if style == 'worst' else (90.0 if style == 'judge' else (84.0 if style == 'mirror' else 76.0))))
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)
