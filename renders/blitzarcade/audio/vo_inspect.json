@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "inspect",
+ "lines": [
+  { "id": "i01", "text": "You have FIVE seconds to inspect this guest.", "rate": "+10%" },
+  { "id": "i02", "text": "Look closely. Something is wrong.", "rate": "+10%" },
+  { "id": "i03", "text": "Would you let them stay?", "rate": "+8%" },
+  { "id": "i04", "text": "The Vacancy. Test your instincts.", "rate": "+8%" },
+  { "id": "r1", "text": "Five seconds. Face, clothes, clues. It still was not enough. My instincts can miss. God's wisdom does not.", "rate": "+10%" },
+  { "id": "r2", "text": "Five seconds is not enough. God sees what I miss. He gives wisdom to everyone who asks. Jesus gave his life on the cross and rose again, so I can walk with him.", "rate": "+22%" },
+  { "id": "r3", "text": "Where do you need God's wisdom?", "rate": "+8%" }
+ ]
+}

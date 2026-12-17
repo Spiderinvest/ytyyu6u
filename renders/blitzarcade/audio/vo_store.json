@@ -1,0 +1,53 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "store",
+ "lines": [
+  {
+   "id": "s01",
+   "text": "One store.",
+   "rate": "+6%"
+  },
+  {
+   "id": "s02",
+   "text": "Six nights.",
+   "rate": "+4%"
+  },
+  {
+   "id": "s03",
+   "text": "A hundred little decisions.",
+   "rate": "+12%"
+  },
+  {
+   "id": "s04",
+   "text": "And one mystery you never expected.",
+   "rate": "+12%"
+  },
+  {
+   "id": "s05",
+   "text": "Your choices will shape the story.",
+   "rate": "+12%"
+  },
+  {
+   "id": "s06",
+   "text": "The Last Customer. Your shift begins.",
+   "rate": "+8%"
+  },
+  {
+   "id": "r1",
+   "text": "One store. Six nights. A hundred little decisions. God sees every one. Be faithful in the little things.",
+   "rate": "+10%"
+  },
+  {
+   "id": "r2",
+   "text": "God sees every little choice. Jesus was faithful in all things. He gave his life on the cross and rose again, so my story ends with him.",
+   "rate": "+22%"
+  },
+  {
+   "id": "r3",
+   "text": "Which little choice are you making today?",
+   "rate": "+8%"
+  }
+ ]
+}

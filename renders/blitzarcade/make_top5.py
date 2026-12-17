@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Blitz Arcade Ad Shorts 05-07 from ACEwb's top-5 script pack (20 s scripts, extended with the
-reveal card to ~33 s):
-  clock  THE LAST CUSTOMER  Ad 21 "The Clock Never Moves"
-  brain  WRONG DIMENSION    Ad 11 "This Game Broke My Brain"
-  guest  THE VACANCY        Ad 01 "The Guest You Shouldn't Admit"
+"""Blitz Arcade Ad Shorts 05-09 from ACEwb's top-5 script pack (20 s / 15 s / 25 s scripts, extended
+with the standing reveal card):
+  clock    THE LAST CUSTOMER  Ad 21 "The Clock Never Moves"
+  brain    WRONG DIMENSION    Ad 11 "This Game Broke My Brain"
+  guest    THE VACANCY        Ad 01 "The Guest You Shouldn't Admit"
+  inspect  THE VACANCY        Ad 08 "The 5-Second Inspection"
+  store    THE LAST CUSTOMER  Ad 29 "One Store. Six Nights."
 
 Usage:
   python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
   python3 make_top5.py clock render               -> renders/blitzarcade/clock-never-moves-ad-short.mp4
-  python3 make_top5.py brain render | guest render
+  python3 make_top5.py brain render | guest render | inspect render | store render
 """
 import json
 import math
 import os
+import random
 import sys
 
 import numpy as np
@@ -197,6 +200,116 @@ ADS = {
         ],
         beat_sfx=[(0, 'heartbeat', 0.35, 0.34), (3, 'heartbeat', 0.55, 0.38), (4, 'bell', 1.65, 0.2)],
     ),
+    'inspect': dict(
+        game='THE VACANCY', style='inspect',
+        frames_dir=os.path.join(ROOT, 'capture-vacancy', 'frames'), max_frame=1957,
+        audio_dir=os.path.join(ROOT, 'audio', 'inspect'),
+        out=os.path.join(ROOT, '5-second-inspection-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        hdr_sub='TOP 5 · 04', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='magnifier',
+        countdown=dict(beat=1, count=5, x=884, y=452),
+        verse="“If any of you lacks wisdom,\nyou should ask God, who gives generously\nto all without finding fault,\nand it will be given to you.”",
+        verse_size=40, verse_ls=54, verse_ref='JAMES 1:5',
+        compact="FIVE SECONDS  ·  ONE GUEST  ·  ASK GOD",
+        r1a="FIVE SECONDS. FACE, CLOTHES, CLUES.", r1b="MY INSTINCTS CAN MISS. GOD'S WISDOM DOES NOT.", r1c="WHAT DO YOU TRUST FIRST?",
+        gospel=["Five seconds is not enough.", "God sees what I miss.", "He gives wisdom to everyone who asks.",
+                "Jesus gave his life on the cross", "and rose again, so I can walk with him."],
+        gospel_hl=(0, 2, 4),
+        question="WHERE DO YOU NEED GOD'S WISDOM?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='i01', min_dur=2.8, head="YOU HAVE FIVE SECONDS TO INSPECT THIS GUEST.", hl=(2,), head_size=62,
+                 card=("GUEST 12", "THEO BRANT · THE NIGHT DESK · 6:20 AM", "INSPECT HIM.", RED),
+                 stamp=("5 SEC.", RED, 1.25), punch="FIVE SECONDS. GO.",
+                 strip=("THE VACANCY · GUEST 12", "INSPECT HIM"),
+                 clips=[dict(src=(1898, 1908), crop=(600, 340, 1120), crop2=(592, 332, 980))]),
+            dict(vo='i02', min_dur=5.0, head="LOOK CLOSELY. SOMETHING IS WRONG.", hl=(4,), head_size=72,
+                 card=("THE INSPECTION", "FACE · COAT · HANDS · THE GLASS", "SOMETHING IS WRONG", RED),
+                 stamp=("WRONG.", RED, 2.55), punch="LOOK CLOSELY.",
+                 strip=("INSPECTING GUEST 12", "5 · 4 · 3 · 2 · 1"),
+                 clips=[dict(src=(1900, 1906), crop=(610, 320, 640), crop2=(605, 318, 470)),
+                        dict(src=(1904, 1910), crop=(610, 400, 680), crop2=(606, 396, 520)),
+                        dict(src=(10, 38), crop=(640, 400, 700), crop2=(630, 410, 520)),
+                        dict(src=(1899, 1909), crop=(700, 360, 1100), crop2=(760, 380, 900)),
+                        dict(src=(1912, 1924), crop=(660, 350, 920))]),
+            dict(vo='i03', min_dur=3.45, head="WOULD YOU LET THEM STAY?", hl=(3,), head_size=80,
+                 card=("FREEZE FRAME", "NOT IN THE BOOK · NO REFLECTION", "WOULD YOU LET THEM STAY?", INK),
+                 stamp=("PAUSED.", RED, 0.95), punch="WOULD YOU LET THEM STAY?",
+                 strip=("FREEZE FRAME", "YOUR CALL"),
+                 clips=[dict(src=(1902, 1902), crop=(600, 340, 1000))]),
+            dict(vo='i04', min_dur=4.4, head="THE VACANCY. TEST YOUR INSTINCTS.", hl=(2, 3, 4), head_size=74,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT · ONE ROOM", "TEST YOUR INSTINCTS", TEAL),
+                 stamp=("YOUR CALL.", TEAL, 1.55), punch="TEST YOUR INSTINCTS.",
+                 strip=("THE VACANCY", "TEST YOUR INSTINCTS"),
+                 clips=[dict(src=(1906, 1912), crop=(600, 340, 1000)), dict(src=(1944, 1957), crop=(640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (2, 'heartbeat', 0.4, 0.36), (3, 'bell', 1.6, 0.18)],
+    ),
+    'store': dict(
+        game='THE LAST CUSTOMER', style='store',
+        frames_dir=os.path.join(ROOT, 'capture-customer', 'frames'), max_frame=3153,
+        audio_dir=os.path.join(ROOT, 'audio', 'store'),
+        out=os.path.join(ROOT, 'one-store-six-nights-ad-short.mp4'),
+        bg=C.make_bg_store, bg_rev=C.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(90, 76, 56), footer_bg=(18, 16, 14),
+        footer_link=(190, 170, 140),
+        hdr_sub='TOP 5 · 05', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='checklist',
+        verse="“Whoever can be trusted with very little\ncan also be trusted with much,\nand whoever is dishonest with very little\nwill also be dishonest with much.”",
+        verse_size=38, verse_ls=52, verse_ref='LUKE 16:10',
+        compact="ONE STORE  ·  SIX NIGHTS  ·  LITTLE CHOICES",
+        r1a="ONE STORE. SIX NIGHTS. A HUNDRED LITTLE DECISIONS.", r1b="GOD SEES EVERY ONE. BE FAITHFUL IN THE LITTLE.", r1c="WHAT STORY ARE YOU WRITING?",
+        gospel=["A hundred little choices a day.", "God sees every one of them.", "Jesus was faithful in all things.",
+                "He gave his life on the cross", "and rose again, so my story ends with him."],
+        gospel_hl=(0, 2, 4),
+        question="WHICH LITTLE CHOICE ARE YOU MAKING TODAY?",
+        end_name="THE LAST CUSTOMER", end_name_size=74,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='s01', min_dur=3.6, head="ONE STORE.", hl=(0, 1), head_size=104,
+                 card=("THE LAST CUSTOMER", "LAST MART · ROUTE 9 · NIGHT SHIFT", "ONE STORE.", TEAL),
+                 stamp=("OPEN.", TEAL, 1.35), punch="ONE STORE.",
+                 strip=("THE LAST CUSTOMER", "ONE STORE"),
+                 clips=[dict(src=(2, 22), crop=(960, 520, 1640)), dict(src=(24, 46), crop=(960, 500, 1680))]),
+            dict(vo='s02', min_dur=3.6, head="SIX NIGHTS.", hl=(0, 1), head_size=104,
+                 card=("NIGHTS 1–6", "THE CLOCK · THE TILL · THE RAIN", "SIX NIGHTS.", INK),
+                 stamp=("3:17", RED, 1.35), punch="SIX NIGHTS ON THIS REGISTER.",
+                 strip=("NIGHTS 1–6", "SIX NIGHTS"),
+                 clips=[dict(src=(46, 70), crop=(960, 480, 1640)), dict(src=(132, 160), crop=(960, 500, 1680))]),
+            dict(vo='s03', min_dur=4.2, head="A HUNDRED LITTLE DECISIONS.", hl=(2,), head_size=70,
+                 card=("THE CUSTOMERS", "PELL · DIB · MARLA", "EVERY CHOICE COUNTS", RED),
+                 stamp=("CHOOSE.", TEAL, 2.0), punch="A HUNDRED LITTLE DECISIONS.",
+                 strip=("PELL · DIB · MARLA", "100 DECISIONS"),
+                 clips=[dict(src=(362, 396), crop=(960, 540, 1680)), dict(src=(506, 530), crop=(960, 540, 1680)),
+                        dict(src=(140, 158), crop=(960, 540, 1680))]),
+            dict(vo='s04', min_dur=4.9, head="AND ONE MYSTERY YOU NEVER EXPECTED.", hl=(2,), head_size=66,
+                 card=("THE MYSTERY", "3:17 AM · JUNE ALVI · THE GLASS", "YOU NEVER EXPECTED", RED),
+                 stamp=("3:17", RED, 2.35), punch="ONE MYSTERY YOU NEVER EXPECTED.",
+                 strip=("3:17 AM · THE GLASS", "ONE MYSTERY"),
+                 clips=[dict(src=(643, 656), crop=(640, 690, 1560)), dict(src=(2748, 2768), crop=(1120, 470, 1500)),
+                        dict(src=(2755, 2772), crop=(780, 500, 1560))]),
+            dict(vo='s05', min_dur=3.6, head="YOUR CHOICES WILL SHAPE THE STORY.", hl=(1,), head_size=72,
+                 card=("YOUR CHOICES", "OPEN · STAY · TELL THE TRUTH", "SHAPE THE STORY", INK),
+                 stamp=("YOURS.", TEAL, 1.75), punch="YOUR CHOICES SHAPE THE STORY.",
+                 strip=("OPEN · STAY · TRUTH", "SHAPE THE STORY"),
+                 clips=[dict(src=(384, 416), crop=(960, 540, 1680)), dict(src=(584, 600), crop=(740, 630, 1560)),
+                        dict(src=(2776, 2794), crop=(700, 640, 1560))]),
+            dict(vo='s06', min_dur=4.4, head="THE LAST CUSTOMER. YOUR SHIFT BEGINS.", hl=(3, 4), head_size=68,
+                 card=("THE LAST CUSTOMER", "ONE STORE · SIX NIGHTS · THREE ENDINGS", "YOUR SHIFT BEGINS", TEAL),
+                 stamp=("SHIFT.", TEAL, 1.55), punch="YOUR SHIFT BEGINS.",
+                 strip=("THE LAST CUSTOMER", "YOUR SHIFT BEGINS"),
+                 clips=[dict(src=(2818, 2840), crop=(960, 540, 1680)), dict(src=(3086, 3125), crop=(960, 540, 1500))]),
+        ],
+        beat_sfx=[(3, 'heartbeat', 2.7, 0.34), (4, 'whoosh', 0.8, 0.28), (5, 'bell', 1.6, 0.18)],
+    ),
 }
 
 STATE = {}
@@ -257,6 +370,54 @@ def doodle_clock(w=300, h=330):
     d.ellipse([cx - 9, cy - 9, cx + 9, cy + 9], fill=RED)
     f = font('marker', 52)
     d.text((cx, 286), "3:17", font=f, fill=YELLOW, anchor='mm')
+    return layer
+
+
+def countdown_badge(num, color, seed=0, angle=0.0, size=176):
+    pad = 24
+    lay = Image.new('RGBA', (size + pad * 2, size + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    cx = cy = size / 2 + pad
+    r = size / 2 - 6
+    rng = random.Random(seed)
+    pts = []
+    for i in range(40):
+        a = 2 * math.pi * i / 40
+        rr = r + rng.uniform(-5, 5)
+        pts.append((cx + math.cos(a) * rr, cy + math.sin(a) * rr))
+    d.polygon(pts, fill=color + (242,))
+    d.line(pts + [pts[0]], fill=CREAM + (255,), width=7)
+    d.text((cx, cy + 8), num, font=font('anton', int(size * 0.74)), fill=CREAM + (255,), anchor='mm')
+    if angle:
+        lay = lay.rotate(angle, resample=Image.BICUBIC, expand=True)
+    return lay
+
+
+def doodle_magnifier(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cx, cy, r = 122, 136, 92
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=CREAM, width=12)
+    d.ellipse([cx - r + 20, cy - r + 20, cx + r - 20, cy + r - 20], outline=(120, 100, 80), width=4)
+    d.arc([cx - r + 34, cy - r + 34, cx + r - 34, cy + r - 34], 200, 265, fill=CREAM, width=8)
+    d.line([(cx + 66, cy + 66), (cx + 152, cy + 152)], fill=TEAL, width=24)
+    d.line([(cx + 70, cy + 60), (cx + 158, cy + 148)], fill=CREAM, width=5)
+    d.text((cx, cy + 4), "?", font=font('marker', 116), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
+def doodle_checklist(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    x0, y0, x1, y1 = 62, 32, 260, 288
+    d.rounded_rectangle([x0, y0, x1, y1], radius=12, fill=(246, 236, 214, 240), outline=CREAM, width=8)
+    for i in range(4):
+        yy = y0 + 38 + i * 54
+        d.rectangle([x0 + 20, yy, x0 + 50, yy + 30], outline=INK, width=6)
+        d.line([(x0 + 72, yy + 15), (x1 - 20, yy + 15)], fill=INK, width=7)
+        if i < 3:
+            d.line([(x0 + 24, yy + 16), (x0 + 34, yy + 28), (x0 + 52, yy + 1)], fill=RED, width=8)
+    d.text((272, 306), "100", font=font('marker', 44), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
     return layer
 
 
@@ -326,6 +487,10 @@ def build_assets(S):
         A['doodle'] = doodle_clock()
     elif cfg['doodle'] == 'eye':
         A['doodle'] = D.doodle_eye(210, MINT)
+    elif cfg['doodle'] == 'magnifier':
+        A['doodle'] = doodle_magnifier()
+    elif cfg['doodle'] == 'checklist':
+        A['doodle'] = doodle_checklist()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -380,6 +545,11 @@ def build_assets(S):
     d.text((ec.width / 2, ep + 222), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 34), fill=CREAM, anchor='mm')
     A['end_card'] = ec
     A['end_pos'] = (540 - ec.width / 2, 1556 - ep)
+
+    if cfg.get('countdown'):
+        cd = cfg['countdown']
+        A['count_badges'] = [countdown_badge(str(cd['count'] - k), RED, seed=910 + k, angle=(-6 if k % 2 else 5))
+                             for k in range(cd['count'])]
     return A
 
 
@@ -419,11 +589,10 @@ def compose_gameplay(S, A, t):
     cfg, BEATS = S['cfg'], S['BEATS']
     b = current_beat(S, t)
     canvas = A['bg'].copy()
-    if cfg['style'] in ('clock', 'guest'):
+    if cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    else:
-        # slow drifting scan-line haze on the drafting grid
-        pass
+    elif cfg['style'] == 'inspect':
+        V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
     if b['stamp_layer'] is not None:
@@ -442,6 +611,15 @@ def compose_gameplay(S, A, t):
     if cfg['style'] == 'clock':
         C.flicker_tube(canvas, t)
     blit(canvas, A['header'], 0, 0)
+
+    # countdown badge (inspect): 5 4 3 2 1 across the close-up beat
+    if cfg.get('countdown') and b is BEATS[cfg['countdown']['beat']]:
+        cd = cfg['countdown']
+        cstep = b['dur'] / cd['count']
+        ck = min(cd['count'] - 1, max(0, int(lt / cstep)))
+        cfrac = (lt - ck * cstep) / cstep
+        csc = 1.0 + 0.22 * max(0.0, 1 - cfrac * 7)
+        blit_scaled(canvas, A['count_badges'][ck], cd['x'] + shake_x, cd['y'] + shake_y, scale=csc, alpha=1.0)
 
     # headline
     if b is BEATS[0]:
@@ -605,13 +783,15 @@ def build_audio(S, A):
                 s = osc(midi(m + 12), 0.7, 'soft') * adsr(int(0.7 * SR), 0.005, 0.15, 0.2, 0.3)
                 mus.add(s, t_bar, 0.075, (m - 63) / 40.0)
     else:
-        # rainy noir bed: clock = 80 BPM Dm/Bb/Gm/A (Short 04 family), guest = 76 BPM Am/F/Dm/E (Short 02 family)
-        if style == 'clock':
+        # rainy noir bed: clock/store = 80 BPM Dm/Bb/Gm/A (Short 04 family), guest = 76 BPM Am/F/Dm/E (Short 02 family),
+        # inspect = 96 BPM ticking countdown bed
+        if style in ('clock', 'store'):
             bpm, prog, high = 80.0, [(38, [50, 53, 57, 60]), (46, [53, 58, 62, 65]), (43, [55, 58, 62, 65]), (45, [57, 61, 64, 67])], [74, 70, 73, 69]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm, prog, high = 76.0, [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
+            bpm = 96.0 if style == 'inspect' else 76.0
+            prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)
         beat = 60.0 / bpm
@@ -695,13 +875,21 @@ def build_audio(S, A):
         if kind == 'heartbeat':
             sfx.add(sfx_heartbeat(), tb, gain, 0.0)
         elif kind == 'bell':
-            sfx.add(sfx_bell(659.3 if style == 'guest' else 880.0, 1.0), tb, gain, 0.0)
+            sfx.add(sfx_bell(659.3 if style in ('guest', 'inspect') else 880.0, 1.0), tb, gain, 0.0)
         elif kind == 'whoosh':
             sfx.add(sfx_whoosh(0.4, int(tb * 10) % 99), tb, gain, 0.0)
         elif kind == 'fanfare':
             sfx.add(sfx_fanfare(), tb, gain, 0.0)
         elif kind == 'chime':
             sfx.add(sfx_chime(1318.5, 1.4), tb, gain, 0.0)
+    if cfg.get('countdown'):
+        cd = cfg['countdown']
+        cb = BEATS[cd['beat']]
+        cstep = cb['dur'] / cd['count']
+        for k in range(cd['count']):
+            tk = cb['t0'] + k * cstep
+            sfx.add(sfx_click(20 + k), tk, 0.40, -0.18 if k % 2 else 0.18)
+            sfx.add(sfx_pop(460 + 50 * k), tk, 0.24, 0.2 if k % 2 else -0.2)
     for (t, f0) in [(R1_T, 1046.5), (R2_T, 1318.5), (R3_T, 1568.0)]:
         sfx.add(sfx_chime(f0, 1.2), t, 0.16, 0.0)
         whoosh(t, 0.15)

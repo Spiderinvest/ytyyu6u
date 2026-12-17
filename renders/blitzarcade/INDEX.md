@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–07
+# Blitz Arcade — Ad Shorts 01–09
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All four are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~9–11 seconds.
+All nine are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,20 @@ All four are entertainment first, ad second: a real winning run from the live ga
 | Length | 31.94 s (958 frames) | 31.80 s (954 frames) | 32.61 s (978 frames) |
 | File size | 27.83 MB | 27.73 MB | 28.55 MB |
 | Verse | 2 Peter 3:8 | Isaiah 55:8-9 | 1 Samuel 16:7 |
+
+### Shorts 08–09 — next scripts from the same pack
+
+| | Short 08 | Short 09 |
+| --- | --- | --- |
+| Game | **THE VACANCY** | **THE LAST CUSTOMER** |
+| Script | Ad 08 “The 5-Second Inspection” (15 s) | Ad 29 “One Store. Six Nights.” (25 s) |
+| Title | **The 5-Second Inspection** | **One Store. Six Nights.** |
+| Final MP4 | `renders/blitzarcade/5-second-inspection-ad-short.mp4` | `renders/blitzarcade/one-store-six-nights-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/5-second-inspection-thumbnail.png` | `renders/blitzarcade/one-store-six-nights-thumbnail.png` |
+| Title + description | `renders/blitzarcade/5-second-inspection-description.md` | `renders/blitzarcade/one-store-six-nights-description.md` |
+| Length | 33.93 s (1018 frames) | 40.60 s (1218 frames) |
+| File size | 29.51 MB | 35.43 MB |
+| Verse | James 1:5 | Luke 16:10 |
 
 ---
 
@@ -164,6 +178,44 @@ All four are entertainment first, ad second: a real winning run from the live ga
 
 ---
 
+## Short 08 — THE VACANCY: "The 5-Second Inspection" (Ad 08)
+
+**Hook (first second):** "You have FIVE seconds to inspect this guest." Guest 12, Theo Brant, at the night desk with the game's own card: "THEO BRANT / asks for ROOM 7 · TWO NIGHTS".
+
+**Story (real gameplay, from the 12/12 winning night, live page):** "Look closely. Something is wrong." Five one-second close-ups with a hand-made countdown badge (5 · 4 · 3 · 2 · 1) and fast ticking: his face, his coat, the register page "Names that did not check out", the desk, the empty desk after the call. Freeze frame: "Would you let them stay?" The still frame holds under a "PAUSED." stamp while the card reads "NOT IN THE BOOK · NO REFLECTION". "The Vacancy. Test your instincts." The empty desk and the game's ending card: "The night passes." 4200, 12 / 12.
+
+**Hidden beat (planted, not explained):** five seconds of looking at the outside (face, coat, the glass) and "Test your instincts." The reveal says it: "Five seconds. Face, clothes, clues. My instincts can miss. God's wisdom does not."
+
+**Reveal (15.65–33.93 s):**
+- **Five seconds. Face, clothes, clues. My instincts can miss. God's wisdom does not.**
+- Verse: **James 1:5** — *"If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you."*
+- Gospel: "Five seconds is not enough. God sees what I miss. He gives wisdom to everyone who asks. Jesus gave his life on the cross and rose again, so I can walk with him."
+- Question: **"Where do you need God's wisdom?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/**
+
+**Script + capture:** four VO lines from Ad 08 as written (`audio/vo_inspect.json`, voice `en-US-AndrewNeural`, same as Short 02), story 15.6 s (beat 2 is a real 5.0 s countdown), then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source).
+
+---
+
+## Short 09 — THE LAST CUSTOMER: "One Store. Six Nights." (Ad 29)
+
+**Hook (first second):** "One store." The CLOCK IN title card, then Last Mart at 2:40 AM.
+
+**Story (real gameplay, from the six-night winning run, live page):** "Six nights." The clock dialog ("The clock above the shelves says 3:17. It has said 3:17 all week.") and Pell at the register. "A hundred little decisions." Dib's forty cents, Marla's coffee and mints, Pell's order. "And one mystery you never expected." The radio report (June Alvi, hit at the reservoir bend), the clock, and "A woman is standing at the glass. She is not knocking." "Your choices will shape the story." Marla's door question ("It's open."), the unlock prompt, and the ending card: "THE LIGHT ON". "The Last Customer. Your shift begins."
+
+**Hidden beat (planted, not explained):** "A hundred little decisions" and "Your choices will shape the story" (give the soda, keep the door open, tell the truth, keep the light on). The reveal says it: "One store. Six nights. A hundred little decisions. God sees every one. Be faithful in the little things."
+
+**Reveal (24.30–40.60 s):**
+- **One store. Six nights. A hundred little decisions. God sees every one. Be faithful in the little things.**
+- Verse: **Luke 16:10** — *"Whoever can be trusted with very little can also be trusted with much, and whoever is dishonest with very little will also be dishonest with much."*
+- Gospel: "A hundred little choices a day. God sees every one of them. Jesus was faithful in all things. He gave his life on the cross and rose again, so my story ends with him."
+- Question: **"Which little choice are you making today?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/**
+
+**Script + capture:** six VO lines from Ad 29 as written (`audio/vo_store.json`, voice `en-US-AndrewNeural`, same as Shorts 04 and 05), story 24.3 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -188,6 +240,17 @@ All four are entertainment first, ad second: a real winning run from the live ga
 | Unique frames per 30-frame scene block | 31 full blocks, min 30, max 30; last partial 28 / 28 | 31 full blocks, min 30, max 30; last partial 24 / 24 | 32 full blocks, min 30, max 30; last partial 18 / 18 |
 | Audio level (`volumedetect`) | mean -15.1 dB, max -0.6 dB | mean -14.8 dB, max -0.6 dB | mean -16.2 dB, max -0.6 dB |
 
+| Check | Short 08 INSPECTION | Short 09 ONE STORE |
+| --- | --- | --- |
+| Container | 33.93 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.3 Mb/s | 40.60 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.3 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 29.51 MB (under 50 MB) | 35.43 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1018 / 1018 | 1218 / 1218 |
+| Unique frames per 30-frame scene block | 33 full blocks, min 30, max 30; last partial 28 / 28 | 40 full blocks, min 30, max 30; last partial 18 / 18 |
+| Audio level (`volumedetect`) | mean -16.3 dB, max -0.6 dB | mean -16.0 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
@@ -195,10 +258,10 @@ Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/
 ## How it is built (this chat's own pipeline, no renderer site)
 
 1. **Capture** — `capture/scrap_capture.mjs`, `capture/vacancy_capture.mjs`, `capture/wd_capture.mjs`, `capture/lc_capture.mjs`: Puppeteer + headless Chrome on the live Arcade Vault game pages. Fixed-step RAF, full-page JPEG screenshots at 30 fps. Fonts are installed from `fonts/` with `fontconfig-fonts.conf` so the canvas/DOM text renders in headless Chrome.
-2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
-3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–07: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
+2. **Narration** — `tts.py` + `audio/vo_scrap.json`, `audio/vo_vacancy.json`, `audio/vo_dimension.json`, `audio/vo_customer.json`, `audio/vo_clock.json`, `audio/vo_brain.json`, `audio/vo_guest.json`, `audio/vo_inspect.json`, `audio/vo_store.json`: Microsoft Edge neural voices (`en-US-BrianNeural` for SCRAP and WRONG DIMENSION, `en-US-AndrewNeural` for THE VACANCY and THE LAST CUSTOMER), trimmed to 48 kHz mono WAV; `durations.json` drives the timeline.
+3. **Picture** — `make_scrap.py`, `make_vacancy.py`, `make_dimension.py`, `make_customer.py`, `make_top5.py` (Shorts 05–09: shared builder, reuses the four backgrounds/doodles from the earlier builders) + `shorts_lib.py`: Python/Pillow hand-made compositing (kraft cardboard / dark hotel / indigo drafting grid / rainy store window, torn paper, masking tape, marker highlights, rubber stamps, doodles, taped gameplay panels, old-film grain + 2 px gate weave), piped as raw frames to ffmpeg-static (libx264 CRF 22, maxrate 7M, AAC 192k).
 4. **Sound** — procedural music and SFX synthesised in numpy inside the same scripts (junk groove / noir ticking bed / 116 BPM puzzle-box synth / 80 BPM rain-and-clock noir, plus phone rings, bells, cash, trombone, fanfare, heartbeats, reveal chimes), VO placed on the beat, music ducked under VO, soft-clipped master.
-5. **Thumbnails** — `make_thumbs.py` builds all seven 1280x720 PNGs from the captured frames and the same hand-made layers.
+5. **Thumbnails** — `make_thumbs.py` builds all nine 1280x720 PNGs from the captured frames and the same hand-made layers.
 6. **Checks** — `checks.sh` + `blocks.awk`.
 
 Rebuild:
@@ -214,6 +277,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_clock.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_brain.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_guest.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_inspect.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_store.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -222,6 +287,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_customer.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py clock render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py brain render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py guest render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py inspect render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py store render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -239,3 +306,4 @@ bash renders/blitzarcade/checks.sh
 - **Fonts** are open-licence TTFs downloaded into `renders/blitzarcade/fonts/` (Anton, Archivo Black, Bangers, Caveat, Inter, Lora, Montserrat Bold, Nunito, Oswald, Patrick Hand, Permanent Marker, Special Elite).
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
+- **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
