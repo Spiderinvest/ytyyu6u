@@ -1,8 +1,8 @@
 {
-  "title": "I Beat a Game With My Last Two Coins",
+  "title": "I Saved 100 Loads of Scrap. I Never Got to Spend It.",
   "aspect": "9:16",
   "render_profile": "retro",
-  "seed": 743,
+  "seed": 767,
   "mood": "playful",
   "root": "D",
   "music_gain": 0.46,
@@ -15,11 +15,11 @@
   "shots": [
     {
       "id": "hook",
-      "scene": "arcade_cabinet",
-      "title": "MY LAST TWO COINS",
+      "scene": "yard_load",
+      "title": "I SAVED 100 LOADS",
       "lines": [
-        "I beat a game with my last two coins.",
-        "Two coins. One game. No continues."
+        "I saved one hundred loads of scrap.",
+        "I never got to spend a single coin."
       ],
       "min_s": 4.4,
       "ambience": "room",
@@ -33,11 +33,11 @@
       ]
     },
     {
-      "id": "coins",
-      "scene": "coin_slot",
+      "id": "play",
+      "scene": "bin_buy",
       "lines": [
-        "Two coins left in my pocket. One cabinet in the corner.",
-        "I dropped them both in."
+        "The game is Scrap King. Every load pays you.",
+        "First thing I did was buy a bigger bin."
       ],
       "ambience": "room",
       "amb_gain": 0.2,
@@ -55,33 +55,11 @@
       ]
     },
     {
-      "id": "yard",
-      "scene": "scrap_yard",
-      "lines": [
-        "The game is Scrap King. You run a scrap yard.",
-        "Join two parts, feed the grinder, pay off the truck."
-      ],
-      "ambience": "room",
-      "amb_gain": 0.2,
-      "music": {
-        "mood": "playful",
-        "root": "D",
-        "gain": 0.44
-      },
-      "sfx": [
-        {
-          "name": "sparkle",
-          "at": 0.5,
-          "gain": 0.3
-        }
-      ]
-    },
-    {
-      "id": "load1",
+      "id": "grind",
       "scene": "grinder",
       "lines": [
-        "Motor plus belt makes ninety bucks.",
-        "Load one paid. The truck rolls in."
+        "Join two parts. Feed the grinder. Take the cash.",
+        "Load one paid. I did not spend it."
       ],
       "ambience": "room",
       "amb_gain": 0.2,
@@ -93,17 +71,32 @@
       "sfx": [
         {
           "name": "impact",
-          "on": "ninety",
+          "on": "paid",
           "gain": 0.3
         }
       ]
     },
     {
-      "id": "combo",
+      "id": "more",
+      "scene": "bigger_bins",
+      "lines": [
+        "Then a bigger truck pulled up. So I bought a bigger bin.",
+        "Then two more bins. Then a vault."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.44
+      }
+    },
+    {
+      "id": "score",
       "scene": "combo",
       "lines": [
-        "Then it gets fast. Fan, stove, clock, furnace.",
-        "Every load pays more than the last."
+        "One hundred loads. Every load paid more than the last.",
+        "My vault was full. My pockets were empty."
       ],
       "ambience": "room",
       "amb_gain": 0.2,
@@ -121,11 +114,26 @@
       ]
     },
     {
-      "id": "lastload",
+      "id": "later",
       "scene": "last_load",
       "lines": [
-        "Five loads. One last truck.",
-        "I paid it off with zero coins left."
+        "I kept saying I would spend it later.",
+        "So I locked my best scrap in the vault."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "endgame",
+      "scene": "endgame",
+      "lines": [
+        "Then the timer hit zero. Game over.",
+        "The vault stayed shut. I never spent a coin."
       ],
       "ambience": "room",
       "amb_gain": 0.2,
@@ -137,47 +145,32 @@
       "sfx": [
         {
           "name": "impact",
-          "on": "Five",
-          "gain": 0.32
+          "on": "zero",
+          "gain": 0.34
         }
       ]
     },
     {
-      "id": "win",
-      "scene": "win_screen",
+      "id": "play2",
+      "scene": "arcade_row",
       "lines": [
-        "I beat Scrap King on my last two coins.",
-        "Best two coins I ever spent."
+        "Play Scrap King free at Arcade Vault.",
+        "But spend your coins. You do not get a later."
       ],
       "ambience": "room",
       "amb_gain": 0.2,
       "music": {
-        "mood": "wonder",
+        "mood": "heroic",
         "root": "D",
-        "gain": 0.44
+        "gain": 0.42
       },
       "sfx": [
         {
           "name": "sparkle",
-          "at": 0.3,
-          "gain": 0.32
+          "at": 0.4,
+          "gain": 0.3
         }
       ]
-    },
-    {
-      "id": "play",
-      "scene": "arcade_row",
-      "lines": [
-        "It is free to play right now at Arcade Vault.",
-        "Scrap King. Bring your own two coins."
-      ],
-      "ambience": "room",
-      "amb_gain": 0.2,
-      "music": {
-        "mood": "playful",
-        "root": "D",
-        "gain": 0.42
-      }
     },
     {
       "id": "reveal",

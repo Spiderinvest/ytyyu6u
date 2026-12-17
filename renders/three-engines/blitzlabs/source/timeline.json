@@ -1,18 +1,18 @@
 {
- "slug": "pick-one",
+ "slug": "one-click",
  "fps": 30,
  "width": 270,
  "height": 480,
  "scale": 4,
  "render_profile": "retro",
  "pixelated": true,
- "frames": 1372,
- "seconds": 45.73,
+ "frames": 1250,
+ "seconds": 41.67,
  "caption_style": "phrase",
  "shots": [
   {
    "id": "hook",
-   "scene": "lab_bench",
+   "scene": "lab_button",
    "from": 0,
    "to": 132,
    "params": {}
@@ -21,160 +21,141 @@
    "id": "tool",
    "scene": "tool_showcase",
    "from": 132,
-   "to": 318,
+   "to": 333,
    "params": {}
   },
   {
-   "id": "style",
-   "scene": "style_choice",
-   "from": 318,
-   "to": 444,
-   "params": {}
-  },
-  {
-   "id": "sound",
-   "scene": "sound_choice",
-   "from": 444,
-   "to": 576,
+   "id": "generating",
+   "scene": "generating",
+   "from": 333,
+   "to": 480,
    "params": {}
   },
   {
    "id": "build",
    "scene": "build_level",
-   "from": 576,
-   "to": 715,
+   "from": 480,
+   "to": 619,
    "params": {}
   },
   {
-   "id": "upgrade",
-   "scene": "upgrade",
-   "from": 715,
-   "to": 842,
+   "id": "ask",
+   "scene": "ask",
+   "from": 619,
+   "to": 742,
    "params": {}
   },
   {
-   "id": "unlock",
-   "scene": "unlock",
-   "from": 842,
-   "to": 1017,
+   "id": "fineprint",
+   "scene": "fineprint",
+   "from": 742,
+   "to": 923,
    "params": {}
   },
   {
    "id": "money",
    "scene": "timer_end",
-   "from": 1017,
-   "to": 1180,
+   "from": 923,
+   "to": 1058,
    "params": {}
   },
   {
    "id": "reveal",
    "scene": "reveal",
-   "from": 1180,
-   "to": 1372,
+   "from": 1058,
+   "to": 1250,
    "params": {}
   }
  ],
  "captions": [
   {
    "from": 5,
-   "to": 58,
-   "text": "One free tool. Five minutes.",
+   "to": 65,
+   "text": "One button. No coding. Whole game.",
    "kind": "phrase"
   },
   {
-   "from": 58,
-   "to": 97,
-   "text": "You can only pick one.",
+   "from": 65,
+   "to": 121,
+   "text": "Can you get a whole game in one click?",
    "kind": "phrase"
   },
   {
    "from": 0,
    "to": 132,
-   "text": "CAN YOU PICK JUST ONE?",
+   "text": "ONE CLICK. WHOLE GAME.",
    "kind": "title"
   },
   {
    "from": 137,
-   "to": 227,
-   "text": "It is called BlockForge. Free. No card. No trial.",
+   "to": 240,
+   "text": "It is called OneClick Quest. Free. No card. No login.",
    "kind": "phrase"
   },
   {
-   "from": 227,
-   "to": 313,
-   "text": "It gives you blocks, levels, sounds, and a publish button.",
+   "from": 240,
+   "to": 328,
+   "text": "Type one sentence. Click once. Wait five seconds.",
    "kind": "phrase"
   },
   {
-   "from": 323,
-   "to": 369,
-   "text": "Step one: pick a style.",
+   "from": 338,
+   "to": 407,
+   "text": "It made a title screen. Then a whole level.",
    "kind": "phrase"
   },
   {
-   "from": 369,
-   "to": 440,
-   "text": "Cute? Retro? Neon? You can only pick one.",
+   "from": 407,
+   "to": 475,
+   "text": "Blocks, coins, traps, music. All of it.",
    "kind": "phrase"
   },
   {
-   "from": 449,
-   "to": 499,
-   "text": "Step two: pick a sound pack.",
+   "from": 485,
+   "to": 569,
+   "text": "Five minutes in, I had a game people wanted to play.",
    "kind": "phrase"
   },
   {
-   "from": 499,
-   "to": 571,
-   "text": "Eight packs. Each one sounds better than the last.",
+   "from": 569,
+   "to": 614,
+   "text": "I did not build any of it.",
    "kind": "phrase"
   },
   {
-   "from": 581,
-   "to": 626,
-   "text": "Step three: build a level.",
+   "from": 624,
+   "to": 700,
+   "text": "Then I hit publish. It asked one question.",
    "kind": "phrase"
   },
   {
-   "from": 626,
-   "to": 710,
-   "text": "Five minutes in, it already looks like a real game.",
+   "from": 700,
+   "to": 738,
+   "text": "Who gets the credit?",
    "kind": "phrase"
   },
   {
-   "from": 720,
-   "to": 776,
-   "text": "Then the tool asked for one more thing.",
+   "from": 747,
+   "to": 859,
+   "text": "The free plan puts one screen on every level: Made by OneClick.",
    "kind": "phrase"
   },
   {
-   "from": 776,
-   "to": 838,
-   "text": "Publish. Share. Upgrade. Pick a plan.",
+   "from": 859,
+   "to": 918,
+   "text": "And one button: I bow to OneClick.",
    "kind": "phrase"
   },
   {
-   "from": 847,
-   "to": 932,
-   "text": "The free plan was fine, until I wanted the good stuff.",
+   "from": 928,
+   "to": 999,
+   "text": "The game was not mine. I just clicked once.",
    "kind": "phrase"
   },
   {
-   "from": 932,
-   "to": 1012,
-   "text": "Every click unlocked something else I did not have.",
-   "kind": "phrase"
-  },
-  {
-   "from": 1022,
-   "to": 1105,
-   "text": "I spent five minutes building, then two hours picking.",
-   "kind": "phrase"
-  },
-  {
-   "from": 1105,
-   "to": 1175,
-   "text": "The tool was free. It wanted everything else.",
+   "from": 999,
+   "to": 1054,
+   "text": "The game was free. It wanted me.",
    "kind": "phrase"
   }
  ]

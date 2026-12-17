@@ -1,13 +1,13 @@
-// Scenes for "My Boss Forgave My $10,000 Debt. Then I Got My Friend Fired Over $20." — office moral story.
-const ME = { skin: '#e0b088', hair: '#3a2a1a', jacket: '#3b5a7a', shirt: '#d8d2c0', pants: '#2f3742', shoes: '#1c1a18' };
-const BOSS = { skin: '#d9a982', hair: '#8a8a8a', jacket: '#3a3d44', shirt: '#e8e4da', pants: '#2a2c32', shoes: '#1a1816' };
-const DAN = { skin: '#c9926a', hair: '#2a1c12', jacket: '#7a5a3a', shirt: '#cfc6b0', pants: '#4a4438', shoes: '#2a2420' };
+// Scenes for "I Worked 12 Hours in the Sun. He Worked 1. We Got Paid the Same." — vineyard moral story.
+const ME = { skin: '#d7a67a', hair: '#2c1d12', jacket: '#8a5a3a', shirt: '#cfc2a4', pants: '#5a4a38', shoes: '#32261c' };
+const BOSS = { skin: '#d9aa80', hair: '#b8b2a2', jacket: '#3a4a6a', shirt: '#e8e2d0', pants: '#2e3646', shoes: '#1e1a16' };
+const GUY = { skin: '#c9946c', hair: '#1e1610', jacket: '#5a6a5a', shirt: '#a8b29a', pants: '#4a4a40', shoes: '#2a2420' };
+const WORKERS = [
+  { skin: '#d7a67a', hair: '#3a2a1a', jacket: '#7a5a8a', shirt: '#c8bca8', pants: '#4a4050', shoes: '#2e2630' },
+  { skin: '#c08660', hair: '#1a120c', jacket: '#6a7a8a', shirt: '#b8c0c8', pants: '#3a4650', shoes: '#242c34' },
+  { skin: '#d9aa80', hair: '#4a3a2a', jacket: '#a08a5a', shirt: '#d8ccb0', pants: '#5a5040', shoes: '#30281e' },
+];
 
-function office(ctx, { w = 12, d = 12, h = 3.1, lights = 2, power = 10, lightColor = '#fff3d8', floor, carpet } = {}) {
-  const loc = ctx.LOC.room({ w, d, h, lights, lightPower: power, lightColor, floor });
-  ctx.post.bloom = 0.16;
-  return loc;
-}
 function textPlane(ctx, text, { w = 900, h = 104, bg = '#0a0c12', fg = '#f3efe6', font = 'bold 60px sans-serif', pw = 5.4, ph = 0.62 } = {}) {
   const { THREE, tex, add } = ctx;
   const t = tex.label(text, { w, h, bg, fg, font });
@@ -15,146 +15,209 @@ function textPlane(ctx, text, { w = 900, h = 104, bg = '#0a0c12', fg = '#f3efe6'
   add(mesh);
   return mesh;
 }
-function deskSet(ctx, z = -0.6) {
-  const { add, P } = ctx;
-  const desk = add(P.desk({ c: '#7a5c3e', w: 2.0 })); desk.position.set(0, 0, z);
-  const chairB = add(P.chair({ c: '#2b3440' })); chairB.position.set(0, 0, z - 0.85); chairB.rotation.y = 0;
-  const chairF = add(P.chair({ c: '#3a3a40' })); chairF.position.set(0.2, 0, z + 2.0); chairF.rotation.y = Math.PI + 0.15;
-  return { desk, z };
+
+function farm(ctx, { light = 'day', hilly = 2 } = {}) {
+  const { LOC, P, add, r, G, mat } = ctx;
+  const loc = LOC.plains({ light, hilly });
+  // dirt yard strip near the camera
+  const yard = add(G.box(9, 0.08, 5.2, mat('#a58a5e', { rough: 0.95 }), [0, 0.05, 1.4]));
+  // distant trees
+  for (let i = 0; i < 7; i++) {
+    const a = r() * 6.28, d = r.range(18, 40), x = Math.cos(a) * d, z = -Math.abs(Math.sin(a) * d) - 8;
+    const tr = add(P.tree({ kind: 'oak', h: r.range(4.5, 7) })); tr.position.set(x, loc.height(x, z) - 0.1, z);
+  }
+  return loc;
 }
-function plant(ctx, x, z) {
-  const { add, P } = ctx;
-  const b = add(P.bush({ s: 1.1, leaf: ['#2c5a30', '#3f7a3c', '#264c2a'] })); b.position.set(x, 0.35, z);
-  add(ctx.G.cyl(0.26, 0.2, 0.5, ctx.mat('#8a6a4a'), [x, 0.25, z], 10));
-  return b;
+
+// a row of grape vines across the back
+function vines(ctx, z = -2.2, x0 = -3.6, x1 = 3.6, n = 7) {
+  const { add, G, mat, r } = ctx;
+  const wood = mat('#6a4a2a', { rough: 0.85 }), leaf = mat('#3e6a2c', { rough: 0.9 }), grape = mat('#6a2f7a', { rough: 0.5, emit: 0.05 });
+  for (let i = 0; i < n; i++) {
+    const x = x0 + (i * (x1 - x0)) / (n - 1);
+    add(G.cyl(0.05, 0.06, 1.75, wood, [x, 0.87, z], 6));
+    add(G.box(0.78, 0.62, 0.42, leaf, [x + 0.3, 1.5, z]));
+    add(G.box(0.5, 0.34, 0.36, leaf, [x - 0.2, 1.28, z + 0.05]));
+    if (i < n - 1) add(G.box(0.95, 0.07, 0.07, wood, [x + 0.62, 1.78, z]));
+    for (let k = 0; k < 4; k++) add(G.ball(0.075, grape, [x + 0.22 + (k % 2) * 0.1, 1.14 - Math.floor(k / 2) * 0.12 - (i % 2) * 0.05, z + 0.22], 8));
+  }
 }
+
+function tablePay(ctx, x = 0, z = 0.6) {
+  const { add, P, G, mat } = ctx;
+  const t = add(P.desk({ c: '#8a6a42', w: 2.2 })); t.position.set(x, 0, z);
+  // coin stacks on the table
+  const coins = [];
+  for (let s = 0; s < 2; s++) {
+    const bx = x - 0.55 + s * 0.55;
+    for (let k = 0; k < 4; k++) coins.push(add(G.cyl(0.075, 0.075, 0.035, mat('#ffd23f', { metal: 0.85, rough: 0.25, emit: 0.3 }), [bx, 0.79 + k * 0.038, z + 0.1], 12)));
+  }
+  return { x, z };
+}
+
+function worker(ctx, look, x, z, ry) {
+  const p = ctx.add(ctx.person(look)); p.position.set(x, 0, z); p.rotation.y = ry; return p;
+}
+
+function dust(ctx) { return ctx.particles({ count: 36, area: [12, 4, 8], center: [0, 2, 0], velocity: [0.1, 0.08, 0], color: '#fff2b0', size: 0.03, opacity: 0.35, additive: true }); }
 
 export const scenes = {
-  office_desk(ctx) {
-    const { cam, add } = ctx;
-    office(ctx, { lights: 2 });
-    deskSet(ctx);
-    add(ctx.P.shelf({ c: '#5a4632', w: 2.2, h: 2.3 })).position.set(-3.4, 0, -4.4);
-    add(ctx.P.cubicle({ c: '#858a8f', w: 2.4 })).position.set(3.8, 0, -4.4);
-    plant(ctx, -4.6, -2.8); plant(ctx, 4.8, -2.4);
-    const boss = add(ctx.person(BOSS)); boss.position.set(0, 0, -1.45); boss.rotation.y = 0.05;
-    const me = add(ctx.person(ME)); me.position.set(0.25, 0, -0.05); me.rotation.y = Math.PI - 0.1;
-    return (t, p) => {
-      boss.pose({ breathe: t, lookY: -0.08, armR: [-0.75 + Math.sin(t * 1.3) * 0.08, 0, -0.25, -0.7], armL: [-0.55, 0, 0.3, -0.9] });
-      me.pose({ breathe: t + 1, lookY: 0.05, lookX: 0.12, armL: [-0.25, 0, 0.12, -0.5], armR: [-0.25, 0, -0.12, -0.5] });
-      cam.move(p, [1.5, 1.62, 5.6], [1.0, 1.52, 4.8], [0, 1.2, -0.5], [0, 1.18, -0.6]);
-    };
-  },
-
-  me_desk(ctx) {
-    const { cam, add } = ctx;
-    office(ctx, { lights: 2 });
-    const c1 = add(ctx.P.cubicle({ c: '#7f8a92', w: 2.5 })); c1.position.set(-2.0, 0, -0.2);
-    const c2 = add(ctx.P.cubicle({ c: '#8a9098', w: 2.5 })); c2.position.set(1.2, 0, -0.2);
-    const sign = add(ctx.P.sign({ text: 'MANAGER', w: 2.2, h: 0.62, bg: '#2a3038', fg: '#f0ede2', height: 2.5, post: false })); sign.position.set(-2.0, 0, -4.85);
-    const mon = add(ctx.P.monitor({ screen: '#6fa8c8', text: '-$10,000' })); mon.position.set(1.0, 0.78, -0.55);
-    const d = add(ctx.P.desk({ c: '#8a6d4c', w: 1.8 })); d.position.set(1.2, 0, -0.4);
-    const me = add(ctx.person(ME)); me.position.set(1.3, 0, 0.75); me.rotation.y = Math.PI + 0.15;
-    add(ctx.P.chair({ c: '#2b3440' })).position.set(1.4, 0, 0.55);
-    return (t, p) => {
-      me.pose({ breathe: t, lookX: 0.18, lookY: -0.1 + Math.sin(t * 0.9) * 0.08, armL: [-0.7, 0, 0.25, -1.4], armR: [-0.7, 0, -0.25, -1.4] });
-      cam.move(p, [-0.4, 1.62, 4.6], [0.2, 1.5, 3.6], [0.6, 1.15, -0.2], [0.8, 1.1, -0.2]);
-    };
-  },
-
-  boss_paper(ctx) {
+  field_hook(ctx) {
     const { cam, add, G, mat } = ctx;
-    office(ctx, { lights: 2 });
-    deskSet(ctx);
-    const boss = add(ctx.person(BOSS)); boss.position.set(0, 0, -1.45);
-    const me = add(ctx.person(ME)); me.position.set(1.05, 0, 0.3); me.rotation.y = Math.PI - 0.25;
-    const paperMat = mat('#f3efe2', { rough: 0.85 });
-    const pL = add(G.box(0.3, 0.4, 0.02, paperMat, [-0.08, 1.16, -0.72]));
-    const pR = add(G.box(0.3, 0.4, 0.02, paperMat, [0.08, 1.16, -0.72]));
+    const loc = farm(ctx, { light: 'day' });
+    ctx.post.bloom = 0.13;
+    add(G.ball(2.1, mat('#ffd23a', { rough: 0.45, emit: 1.05 }), [-14, 12, -42], 16));
+    vines(ctx, -2.4);
+    const me = worker(ctx, ME, 0.9, 0.4, Math.PI - 0.25);
+    const other = worker(ctx, GUY, -2.4, -0.6, Math.PI + 0.3);
+    const basket = add(G.cyl(0.34, 0.26, 0.34, mat('#b08a4a', { rough: 0.85 }), [1.7, 0.18, 0.9], 10));
+    for (let i = 0; i < 6; i++) add(G.ball(0.08, mat('#6a2f7a', { rough: 0.5 }), [1.58 + (i % 3) * 0.12, 0.37, 0.84 + Math.floor(i / 3) * 0.1], 8));
+    const dm = dust(ctx);
     return (t, p) => {
-      boss.pose({ breathe: t, lookY: -0.05, armL: [-1.05, 0, 0.32, -0.8], armR: [-1.05, 0, -0.32, -0.8] });
-      me.pose({ breathe: t + 1, lookX: 0.05, lookY: 0.05, armL: [-0.3, 0, 0.12, -0.5], armR: [-0.3, 0, -0.12, -0.5] });
-      const k = ctx.smooth(0.38, 0.72, p);
-      pL.position.set(-0.08 - k * 0.42, 1.16 - k * 0.42 - k * k * 0.1, -0.72 - k * 0.15); pL.rotation.set(k * 0.4, 0, k * 0.55);
-      pR.position.set(0.08 + k * 0.5, 1.16 - k * 0.3 - k * k * 0.2, -0.72 + k * 0.2); pR.rotation.set(-k * 0.5, 0, -k * 0.65);
-      cam.move(p, [-1.9, 1.5, 4.2], [-1.3, 1.42, 3.4], [0.2, 1.2, -1.1], [0.2, 1.16, -1.1]);
+      me.pose({ breathe: t, lookY: -0.3, armR: [-0.8 + Math.sin(t * 1.4) * 0.06, 0, -0.25, -1.1], armL: [-0.4, 0, 0.15, -0.7] });
+      other.pose({ breathe: t + 1, lookY: 0.2, armL: [-1.0 + Math.sin(t * 1.8) * 0.25, 0, 0.3, -0.8], armR: [-0.4, 0, -0.15, -0.6] });
+      dm(t);
+      cam.move(p, [1.4, 1.7, 8.0], [0.4, 1.6, 6.8], [0, 1.2, -0.4], [0, 1.2, -0.5]);
     };
   },
 
-  favor(ctx) {
+  hired(ctx) {
+    const { cam, add } = ctx;
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.14;
+    vines(ctx, -2.8, -3.8, 3.8, 8);
+    const boss = worker(ctx, BOSS, -1.1, -0.3, 0.35);
+    const me = worker(ctx, ME, 0.9, 0.3, Math.PI - 0.4);
+    tablePay(ctx, 0.0, 0.9);
+    const dm = dust(ctx);
+    return (t, p) => {
+      boss.pose({ breathe: t, lookY: 0.1, armR: [-1.0 + Math.sin(t * 1.6) * 0.08, 0, -0.25, -0.8], armL: [-0.45, 0, 0.15, -0.7] });
+      me.pose({ breathe: t + 1, lookY: -0.1, armR: [-0.55, 0, -0.15, -0.8], armL: [-0.55, 0, 0.15, -0.8] });
+      dm(t);
+      cam.move(p, [1.8, 1.6, 5.6], [1.0, 1.5, 4.8], [0, 1.25, 0.0], [0, 1.2, 0.0]);
+    };
+  },
+
+  all_day(ctx) {
     const { cam, add, G, mat } = ctx;
-    office(ctx, { lights: 2, power: 9 });
-    add(ctx.P.shelf({ c: '#6a513a', w: 2.6, h: 2.2 })).position.set(-3.2, 0, -4.6);
-    const counter = add(ctx.P.desk({ c: '#9a7a52', w: 2.6 })); counter.position.set(1.6, 0, -2.6);
-    const mug = G.cyl(0.09, 0.08, 0.2, mat('#d8d2c4'), [0.45, 1.02, -2.5], 10); add(mug);
-    add(G.cyl(0.09, 0.08, 0.2, mat('#b85a4a'), [0.85, 1.02, -2.45], 10));
-    const dan = add(ctx.person(DAN)); dan.position.set(0.9, 0, -0.3); dan.rotation.y = -0.55;
-    const me = add(ctx.person(ME)); me.position.set(-0.7, 0, 0.25); me.rotation.y = 0.5;
+    const loc = farm(ctx, { light: 'day' });
+    ctx.post.bloom = 0.13;
+    const sun = add(G.ball(2.0, mat('#ffd23a', { rough: 0.45, emit: 1.05 }), [-12, 14, -42], 16));
+    vines(ctx, -2.2);
+    const me = worker(ctx, ME, 0.0, -0.4, Math.PI - 0.1);
+    const basket = add(G.cyl(0.36, 0.28, 0.36, mat('#b08a4a', { rough: 0.85 }), [-1.2, 0.2, 0.3], 10));
+    for (let i = 0; i < 9; i++) add(G.ball(0.085, mat('#6a2f7a', { rough: 0.5 }), [-1.34 + (i % 3) * 0.14, 0.42 + Math.floor(i / 3) * 0.05, 0.25 + (i % 2) * 0.1], 8));
+    const dm = dust(ctx);
     return (t, p) => {
-      dan.pose({ breathe: t, lookY: 0.15, armR: [-1.15 + Math.sin(t * 1.6) * 0.1, 0, -0.35, -0.85], armL: [-0.6, 0, 0.25, -1.0] });
-      me.pose({ breathe: t + 1, lookY: -0.18, armL: [-0.8, 0, 0.22, -1.9], armR: [-0.8, 0, -0.22, -1.9] });
-      cam.move(p, [1.6, 1.58, 5.0], [1.0, 1.5, 4.2], [0.2, 1.22, -0.2], [0.1, 1.2, -0.25]);
+      sun.position.set(-16 + p * 32, 10 + Math.sin(p * Math.PI) * 14, -42);
+      me.pose({ breathe: t, lookX: 0.12, lookY: 0.1 + Math.sin(t * 0.8) * 0.15, armR: [-1.5 + Math.sin(t * 3.4) * 0.35, 0, -0.25, -0.7], armL: [-0.7, 0, 0.2, -0.9] });
+      dm(t);
+      cam.move(p, [-1.5, 1.55, 5.2], [1.3, 1.45, 4.4], [0, 1.25, -0.7], [0, 1.2, -0.7]);
     };
   },
 
-  receipt(ctx) {
+  onehour(ctx) {
     const { cam, add, G, mat } = ctx;
-    office(ctx, { lights: 2, power: 9 });
-    const d = add(ctx.P.desk({ c: '#7a5c3e', w: 1.9 })); d.position.set(0.2, 0, -0.55);
-    const mon = add(ctx.P.monitor({ screen: '#7fb6d6', text: '$20.00' })); mon.position.set(0.9, 0.78, -0.7); mon.rotation.y = -0.3;
-    const dan = add(ctx.person(DAN)); dan.position.set(0.75, 0, 0.55); dan.rotation.y = Math.PI - 0.35;
-    const me = add(ctx.person(ME)); me.position.set(-0.85, 0, 0.85); me.rotation.y = 0.55;
-    const slip = add(G.box(0.16, 0.3, 0.015, mat('#f5f0e2'), [0.22, 0.92, -0.25]));
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.15;
+    add(G.ball(2.2, mat('#ff9a5a', { rough: 0.45, emit: 1.1 }), [13, 4.5, -42], 16));
+    vines(ctx, -2.6);
+    const boss = worker(ctx, BOSS, -1.4, -0.6, 0.3);
+    const guy = worker(ctx, GUY, 0.5, 0.1, 0.4);
+    const me = worker(ctx, ME, 2.5, 0.7, Math.PI - 0.5);
+    const basket = add(G.cyl(0.3, 0.24, 0.3, mat('#b08a4a', { rough: 0.85 }), [0.5, 0.16, 0.9], 10));
+    const dm = dust(ctx);
     return (t, p) => {
-      const shake = p > 0.55 ? Math.sin(t * 9) * 0.14 : 0;
-      dan.pose({ breathe: t, lookY: 0.1, armR: [-1.2, 0, -0.3, -0.7], armL: [-0.6, 0, 0.25, -0.9] });
-      me.pose({ breathe: t + 1, lookY: shake, armL: [-0.8, 0, 0.22, -1.9], armR: [-0.8, 0, -0.22, -1.9] });
-      slip.position.set(0.22, 0.92, -0.25 - ctx.smooth(0.5, 0.8, p) * 0.1);
-      cam.move(p, [-1.5, 1.5, 4.2], [-1.0, 1.42, 3.5], [0.05, 1.22, -0.2], [0.05, 1.2, -0.25]);
+      boss.pose({ breathe: t, lookY: 0.15, armR: [-1.25 + Math.sin(t * 1.6) * 0.08, 0, -0.3, -0.6], armL: [-0.45, 0, 0.15, -0.7] });
+      guy.pose({ breathe: t + 1, lookY: -0.1, armR: [-0.7, 0, -0.2, -0.9], armL: [-0.5, 0, 0.15, -0.8] });
+      me.pose({ breathe: t + 2, lookY: -0.25, armL: [-0.35, 0, 0.12, -0.6], armR: [-0.35, 0, -0.12, -0.6] });
+      dm(t);
+      cam.move(p, [1.6, 1.6, 6.2], [0.8, 1.5, 5.2], [0.2, 1.25, -0.2], [0.2, 1.2, -0.3]);
     };
   },
 
-  flagged(ctx) {
-    const { cam, add } = ctx;
-    office(ctx, { lights: 2, power: 9 });
-    const d = add(ctx.P.desk({ c: '#8a6d4c', w: 1.9 })); d.position.set(0, 0, -0.4);
-    const mon = add(ctx.P.monitor({ screen: '#d96a4a', text: 'FLAGGED: $20' })); mon.position.set(0, 0.78, -0.45);
-    const me = add(ctx.person(ME)); me.position.set(-0.25, 0, 1.35); me.rotation.y = Math.PI - 0.05;
-    const boss = add(ctx.person(BOSS)); boss.position.set(1.3, 0, 0.1); boss.rotation.y = -0.6;
+  pay_line(ctx) {
+    const { cam, add, G, mat } = ctx;
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.16;
+    vines(ctx, -3.2, -3.8, 3.8, 8);
+    tablePay(ctx, -1.0, 0.0);
+    const boss = worker(ctx, BOSS, -1.0, -0.9, 0.0);
+    const guy = worker(ctx, GUY, -1.6, 1.4, Math.PI - 0.2);
+    const me = worker(ctx, ME, 0.4, 1.8, Math.PI + 0.15);
+    const w2 = worker(ctx, WORKERS[0], 1.8, 1.9, Math.PI + 0.2);
+    const w3 = worker(ctx, WORKERS[1], 3.0, 1.7, Math.PI + 0.15);
+    // coin pouch in the one-hour guy's hand
+    const pouch = add(G.ball(0.16, mat('#c8a25a', { rough: 0.8 }), [-1.55, 0.95, 1.2], 10));
+    const dm = dust(ctx);
     return (t, p) => {
-      me.pose({ breathe: t, lookX: 0.15, armL: [-0.4, 0, 0.12, -0.6], armR: [-0.4, 0, -0.12, -0.6] });
-      boss.pose({ breathe: t + 1, lookY: 0.3, armL: [-1.35 + Math.sin(t * 1.8) * 0.08, 0, 0.25, -0.5], armR: [-0.5, 0, -0.2, -0.8] });
-      cam.move(p, [1.35, 1.75, 3.7], [0.95, 1.62, 3.15], [-0.05, 1.18, -0.5], [-0.05, 1.15, -0.55]);
+      boss.pose({ breathe: t, lookY: 0.05, armR: [-1.1 + Math.sin(t * 1.8) * 0.1, 0, -0.25, -0.6], armL: [-1.1, 0, 0.25, -0.6] });
+      guy.pose({ breathe: t + 1, lookY: 0.1, armR: [-1.05, 0, -0.3, -0.8], armL: [-1.05, 0, 0.3, -0.8] });
+      me.pose({ breathe: t + 2, lookY: -0.25, lookX: 0.08, armL: [-0.3, 0, 0.1, -0.5], armR: [-0.3, 0, -0.1, -0.5] });
+      w2.pose({ breathe: t + 3, lookY: -0.2, lookX: 0.06 });
+      w3.pose({ breathe: t + 4, lookY: -0.22, lookX: 0.06 });
+      pouch.position.y = 0.92 + Math.sin(t * 5) * 0.03;
+      dm(t);
+      cam.move(p, [1.9, 1.65, 6.6], [0.6, 1.55, 5.6], [-0.4, 1.15, 0.8], [-0.5, 1.1, 0.9]);
     };
   },
 
-  report(ctx) {
-    const { cam, add } = ctx;
-    office(ctx, { lights: 2 });
-    deskSet(ctx);
-    add(ctx.P.shelf({ c: '#5a4632', w: 2.0, h: 2.2 })).position.set(3.9, 0, -4.5);
-    const boss = add(ctx.person(BOSS)); boss.position.set(0, 0, -1.45);
-    const dan = add(ctx.person(DAN)); dan.position.set(0.75, 0, 0.35); dan.rotation.y = Math.PI + 0.18;
-    const me = add(ctx.person(ME)); me.position.set(-2.6, 0, 0.9); me.rotation.y = 0.7;
+  same_pay(ctx) {
+    const { cam, add, G, mat } = ctx;
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.16;
+    vines(ctx, -3.2, -3.8, 3.8, 8);
+    tablePay(ctx, 0.4, 0.4);
+    const boss = worker(ctx, BOSS, 0.4, -0.6, 0.0);
+    const me = worker(ctx, ME, 0.4, 1.9, Math.PI);
+    // matching stacks: one for the one-hour guy, one for me
+    const stackL = add(G.cyl(0.24, 0.24, 0.1, mat('#ffd23f', { metal: 0.85, rough: 0.25, emit: 0.3 }), [-0.55, 0.84, 0.5], 14));
+    const stackR = add(G.cyl(0.24, 0.24, 0.1, mat('#ffd23f', { metal: 0.85, rough: 0.25, emit: 0.3 }), [0.95, 0.84, 0.5], 14));
+    const dm = dust(ctx);
     return (t, p) => {
-      boss.pose({ breathe: t, lookY: -0.15, armR: [-1.1, 0, -0.35, -0.6], armL: [-0.6, 0, 0.3, -0.8] });
-      dan.pose({ breathe: t + 1, lookX: 0.35, armL: [-0.15, 0, 0.1, -0.25], armR: [-0.15, 0, -0.1, -0.25] });
-      me.pose({ breathe: t + 2, lookY: 0.25, armL: [-0.2, 0, 0.1, -0.4], armR: [-0.2, 0, -0.1, -0.4] });
-      cam.move(p, [0.9, 1.66, 4.9], [0.5, 1.58, 4.3], [0.2, 1.2, -0.4], [0.2, 1.18, -0.45]);
+      boss.pose({ breathe: t, lookY: -0.05, armR: [-0.9 + Math.sin(t * 1.6) * 0.1, 0, -0.3, -1.2], armL: [-0.7, 0, 0.25, -1.0] });
+      me.pose({ breathe: t + 1, lookX: 0.2, lookY: Math.sin(t * 1.2) * 0.1, armL: [-0.9, 0, 0.2, -1.3], armR: [-0.9, 0, -0.2, -1.3] });
+      stackL.position.y = 0.84 + Math.sin(t * 2.2) * 0.01; stackR.position.y = 0.84 + Math.sin(t * 2.2 + 1) * 0.01;
+      dm(t);
+      cam.move(p, [-1.5, 1.5, 4.9], [-0.7, 1.42, 4.0], [0.25, 1.2, 0.4], [0.25, 1.16, 0.4]);
     };
   },
 
-  night(ctx) {
+  angry(ctx) {
     const { cam, add } = ctx;
-    office(ctx, { lights: 1, power: 3.2, lightColor: '#9fb4d8' });
-    const d = add(ctx.P.desk({ c: '#7a5c3e', w: 2.0 })); d.position.set(0, 0, -0.5);
-    const mon = add(ctx.P.monitor({ screen: '#7fb6d6', text: '$10,000', emit: 1.8 })); mon.position.set(-0.5, 0.78, -0.55);
-    const lamp = add(ctx.P.lantern({ glow: '#ffb656', s: 0.35 })); lamp.position.set(0.9, 0.78, -0.45);
-    const me = add(ctx.person(ME)); me.position.set(0.45, 0, 0.5); me.rotation.y = Math.PI - 0.12;
-    add(ctx.P.chair({ c: '#2b3440' })).position.set(0.2, 0, 0.65);
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.15;
+    vines(ctx, -3.4, -3.8, 3.8, 8);
+    const boss = worker(ctx, BOSS, 0.9, -0.4, -0.5);
+    const me = worker(ctx, ME, -0.6, 0.4, 0.9);
+    const guy = worker(ctx, GUY, 2.5, 1.0, Math.PI - 0.5);
+    const w2 = worker(ctx, WORKERS[1], -2.5, 1.1, 0.6);
+    const dm = dust(ctx);
     return (t, p) => {
-      me.pose({ breathe: t, lookX: 0.2, armL: [-0.55, 0, 0.2, -0.9], armR: [-0.55, 0, -0.2, -0.9] });
-      cam.move(p, [0.9, 1.55, 5.2], [0.5, 1.42, 4.1], [0.05, 1.2, -0.4], [0.05, 1.18, -0.45]);
+      const swing = Math.sin(t * 7) * 0.25;
+      me.pose({ breathe: t * 1.4, lookY: 0.2, lookX: 0.05, armR: [-2.2 + swing, 0, -0.45, -0.5], armL: [-1.6 - swing, 0, 0.4, -0.6] });
+      boss.pose({ breathe: t, lookY: -0.15, armR: [-0.9, 0, -0.3, -0.9], armL: [-0.45, 0, 0.15, -0.7] });
+      guy.pose({ breathe: t + 1, lookY: -0.3, lookX: 0.04 });
+      w2.pose({ breathe: t + 2, lookY: 0.3, lookX: 0.04 });
+      dm(t);
+      cam.move(p, [-1.7, 1.62, 4.9], [-0.9, 1.52, 4.1], [0.15, 1.25, -0.1], [0.15, 1.2, -0.1]);
+    };
+  },
+
+  boss(ctx) {
+    const { cam, add, G, mat } = ctx;
+    const loc = farm(ctx, { light: 'sunset' });
+    ctx.post.bloom = 0.16;
+    vines(ctx, -3.4, -3.8, 3.8, 8);
+    tablePay(ctx, -0.4, -0.2);
+    const boss = worker(ctx, BOSS, -0.4, -1.3, 0.0);
+    const me = worker(ctx, ME, 1.2, 1.7, Math.PI - 0.5);
+    const dm = dust(ctx);
+    return (t, p) => {
+      boss.pose({ breathe: t, lookY: -0.1, armR: [-1.4 + Math.sin(t * 1.5) * 0.1, 0, -0.35, -0.5], armL: [-1.2, 0, 0.35, -0.8] });
+      me.pose({ breathe: t + 1, lookY: 0.15, lookX: -0.08, armL: [-0.3, 0, 0.1, -0.5], armR: [-0.3, 0, -0.1, -0.5] });
+      dm(t);
+      cam.move(p, [1.8, 1.55, 5.4], [1.0, 1.48, 4.6], [-0.1, 1.3, -0.9], [-0.1, 1.25, -0.9]);
     };
   },
 
@@ -168,13 +231,13 @@ export const scenes = {
     const line = (text, y, { fg = '#e8e4d8', font = 'bold 42px sans-serif', pw = 5.8, ph = 0.56, w = 1040, h = 100 } = {}) => {
       const p = textPlane(ctx, text, { w, h, bg: BG, fg, font, pw, ph }); p.position.set(0, y, 0); return p;
     };
-    line('MATTHEW 18:33', 2.75, { fg: '#e3b34a', font: 'bold 48px sans-serif', pw: 4.8, ph: 0.52, w: 760, h: 80 });
-    line('"Should you not have had mercy on', 1.85);
-    line('your fellow servant, as I had', 1.25);
-    line('mercy on you?"', 0.65);
-    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: '#e3b34a' }), [0, 0.0, 0.02]));
-    line('Was I wrong for reporting him?', -1.25, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
-    line('Y O U R   T U R N   ·   C O M M E N T', -2.25, { fg: '#e3b34a', font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
+    line('MATTHEW 20:15', 2.75, { fg: '#e3b34a', font: 'bold 48px sans-serif', pw: 4.8, ph: 0.52, w: 760, h: 80 });
+    line('"Don\'t I have the right to do what I want', 1.9);
+    line('with my own money? Or are you envious', 1.3);
+    line('because I am generous?"', 0.7);
+    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: '#e3b34a' }), [0, 0.1, 0.02]));
+    line('Would you have been angry too?', -0.95, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
+    line('Y O U R   T U R N   ·   C O M M E N T', -2.05, { fg: '#e3b34a', font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
     const dm = ctx.particles({ count: 60, area: [7, 9, 2], center: [0, 0, 1.5], velocity: [0.04, 0.12, 0], color: '#ffe6a8', size: 0.025, opacity: 0.35, additive: true });
     return (t, p) => { dm(t); cam.move(p, [0, 0, 15.4], [0, 0, 14.4], [0, 0, 0], [0, 0, 0]); };
   },

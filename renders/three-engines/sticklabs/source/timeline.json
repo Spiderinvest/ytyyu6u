@@ -1,76 +1,69 @@
 {
- "slug": "sun-stood-still",
+ "slug": "four-days",
  "fps": 30,
  "width": 270,
  "height": 480,
  "scale": 4,
  "render_profile": "retro",
  "pixelated": true,
- "frames": 1236,
- "seconds": 41.2,
+ "frames": 1003,
+ "seconds": 33.43,
  "caption_style": "word",
  "shots": [
   {
    "id": "hook",
-   "scene": "field_dawn",
+   "scene": "tomb_hill",
    "from": 0,
    "to": 126,
    "params": {}
   },
   {
-   "id": "morning",
-   "scene": "field_dawn",
+   "id": "mourning",
+   "scene": "mourning",
    "from": 126,
-   "to": 240,
+   "to": 258,
    "params": {}
   },
   {
-   "id": "stops",
-   "scene": "sun_stop",
-   "from": 240,
-   "to": 343,
+   "id": "arrives",
+   "scene": "arrives",
+   "from": 258,
+   "to": 366,
    "params": {}
   },
   {
-   "id": "waiting",
-   "scene": "waiting",
-   "from": 343,
-   "to": 534,
+   "id": "doubt",
+   "scene": "doubt",
+   "from": 366,
+   "to": 496,
    "params": {}
   },
   {
-   "id": "crowd",
-   "scene": "crowd",
-   "from": 534,
-   "to": 666,
+   "id": "shout",
+   "scene": "shout",
+   "from": 496,
+   "to": 595,
    "params": {}
   },
   {
-   "id": "leader",
-   "scene": "hill",
-   "from": 666,
-   "to": 802,
+   "id": "walks",
+   "scene": "walks_out",
+   "from": 595,
+   "to": 698,
    "params": {}
   },
   {
-   "id": "battle",
-   "scene": "battle",
-   "from": 802,
-   "to": 916,
-   "params": {}
-  },
-  {
-   "id": "victory",
-   "scene": "victory",
-   "from": 916,
-   "to": 1044,
+   "id": "alive",
+   "scene": "life",
+   "from": 698,
+   "to": 811,
    "params": {}
   },
   {
    "id": "reveal",
    "scene": "reveal",
-   "from": 1044,
-   "to": 1236,
+   "from": 811,
+   "to": 1003,
    "params": {}
   }
  ],
@@ -93,931 +86,737 @@
   },
   {
    "from": 15,
-   "to": 20,
-   "text": "the",
+   "to": 21,
+   "text": "a",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 20,
-   "to": 23,
-   "text": "sun",
+   "from": 21,
+   "to": 24,
+   "text": "dead",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 23,
-   "to": 28,
-   "text": "stopped",
+   "from": 22,
+   "to": 31,
+   "text": "man",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 28,
+   "from": 31,
+   "to": 38,
+   "text": "walked",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 38,
+   "to": 44,
+   "text": "out",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 44,
    "to": 48,
-   "text": "moving?",
+   "text": "of",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 52,
-   "to": 56,
-   "text": "Not",
+   "from": 48,
+   "to": 54,
+   "text": "his",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 56,
-   "to": 62,
-   "text": "set.",
+   "from": 54,
+   "to": 57,
+   "text": "own",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 62,
-   "to": 68,
-   "text": "Not",
+   "from": 55,
+   "to": 72,
+   "text": "tomb?",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 68,
-   "to": 82,
-   "text": "slowed.",
+   "from": 75,
+   "to": 84,
+   "text": "After",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 82,
-   "to": 100,
-   "text": "Stopped.",
+   "from": 84,
+   "to": 92,
+   "text": "four",
    "kind": "word",
    "hi": false,
    "y": "high"
+  },
+  {
+   "from": 92,
+   "to": 106,
+   "text": "days.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 0,
+   "to": 126,
+   "text": "WHAT IF A DEAD MAN WALKED OUT?",
+   "kind": "title"
   },
   {
    "from": 132,
-   "to": 138,
-   "text": "You",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 138,
-   "to": 146,
-   "text": "wake",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 146,
-   "to": 149,
-   "text": "up.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 149,
-   "to": 155,
-   "text": "The",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 155,
-   "to": 161,
-   "text": "sun",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 161,
-   "to": 164,
-   "text": "is",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 162,
-   "to": 173,
-   "text": "already",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 173,
-   "to": 194,
-   "text": "climbing.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 197,
-   "to": 209,
-   "text": "Everything",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 209,
-   "to": 216,
-   "text": "looks",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 216,
-   "to": 232,
-   "text": "normal.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 246,
-   "to": 250,
-   "text": "Then",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 250,
-   "to": 257,
-   "text": "at",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 257,
-   "to": 262,
-   "text": "noon,",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 262,
-   "to": 270,
-   "text": "it",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 270,
-   "to": 275,
-   "text": "just",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 275,
-   "to": 288,
-   "text": "stops.",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 292,
-   "to": 295,
-   "text": "It",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 294,
-   "to": 301,
-   "text": "hangs",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 301,
-   "to": 309,
-   "text": "there,",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 309,
-   "to": 315,
-   "text": "high",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 315,
-   "to": 321,
-   "text": "above",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 321,
-   "to": 335,
-   "text": "you.",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 349,
-   "to": 359,
-   "text": "One",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 359,
-   "to": 362,
-   "text": "hour",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 360,
-   "to": 375,
-   "text": "passes.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 375,
-   "to": 378,
-   "text": "It",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 376,
-   "to": 381,
-   "text": "has",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 381,
-   "to": 387,
-   "text": "not",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 387,
-   "to": 406,
-   "text": "moved.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 410,
-   "to": 417,
-   "text": "Two",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 417,
-   "to": 426,
-   "text": "hours.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 426,
-   "to": 435,
-   "text": "Still",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 435,
-   "to": 449,
-   "text": "noon.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 453,
-   "to": 457,
+   "to": 135,
    "text": "Your",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 457,
-   "to": 467,
-   "text": "phone",
+   "from": 135,
+   "to": 145,
+   "text": "friend",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 467,
-   "to": 473,
-   "text": "says",
+   "from": 145,
+   "to": 148,
+   "text": "is",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 473,
-   "to": 494,
-   "text": "evening.",
+   "from": 146,
+   "to": 156,
+   "text": "dead.",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 494,
-   "to": 501,
+   "from": 156,
+   "to": 159,
+   "text": "Four",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 158,
+   "to": 164,
+   "text": "days",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 164,
+   "to": 169,
+   "text": "in",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 169,
+   "to": 175,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 175,
+   "to": 196,
+   "text": "grave.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 200,
+   "to": 212,
+   "text": "Everyone",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 212,
+   "to": 219,
+   "text": "has",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 219,
+   "to": 231,
+   "text": "already",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 231,
+   "to": 235,
+   "text": "said",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 235,
+   "to": 250,
+   "text": "goodbye.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 264,
+   "to": 267,
+   "text": "Then",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 267,
+   "to": 274,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 274,
+   "to": 277,
+   "text": "man",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 276,
+   "to": 285,
+   "text": "comes",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 285,
+   "to": 292,
+   "text": "down",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 292,
+   "to": 297,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 297,
+   "to": 310,
+   "text": "road.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 313,
+   "to": 318,
+   "text": "He",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 318,
+   "to": 322,
+   "text": "says:",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 322,
+   "to": 329,
+   "text": "roll",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 329,
+   "to": 334,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 334,
+   "to": 342,
+   "text": "stone",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 342,
+   "to": 357,
+   "text": "away.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 372,
+   "to": 378,
    "text": "The",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 501,
-   "to": 504,
-   "text": "sky",
+   "from": 378,
+   "to": 388,
+   "text": "sister",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 504,
-   "to": 508,
+   "from": 388,
+   "to": 395,
    "text": "says",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 508,
-   "to": 526,
-   "text": "noon.",
+   "from": 395,
+   "to": 400,
+   "text": "no.",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 540,
-   "to": 549,
-   "text": "People",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 549,
-   "to": 558,
-   "text": "climb",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 558,
-   "to": 561,
-   "text": "on",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 560,
-   "to": 568,
-   "text": "boxes",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 568,
-   "to": 575,
-   "text": "to",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 575,
-   "to": 582,
-   "text": "stare",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 582,
-   "to": 588,
-   "text": "at",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 588,
-   "to": 603,
-   "text": "it.",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 607,
-   "to": 612,
-   "text": "Did",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 612,
-   "to": 615,
-   "text": "it",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 612,
-   "to": 623,
-   "text": "break?",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 623,
-   "to": 628,
-   "text": "Did",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 628,
-   "to": 631,
-   "text": "it",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 628,
-   "to": 637,
-   "text": "forget",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 637,
-   "to": 643,
-   "text": "to",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 643,
-   "to": 658,
-   "text": "set?",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 672,
-   "to": 675,
-   "text": "Then",
+   "from": 400,
+   "to": 406,
+   "text": "He",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 675,
-   "to": 687,
-   "text": "someone",
+   "from": 406,
+   "to": 409,
+   "text": "will",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 687,
-   "to": 701,
-   "text": "remembers",
+   "from": 409,
+   "to": 417,
+   "text": "smell",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 701,
-   "to": 706,
-   "text": "an",
+   "from": 417,
+   "to": 433,
+   "text": "bad.",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 706,
-   "to": 710,
-   "text": "old",
+   "from": 436,
+   "to": 439,
+   "text": "The",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 710,
-   "to": 728,
-   "text": "story.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 731,
-   "to": 734,
-   "text": "A",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 733,
-   "to": 741,
+   "from": 439,
+   "to": 448,
    "text": "man",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 741,
-   "to": 744,
-   "text": "on",
+   "from": 448,
+   "to": 456,
+   "text": "says:",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 744,
-   "to": 750,
-   "text": "a",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 750,
-   "to": 753,
-   "text": "hill",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 752,
-   "to": 761,
-   "text": "raised",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 761,
-   "to": 767,
-   "text": "his",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 767,
-   "to": 773,
-   "text": "hand",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 773,
-   "to": 776,
-   "text": "to",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 774,
-   "to": 780,
-   "text": "the",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 780,
-   "to": 794,
-   "text": "sun.",
-   "kind": "word",
-   "hi": false,
-   "y": "low"
-  },
-  {
-   "from": 808,
-   "to": 811,
-   "text": "He",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 809,
-   "to": 818,
+   "from": 456,
+   "to": 459,
    "text": "did",
    "kind": "word",
    "hi": false,
-   "y": "high"
+   "y": "low"
   },
   {
-   "from": 818,
-   "to": 821,
+   "from": 458,
+   "to": 465,
+   "text": "I",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 465,
+   "to": 468,
    "text": "not",
    "kind": "word",
    "hi": false,
-   "y": "high"
+   "y": "low"
   },
   {
-   "from": 818,
-   "to": 825,
-   "text": "ask",
+   "from": 467,
+   "to": 475,
+   "text": "tell",
    "kind": "word",
    "hi": false,
-   "y": "high"
+   "y": "low"
   },
   {
-   "from": 825,
-   "to": 828,
-   "text": "for",
+   "from": 475,
+   "to": 488,
+   "text": "you?",
    "kind": "word",
    "hi": false,
-   "y": "high"
+   "y": "low"
   },
   {
-   "from": 828,
-   "to": 831,
-   "text": "a",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 830,
-   "to": 840,
-   "text": "longer",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 840,
-   "to": 855,
-   "text": "day.",
-   "kind": "word",
-   "hi": false,
-   "y": "high"
-  },
-  {
-   "from": 858,
-   "to": 862,
+   "from": 502,
+   "to": 506,
    "text": "He",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 862,
-   "to": 868,
-   "text": "asked",
+   "from": 506,
+   "to": 511,
+   "text": "shouts",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 868,
-   "to": 873,
-   "text": "for",
+   "from": 511,
+   "to": 520,
+   "text": "one",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 873,
-   "to": 882,
-   "text": "time",
+   "from": 520,
+   "to": 527,
+   "text": "name",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 882,
-   "to": 885,
-   "text": "to",
+   "from": 527,
+   "to": 534,
+   "text": "into",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 882,
-   "to": 890,
-   "text": "win",
+   "from": 534,
+   "to": 537,
+   "text": "the",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 890,
-   "to": 893,
-   "text": "a",
+   "from": 537,
+   "to": 552,
+   "text": "tomb.",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 891,
-   "to": 908,
-   "text": "battle.",
+   "from": 556,
+   "to": 564,
+   "text": "Come",
    "kind": "word",
    "hi": false,
    "y": "high"
   },
   {
-   "from": 922,
-   "to": 928,
+   "from": 564,
+   "to": 569,
+   "text": "out.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 569,
+   "to": 575,
+   "text": "Right",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 575,
+   "to": 587,
+   "text": "now.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 601,
+   "to": 605,
    "text": "And",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 928,
-   "to": 932,
+   "from": 605,
+   "to": 610,
    "text": "the",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 932,
-   "to": 936,
-   "text": "sun",
+   "from": 610,
+   "to": 617,
+   "text": "dead",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 936,
-   "to": 942,
-   "text": "stayed",
+   "from": 617,
+   "to": 622,
+   "text": "man",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 942,
-   "to": 945,
-   "text": "up",
+   "from": 622,
+   "to": 625,
+   "text": "walks",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 944,
-   "to": 949,
-   "text": "for",
+   "from": 623,
+   "to": 643,
+   "text": "out.",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 949,
-   "to": 963,
-   "text": "them.",
+   "from": 647,
+   "to": 653,
+   "text": "Still",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 967,
-   "to": 972,
-   "text": "All",
+   "from": 653,
+   "to": 660,
+   "text": "wrapped",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 972,
-   "to": 980,
-   "text": "day.",
+   "from": 660,
+   "to": 669,
+   "text": "from",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 980,
-   "to": 986,
-   "text": "All",
+   "from": 669,
+   "to": 672,
+   "text": "head",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 986,
-   "to": 994,
-   "text": "night.",
+   "from": 670,
+   "to": 676,
+   "text": "to",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 994,
-   "to": 1001,
-   "text": "Until",
+   "from": 676,
+   "to": 690,
+   "text": "foot.",
    "kind": "word",
    "hi": false,
    "y": "low"
   },
   {
-   "from": 1001,
-   "to": 1006,
-   "text": "the",
+   "from": 704,
+   "to": 708,
+   "text": "Four",
    "kind": "word",
    "hi": false,
-   "y": "low"
+   "y": "high"
   },
   {
-   "from": 1006,
-   "to": 1018,
-   "text": "battle",
+   "from": 708,
+   "to": 716,
+   "text": "days",
    "kind": "word",
    "hi": false,
-   "y": "low"
+   "y": "high"
   },
   {
-   "from": 1018,
-   "to": 1021,
-   "text": "was",
+   "from": 716,
+   "to": 724,
+   "text": "dead.",
    "kind": "word",
    "hi": false,
-   "y": "low"
+   "y": "high"
   },
   {
-   "from": 1021,
-   "to": 1036,
-   "text": "won.",
+   "from": 724,
+   "to": 727,
+   "text": "Now",
    "kind": "word",
    "hi": false,
-   "y": "low"
+   "y": "high"
+  },
+  {
+   "from": 726,
+   "to": 735,
+   "text": "he",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 735,
+   "to": 739,
+   "text": "is",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 739,
+   "to": 758,
+   "text": "standing.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 761,
+   "to": 764,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 764,
+   "to": 773,
+   "text": "grave",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 773,
+   "to": 782,
+   "text": "could",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 782,
+   "to": 785,
+   "text": "not",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 782,
+   "to": 788,
+   "text": "keep",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 788,
+   "to": 803,
+   "text": "him.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
   }
  ]
 }

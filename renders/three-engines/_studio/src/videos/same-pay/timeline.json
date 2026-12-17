@@ -1,0 +1,181 @@
+{
+ "slug": "same-pay",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1581,
+ "seconds": 52.7,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "field_hook",
+   "from": 0,
+   "to": 146,
+   "params": {}
+  },
+  {
+   "id": "hired",
+   "scene": "hired",
+   "from": 146,
+   "to": 319,
+   "params": {}
+  },
+  {
+   "id": "allday",
+   "scene": "all_day",
+   "from": 319,
+   "to": 534,
+   "params": {}
+  },
+  {
+   "id": "onehour",
+   "scene": "onehour",
+   "from": 534,
+   "to": 713,
+   "params": {}
+  },
+  {
+   "id": "line",
+   "scene": "pay_line",
+   "from": 713,
+   "to": 924,
+   "params": {}
+  },
+  {
+   "id": "same",
+   "scene": "same_pay",
+   "from": 924,
+   "to": 1053,
+   "params": {}
+  },
+  {
+   "id": "angry",
+   "scene": "angry",
+   "from": 1053,
+   "to": 1213,
+   "params": {}
+  },
+  {
+   "id": "boss",
+   "scene": "boss",
+   "from": 1213,
+   "to": 1389,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1389,
+   "to": 1581,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 67,
+   "text": "I worked twelve hours in the sun.",
+   "kind": "phrase"
+  },
+  {
+   "from": 67,
+   "to": 141,
+   "text": "He worked one. We got paid the same.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 146,
+   "text": "SAME PAY?",
+   "kind": "title"
+  },
+  {
+   "from": 151,
+   "to": 253,
+   "text": "At sunrise, the owner hired me to pick his grapes.",
+   "kind": "phrase"
+  },
+  {
+   "from": 253,
+   "to": 314,
+   "text": "We agreed on one day's pay.",
+   "kind": "phrase"
+  },
+  {
+   "from": 324,
+   "to": 440,
+   "text": "I picked from sunrise to sunset. My back was killing me.",
+   "kind": "phrase"
+  },
+  {
+   "from": 440,
+   "to": 529,
+   "text": "Then at five o'clock, he hired another guy.",
+   "kind": "phrase"
+  },
+  {
+   "from": 539,
+   "to": 642,
+   "text": "This guy worked one hour. Then the sun went down.",
+   "kind": "phrase"
+  },
+  {
+   "from": 642,
+   "to": 708,
+   "text": "The owner lined us all up to pay.",
+   "kind": "phrase"
+  },
+  {
+   "from": 718,
+   "to": 823,
+   "text": "He paid the one-hour guy first. A full day's pay.",
+   "kind": "phrase"
+  },
+  {
+   "from": 823,
+   "to": 920,
+   "text": "I saw the coins. My heart started to race.",
+   "kind": "phrase"
+  },
+  {
+   "from": 929,
+   "to": 987,
+   "text": "Then he paid me the same amount.",
+   "kind": "phrase"
+  },
+  {
+   "from": 987,
+   "to": 1049,
+   "text": "Twelve hours. Same coins.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1058,
+   "to": 1120,
+   "text": "I lost it. 'This is not fair!'",
+   "kind": "phrase"
+  },
+  {
+   "from": 1120,
+   "to": 1208,
+   "text": "He looked at me and said: friend, did I cheat you?",
+   "kind": "phrase"
+  },
+  {
+   "from": 1218,
+   "to": 1315,
+   "text": "He said: can I not be generous with my own money?",
+   "kind": "phrase"
+  },
+  {
+   "from": 1315,
+   "to": 1384,
+   "text": "I went home angry. Was he wrong?",
+   "kind": "phrase"
+  }
+ ]
+}

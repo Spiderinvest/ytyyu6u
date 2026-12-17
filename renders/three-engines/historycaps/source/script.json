@@ -1,8 +1,8 @@
 {
-  "title": "The City Walls Fell Without a Single Ram",
+  "title": "The Sea Opened a Dry Road at Midnight",
   "aspect": "9:16",
   "render_profile": "retro",
-  "seed": 904,
+  "seed": 966,
   "mood": "wonder",
   "root": "D",
   "music_gain": 0.46,
@@ -15,11 +15,11 @@
   "shots": [
     {
       "id": "hook",
-      "scene": "city_wide",
-      "title": "NO RAM. NO SIEGE.",
+      "scene": "shore",
+      "title": "NO BOATS. NO BRIDGES.",
       "lines": [
-        "Nobody had a battering ram.",
-        "Not one ladder. Not one siege tower."
+        "No boats. No bridges. No way across.",
+        "Open water in front. An army behind."
       ],
       "min_s": 4.4,
       "ambience": "wind",
@@ -33,26 +33,11 @@
       ]
     },
     {
-      "id": "city",
-      "scene": "gates",
+      "id": "camp",
+      "scene": "camp",
       "lines": [
-        "The city sat behind double stone walls.",
-        "Then an old man gave a strange battle plan."
-      ],
-      "ambience": "wind",
-      "amb_gain": 0.22,
-      "music": {
-        "mood": "mystery",
-        "root": "D",
-        "gain": 0.42
-      }
-    },
-    {
-      "id": "march",
-      "scene": "march",
-      "lines": [
-        "No swords. No shouting. No engines of war.",
-        "Just footsteps, trumpets, and a golden box on poles."
+        "Six hundred war chariots were coming.",
+        "And the sea was in front of them."
       ],
       "ambience": "wind",
       "amb_gain": 0.22,
@@ -63,47 +48,31 @@
       }
     },
     {
-      "id": "days",
-      "scene": "days",
+      "id": "cry",
+      "scene": "cry",
       "lines": [
-        "Walk around it once a day. For six days. Say nothing.",
-        "Day one. The walls just watched.",
-        "Day two. Day three. Still nothing."
+        "The people screamed at their leader.",
+        "He said: stand still. Watch tonight."
       ],
       "ambience": "wind",
-      "amb_gain": 0.22,
+      "amb_gain": 0.24,
       "music": {
         "mood": "uneasy",
         "root": "D",
-        "gain": 0.4
-      }
-    },
-    {
-      "id": "seven",
-      "scene": "march",
-      "lines": [
-        "On day six, they circled it six times.",
-        "One more day. Seven trips around."
-      ],
-      "ambience": "wind",
-      "amb_gain": 0.24,
-      "music": {
-        "mood": "tense",
-        "root": "A",
         "gain": 0.42
       }
     },
     {
-      "id": "shout",
-      "scene": "shout",
+      "id": "wind",
+      "scene": "wind",
       "lines": [
-        "On day seven, the priests blew their horns.",
-        "Then the whole crowd shouted with one voice."
+        "Then a strong east wind began to blow.",
+        "All night long, it pushed at the water."
       ],
       "ambience": "wind",
       "amb_gain": 0.24,
       "music": {
-        "mood": "heroic",
+        "mood": "mystery",
         "root": "D",
         "gain": 0.42
       },
@@ -111,24 +80,19 @@
         {
           "name": "riser",
           "at": 0.3,
-          "gain": 0.32
-        },
-        {
-          "name": "impact",
-          "on": "shouted",
-          "gain": 0.36
+          "gain": 0.3
         }
       ]
     },
     {
-      "id": "fall",
-      "scene": "collapse",
+      "id": "split",
+      "scene": "split",
       "lines": [
-        "And the walls came down.",
-        "Not pushed. Not rammed. Just down."
+        "And the sea tore open down the middle.",
+        "Water on the left. Water on the right. Dry ground between."
       ],
       "ambience": "wind",
-      "amb_gain": 0.2,
+      "amb_gain": 0.22,
       "music": {
         "mood": "wonder",
         "root": "D",
@@ -137,17 +101,17 @@
       "sfx": [
         {
           "name": "impact",
-          "on": "down",
+          "on": "middle",
           "gain": 0.4
         }
       ]
     },
     {
-      "id": "taken",
-      "scene": "taken",
+      "id": "walk",
+      "scene": "walk",
       "lines": [
-        "The city was taken that same hour.",
-        "The plan never made sense. Until it worked."
+        "The crowd walked through on dry ground.",
+        "A wall of water on each side."
       ],
       "ambience": "wind",
       "amb_gain": 0.22,
@@ -156,6 +120,50 @@
         "root": "D",
         "gain": 0.42
       }
+    },
+    {
+      "id": "chase",
+      "scene": "chase",
+      "lines": [
+        "The chariots charged in after them.",
+        "At dawn, their wheels began to break."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "break",
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "scene": "close",
+      "lines": [
+        "Then the water came back.",
+        "The sea was a sea again. The people were free."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 0.3,
+          "gain": 0.36
+        }
+      ]
     },
     {
       "id": "reveal",

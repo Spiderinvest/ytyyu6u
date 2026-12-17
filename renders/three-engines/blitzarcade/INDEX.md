@@ -1,17 +1,11 @@
-# Blitz Arcade — "I Beat a Game With My Last Two Coins" (SCRAP KING ad)
+# Blitz Arcade — "I Saved 100 Loads of Scrap. I Never Got to Spend It." (SCRAP KING)
 
-- **Engine:** LOW-POLY-VIDEOS (`engines/lowpoly/LOW-POLY-VIDEOS/`), studio copy in `renders/three-engines/_studio/`, video in `src/videos/last-two-coins/`.
-- **Look matched:** Blitz Arcade game ad — blocky neon arcade room with SCRAP KING cabinets, two spinning gold coins, the coin slot, then the blocky scrap yard from the game: grinder, junk parts, conveyor, truck, load lights, "+$90", "$1,562", "FIVE LOADS PAID", win screen with confetti, and an ARCADE VAULT cabinet row. Leads with the fun and the game; the game name and Arcade Vault close the video.
-- **Story:** Two coins left, one cabinet, no continues. The game is Scrap King: join two parts, feed the grinder, pay the truck — five loads paid, $1,562, "You made the yard" — and it is free to play now at Arcade Vault.
-- **Verse (plain text, last 6.4 s):** Mark 12:43 — "She out of her poverty put in all she had to live on."
-- **Comment question:** "What would you give your last two coins for?"
-- **End card:** plain verse + reference + question ("YOUR TURN · COMMENT") with one small ad footer line: "SCRAP KING · PLAY FREE AT ARCADE VAULT" (game name + Arcade Vault at the end, as required for the ad). No story name, no "Bible" line, no cross.
-- **Files:**
-  - `blitzarcade-last-two-coins-short.mp4`
-  - `blitzarcade-last-two-coins-thumbnail.png` (1280x720, title + "SCRAP KING · PLAY FREE AT ARCADE VAULT", no Bible words)
-  - `description.txt`, `checks.sh`, `checks.txt`, `check_py.txt`, `make_thumbnail.py`
-  - `frames/f*.jpg`, `source/{script.json,scenes.js,timeline.json}`, `work/` (intermediate check files)
-- **Final MP4 checks:** 31,057,599 bytes (31.1 MB); 44.25 s; 1080x1920, 30 fps, H.264 High + AAC LC 48 kHz stereo; engine `tools/check.py`: `"ok": true` (audio RMS -14.2 dBFS, voice over everything 15.0 dB); black segments 0; 1327/1327 unique frames (44/44 full 30-frame blocks all 30 unique, last partial block 7/7); freeze events 0 at `d=0.1`; audio mean -17.2 dB, max -5.6 dB.
-- **Reveal:** starts at 37.8 s (last 6.4 s of 44.25 s).
-- **Notes / caveats:** final file adds the light temporal dither-noise pass (`noise=alls=20:allf=t`, crf 19, maxrate 5.2M) to the clean Remotion render. Audio not listened to (numeric checks only); Kokoro TTS voice, not human. Game link: https://arcade-vault-rzi4mf.freebuff.site/ (SCRAP KING).
-- **Do not reuse:** story is not in the forbidden list.
+- **Engine:** LOW-POLY-VIDEOS (`engines/lowpoly/LOW-POLY-VIDEOS/`), studio copy `renders/three-engines/_studio/`, video in `src/videos/never-spent/`.
+- **Look matched:** Blitz Arcade arcade room with SCRAP KING cabinet; SCRAP KING / ARCADE VAULT ad footer on the end card (adds no other end-card text).
+- **Story (new, not used before):** a scrapyard tycoon grinds 100 loads of scrap, hoards every coin for a "later" that never comes; the vault stays locked when the game ends.
+- **Verse (plain text, last 6.4 s):** Luke 12:20 — "\"You fool! This very night your life will be demanded from you. Then who will get what you have prepared for yourself?\""
+- **Comment question:** "What are you saving for a \"later\" you might never get?"
+- **Files:** `blitzarcade-never-spent-short.mp4`, `blitzarcade-never-spent-thumbnail.png` (1280x720), `description.txt`, `checks.txt`, `source/{script.json,scenes.js,timeline.json}`, `work/`.
+- **Final MP4 checks:** 31,397,371 bytes (31.4 MB); 44.74 s; 1080x1920, 30 fps, H.264 High + AAC LC 48 kHz stereo; engine `tools/check.py`: voice over everything 14.8 dB, audio RMS -14.2 dBFS; black segments 0; 1342/1342 unique frames (44 full blocks of 30, last partial block 22/22); freeze events 0 at `d=0.1`; audio mean -17.2 dB, max -5.5 dB.
+- **Reveal:** starts at 38.34 s (last 6.4 s); plain text only on a dark card (reference, verse, divider, question, "YOUR TURN · COMMENT", SCRAP KING ad footer); no story name, no "Bible" line, no cross.
+- **Caveats:** audio not listened to (numeric checks only); Kokoro TTS voice, not human. Final adds the dither-noise pass (`noise=alls=20:allf=t`, crf 19, maxrate 5.2M). Scrap King: https://arcade-vault-rzi4mf.freebuff.site/

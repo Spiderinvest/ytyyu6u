@@ -1,8 +1,8 @@
 {
-  "title": "What If the Sun Stood Still for a Day?",
+  "title": "What If a Dead Man Walked Out of His Own Tomb?",
   "aspect": "9:16",
   "render_profile": "retro",
-  "seed": 771,
+  "seed": 733,
   "mood": "wonder",
   "root": "C",
   "music_gain": 0.46,
@@ -15,69 +15,29 @@
   "shots": [
     {
       "id": "hook",
-      "scene": "field_dawn",
+      "scene": "tomb_hill",
       "lines": [
-        "What if the sun stopped moving?",
-        "Not set. Not slowed. Stopped."
+        "What if a dead man walked out of his own tomb?",
+        "After four days."
       ],
       "min_s": 4.2,
       "word_y": "high",
-      "ambience": "birds",
+      "ambience": "wind",
       "amb_gain": 0.22,
       "sfx": [
         {
           "name": "whoosh",
-          "at": 0.1,
-          "gain": 0.35
+          "at": 0.15,
+          "gain": 0.34
         }
       ]
     },
     {
-      "id": "morning",
-      "scene": "field_dawn",
+      "id": "mourning",
+      "scene": "mourning",
       "lines": [
-        "You wake up. The sun is already climbing.",
-        "Everything looks normal."
-      ],
-      "word_y": "low",
-      "ambience": "birds",
-      "amb_gain": 0.22,
-      "music": {
-        "mood": "playful",
-        "root": "C",
-        "gain": 0.42
-      }
-    },
-    {
-      "id": "stops",
-      "scene": "sun_stop",
-      "lines": [
-        "Then at noon, it just stops.",
-        "It hangs there, high above you."
-      ],
-      "word_y": "high",
-      "ambience": "wind",
-      "amb_gain": 0.24,
-      "music": {
-        "mood": "mystery",
-        "root": "C",
-        "gain": 0.42
-      },
-      "sfx": [
-        {
-          "name": "impact",
-          "on": "stops",
-          "gain": 0.35
-        }
-      ]
-    },
-    {
-      "id": "waiting",
-      "scene": "waiting",
-      "lines": [
-        "One hour passes. It has not moved.",
-        "Two hours. Still noon.",
-        "Your phone says evening. The sky says noon."
+        "Your friend is dead. Four days in the grave.",
+        "Everyone has already said goodbye."
       ],
       "word_y": "low",
       "ambience": "wind",
@@ -89,81 +49,84 @@
       }
     },
     {
-      "id": "crowd",
-      "scene": "crowd",
+      "id": "arrives",
+      "scene": "arrives",
       "lines": [
-        "People climb on boxes to stare at it.",
-        "Did it break? Did it forget to set?"
+        "Then a man comes down the road.",
+        "He says: roll the stone away."
       ],
       "word_y": "high",
       "ambience": "wind",
       "amb_gain": 0.22,
+      "music": {
+        "mood": "mystery",
+        "root": "C",
+        "gain": 0.42
+      },
       "sfx": [
         {
           "name": "pop",
-          "at": 0.8,
+          "at": 0.5,
           "gain": 0.3
         }
       ]
     },
     {
-      "id": "leader",
-      "scene": "hill",
+      "id": "doubt",
+      "scene": "doubt",
       "lines": [
-        "Then someone remembers an old story.",
-        "A man on a hill raised his hand to the sun."
+        "The sister says no. He will smell bad.",
+        "The man says: did I not tell you?"
       ],
       "word_y": "low",
       "ambience": "wind",
-      "amb_gain": 0.24,
+      "amb_gain": 0.22,
       "music": {
-        "mood": "heroic",
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "shout",
+      "scene": "shout",
+      "lines": [
+        "He shouts one name into the tomb.",
+        "Come out. Right now."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
         "root": "C",
-        "gain": 0.42
+        "gain": 0.44
       },
       "sfx": [
         {
           "name": "riser",
-          "at": 0.4,
-          "gain": 0.3
-        }
-      ]
-    },
-    {
-      "id": "battle",
-      "scene": "battle",
-      "lines": [
-        "He did not ask for a longer day.",
-        "He asked for time to win a battle."
-      ],
-      "word_y": "high",
-      "ambience": "wind",
-      "amb_gain": 0.24,
-      "music": {
-        "mood": "tense",
-        "root": "C",
-        "gain": 0.42
-      },
-      "sfx": [
+          "at": 0.3,
+          "gain": 0.32
+        },
         {
           "name": "impact",
-          "at": 0.6,
-          "gain": 0.35
+          "on": "out",
+          "gain": 0.36
         }
       ]
     },
     {
-      "id": "victory",
-      "scene": "victory",
+      "id": "walks",
+      "scene": "walks_out",
       "lines": [
-        "And the sun stayed up for them.",
-        "All day. All night. Until the battle was won."
+        "And the dead man walks out.",
+        "Still wrapped from head to foot."
       ],
       "word_y": "low",
       "ambience": "wind",
-      "amb_gain": 0.24,
+      "amb_gain": 0.2,
       "music": {
-        "mood": "heroic",
+        "mood": "wonder",
         "root": "C",
         "gain": 0.44
       },
@@ -172,6 +135,29 @@
           "name": "sparkle",
           "at": 0.5,
           "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "alive",
+      "scene": "life",
+      "lines": [
+        "Four days dead. Now he is standing.",
+        "The grave could not keep him."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "heroic",
+        "root": "C",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.4,
+          "gain": 0.32
         }
       ]
     },

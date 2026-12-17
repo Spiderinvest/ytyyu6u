@@ -1,18 +1,18 @@
 === container ===
-  Duration: 00:00:44.25, start: 0.000000, bitrate: 5615 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5291 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Duration: 00:00:44.74, start: 0.000000, bitrate: 5614 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5289 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
 === size ===
-31057599 bytes
+31397371 bytes
 === blackdetect (d=0.01 pix_th=0.10) ===
 black segments: 0
 === freezedetect (n=0.003 d=0.1) ===
 freeze events: 0
 === unique frames ===
-total frames: 1327
-unique frames: 1327
---- unique frames per 30-frame block (min / max) ---
-blocks: 45  min: 7  max: 30
+total frames: 1342
+unique frames: 1342
+--- unique frames per 30-frame block (min / max / blocks) ---
+blocks: 45  min: 22  max: 30
 === audio level ===
-[Parsed_volumedetect_0 @ 0x77bd80001e00] mean_volume: -17.2 dB
-[Parsed_volumedetect_0 @ 0x77bd80001e00] max_volume: -5.6 dB
+[Parsed_volumedetect_0 @ 0x7eb090001e00] mean_volume: -17.2 dB
+[Parsed_volumedetect_0 @ 0x7eb090001e00] max_volume: -5.5 dB

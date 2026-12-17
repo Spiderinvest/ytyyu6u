@@ -1,5 +1,6 @@
-// Scenes for "What If the Sun Stood Still for a Day?" — 3D stick figures with big round smiley heads.
+// Scenes for "What If a Dead Man Walked Out of His Own Tomb?" — 3D stick figures with big round smiley heads.
 const STICK_BODY = '#232b3c';
+const GOLD = '#e3b34a';
 
 function makeStick(ctx, { body = STICK_BODY, head = '#ffd83d', scale = 0.64, flip = false } = {}) {
   const { G, mat, add, THREE } = ctx;
@@ -7,7 +8,6 @@ function makeStick(ctx, { body = STICK_BODY, head = '#ffd83d', scale = 0.64, fli
   const dark = mat(body, { rough: 0.65 });
   const headMat = mat(head, { rough: 0.5, emit: 0.08 });
   const black = mat('#14151a', { rough: 0.5 });
-  // legs
   const legs = [];
   for (const sx of [-1, 1]) {
     const pivot = new THREE.Group(); pivot.position.set(sx * 0.17, 1.0, 0);
@@ -15,9 +15,7 @@ function makeStick(ctx, { body = STICK_BODY, head = '#ffd83d', scale = 0.64, fli
     pivot.add(G.box(0.22, 0.1, 0.34, black, [0, -1.0, 0.08]));
     root.add(pivot); legs.push(pivot);
   }
-  // torso
   root.add(G.cyl(0.12, 0.13, 1.0, dark, [0, 1.5, 0], 8));
-  // arms
   const arms = [];
   for (const sx of [-1, 1]) {
     const pivot = new THREE.Group(); pivot.position.set(sx * 0.2, 1.92, 0);
@@ -25,7 +23,6 @@ function makeStick(ctx, { body = STICK_BODY, head = '#ffd83d', scale = 0.64, fli
     pivot.add(G.ball(0.11, dark, [0, -0.88, 0], 8));
     root.add(pivot); arms.push(pivot);
   }
-  // big round smiley head
   const headGrp = new THREE.Group(); headGrp.position.set(0, 2.62, 0);
   headGrp.add(G.ball(0.58, headMat, [0, 0, 0], 18));
   for (const sx of [-1, 1]) {
@@ -35,7 +32,7 @@ function makeStick(ctx, { body = STICK_BODY, head = '#ffd83d', scale = 0.64, fli
     const x = -0.26 + i * (0.52 / 6);
     const y = -0.09 - 0.115 * (1 - Math.pow(x / 0.27, 2));
     const z = Math.sqrt(Math.max(0.05, 0.58 * 0.58 - x * x - y * y));
-    headGrp.add(G.box(0.085, 0.055, 0.05, black, [x, y, z], ));
+    headGrp.add(G.box(0.085, 0.055, 0.05, black, [x, y, z]));
   }
   root.add(headGrp);
   root.scale.setScalar(scale);
@@ -58,16 +55,6 @@ function poseStick(s, t, o = {}) {
   u.root.position.y = (o.y ?? 0) + Math.abs(Math.sin(walk)) * 0.06 + (o.lift ?? 0);
 }
 
-function makeSun(ctx, [x, y, z], r = 4.2) {
-  const { G, add, THREE } = ctx;
-  const sun = G.ball(r, ctx.mat('#ffd23a', { rough: 0.45, emit: 1.05 }), [x, y, z], 20);
-  add(sun);
-  const halo = new THREE.Mesh(new THREE.SphereGeometry(r * 1.35, 16, 12), new THREE.MeshBasicMaterial({ color: '#ffe9a0', transparent: true, opacity: 0.09, depthWrite: false }));
-  halo.position.set(x, y, z); add(halo);
-  const L = new THREE.PointLight('#fff0b0', 14, 90, 1.4); L.position.set(x, y, z); add(L);
-  return sun;
-}
-
 function textPlane(ctx, text, { w = 900, h = 104, bg = '#0a0c12', fg = '#f3efe6', font = 'bold 60px sans-serif', pw = 5.4, ph = 0.62 } = {}) {
   const { THREE, tex, add } = ctx;
   const t = tex.label(text, { w, h, bg, fg, font });
@@ -76,199 +63,208 @@ function textPlane(ctx, text, { w = 900, h = 104, bg = '#0a0c12', fg = '#f3efe6'
   return mesh;
 }
 
-function field(ctx, { hilly = 6, lights = true } = {}) {
+function field(ctx, { light = 'day', hilly = 5, trees = 8 } = {}) {
   const { LOC, P, add, r } = ctx;
-  const loc = LOC.plains({ light: 'day', hilly });
-  for (let i = 0; i < 10; i++) {
-    const a = r() * 6.28, d = r.range(18, 48), x = Math.cos(a) * d, z = -Math.abs(Math.sin(a) * d) - 6;
+  const loc = LOC.plains({ light, hilly });
+  for (let i = 0; i < trees; i++) {
+    const a = r() * 6.28, d = r.range(16, 46), x = Math.cos(a) * d, z = -Math.abs(Math.sin(a) * d) - 8;
     const tr = add(P.tree({ kind: i % 2 ? 'pine' : 'oak', h: r.range(5, 8) })); tr.position.set(x, loc.height(x, z) - 0.1, z);
   }
   return loc;
 }
 
+// Rock tomb mound with a dark doorway and a round stone that can roll.
+function makeTomb(ctx, { z = -3.0, stone = 0 } = {}) {
+  const { G, add, mat, THREE } = ctx;
+  const rock = mat('#7a7368', { rough: 0.95 }), rock2 = mat('#655f55', { rough: 0.95 });
+  const g = new THREE.Group(); g.position.set(0, 0, z); add(g);
+  // mound blocks
+  g.add(G.box(6.4, 2.0, 2.6, rock, [0, 1.0, 0]));
+  g.add(G.box(4.6, 1.6, 2.4, rock2, [0, 2.6, -0.1]));
+  g.add(G.box(2.6, 1.1, 2.0, rock, [0, 3.8, -0.2]));
+  // doorway frame + dark mouth
+  g.add(G.box(2.0, 2.1, 0.3, mat('#14110e', { rough: 0.9 }), [0, 1.05, 1.32]));
+  for (const sx of [-1, 1]) g.add(G.box(0.3, 2.3, 0.5, rock2, [sx * 1.1, 1.15, 1.36]));
+  g.add(G.box(2.6, 0.32, 0.5, rock2, [0, 2.36, 1.36]));
+  // round stone disc
+  const disc = G.cyl(0.95, 0.95, 0.36, mat('#8e877a', { rough: 0.95 }), [0, 0, 0], 18);
+  disc.rotation.x = Math.PI / 2;
+  g.add(disc);
+  g.userData = { g, disc, z };
+  disc.position.set(stone > 0.5 ? 2.6 : 0, 0.95, stone > 0.5 ? 1.9 : 1.55);
+  disc.rotation.z = stone > 0.5 ? 0.5 : 0;
+  return g;
+}
+
+// burial cloth strips on a stick figure
+function wrapStick(ctx, s) {
+  const { G, mat } = ctx;
+  const cloth = mat('#efe9d8', { rough: 0.95 });
+  const u = s.userData;
+  // strips over torso, head, arms, legs (stored in figure local space, root scale applies)
+  for (let i = 0; i < 5; i++) u.root.add(G.box(0.34, 0.1, 0.3, cloth, [0, 1.1 + i * 0.2, 0.02]));
+  u.headGrp.add(G.box(1.16, 0.16, 0.12, cloth, [0, 0.36, 0.46]));
+  u.headGrp.add(G.box(0.2, 1.0, 0.1, cloth, [0, 0, 0.5]));
+  for (const a of [u.armL, u.armR]) { a.add(G.box(0.24, 0.14, 0.24, cloth, [0, -0.25, 0])); a.add(G.box(0.24, 0.14, 0.24, cloth, [0, -0.6, 0])); }
+  for (const l of [u.legL, u.legR]) { l.add(G.box(0.26, 0.14, 0.26, cloth, [0, -0.35, 0])); l.add(G.box(0.26, 0.14, 0.26, cloth, [0, -0.75, 0])); }
+}
+
+function dust(ctx, color = '#fff2b0') {
+  return ctx.particles({ count: 36, area: [12, 5, 8], center: [0, 2.5, -1], velocity: [0.1, 0.12, 0], color, size: 0.03, opacity: 0.4, additive: true });
+}
+
 export const scenes = {
-  field_dawn(ctx) {
-    const { cam, add, r } = ctx;
-    const loc = field(ctx, { hilly: 6 });
-    const sun = makeSun(ctx, [0, 0, 0], 3.6);
-    const me = makeStick(ctx); me.position.set(-0.5, loc.height(-0.5, 0), 0); me.rotation.y = Math.PI;
-    const friend = makeStick(ctx, { body: '#3a2b4a' }); friend.position.set(0.9, loc.height(0.9, 0.3), 0.3); friend.rotation.y = Math.PI;
-    const pollen = ctx.particles({ count: 40, area: [14, 4, 10], center: [0, 2, -6], velocity: [0.15, 0.1, 0], color: '#fff2b0', size: 0.03, opacity: 0.4, additive: true });
-    return (t, p) => {
-      sun.position.set(-15 + p * 12, 6 + p * 15, -46);
-      poseStick(me, t, { lookX: -0.22, armR: 0.35, armL: 0.3 });
-      poseStick(friend, t, { lookX: -0.25, armR: 0.3, lookY: 0.2 });
-      pollen(t);
-      cam.move(p, [0.6, loc.height(0, 9) + 2.0, 9.0], [0.3, loc.height(0, 9) + 2.2, 7.4], [-2, loc.height(0, 0) + 4.2, -24], [-2, loc.height(0, 0) + 4.8, -24]);
-    };
-  },
-
-  sun_stop(ctx) {
-    const { cam, add, r } = ctx;
-    const loc = field(ctx, { hilly: 5 });
-    ctx.post.bloom = 0.14;
-    const sun = makeSun(ctx, [3, 22, -40], 4.0);
-    const a = makeStick(ctx); a.position.set(-1.2, loc.height(-1.2, 0), 0); a.rotation.y = Math.PI + 0.15;
-    const b = makeStick(ctx, { body: '#3a2b4a' }); b.position.set(0.2, loc.height(0.2, -0.2), -0.2); b.rotation.y = Math.PI - 0.1;
-    const c = makeStick(ctx, { body: '#2b4a3a' }); c.position.set(1.5, loc.height(1.5, 0.2), 0.2); c.rotation.y = Math.PI - 0.2;
-    const dust = ctx.particles({ count: 36, area: [12, 5, 8], center: [0, 3, -5], velocity: [0.1, 0.15, 0], color: '#fff2b0', size: 0.03, opacity: 0.4, additive: true });
-    return (t, p) => {
-      poseStick(a, t, { lookX: -0.55, armR: 2.5, lookY: 0.1 });
-      poseStick(b, t, { lookX: -0.6, armL: 2.3, armR: 0.4 });
-      poseStick(c, t, { lookX: -0.55, armR: 2.6 });
-      dust(t);
-      cam.move(p, [-1.6, loc.height(0, 9) + 1.4, 9.5], [0.4, loc.height(0, 9) + 1.7, 8.0], [2.2, 11, -22], [3.0, 13, -24]);
-    };
-  },
-
-  waiting(ctx) {
-    const { cam, add, r, G, mat } = ctx;
-    const loc = field(ctx, { hilly: 4 });
-    ctx.post.bloom = 0.12;
-    makeSun(ctx, [-6, 22, -42], 3.8);
-    const crate = add(ctx.P.crate({ s: 1.1 })); crate.position.set(2.4, loc.height(2.4, -1), -1);
-    const sitter = makeStick(ctx); sitter.position.set(-1.6, loc.height(-1.6, 0) - 0.02, 0);
-    const pacer = makeStick(ctx, { body: '#3a2b4a' }); pacer.position.set(0, loc.height(0, 0.4), 0.4); pacer.rotation.y = Math.PI / 2;
-    const watcher = makeStick(ctx, { body: '#2b4a3a' }); watcher.position.set(1.2, loc.height(1.2, 0.2), 0.2); watcher.rotation.y = Math.PI;
-    const climber = makeStick(ctx, { body: '#4a3a2a' }); climber.position.set(2.4, loc.height(2.4, -1) + 1.05, -1); climber.rotation.y = Math.PI;
-    const dust = ctx.particles({ count: 40, area: [14, 5, 8], center: [0, 3, -4], velocity: [0.12, 0.12, 0], color: '#fff2b0', size: 0.03, opacity: 0.4, additive: true });
-    return (t, p) => {
-      poseStick(sitter, t, { y: -0.42, legL: 1.45, legR: 1.45, armL: 0.9, armR: 0.9, lookX: -0.5 });
-      const px = -0.9 + (Math.sin(t * 0.9) * 0.5 + 0.5) * 1.3;
-      pacer.position.x = px; pacer.rotation.y = Math.cos(t * 0.9) >= 0 ? Math.PI / 2 : -Math.PI / 2;
-      poseStick(pacer, t, { walk: t * 7.5, lookX: -0.2 });
-      poseStick(watcher, t, { lookX: -0.55, armR: 2.4 });
-      poseStick(climber, t, { lookX: -0.55, armR: 0.5, armL: 0.4 });
-      dust(t);
-      cam.orbit(p, [0.6, loc.height(0, 0) + 2.2, -0.2], 9.6, 2.0, -22, 12);
-    };
-  },
-
-  crowd(ctx) {
+  tomb_hill(ctx) {
     const { cam, add } = ctx;
-    const loc = field(ctx, { hilly: 3 });
-    ctx.post.bloom = 0.12;
-    makeSun(ctx, [8, 22, -42], 3.8);
-    const crates = [[0, -0.6], [0, -0.6, 1.1], [1.3, 0], [-1.3, 0.2]];
-    [[0.05, -0.6, 2.3], [-0.55, -0.6, 2.3], [0.75, -0.6, 2.3], [1.45, -0.6, 2.3], [-1.45, -0.6, 2.3]].forEach(([x, z], i) => {
-      const cr = add(ctx.P.crate({ s: 1.0 + (i % 2) * 0.2 })); cr.position.set(x, loc.height(x, z) + (i === 0 ? 0 : 0), z);
-    });
-    const top = add(ctx.P.crate({ s: 1.05 })); top.position.set(0.05, loc.height(0.05, -0.6) + 1.02, -0.6);
-    const sticks = [];
-    const pos = [[0.05, 2.2, -0.6], [1.45, 0.1, 0.2], [-1.45, 0.1, 0.2], [2.6, 0.0, 0.8], [-2.6, 0.0, 0.8], [0.9, 0.0, 1.5]];
-    const cols = ['#232b3c', '#3a2b4a', '#2b4a3a', '#4a3a2a', '#2b3a4a', '#3a3a3a'];
-    pos.forEach(([x, yy, z], i) => {
-      const s = makeStick(ctx, { body: cols[i] }); s.position.set(x, loc.height(x, z) + yy, z); s.rotation.y = Math.PI - 0.25 + i * 0.1;
-      s.userData.baseY = loc.height(x, z) + yy; sticks.push(s);
-    });
-    const dust = ctx.particles({ count: 40, area: [12, 5, 8], center: [0, 3, -2], velocity: [0.1, 0.12, 0], color: '#fff2b0', size: 0.03, opacity: 0.4, additive: true });
+    const loc = field(ctx, { light: 'sunset', hilly: 5 });
+    ctx.post.bloom = 0.16;
+    add(ctx.G.ball(2.0, ctx.mat('#ffb05a', { emit: 1.1, rough: 0.5 }), [-13, 9, -42], 16));
+    const tomb = makeTomb(ctx, { z: -3.2, stone: 0 });
+    const me = makeStick(ctx); me.position.set(-1.7, loc.height(-1.7, 0), 0.4); me.rotation.y = Math.PI - 0.25;
+    const sis = makeStick(ctx, { body: '#4a3a5a' }); sis.position.set(1.3, loc.height(1.3, 0.2), 0.3); sis.rotation.y = Math.PI + 0.2;
+    const dm = dust(ctx, '#ffd0a0');
     return (t, p) => {
-      sticks.forEach((s, i) => {
-        const up = i < 3;
-        poseStick(s, t + i, { y: up ? 0 : 0, lookX: -0.5, armR: up ? 0.4 + Math.sin(t * 2 + i) * 0.15 : 2.2 + Math.sin(t * 1.8 + i) * 0.2, armL: 0.35 });
-        s.position.y = s.userData.baseY;
-      });
-      dust(t);
-      cam.move(p, [0.2, loc.height(0, 8) + 1.8, 10.6], [-0.2, loc.height(0, 8) + 2.1, 8.8], [0.6, loc.height(0, 0) + 4.0, -10], [0.9, loc.height(0, 0) + 4.4, -12]);
+      poseStick(me, t, { lookY: 0.1, lookX: -0.12, armL: 0.28, armR: 0.28 });
+      poseStick(sis, t + 1, { lookY: -0.15, lookX: -0.16, armL: 0.25, armR: 0.25 });
+      dm(t);
+      cam.move(p, [1.2, loc.height(0, 9) + 1.8, 9.6], [-0.6, loc.height(0, 9) + 2.0, 8.4], [0, 2.0, -2.6], [0, 2.2, -2.6]);
     };
   },
 
-  hill(ctx) {
-    const { cam, add, r, G, mat } = ctx;
-    const loc = field(ctx, { hilly: 12 });
-    ctx.post.bloom = 0.12;
-    const sun = makeSun(ctx, [13, 19, -38], 3.6);
-    const gy = loc.height(0, -2);
-    add(G.box(2.4, 1.0, 2.0, mat('#7d7466', { rough: 0.95 }), [0, gy + 0.5, -2]));
-    const ly = gy + 1.0;
-    const leader = makeStick(ctx, { body: '#1f2a44' });
-    leader.position.set(0, ly, -2); leader.rotation.y = -0.25;
-    const crowd = [];
-    [[-2.9, -0.5, 0.56], [2.9, -0.3, 0.56], [-1.9, -3.4, 0.54], [2.0, -3.6, 0.54]].forEach(([x, z, sc], i) => {
-      const s = makeStick(ctx, { body: ['#3a2b4a', '#2b4a3a', '#4a3a2a', '#2b3a4a'][i], scale: sc });
-      s.position.set(x, loc.height(x, z), z); s.rotation.y = (x < 0 ? 0.4 : -0.4);
-      s.userData.baseY = loc.height(x, z); crowd.push(s);
-    });
-    const glow = ctx.particles({ count: 46, area: [10, 6, 8], center: [2, ly + 3, -4], velocity: [0.1, 0.25, 0], color: '#ffe9a0', size: 0.035, opacity: 0.5, additive: true });
+  mourning(ctx) {
+    const { cam, add } = ctx;
+    const loc = field(ctx, { light: 'overcast', hilly: 4, trees: 6 });
+    makeTomb(ctx, { z: -3.4, stone: 0 });
+    const a = makeStick(ctx); a.position.set(-2.4, loc.height(-2.4, 0), 0.8); a.rotation.y = Math.PI - 0.4;
+    const b = makeStick(ctx, { body: '#4a3a5a' }); b.position.set(-1.0, loc.height(-1.0, 0.2), 1.0); b.rotation.y = Math.PI - 0.2;
+    const c = makeStick(ctx, { body: '#3a4a5a' }); c.position.set(1.4, loc.height(1.4, 0), 0.9); c.rotation.y = Math.PI + 0.3;
+    const dm = dust(ctx, '#d9dbe0');
     return (t, p) => {
-      poseStick(leader, t, { y: ly, armR: 2.95 + Math.sin(t * 1.4) * 0.06, armL: 0.35, lookX: -0.3, lookY: -0.25 });
-      leader.position.set(0, 0, -2);
-      crowd.forEach((s, i) => { poseStick(s, t + i, { y: 0, lookX: -0.35, armR: 2.1 + Math.sin(t * 1.6 + i) * 0.15, armL: 0.4 }); s.position.y = s.userData.baseY; });
-      glow(t);
-      cam.move(p, [-2.4, gy + 2.7, 8.4], [-1.6, gy + 2.9, 6.8], [0.4, ly + 1.25, -2], [0.8, ly + 1.45, -2]);
+      poseStick(a, t, { lookX: -0.25, lookY: 0.08, armL: 0.15, armR: 0.15 });
+      poseStick(b, t + 1, { lookX: -0.3, lookY: -0.12, armL: 0.15, armR: 0.15 });
+      poseStick(c, t + 2, { lookX: -0.22, lookY: 0.2, armL: 0.15, armR: 0.15 });
+      dm(t);
+      cam.move(p, [-2.2, loc.height(0, 10) + 1.3, 10.6], [1.4, loc.height(0, 10) + 1.5, 9.4], [0, 2.0, -3.0], [0, 2.1, -3.0]);
     };
   },
 
-  battle(ctx) {
+  arrives(ctx) {
+    const { cam, add, G, mat } = ctx;
+    const loc = field(ctx, { light: 'day', hilly: 4 });
+    ctx.post.bloom = 0.14;
+    makeTomb(ctx, { z: -3.6, stone: 0 });
+    // dirt road
+    const road = add(G.plane(2.2, 22, mat('#b99a6a', { rough: 0.95 }), [3.4, 0.03, 2]));
+    road.rotation.x = -Math.PI / 2;
+    const me = makeStick(ctx); me.position.set(-1.6, loc.height(-1.6, 0.4), 0.4); me.rotation.y = Math.PI - 0.3;
+    const sis = makeStick(ctx, { body: '#4a3a5a' }); sis.position.set(-0.2, loc.height(-0.2, 0.2), 0.8); sis.rotation.y = Math.PI + 0.25;
+    const lord = makeStick(ctx, { body: '#e8e2d2', head: '#ffe27a' }); lord.position.set(3.4, loc.height(3.4, 4), 4.2); lord.rotation.y = Math.PI + 0.15;
+    const dm = dust(ctx);
+    return (t, p) => {
+      const k = ctx.smooth(0, 1, p);
+      lord.position.set(3.4, loc.height(3.4, 4), 4.2 - k * 3.0);
+      poseStick(lord, t, { walk: t * 5.2, lookY: -0.1 });
+      poseStick(me, t + 1, { lookY: 0.35, lookX: -0.05, armL: 0.28, armR: 0.28 });
+      poseStick(sis, t + 2, { lookY: 0.3, lookX: -0.08, armL: 0.28, armR: 0.28 });
+      dm(t);
+      cam.move(p, [-2.0, loc.height(0, 10) + 1.8, 10.2], [1.2, loc.height(0, 10) + 1.7, 9.2], [1.0, 2.1, -1.8], [0.6, 2.1, -2.0]);
+    };
+  },
+
+  doubt(ctx) {
+    const { cam, add } = ctx;
+    const loc = field(ctx, { light: 'day', hilly: 4, trees: 5 });
+    makeTomb(ctx, { z: -3.6, stone: 0.6 });
+    const sis = makeStick(ctx, { body: '#4a3a5a' }); sis.position.set(-1.2, loc.height(-1.2, 0.5), 0.6); sis.rotation.y = Math.PI - 0.45;
+    const lord = makeStick(ctx, { body: '#e8e2d2', head: '#ffe27a' }); lord.position.set(1.7, loc.height(1.7, 0.3), 0.7); lord.rotation.y = Math.PI + 0.4;
+    const me = makeStick(ctx); me.position.set(0.4, loc.height(0.4, 1.4), 1.4); me.rotation.y = Math.PI - 0.1;
+    const dm = dust(ctx);
+    return (t, p) => {
+      const no = Math.sin(t * 7) * 0.12;
+      poseStick(sis, t, { lookY: -0.25, lookX: -0.02, armL: 1.25 + no, armR: 1.25 - no });
+      poseStick(lord, t + 1, { lookY: 0.2, lookX: 0.02, armR: 2.55 + Math.sin(t * 1.6) * 0.08, armL: 0.35 });
+      poseStick(me, t + 2, { lookY: 0.1, lookX: -0.05, armL: 0.3, armR: 0.3 });
+      dm(t);
+      cam.move(p, [1.6, loc.height(0, 9) + 1.6, 9.4], [-0.8, loc.height(0, 9) + 1.7, 8.4], [0.2, 2.0, -2.2], [0.2, 2.1, -2.2]);
+    };
+  },
+
+  shout(ctx) {
     const { cam, add, G, mat, THREE } = ctx;
-    const loc = field(ctx, { hilly: 3 });
-    ctx.post.bloom = 0.12;
-    makeSun(ctx, [0, 23, -40], 3.8);
-    const spear = (ctx, color) => {
-      const g = new THREE.Group();
-      g.add(G.cyl(0.045, 0.045, 2.0, mat('#6a4a2a'), [0, 1.0, 0], 6));
-      g.add(G.cone(0.11, 0.38, mat('#c8ccd2', { metal: 0.7, rough: 0.3 }), [0, 2.2, 0], 6));
-      return g;
-    };
-    const shield = (ctx, color) => {
-      const m = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.09, 12), mat(color, { rough: 0.6 }));
-      m.rotation.x = Math.PI / 2; return m;
-    };
-    const left = [], right = [];
-    for (let i = 0; i < 5; i++) {
-      const s = makeStick(ctx, { body: '#23395e', scale: 0.6 });
-      s.position.set(-2.3 - (i % 2) * 0.6, loc.height(0, 0), -1.2 + i * 0.6); s.rotation.y = Math.PI / 2;
-      const sp = spear(ctx); sp.position.set(0, 0.35, 0.1); sp.rotation.x = 1.1; s.userData.armR.add(sp);
-      const sh = shield(ctx, '#c9a23c'); sh.position.set(0.15, -0.55, 0.0); s.userData.armL.add(sh);
-      left.push(s);
-    }
-    for (let i = 0; i < 5; i++) {
-      const s = makeStick(ctx, { body: '#5e2323', scale: 0.6 });
-      s.position.set(2.3 + (i % 2) * 0.6, loc.height(0, 0), -1.2 + i * 0.6); s.rotation.y = -Math.PI / 2;
-      const sp = spear(ctx); sp.position.set(0, 0.35, 0.1); sp.rotation.x = 1.1; s.userData.armR.add(sp);
-      const sh = shield(ctx, '#8a3a2a'); sh.position.set(0.15, -0.55, 0.0); s.userData.armL.add(sh);
-      right.push(s);
-    }
-    const dust = ctx.particles({ count: 80, area: [8, 3, 5], center: [0, 1.2, 0], velocity: [0.3, 0.5, 0], color: '#d9c08a', size: 0.05, opacity: 0.45 });
+    const loc = field(ctx, { light: 'day', hilly: 4, trees: 5 });
+    ctx.post.bloom = 0.26;
+    const tomb = makeTomb(ctx, { z: -3.6, stone: 1 });
+    // glowing mouth
+    const glow = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.9), new THREE.MeshBasicMaterial({ color: '#fff3c0', transparent: true, opacity: 0.92 }));
+    glow.position.set(0, 1.05, -3.6 + 1.5); add(glow);
+    const L = new THREE.PointLight('#ffe9a0', 26, 16, 1.6); L.position.set(0, 1.3, -1.8); add(L);
+    const lord = makeStick(ctx, { body: '#e8e2d2', head: '#ffe27a' }); lord.position.set(0.9, loc.height(0.9, 0.8), 0.8); lord.rotation.y = Math.PI - 0.35;
+    const sis = makeStick(ctx, { body: '#4a3a5a' }); sis.position.set(-2.0, loc.height(-2.0, 0.6), 0.6); sis.rotation.y = Math.PI - 0.2;
+    const me = makeStick(ctx); me.position.set(-0.9, loc.height(-0.9, 1.4), 1.4); me.rotation.y = Math.PI - 0.1;
+    const sparks = ctx.particles({ count: 54, area: [2.2, 2.2, 1.2], center: [0, 1.4, -1.8], velocity: [0.1, 0.5, 0.5], color: '#fff2b0', size: 0.045, opacity: 0.75, additive: true });
     return (t, p) => {
-      const clash = Math.sin(t * 2.2) * 0.2;
-      left.forEach((s, i) => { poseStick(s, t + i, { walk: t * 9 + i, armR: 1.95 + clash + Math.sin(t * 5 + i) * 0.25, armL: 1.25, armRx: 0 }); s.position.x = -2.3 - (i % 2) * 0.6 + ctx.smooth(0, 0.55, p) * 1.5 - ctx.smooth(0.7, 1, p) * 0.6; });
-      right.forEach((s, i) => { poseStick(s, t + i, { walk: t * 9 + i + 2, armR: 1.9 + clash + Math.sin(t * 5 + i + 1) * 0.25, armL: 1.25, armRx: 0 }); s.position.x = 2.3 + (i % 2) * 0.6 - ctx.smooth(0, 0.55, p) * 1.5 + ctx.smooth(0.7, 1, p) * 0.6; });
-      dust(t);
-      cam.move(p, [0.5, loc.height(0, 8) + 2.0, 12.4], [-0.3, loc.height(0, 8) + 2.3, 11.0], [0, 2.5, -2], [0, 2.9, -3]);
+      poseStick(lord, t, { lookY: -0.1, lookX: -0.1, armR: 2.9 + Math.sin(t * 1.8) * 0.06, armL: 0.4, armLx: -0.5 });
+      poseStick(sis, t + 1, { lookY: 0.2, lookX: -0.1, armL: 0.4, armR: 0.4 });
+      poseStick(me, t + 2, { lookY: 0.15, lookX: -0.12, armL: 0.4, armR: 0.4 });
+      sparks(t);
+      cam.move(p, [1.6, loc.height(0, 9) + 1.5, 8.8], [0.4, loc.height(0, 9) + 1.8, 7.2], [-0.2, 2.1, -2.4], [-0.1, 2.2, -2.5]);
     };
   },
 
-  victory(ctx) {
-    const { cam, add } = ctx;
-    const loc = field(ctx, { hilly: 4 });
-    ctx.post.bloom = 0.14;
-    makeSun(ctx, [-10, 18, -40], 3.6);
-    const winners = [], fallen = [];
-    for (let i = 0; i < 4; i++) {
-      const s = makeStick(ctx, { body: '#23395e', scale: 0.62 });
-      s.position.set(-1.8 + i * 1.15, loc.height(0, 0), 0.6 + (i % 2) * 0.5); s.rotation.y = Math.PI - 0.2 + i * 0.12;
-      s.userData.baseY = loc.height(0, 0); winners.push(s);
-    }
-    for (let i = 0; i < 5; i++) {
-      const s = makeStick(ctx, { body: '#5e2323', scale: 0.6 });
-      s.position.set(-2.0 + i * 1.0, 0.38, -1.4 - (i % 2) * 0.65); s.rotation.set(0, Math.PI / 2, Math.PI / 2 * (i % 2 ? 1 : -1));
-      fallen.push(s);
-    }
-    const glow = ctx.particles({ count: 50, area: [12, 5, 8], center: [0, 3, -3], velocity: [0.12, 0.4, 0], color: '#ffe9a0', size: 0.035, opacity: 0.55, additive: true });
+  walks_out(ctx) {
+    const { cam, add, G, THREE } = ctx;
+    const loc = field(ctx, { light: 'day', hilly: 4, trees: 5 });
+    ctx.post.bloom = 0.2;
+    makeTomb(ctx, { z: -3.8, stone: 1 });
+    const L = new THREE.PointLight('#ffe9a0', 14, 14, 1.6); L.position.set(0, 1.5, -2.4); add(L);
+    const dead = makeStick(ctx, { body: '#8a8478', head: '#d9d2b8' }); wrapStick(ctx, dead); dead.position.set(0, 0, -1.4);
+    dead.rotation.y = 0.02;
+    // the head cloth band should not hide the smile: lift it a little
+    const a = makeStick(ctx, { body: '#4a3a5a' }); a.position.set(-2.3, loc.height(-2.3, 0.4), 0.6); a.rotation.y = Math.PI - 0.5;
+    const b = makeStick(ctx, { body: '#e8e2d2', head: '#ffe27a' }); b.position.set(2.4, loc.height(2.4, 0.2), 0.3); b.rotation.y = Math.PI + 0.45;
+    const c = makeStick(ctx); c.position.set(-1.3, loc.height(-1.3, 1.4), 1.5); c.rotation.y = Math.PI - 0.2;
+    const sparks = ctx.particles({ count: 46, area: [4, 3, 2], center: [0, 1.6, -1.6], velocity: [0.1, 0.4, 0.3], color: '#fff2b0', size: 0.04, opacity: 0.6, additive: true });
     return (t, p) => {
-      winners.forEach((s, i) => {
-        const jump = Math.max(0, Math.sin(t * 4.2 + i * 0.9)) * 0.35;
-        poseStick(s, t + i, { y: jump, armR: 2.7 + Math.sin(t * 5 + i) * 0.2, armL: 2.5 + Math.sin(t * 5 + i + 1) * 0.2, lookX: -0.2 });
-        s.position.y = s.userData.baseY;
-      });
+      const k = ctx.smooth(0, 1, p);
+      dead.position.set(0, 0, -1.6 + k * 2.6);
+      dead.position.y = loc.height(0, dead.position.z);
+      poseStick(dead, t, { walk: t * 3.6, armL: 0.25, armR: 0.25, legL: -0.15, legR: -0.15, lookY: Math.sin(t * 0.8) * 0.15 });
+      poseStick(a, t + 1, { lookY: 0.3, lookX: -0.05, armL: 1.9 + Math.sin(t * 3) * 0.15, armR: 1.9 + Math.sin(t * 3 + 1) * 0.15, legL: 0.5, legR: 0.5 });
+      a.position.x = -2.3 - k * 0.6;
+      poseStick(b, t + 2, { lookY: -0.3, lookX: -0.05, armL: 2.2, armR: 2.2 });
+      poseStick(c, t + 3, { lookY: 0.25, lookX: -0.08, armL: 1.7, armR: 1.7 });
+      sparks(t);
+      cam.move(p, [1.8, loc.height(0, 10) + 1.6, 9.8], [-0.6, loc.height(0, 10) + 1.8, 8.6], [0, 2.1, -2.2], [0, 2.2, -2.0]);
+    };
+  },
+
+  life(ctx) {
+    const { cam, add, G } = ctx;
+    const loc = field(ctx, { light: 'day', hilly: 5, trees: 7 });
+    ctx.post.bloom = 0.18;
+    makeTomb(ctx, { z: -4.4, stone: 1 });
+    const dead = makeStick(ctx, { body: '#8a8478', head: '#d9d2b8' }); wrapStick(ctx, dead);
+    dead.position.set(0, loc.height(0, 0.4), 0.4); dead.rotation.y = 0.02;
+    const friends = [
+      { s: makeStick(ctx), x: -1.9, z: 0.8, c: '#232b3c' },
+      { s: makeStick(ctx, { body: '#4a3a5a' }), x: 1.9, z: 0.8, c: '#4a3a5a' },
+      { s: makeStick(ctx, { body: '#e8e2d2', head: '#ffe27a' }), x: 0.9, z: -0.6, c: '#e8e2d2' },
+      { s: makeStick(ctx, { body: '#3a4a5a' }), x: -0.9, z: -0.7, c: '#3a4a5a' },
+    ];
+    friends.forEach((o, i) => { o.s.position.set(o.x, loc.height(o.x, o.z), o.z); o.s.rotation.y = i < 2 ? Math.PI - (o.x < 0 ? -0.5 : 0.5) : Math.PI; });
+    const glow = ctx.particles({ count: 50, area: [12, 5, 8], center: [0, 3, -2], velocity: [0.12, 0.4, 0], color: '#ffe9a0', size: 0.035, opacity: 0.55, additive: true });
+    return (t, p) => {
+      const jump = Math.max(0, Math.sin(t * 4.2)) * 0.3;
+      poseStick(dead, t, { lift: jump, armL: 2.55 + Math.sin(t * 4.2) * 0.15, armR: 2.55 + Math.sin(t * 4.2 + 1) * 0.15, lookX: -0.05, legL: -0.1, legR: 0.1 });
+      dead.position.y = loc.height(0, 0.4);
+      friends.forEach((o, i) => { const j = Math.max(0, Math.sin(t * 4.2 + i * 0.8)) * 0.28; poseStick(o.s, t + i, { lift: j, armL: 2.5 + Math.sin(t * 5 + i) * 0.2, armR: 2.5 + Math.sin(t * 5 + i + 1) * 0.2, lookX: -0.1, lookY: (o.x < 0 ? 0.3 : -0.3) }); o.s.position.y = loc.height(o.x, o.z); });
       glow(t);
-      cam.move(p, [0, loc.height(0, 12) + 2.6, 12.0], [0, loc.height(0, 12) + 3.2, 13.4], [0, 3.6, -2], [0, 4.2, -3]);
+      cam.move(p, [0, loc.height(0, 12) + 2.4, 12.6], [0, loc.height(0, 12) + 2.9, 11.2], [0, 2.4, -1.0], [0, 2.6, -1.2]);
     };
   },
 
   reveal(ctx) {
-    const { cam, add, G, THREE, tex } = ctx;
+    const { cam, add, G, THREE } = ctx;
     ctx.LOC.space();
     ctx.post.bloom = 0.1;
     const BG = '#0a0c12';
@@ -277,15 +273,15 @@ export const scenes = {
     const line = (text, y, { fg = '#f3efe6', font = 'bold 60px sans-serif', pw = 5.4, ph = 0.62, w = 900, h = 104 } = {}) => {
       const p = textPlane(ctx, text, { w, h, bg: BG, fg, font, pw, ph }); p.position.set(0, y, 0); return p;
     };
-    line('JOSHUA 10:13', 2.75, { fg: '#e3b34a', font: 'bold 48px sans-serif', pw: 4.6, ph: 0.52, w: 700, h: 80 });
-    line('"So the sun stood still, and the moon', 1.85, { fg: '#e8e4d8', font: 'bold 42px sans-serif', pw: 5.8, ph: 0.56, w: 1040, h: 100 });
-    line('stopped, till the nation avenged', 1.25, { fg: '#e8e4d8', font: 'bold 42px sans-serif', pw: 5.8, ph: 0.56, w: 1040, h: 100 });
-    line('itself on its enemies."', 0.65, { fg: '#e8e4d8', font: 'bold 42px sans-serif', pw: 5.8, ph: 0.56, w: 1040, h: 100 });
-    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: '#e3b34a' }), [0, 0.0, 0.02]));
-    line('What would you do with a day', -1.0, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
-    line('that never ended?', -1.62, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
-    line('Y O U R   T U R N   ·   C O M M E N T', -2.45, { fg: '#e3b34a', font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
-    const dust = ctx.particles({ count: 60, area: [7, 9, 2], center: [0, 0, 1.5], velocity: [0.04, 0.12, 0], color: '#ffe6a8', size: 0.025, opacity: 0.35, additive: true });
-    return (t, p) => { dust(t); cam.move(p, [0, 0, 15.4], [0, 0, 14.4], [0, 0, 0], [0, 0, 0]); };
+    line('JOHN 11:43-44', 2.75, { fg: GOLD, font: 'bold 48px sans-serif', pw: 4.6, ph: 0.52, w: 700, h: 80 });
+    line('"Lazarus, come out!" The dead man came out,', 1.9, { fg: '#e8e4d8', font: 'bold 40px sans-serif', pw: 5.8, ph: 0.54, w: 1060, h: 96 });
+    line('his hands and feet wrapped with strips', 1.32, { fg: '#e8e4d8', font: 'bold 40px sans-serif', pw: 5.8, ph: 0.54, w: 1060, h: 96 });
+    line('of linen.', 0.74, { fg: '#e8e4d8', font: 'bold 40px sans-serif', pw: 5.8, ph: 0.54, w: 1060, h: 96 });
+    add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: GOLD }), [0, 0.2, 0.02]));
+    line('What would you say to a friend who', -0.8, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
+    line('has been gone four days?', -1.42, { fg: '#f3efe6', font: 'bold 50px sans-serif', pw: 5.8, ph: 0.66, w: 1040, h: 120 });
+    line('Y O U R   T U R N   ·   C O M M E N T', -2.3, { fg: GOLD, font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64 });
+    const dm = ctx.particles({ count: 60, area: [7, 9, 2], center: [0, 0, 1.5], velocity: [0.04, 0.12, 0], color: '#ffe6a8', size: 0.025, opacity: 0.35, additive: true });
+    return (t, p) => { dm(t); cam.move(p, [0, 0, 15.4], [0, 0, 14.4], [0, 0, 0], [0, 0, 0]); };
   },
 };

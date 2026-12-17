@@ -1,0 +1,181 @@
+{
+ "slug": "never-spent",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1342,
+ "seconds": 44.73,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "yard_load",
+   "from": 0,
+   "to": 132,
+   "params": {}
+  },
+  {
+   "id": "play",
+   "scene": "bin_buy",
+   "from": 132,
+   "to": 278,
+   "params": {}
+  },
+  {
+   "id": "grind",
+   "scene": "grinder",
+   "from": 278,
+   "to": 423,
+   "params": {}
+  },
+  {
+   "id": "more",
+   "scene": "bigger_bins",
+   "from": 423,
+   "to": 566,
+   "params": {}
+  },
+  {
+   "id": "score",
+   "scene": "combo",
+   "from": 566,
+   "to": 737,
+   "params": {}
+  },
+  {
+   "id": "later",
+   "scene": "last_load",
+   "from": 737,
+   "to": 867,
+   "params": {}
+  },
+  {
+   "id": "endgame",
+   "scene": "endgame",
+   "from": 867,
+   "to": 1012,
+   "params": {}
+  },
+  {
+   "id": "play2",
+   "scene": "arcade_row",
+   "from": 1012,
+   "to": 1150,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1150,
+   "to": 1342,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 67,
+   "text": "I saved one hundred loads of scrap.",
+   "kind": "phrase"
+  },
+  {
+   "from": 67,
+   "to": 125,
+   "text": "I never got to spend a single coin.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 132,
+   "text": "I SAVED 100 LOADS",
+   "kind": "title"
+  },
+  {
+   "from": 137,
+   "to": 214,
+   "text": "The game is Scrap King. Every load pays you.",
+   "kind": "phrase"
+  },
+  {
+   "from": 214,
+   "to": 273,
+   "text": "First thing I did was buy a bigger bin.",
+   "kind": "phrase"
+  },
+  {
+   "from": 283,
+   "to": 362,
+   "text": "Join two parts. Feed the grinder. Take the cash.",
+   "kind": "phrase"
+  },
+  {
+   "from": 362,
+   "to": 418,
+   "text": "Load one paid. I did not spend it.",
+   "kind": "phrase"
+  },
+  {
+   "from": 428,
+   "to": 509,
+   "text": "Then a bigger truck pulled up. So I bought a bigger bin.",
+   "kind": "phrase"
+  },
+  {
+   "from": 509,
+   "to": 561,
+   "text": "Then two more bins. Then a vault.",
+   "kind": "phrase"
+  },
+  {
+   "from": 571,
+   "to": 661,
+   "text": "One hundred loads. Every load paid more than the last.",
+   "kind": "phrase"
+  },
+  {
+   "from": 661,
+   "to": 732,
+   "text": "My vault was full. My pockets were empty.",
+   "kind": "phrase"
+  },
+  {
+   "from": 742,
+   "to": 800,
+   "text": "I kept saying I would spend it later.",
+   "kind": "phrase"
+  },
+  {
+   "from": 800,
+   "to": 862,
+   "text": "So I locked my best scrap in the vault.",
+   "kind": "phrase"
+  },
+  {
+   "from": 872,
+   "to": 938,
+   "text": "Then the timer hit zero. Game over.",
+   "kind": "phrase"
+  },
+  {
+   "from": 938,
+   "to": 1007,
+   "text": "The vault stayed shut. I never spent a coin.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1017,
+   "to": 1079,
+   "text": "Play Scrap King free at Arcade Vault.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1079,
+   "to": 1145,
+   "text": "But spend your coins. You do not get a later.",
+   "kind": "phrase"
+  }
+ ]
+}

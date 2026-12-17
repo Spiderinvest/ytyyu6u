@@ -1,0 +1,174 @@
+{
+  "title": "Can You Get a Whole Game in ONE Click?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 623,
+  "mood": "playful",
+  "root": "E",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "lab_button",
+      "title": "ONE CLICK. WHOLE GAME.",
+      "lines": [
+        "One button. No coding. Whole game.",
+        "Can you get a whole game in one click?"
+      ],
+      "min_s": 4.4,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "scene": "tool_showcase",
+      "lines": [
+        "It is called OneClick Quest. Free. No card. No login.",
+        "Type one sentence. Click once. Wait five seconds."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "generating",
+      "scene": "generating",
+      "lines": [
+        "It made a title screen. Then a whole level.",
+        "Blocks, coins, traps, music. All of it."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "E",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "scene": "build_level",
+      "lines": [
+        "Five minutes in, I had a game people wanted to play.",
+        "I did not build any of it."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "E",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "ask",
+      "scene": "ask",
+      "lines": [
+        "Then I hit publish. It asked one question.",
+        "Who gets the credit?"
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "publish",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "fineprint",
+      "scene": "fineprint",
+      "lines": [
+        "The free plan puts one screen on every level: Made by OneClick.",
+        "And one button: I bow to OneClick."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "scene": "timer_end",
+      "lines": [
+        "The game was not mine. I just clicked once.",
+        "The game was free. It wanted me."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "E",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "free",
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "E",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

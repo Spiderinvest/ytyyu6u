@@ -1,180 +1,180 @@
 {
- "slug": "forgiven-debt",
+ "slug": "same-pay",
  "fps": 30,
  "width": 270,
  "height": 480,
  "scale": 4,
  "render_profile": "retro",
  "pixelated": true,
- "frames": 1729,
- "seconds": 57.63,
+ "frames": 1581,
+ "seconds": 52.7,
  "caption_style": "phrase",
  "shots": [
   {
    "id": "hook",
-   "scene": "office_desk",
+   "scene": "field_hook",
    "from": 0,
-   "to": 188,
+   "to": 146,
    "params": {}
   },
   {
-   "id": "mistake",
-   "scene": "me_desk",
-   "from": 188,
-   "to": 422,
+   "id": "hired",
+   "scene": "hired",
+   "from": 146,
+   "to": 319,
    "params": {}
   },
   {
-   "id": "mercy",
-   "scene": "boss_paper",
-   "from": 422,
-   "to": 582,
+   "id": "allday",
+   "scene": "all_day",
+   "from": 319,
+   "to": 534,
    "params": {}
   },
   {
-   "id": "favor",
-   "scene": "favor",
-   "from": 582,
-   "to": 795,
+   "id": "onehour",
+   "scene": "onehour",
+   "from": 534,
+   "to": 713,
    "params": {}
   },
   {
-   "id": "receipt",
-   "scene": "receipt",
-   "from": 795,
-   "to": 986,
+   "id": "line",
+   "scene": "pay_line",
+   "from": 713,
+   "to": 924,
    "params": {}
   },
   {
-   "id": "flagged",
-   "scene": "flagged",
-   "from": 986,
-   "to": 1196,
+   "id": "same",
+   "scene": "same_pay",
+   "from": 924,
+   "to": 1053,
    "params": {}
   },
   {
-   "id": "reported",
-   "scene": "report",
-   "from": 1196,
-   "to": 1332,
+   "id": "angry",
+   "scene": "angry",
+   "from": 1053,
+   "to": 1213,
    "params": {}
   },
   {
-   "id": "alone",
-   "scene": "night",
-   "from": 1332,
-   "to": 1537,
+   "id": "boss",
+   "scene": "boss",
+   "from": 1213,
+   "to": 1389,
    "params": {}
   },
   {
    "id": "reveal",
    "scene": "reveal",
-   "from": 1537,
-   "to": 1729,
+   "from": 1389,
+   "to": 1581,
    "params": {}
   }
  ],
  "captions": [
   {
    "from": 5,
-   "to": 89,
-   "text": "My boss forgave my ten thousand dollar debt.",
+   "to": 67,
+   "text": "I worked twelve hours in the sun.",
    "kind": "phrase"
   },
   {
-   "from": 89,
-   "to": 183,
-   "text": "Then I got my friend fired over twenty dollars.",
+   "from": 67,
+   "to": 141,
+   "text": "He worked one. We got paid the same.",
    "kind": "phrase"
   },
   {
    "from": 0,
-   "to": 188,
-   "text": "HE FORGAVE ME $10,000",
+   "to": 146,
+   "text": "SAME PAY?",
    "kind": "title"
   },
   {
-   "from": 193,
-   "to": 304,
-   "text": "A mistake at work cost the company ten thousand dollars.",
+   "from": 151,
+   "to": 253,
+   "text": "At sunrise, the owner hired me to pick his grapes.",
    "kind": "phrase"
   },
   {
-   "from": 304,
-   "to": 417,
-   "text": "I waited outside my boss's office, sure I was fired.",
+   "from": 253,
+   "to": 314,
+   "text": "We agreed on one day's pay.",
    "kind": "phrase"
   },
   {
-   "from": 427,
-   "to": 486,
-   "text": "Instead, he tore up the paper.",
+   "from": 324,
+   "to": 440,
+   "text": "I picked from sunrise to sunset. My back was killing me.",
    "kind": "phrase"
   },
   {
-   "from": 486,
-   "to": 578,
-   "text": "He said, 'You're worth more than a number. Start again.'",
+   "from": 440,
+   "to": 529,
+   "text": "Then at five o'clock, he hired another guy.",
    "kind": "phrase"
   },
   {
-   "from": 587,
-   "to": 686,
-   "text": "Two weeks later, my friend Dan asked for a favor.",
+   "from": 539,
+   "to": 642,
+   "text": "This guy worked one hour. Then the sun went down.",
    "kind": "phrase"
   },
   {
-   "from": 686,
-   "to": 790,
-   "text": "Approve a twenty dollar expense. Just this once.",
+   "from": 642,
+   "to": 708,
+   "text": "The owner lined us all up to pay.",
    "kind": "phrase"
   },
   {
-   "from": 800,
-   "to": 906,
-   "text": "It was against the rules. The receipt did not match.",
+   "from": 718,
+   "to": 823,
+   "text": "He paid the one-hour guy first. A full day's pay.",
    "kind": "phrase"
   },
   {
-   "from": 906,
-   "to": 982,
-   "text": "I said no. He filed it anyway.",
+   "from": 823,
+   "to": 920,
+   "text": "I saw the coins. My heart started to race.",
    "kind": "phrase"
   },
   {
-   "from": 991,
-   "to": 1104,
-   "text": "It got flagged. As his approver, it landed on my desk.",
+   "from": 929,
+   "to": 987,
+   "text": "Then he paid me the same amount.",
    "kind": "phrase"
   },
   {
-   "from": 1104,
-   "to": 1191,
-   "text": "I could have covered for him. One small lie.",
+   "from": 987,
+   "to": 1049,
+   "text": "Twelve hours. Same coins.",
    "kind": "phrase"
   },
   {
-   "from": 1201,
-   "to": 1258,
-   "text": "I didn't. I reported it.",
+   "from": 1058,
+   "to": 1120,
+   "text": "I lost it. 'This is not fair!'",
    "kind": "phrase"
   },
   {
-   "from": 1258,
-   "to": 1327,
-   "text": "Dan was fired that same afternoon.",
+   "from": 1120,
+   "to": 1208,
+   "text": "He looked at me and said: friend, did I cheat you?",
    "kind": "phrase"
   },
   {
-   "from": 1337,
-   "to": 1406,
-   "text": "His kid's birthday was that weekend.",
+   "from": 1218,
+   "to": 1315,
+   "text": "He said: can I not be generous with my own money?",
    "kind": "phrase"
   },
   {
-   "from": 1406,
-   "to": 1533,
-   "text": "My boss forgave me ten thousand. I could not forgive twenty.",
+   "from": 1315,
+   "to": 1384,
+   "text": "I went home angry. Was he wrong?",
    "kind": "phrase"
   }
  ]

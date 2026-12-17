@@ -1,0 +1,181 @@
+{
+ "slug": "sea-road",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1639,
+ "seconds": 54.63,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "shore",
+   "from": 0,
+   "to": 206,
+   "params": {}
+  },
+  {
+   "id": "camp",
+   "scene": "camp",
+   "from": 206,
+   "to": 369,
+   "params": {}
+  },
+  {
+   "id": "cry",
+   "scene": "cry",
+   "from": 369,
+   "to": 535,
+   "params": {}
+  },
+  {
+   "id": "wind",
+   "scene": "wind",
+   "from": 535,
+   "to": 719,
+   "params": {}
+  },
+  {
+   "id": "split",
+   "scene": "split",
+   "from": 719,
+   "to": 927,
+   "params": {}
+  },
+  {
+   "id": "walk",
+   "scene": "walk",
+   "from": 927,
+   "to": 1100,
+   "params": {}
+  },
+  {
+   "id": "chase",
+   "scene": "chase",
+   "from": 1100,
+   "to": 1280,
+   "params": {}
+  },
+  {
+   "id": "close",
+   "scene": "close",
+   "from": 1280,
+   "to": 1447,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1447,
+   "to": 1639,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 104,
+   "text": "No boats. No bridges. No way across.",
+   "kind": "phrase"
+  },
+  {
+   "from": 104,
+   "to": 201,
+   "text": "Open water in front. An army behind.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 206,
+   "text": "NO BOATS. NO BRIDGES.",
+   "kind": "title"
+  },
+  {
+   "from": 211,
+   "to": 297,
+   "text": "Six hundred war chariots were coming.",
+   "kind": "phrase"
+  },
+  {
+   "from": 297,
+   "to": 364,
+   "text": "And the sea was in front of them.",
+   "kind": "phrase"
+  },
+  {
+   "from": 374,
+   "to": 449,
+   "text": "The people screamed at their leader.",
+   "kind": "phrase"
+  },
+  {
+   "from": 449,
+   "to": 530,
+   "text": "He said: stand still. Watch tonight.",
+   "kind": "phrase"
+  },
+  {
+   "from": 540,
+   "to": 631,
+   "text": "Then a strong east wind began to blow.",
+   "kind": "phrase"
+  },
+  {
+   "from": 631,
+   "to": 714,
+   "text": "All night long, it pushed at the water.",
+   "kind": "phrase"
+  },
+  {
+   "from": 724,
+   "to": 804,
+   "text": "And the sea tore open down the middle.",
+   "kind": "phrase"
+  },
+  {
+   "from": 804,
+   "to": 923,
+   "text": "Water on the left. Water on the right. Dry ground between.",
+   "kind": "phrase"
+  },
+  {
+   "from": 932,
+   "to": 1017,
+   "text": "The crowd walked through on dry ground.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1017,
+   "to": 1095,
+   "text": "A wall of water on each side.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1105,
+   "to": 1188,
+   "text": "The chariots charged in after them.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1188,
+   "to": 1275,
+   "text": "At dawn, their wheels began to break.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1285,
+   "to": 1347,
+   "text": "Then the water came back.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1347,
+   "to": 1442,
+   "text": "The sea was a sea again. The people were free.",
+   "kind": "phrase"
+  }
+ ]
+}

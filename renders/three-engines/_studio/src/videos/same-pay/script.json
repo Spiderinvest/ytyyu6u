@@ -1,0 +1,168 @@
+{
+  "title": "I Worked 12 Hours in the Sun. He Worked 1. We Got Paid the Same.",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 533,
+  "mood": "uneasy",
+  "root": "A",
+  "music_gain": 0.44,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_michael",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "field_hook",
+      "title": "SAME PAY?",
+      "lines": [
+        "I worked twelve hours in the sun.",
+        "He worked one. We got paid the same."
+      ],
+      "min_s": 4.4,
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "hired",
+      "scene": "hired",
+      "lines": [
+        "At sunrise, the owner hired me to pick his grapes.",
+        "We agreed on one day's pay."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "allday",
+      "scene": "all_day",
+      "lines": [
+        "I picked from sunrise to sunset. My back was killing me.",
+        "Then at five o'clock, he hired another guy."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "onehour",
+      "scene": "onehour",
+      "lines": [
+        "This guy worked one hour. Then the sun went down.",
+        "The owner lined us all up to pay."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "line",
+      "scene": "pay_line",
+      "lines": [
+        "He paid the one-hour guy first. A full day's pay.",
+        "I saw the coins. My heart started to race."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.18,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.28
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "scene": "same_pay",
+      "lines": [
+        "Then he paid me the same amount.",
+        "Twelve hours. Same coins."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.18,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "Twelve",
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "scene": "angry",
+      "lines": [
+        "I lost it. 'This is not fair!'",
+        "He looked at me and said: friend, did I cheat you?"
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.18,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      }
+    },
+    {
+      "id": "boss",
+      "scene": "boss",
+      "lines": [
+        "He said: can I not be generous with my own money?",
+        "I went home angry. Was he wrong?"
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "A",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

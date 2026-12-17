@@ -1,8 +1,8 @@
 {
-  "title": "My Boss Forgave My $10,000 Debt. Then I Got My Friend Fired Over $20.",
+  "title": "I Worked 12 Hours in the Sun. He Worked 1. We Got Paid the Same.",
   "aspect": "9:16",
   "render_profile": "retro",
-  "seed": 515,
+  "seed": 533,
   "mood": "uneasy",
   "root": "A",
   "music_gain": 0.44,
@@ -15,14 +15,14 @@
   "shots": [
     {
       "id": "hook",
-      "scene": "office_desk",
-      "title": "HE FORGAVE ME $10,000",
+      "scene": "field_hook",
+      "title": "SAME PAY?",
       "lines": [
-        "My boss forgave my ten thousand dollar debt.",
-        "Then I got my friend fired over twenty dollars."
+        "I worked twelve hours in the sun.",
+        "He worked one. We got paid the same."
       ],
-      "min_s": 4.6,
-      "ambience": "room",
+      "min_s": 4.4,
+      "ambience": "birds",
       "amb_gain": 0.2,
       "sfx": [
         {
@@ -33,13 +33,28 @@
       ]
     },
     {
-      "id": "mistake",
-      "scene": "me_desk",
+      "id": "hired",
+      "scene": "hired",
       "lines": [
-        "A mistake at work cost the company ten thousand dollars.",
-        "I waited outside my boss's office, sure I was fired."
+        "At sunrise, the owner hired me to pick his grapes.",
+        "We agreed on one day's pay."
       ],
-      "ambience": "room",
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "allday",
+      "scene": "all_day",
+      "lines": [
+        "I picked from sunrise to sunset. My back was killing me.",
+        "Then at five o'clock, he hired another guy."
+      ],
+      "ambience": "birds",
       "amb_gain": 0.2,
       "music": {
         "mood": "uneasy",
@@ -48,29 +63,14 @@
       }
     },
     {
-      "id": "mercy",
-      "scene": "boss_paper",
+      "id": "onehour",
+      "scene": "onehour",
       "lines": [
-        "Instead, he tore up the paper.",
-        "He said, 'You're worth more than a number. Start again.'"
+        "This guy worked one hour. Then the sun went down.",
+        "The owner lined us all up to pay."
       ],
-      "ambience": "room",
+      "ambience": "birds",
       "amb_gain": 0.2,
-      "music": {
-        "mood": "wonder",
-        "root": "A",
-        "gain": 0.4
-      }
-    },
-    {
-      "id": "favor",
-      "scene": "favor",
-      "lines": [
-        "Two weeks later, my friend Dan asked for a favor.",
-        "Approve a twenty dollar expense. Just this once."
-      ],
-      "ambience": "room",
-      "amb_gain": 0.22,
       "music": {
         "mood": "uneasy",
         "root": "A",
@@ -78,29 +78,14 @@
       }
     },
     {
-      "id": "receipt",
-      "scene": "receipt",
+      "id": "line",
+      "scene": "pay_line",
       "lines": [
-        "It was against the rules. The receipt did not match.",
-        "I said no. He filed it anyway."
+        "He paid the one-hour guy first. A full day's pay.",
+        "I saw the coins. My heart started to race."
       ],
-      "ambience": "room",
-      "amb_gain": 0.22,
-      "music": {
-        "mood": "tense",
-        "root": "A",
-        "gain": 0.42
-      }
-    },
-    {
-      "id": "flagged",
-      "scene": "flagged",
-      "lines": [
-        "It got flagged. As his approver, it landed on my desk.",
-        "I could have covered for him. One small lie."
-      ],
-      "ambience": "room",
-      "amb_gain": 0.22,
+      "ambience": "birds",
+      "amb_gain": 0.18,
       "music": {
         "mood": "tense",
         "root": "A",
@@ -109,20 +94,20 @@
       "sfx": [
         {
           "name": "pop",
-          "at": 0.4,
-          "gain": 0.3
+          "at": 0.5,
+          "gain": 0.28
         }
       ]
     },
     {
-      "id": "reported",
-      "scene": "report",
+      "id": "same",
+      "scene": "same_pay",
       "lines": [
-        "I didn't. I reported it.",
-        "Dan was fired that same afternoon."
+        "Then he paid me the same amount.",
+        "Twelve hours. Same coins."
       ],
-      "ambience": "room",
-      "amb_gain": 0.22,
+      "ambience": "birds",
+      "amb_gain": 0.18,
       "music": {
         "mood": "tense",
         "root": "A",
@@ -131,20 +116,35 @@
       "sfx": [
         {
           "name": "impact",
-          "on": "fired",
-          "gain": 0.32
+          "on": "Twelve",
+          "gain": 0.34
         }
       ]
     },
     {
-      "id": "alone",
-      "scene": "night",
+      "id": "angry",
+      "scene": "angry",
       "lines": [
-        "His kid's birthday was that weekend.",
-        "My boss forgave me ten thousand. I could not forgive twenty."
+        "I lost it. 'This is not fair!'",
+        "He looked at me and said: friend, did I cheat you?"
       ],
-      "ambience": "room",
+      "ambience": "birds",
       "amb_gain": 0.18,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      }
+    },
+    {
+      "id": "boss",
+      "scene": "boss",
+      "lines": [
+        "He said: can I not be generous with my own money?",
+        "I went home angry. Was he wrong?"
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
       "music": {
         "mood": "uneasy",
         "root": "A",

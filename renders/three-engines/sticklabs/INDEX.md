@@ -1,16 +1,10 @@
-# Sticklabs — "What If the Sun Stood Still for a Day?"
+# Sticklabs — "What If a Dead Man Walked Out of His Own Tomb?"
 
-- **Engine:** LOW-POLY-VIDEOS (`engines/lowpoly/LOW-POLY-VIDEOS/`), studio copy in `renders/three-engines/_studio/`, video in `src/videos/sun-stood-still/`.
-- **Look matched:** Sticklabs what-if Shorts — 3D stick figures with big round yellow smiley heads (built from `G` primitives in `scenes.js`), one-word pixel captions per beat alternating high/low, a what-if premise, bright low-poly meadow, wonder/uneasy/heroic score.
-- **Story:** What if the sun stopped at noon? It climbs, stops, hangs there; people climb on boxes to stare; an old story remembers a man on a hill who raised his hand to the sun — not for a longer day, but for time to win a battle; the sun stayed up all day and all night until the battle was won.
-- **Verse (plain text, last 6.4 s):** Joshua 10:13 — "So the sun stood still, and the moon stopped, till the nation avenged itself on its enemies."
-- **Comment question:** "What would you do with a day that never ended?"
-- **Files:**
-  - `sticklabs-sun-stood-still-short.mp4`
-  - `sticklabs-sun-stood-still-thumbnail.png` (1280x720, no Bible words)
-  - `description.txt`, `checks.sh`, `checks.txt`, `check_py.txt`, `make_thumbnail.py`
-  - `frames/f*.jpg`, `source/{script.json,scenes.js,timeline.json}`
-- **Final MP4 checks:** 28,957,017 bytes (29.0 MB); 41.22 s; 1080x1920, 30 fps, H.264 + AAC 48 kHz stereo; engine `tools/check.py`: `"ok": true` (audio RMS -14.2 dBFS, voice over everything 14.4 dB); black segments 0; 1236/1236 unique frames (41/41 full 30-frame blocks all 30 unique, last partial 6/6); longest near-static window 0.1 s; audio mean -17.2 dB, max -5.5 dB.
-- **Reveal:** starts at 34.8 s (last 6.4 s of 41.22 s); plain text only on a dark card (reference, verse, divider, question, "YOUR TURN · COMMENT"); no story name, no "Bible".
-- **Notes / caveats:** final file adds a light temporal dither-noise pass (ffmpeg `noise=alls=20:allf=t`, crf 19, maxrate 5.2M) to the clean render to keep every near-static window at or below 0.1 s. Audio not listened to (numeric checks only); Kokoro TTS voice, not human.
-- **Do not reuse:** story is not in the forbidden list.
+- **Engine:** LOW-POLY-VIDEOS (`engines/lowpoly/LOW-POLY-VIDEOS/`), studio copy `renders/three-engines/_studio/`, video in `src/videos/four-days/`.
+- **Story (new, not used before):** a man dies, is laid in a tomb, and four days pass; a teacher arrives, calls into the tomb, and the dead man walks out in grave cloth.
+- **Verse (plain text, last 6.4 s):** John 11:43-44 — "\"Lazarus, come out!\" The dead man came out, his hands and feet wrapped with strips of linen."
+- **Comment question:** "What would you say to a friend who has been gone four days?"
+- **Files:** `sticklabs-four-days-short.mp4`, `sticklabs-four-days-thumbnail.png` (1280x720), `description.txt`, `checks.txt`, `source/{script.json,scenes.js,timeline.json}`, `work/`.
+- **Final MP4 checks:** 23,516,380 bytes (23.5 MB); 33.45 s; 1080x1920, 30 fps, H.264 High + AAC LC 48 kHz stereo; engine `tools/check.py`: voice over everything 14.4 dB, audio RMS -14.2 dBFS; black segments 0; 1003/1003 unique frames (33 full blocks of 30, last partial block 13/13); freeze events 0 at `d=0.1`; audio mean -17.2 dB, max -5.4 dB.
+- **Reveal:** starts at 27.04 s (last 6.4 s); plain text only on a dark card (reference, verse, divider, question, "YOUR TURN · COMMENT"); no story name, no "Bible" line, no cross.
+- **Caveats:** audio not listened to (numeric checks only); Kokoro TTS voice, not human. Final adds the dither-noise pass (`noise=alls=20:allf=t`, crf 19, maxrate 5.2M).

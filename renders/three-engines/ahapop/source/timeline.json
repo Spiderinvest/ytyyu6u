@@ -1,0 +1,162 @@
+{
+ "slug": "wolf-sheep",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1593,
+ "seconds": 53.1,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "flock",
+   "from": 0,
+   "to": 224,
+   "params": {}
+  },
+  {
+   "id": "sheep",
+   "scene": "wolf_hidden",
+   "from": 224,
+   "to": 392,
+   "params": {}
+  },
+  {
+   "id": "trust",
+   "scene": "trusted",
+   "from": 392,
+   "to": 587,
+   "params": {}
+  },
+  {
+   "id": "bite",
+   "scene": "bite",
+   "from": 587,
+   "to": 762,
+   "params": {}
+  },
+  {
+   "id": "meaning",
+   "scene": "warn",
+   "from": 762,
+   "to": 974,
+   "params": {}
+  },
+  {
+   "id": "teacher",
+   "scene": "teacher",
+   "from": 974,
+   "to": 1163,
+   "params": {}
+  },
+  {
+   "id": "warning",
+   "scene": "watch",
+   "from": 1163,
+   "to": 1401,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1401,
+   "to": 1593,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 150,
+   "text": "We say it about someone who smiles and hides their teeth.",
+   "kind": "phrase"
+  },
+  {
+   "from": 150,
+   "to": 220,
+   "text": "Here is where that phrase came from.",
+   "kind": "phrase"
+  },
+  {
+   "from": 0,
+   "to": 224,
+   "text": "WOLF IN SHEEP'S CLOTHING",
+   "kind": "title"
+  },
+  {
+   "from": 229,
+   "to": 302,
+   "text": "A shepherd had a flock of sheep.",
+   "kind": "phrase"
+  },
+  {
+   "from": 302,
+   "to": 387,
+   "text": "But one of them was not a sheep.",
+   "kind": "phrase"
+  },
+  {
+   "from": 397,
+   "to": 509,
+   "text": "It looked soft. It walked like the rest.",
+   "kind": "phrase"
+  },
+  {
+   "from": 509,
+   "to": 582,
+   "text": "The flock followed it everywhere.",
+   "kind": "phrase"
+  },
+  {
+   "from": 592,
+   "to": 683,
+   "text": "Then one night, it took off the wool.",
+   "kind": "phrase"
+  },
+  {
+   "from": 683,
+   "to": 757,
+   "text": "Under the fleece was a wolf.",
+   "kind": "phrase"
+  },
+  {
+   "from": 767,
+   "to": 893,
+   "text": "That is the phrase. A wolf in sheep's clothing.",
+   "kind": "phrase"
+  },
+  {
+   "from": 893,
+   "to": 970,
+   "text": "It means a fake that looks safe.",
+   "kind": "phrase"
+  },
+  {
+   "from": 979,
+   "to": 1068,
+   "text": "A teacher on a hill said it first.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1068,
+   "to": 1159,
+   "text": "He meant people who pretend to be good.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1168,
+   "to": 1265,
+   "text": "Watch out for false prophets, he said.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1265,
+   "to": 1396,
+   "text": "They look like sheep, but inside they are wolves.",
+   "kind": "phrase"
+  }
+ ]
+}

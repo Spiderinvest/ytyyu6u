@@ -1,0 +1,182 @@
+{
+  "title": "The Sea Opened a Dry Road at Midnight",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 966,
+  "mood": "wonder",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_onyx",
+    "rate": -3
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "shore",
+      "title": "NO BOATS. NO BRIDGES.",
+      "lines": [
+        "No boats. No bridges. No way across.",
+        "Open water in front. An army behind."
+      ],
+      "min_s": 4.4,
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "camp",
+      "scene": "camp",
+      "lines": [
+        "Six hundred war chariots were coming.",
+        "And the sea was in front of them."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "cry",
+      "scene": "cry",
+      "lines": [
+        "The people screamed at their leader.",
+        "He said: stand still. Watch tonight."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "wind",
+      "scene": "wind",
+      "lines": [
+        "Then a strong east wind began to blow.",
+        "All night long, it pushed at the water."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "mystery",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.3,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "scene": "split",
+      "lines": [
+        "And the sea tore open down the middle.",
+        "Water on the left. Water on the right. Dry ground between."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "middle",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "scene": "walk",
+      "lines": [
+        "The crowd walked through on dry ground.",
+        "A wall of water on each side."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "heroic",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "chase",
+      "scene": "chase",
+      "lines": [
+        "The chariots charged in after them.",
+        "At dawn, their wheels began to break."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "tense",
+        "root": "A",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "break",
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "scene": "close",
+      "lines": [
+        "Then the water came back.",
+        "The sea was a sea again. The people were free."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 0.3,
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "title": "Why Do We Say 'A Wolf in Sheep's Clothing'?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 521,
+  "mood": "mystery",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "female",
+    "name": "af_nicole",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "flock",
+      "title": "WOLF IN SHEEP'S CLOTHING",
+      "lines": [
+        "We say it about someone who smiles and hides their teeth.",
+        "Here is where that phrase came from."
+      ],
+      "min_s": 4.4,
+      "ambience": "birds",
+      "amb_gain": 0.22,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "sheep",
+      "scene": "wolf_hidden",
+      "lines": [
+        "A shepherd had a flock of sheep.",
+        "But one of them was not a sheep."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "trust",
+      "scene": "trusted",
+      "lines": [
+        "It looked soft. It walked like the rest.",
+        "The flock followed it everywhere."
+      ],
+      "ambience": "birds",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "mystery",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "bite",
+      "scene": "bite",
+      "lines": [
+        "Then one night, it took off the wool.",
+        "Under the fleece was a wolf."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.24,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "wolf",
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "meaning",
+      "scene": "warn",
+      "lines": [
+        "That is the phrase. A wolf in sheep's clothing.",
+        "It means a fake that looks safe."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "teacher",
+      "scene": "teacher",
+      "lines": [
+        "A teacher on a hill said it first.",
+        "He meant people who pretend to be good."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.3,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "scene": "watch",
+      "lines": [
+        "Watch out for false prophets, he said.",
+        "They look like sheep, but inside they are wolves."
+      ],
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "wolves",
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

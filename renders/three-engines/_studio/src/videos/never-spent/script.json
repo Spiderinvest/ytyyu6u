@@ -1,0 +1,189 @@
+{
+  "title": "I Saved 100 Loads of Scrap. I Never Got to Spend It.",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 767,
+  "mood": "playful",
+  "root": "D",
+  "music_gain": 0.46,
+  "caption_style": "phrase",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "yard_load",
+      "title": "I SAVED 100 LOADS",
+      "lines": [
+        "I saved one hundred loads of scrap.",
+        "I never got to spend a single coin."
+      ],
+      "min_s": 4.4,
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "scene": "bin_buy",
+      "lines": [
+        "The game is Scrap King. Every load pays you.",
+        "First thing I did was buy a bigger bin."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "grind",
+      "scene": "grinder",
+      "lines": [
+        "Join two parts. Feed the grinder. Take the cash.",
+        "Load one paid. I did not spend it."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "paid",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "scene": "bigger_bins",
+      "lines": [
+        "Then a bigger truck pulled up. So I bought a bigger bin.",
+        "Then two more bins. Then a vault."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.44
+      }
+    },
+    {
+      "id": "score",
+      "scene": "combo",
+      "lines": [
+        "One hundred loads. Every load paid more than the last.",
+        "My vault was full. My pockets were empty."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "scene": "last_load",
+      "lines": [
+        "I kept saying I would spend it later.",
+        "So I locked my best scrap in the vault."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "uneasy",
+        "root": "D",
+        "gain": 0.42
+      }
+    },
+    {
+      "id": "endgame",
+      "scene": "endgame",
+      "lines": [
+        "Then the timer hit zero. Game over.",
+        "The vault stayed shut. I never spent a coin."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "on": "zero",
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "play2",
+      "scene": "arcade_row",
+      "lines": [
+        "Play Scrap King free at Arcade Vault.",
+        "But spend your coins. You do not get a later."
+      ],
+      "ambience": "room",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "heroic",
+        "root": "D",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.4,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}

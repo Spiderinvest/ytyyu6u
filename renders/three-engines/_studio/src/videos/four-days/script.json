@@ -1,0 +1,178 @@
+{
+  "title": "What If a Dead Man Walked Out of His Own Tomb?",
+  "aspect": "9:16",
+  "render_profile": "retro",
+  "seed": 733,
+  "mood": "wonder",
+  "root": "C",
+  "music_gain": 0.46,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_puck",
+    "rate": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "tomb_hill",
+      "lines": [
+        "What if a dead man walked out of his own tomb?",
+        "After four days."
+      ],
+      "min_s": 4.2,
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.15,
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "mourning",
+      "scene": "mourning",
+      "lines": [
+        "Your friend is dead. Four days in the grave.",
+        "Everyone has already said goodbye."
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "arrives",
+      "scene": "arrives",
+      "lines": [
+        "Then a man comes down the road.",
+        "He says: roll the stone away."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "mystery",
+        "root": "C",
+        "gain": 0.42
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "scene": "doubt",
+      "lines": [
+        "The sister says no. He will smell bad.",
+        "The man says: did I not tell you?"
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "uneasy",
+        "root": "A",
+        "gain": 0.4
+      }
+    },
+    {
+      "id": "shout",
+      "scene": "shout",
+      "lines": [
+        "He shouts one name into the tomb.",
+        "Come out. Right now."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "tense",
+        "root": "C",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.3,
+          "gain": 0.32
+        },
+        {
+          "name": "impact",
+          "on": "out",
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "walks",
+      "scene": "walks_out",
+      "lines": [
+        "And the dead man walks out.",
+        "Still wrapped from head to foot."
+      ],
+      "word_y": "low",
+      "ambience": "wind",
+      "amb_gain": 0.2,
+      "music": {
+        "mood": "wonder",
+        "root": "C",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "id": "alive",
+      "scene": "life",
+      "lines": [
+        "Four days dead. Now he is standing.",
+        "The grave could not keep him."
+      ],
+      "word_y": "high",
+      "ambience": "wind",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "heroic",
+        "root": "C",
+        "gain": 0.44
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.4,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "scene": "reveal",
+      "lines": [],
+      "min_s": 6.4,
+      "music": {
+        "mood": "wonder",
+        "root": "C",
+        "gain": 0.38
+      },
+      "ambience": "space",
+      "amb_gain": 0.15
+    }
+  ]
+}
