@@ -1,0 +1,753 @@
+#!/usr/bin/env python3
+"""Blitz Arcade Ad Shorts 05-07 from ACEwb's top-5 script pack (20 s scripts, extended with the
+reveal card to ~33 s):
+  clock  THE LAST CUSTOMER  Ad 21 "The Clock Never Moves"
+  brain  WRONG DIMENSION    Ad 11 "This Game Broke My Brain"
+  guest  THE VACANCY        Ad 01 "The Guest You Shouldn't Admit"
+
+Usage:
+  python3 make_top5.py clock stills 0.4 2.2 ...   -> renders/blitzarcade/stills/clock_XX.png
+  python3 make_top5.py clock render               -> renders/blitzarcade/clock-never-moves-ad-short.mp4
+  python3 make_top5.py brain render | guest render
+"""
+import json
+import math
+import os
+import sys
+
+import numpy as np
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from shorts_lib import *  # noqa
+import make_customer as C
+import make_dimension as D
+import make_vacancy as V
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+STILLS_DIR = os.path.join(ROOT, 'stills')
+
+INK = (27, 20, 12)
+CREAM = (247, 240, 224)
+YELLOW = (255, 211, 61)
+RED = (200, 34, 30)
+TEAL = (24, 122, 112)
+ORANGE = (229, 91, 43)
+MINT = (111, 240, 196)
+
+# ------------------------------------------------------------------ ad configs
+ADS = {
+    'clock': dict(
+        game='THE LAST CUSTOMER', style='clock',
+        frames_dir=os.path.join(ROOT, 'capture-customer', 'frames'), max_frame=3153,
+        audio_dir=os.path.join(ROOT, 'audio', 'clock'),
+        out=os.path.join(ROOT, 'clock-never-moves-ad-short.mp4'),
+        bg=C.make_bg_store, bg_rev=C.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(90, 76, 56), footer_bg=(18, 16, 14),
+        footer_link=(190, 170, 140),
+        hdr_sub='TOP 5 · 01', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='clock',
+        verse="“But do not forget this one thing, dear friends:\nWith the Lord a day is like a thousand years,\nand a thousand years are like a day.”",
+        verse_size=40, verse_ls=56, verse_ref='2 PETER 3:8',
+        compact="ONE CLOCK  ·  SIX NIGHTS  ·  HE IS PATIENT",
+        r1a="SIX NIGHTS. ONE CLOCK STUCK AT 3:17.", r1b="GOD IS NOT STUCK. HE IS PATIENT.", r1c="SOUND FAMILIAR?",
+        gospel=["God does not count time like we do.", "He is patient, not slow.", "Jesus gave his life on the cross",
+                "and rose again, so nobody", "has to wait alone."],
+        gospel_hl=(0, 2, 4),
+        question="WHAT ARE YOU WAITING FOR GOD TO DO?",
+        end_name="THE LAST CUSTOMER", end_name_size=74,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='k01', head="THE CLOCK IN THIS STORE NEVER MOVES.", hl=(1,), head_size=76,
+                 card=("THE CLOCK", "3:17 AM · IT HAS SAID 3:17 ALL WEEK", "THE CLOCK NEVER MOVES", RED),
+                 stamp=("3:17", RED, 1.35), punch="STUCK AT 3:17.",
+                 strip=("NIGHT 1 · 3:17 AM", "CLOCK: STUCK"),
+                 clips=[dict(src=(44, 70), crop=(960, 480, 1640)), dict(src=(48, 70), crop=(985, 300, 860))]),
+            dict(vo='k02', head="I'VE WORKED HERE FOR SIX NIGHTS.", hl=(1,), head_size=80,
+                 card=("WEEK ONE", "SIX NIGHTS BEHIND THE COUNTER", "SAME CLOCK. SAME TIME.", INK),
+                 stamp=("SIX NIGHTS", TEAL, 1.55), punch="SIX NIGHTS ON THIS REGISTER.",
+                 strip=("NIGHTS 1–6", "STILL 3:17"),
+                 clips=[dict(src=(132, 160), crop=(960, 480, 1740)), dict(src=(362, 376), crop=(960, 540, 1680)),
+                        dict(src=(506, 524), crop=(960, 540, 1680))]),
+            dict(vo='k03', head="AND EVERY NIGHT, SOMETHING GETS STRANGER.", hl=(1,), head_size=68,
+                 card=("THE NIGHTS", "MARLA · THE RADIO · THE GLASS", "IT KEEPS GETTING STRANGER", RED),
+                 stamp=("STRANGER.", RED, 2.15), punch="EVERY NIGHT. WEIRDER.",
+                 strip=("THE NIGHTS", "GETTING STRANGE"),
+                 clips=[dict(src=(585, 602), crop=(740, 630, 1560)), dict(src=(641, 655), crop=(640, 690, 1560)),
+                        dict(src=(2072, 2096), crop=(1200, 440, 1700)), dict(src=(2730, 2746), crop=(760, 470, 1500))]),
+            dict(vo='k04', head="BUT TONIGHT... SOMEONE'S WAITING OUTSIDE.", hl=(1,), head_size=68,
+                 card=("NIGHT SIX · 3:17", "JUNE IS AT THE GLASS", "SHE IS NOT KNOCKING", RED),
+                 stamp=("OUTSIDE.", RED, 2.05), punch="SOMEONE IS WAITING OUTSIDE.",
+                 strip=("NIGHT SIX · 3:17", "SOMEONE OUTSIDE"),
+                 clips=[dict(src=(2748, 2768), crop=(1120, 470, 1500)), dict(src=(2776, 2794), crop=(700, 640, 1560)),
+                        dict(src=(2752, 2768), crop=(780, 500, 1560))]),
+            dict(vo='k05', min_dur=4.4, head="THE LAST CUSTOMER. WHO'S COMING IN?", hl=(1,), head_size=78,
+                 card=("THE LAST CUSTOMER", "SIX NIGHTS · ONE DOOR", "WHO'S COMING IN?", INK),
+                 stamp=("WHO?", TEAL, 1.55), punch="I OPEN THE DOOR.",
+                 strip=("THE LAST CUSTOMER", "WHO'S COMING IN?"),
+                 clips=[dict(src=(2934, 2952), crop=(700, 640, 1560)), dict(src=(2998, 3012), crop=(760, 560, 1620)),
+                        dict(src=(3086, 3114), crop=(960, 520, 1340))]),
+        ],
+        beat_sfx=[(3, 'heartbeat', 0.3, 0.36), (4, 'bell', 1.7, 0.2), (2, 'heartbeat', 2.2, 0.3)],
+    ),
+    'brain': dict(
+        game='WRONG DIMENSION', style='brain',
+        frames_dir=os.path.join(ROOT, 'capture-dimension', 'frames'), max_frame=2038,
+        audio_dir=os.path.join(ROOT, 'audio', 'brain'),
+        out=os.path.join(ROOT, 'broke-my-brain-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        hdr_sub='TOP 5 · 02', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='eye',
+        verse="“For my thoughts are not your thoughts,\nneither are your ways my ways,” declares the Lord.\n“As the heavens are higher than the earth,\nso are my ways higher than your ways\nand my thoughts than your thoughts.”",
+        verse_size=34, verse_ls=48, verse_ref='ISAIAH 55:8-9',
+        compact="TWO INCHES  ·  ONE NEW ROOM  ·  HIS VIEW",
+        r1a="TWO INCHES. A WHOLE NEW ROOM.", r1b="GOD'S VIEW IS HIGHER THAN MINE.", r1c="WHOSE VIEW IS BIGGER?",
+        gospel=["I see two inches.", "Jesus sees the whole room.", "He gave his life on the cross",
+                "and rose again, so I can trust", "a view higher than mine."],
+        gospel_hl=(0, 2, 4),
+        question="WHAT ARE YOU TRYING TO SEE FROM TWO INCHES AWAY?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='b01', head="THIS GAME ACTUALLY BROKE MY BRAIN.", hl=(1,), head_size=80,
+                 card=("ROOM 01", "A GAP · AN EYE MARK · A PAINTED SEAM", "NOTHING MAKES SENSE", ORANGE),
+                 stamp=("BROKEN.", ORANGE, 1.30), punch="MY BRAIN: GONE.",
+                 strip=("WRONG DIMENSION", "BRAIN: BROKEN"),
+                 clips=[dict(src=(4, 20), crop=(960, 540, 1500)), dict(src=(24, 40), crop=(960, 540, 1640))]),
+            dict(vo='b02', head="I THOUGHT I UNDERSTOOD HOW THIS ROOM WORKED.", hl=(1,), head_size=62,
+                 card=("ROOM 01 · THE GAP", "STAND ON THE EYE · LOOK AT THE SEAM", "A BRIDGE APPEARS", MINT),
+                 stamp=("A BRIDGE.", MINT, 2.0), punch="LOOK AT THE WALL. A BRIDGE SHOWS UP.",
+                 strip=("ROOM 01 / 15", "THE GAP"),
+                 clips=[dict(src=(38, 62), crop=(960, 560, 1600)), dict(src=(62, 128), crop=(960, 540, 1500))]),
+            dict(vo='b03', head="THEN I MOVED TWO INCHES...", hl=(1,), head_size=84,
+                 card=("ROOM 13 · AROUND THE ROOM", "THE WALL IS THE FLOOR", "STOP. LOOK AGAIN.", ORANGE),
+                 stamp=("2 IN.", ORANGE, 1.80), punch="TWO INCHES. THAT'S ALL.",
+                 strip=("ROOM 13 / 15", "TWO INCHES"),
+                 clips=[dict(src=(1478, 1520), crop=(960, 540, 1600)), dict(src=(1592, 1630), crop=(960, 480, 1820)),
+                        dict(src=(1736, 1766), crop=(960, 540, 1500))]),
+            dict(vo='b04', head="AND THE ENTIRE ROOM CHANGED.", hl=(0,), head_size=80,
+                 card=("ROOM 14 · UPSIDE-DOWN DOOR", "THE CEILING IS A FLOOR", "THE WHOLE ROOM FLIPS", MINT),
+                 stamp=("FLIPPED.", MINT, 1.55), punch="THE ENTIRE ROOM CHANGED.",
+                 strip=("ROOM 14 / 15", "WHOLE ROOM FLIPPED"),
+                 clips=[dict(src=(1770, 1816), crop=(960, 540, 1500)), dict(src=(1864, 1902), crop=(960, 540, 1500))]),
+            dict(vo='b05', min_dur=4.4, head="WRONG DIMENSION. MY BRAIN NEEDS A REFUND.", hl=(1,), head_size=70,
+                 card=("ROOM 15 · WRONG DIMENSION", "WALKING ON THE WALL", "15 / 15. OUT.", INK),
+                 stamp=("15 / 15", TEAL, 1.75), punch="MY BRAIN NEEDS A REFUND.",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[dict(src=(1902, 1966), crop=(960, 540, 1500)), dict(src=(1968, 2030), crop=(960, 560, 1250))]),
+        ],
+        beat_sfx=[(2, 'whoosh', 1.15, 0.32), (3, 'whoosh', 0.65, 0.32), (4, 'fanfare', 1.75, 0.30),
+                  (4, 'chime', 0.95, 0.17)],
+    ),
+    'guest': dict(
+        game='THE VACANCY', style='guest',
+        frames_dir=os.path.join(ROOT, 'capture-vacancy', 'frames'), max_frame=1957,
+        audio_dir=os.path.join(ROOT, 'audio', 'guest'),
+        out=os.path.join(ROOT, 'guest-shouldnt-admit-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        hdr_sub='TOP 5 · 03', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='door',
+        verse="“The Lord does not look at the things people look at.\nPeople look at the outward appearance,\nbut the Lord looks at the heart.”",
+        verse_size=34, verse_ls=50, verse_ref='1 SAMUEL 16:7',
+        compact="OUTSIDE  ·  INSIDE  ·  THE HEART",
+        r1a="I CHECKED THE BOOK. I CHECKED THE GLASS.", r1b="GOD DOES NOT CHECK A LIST. HE LOOKS AT THE HEART.", r1c="WHAT DO YOU SEE FIRST?",
+        gospel=["People look at the outside.", "God looks at the heart.", "Jesus took our place on the cross",
+                "and rose again, so nobody", "is turned away for good."],
+        gospel_hl=(0, 2, 4),
+        question="WHO HAVE YOU JUDGED TOO FAST?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='g01', head="WOULD YOU LET THIS GUY STAY AT YOUR MOTEL?", hl=(1,), head_size=68,
+                 card=("GUEST 12", "THE NIGHT DESK · 6:20 AM", "WOULD YOU LET HIM IN?", RED),
+                 stamp=("HIM?", RED, 1.65), punch="WOULD YOU LET HIM IN?",
+                 strip=("THE VACANCY · 6:20 AM", "GUEST 12 / 12"),
+                 clips=[dict(src=(1898, 1912), crop=(600, 340, 1080)), dict(src=(1912, 1926), crop=(660, 350, 920))]),
+            dict(vo='g02', head="HE SAYS HE'S JUST HERE FOR ONE NIGHT.", hl=(1,), head_size=72,
+                 card=("THEO BRANT", "SAYS HE NEEDS A ROOM", "JUST ONE NIGHT?", INK),
+                 stamp=("ONE NIGHT?", RED, 1.65), punch="ONE NIGHT. THAT'S ALL HE SAID.",
+                 strip=("GUEST", "THEO BRANT"),
+                 clips=[dict(src=(1899, 1911), crop=(560, 330, 1080)), dict(src=(1911, 1934), crop=(640, 360, 900))]),
+            dict(vo='g03', head="BUT SOMETHING ABOUT HIM DOESN'T ADD UP.", hl=(1,), head_size=70,
+                 card=("THE BOOK", "HIS NAME IS NOT IN IT", "NO REFLECTION IN THE GLASS", RED),
+                 stamp=("NO REFLECTION.", RED, 2.15), punch="NOT IN THE BOOK. NO REFLECTION.",
+                 strip=("THE BOOK", "NOT IN IT"),
+                 clips=[dict(src=(8, 44), crop=(640, 400, 700)), dict(src=(1899, 1913), crop=(580, 340, 1080)),
+                        dict(src=(1913, 1924), dur=0.5, crop=(660, 360, 900))]),
+            dict(vo='g04', head="AND IF YOU MAKE THE WRONG CHOICE...", hl=(1,), head_size=76,
+                 card=("THE CHOICE", "STAY, OR LIFT THE PHONE", "ONE WRONG DECISION", INK),
+                 stamp=("WRONG?", RED, 1.95), punch="ONE WRONG CHOICE.",
+                 strip=("ONE NIGHT · TWELVE GUESTS", "CHOOSE CAREFULLY"),
+                 clips=[dict(src=(1918, 1928), dur=0.95, crop=(660, 360, 900)), dict(src=(1898, 1911), crop=(560, 340, 1100))]),
+            dict(vo='g05', min_dur=4.4, head="THE VACANCY. WOULD YOU LET HIM IN?", hl=(1,), head_size=78,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT", "WOULD YOU LET HIM IN?", TEAL),
+                 stamp=("YOUR SHIFT.", TEAL, 1.55), punch="WOULD YOU LET HIM IN?",
+                 strip=("THE VACANCY", "YOUR SHIFT STARTS NOW"),
+                 clips=[dict(src=(1944, 1957), crop=(640, 360, 880)), dict(src=(1900, 1911), crop=(580, 340, 1080))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.35, 0.34), (3, 'heartbeat', 0.55, 0.38), (4, 'bell', 1.65, 0.2)],
+    ),
+}
+
+STATE = {}
+
+
+def setup(key):
+    cfg = ADS[key]
+    if key in STATE:
+        return STATE[key]
+    DUR = json.load(open(os.path.join(cfg['audio_dir'], 'durations.json')))['durations']
+    BEATS = cfg['beats']
+    t = 0.0
+    for b in BEATS:
+        b['t0'] = t
+        b['dur'] = max(DUR[b['vo']] + b.get('gap', 0.35), b.get('min_dur', 3.45))
+        b['t1'] = t + b['dur']
+        t = b['t1']
+    R1_T = t
+    R2_T = R1_T + DUR['r1'] + 0.9
+    R3_T = R2_T + DUR['r2'] + 0.55
+    TOTAL = max(31.0, R3_T + DUR['r3'] + 1.1)
+    NFRAMES = int(round(TOTAL * FPS))
+    for b in BEATS:
+        clips = b['clips']
+        fixed = sum(c.get('dur', 0) for c in clips)
+        flex = [c for c in clips if 'dur' not in c]
+        rem = b['dur'] - fixed
+        for c in flex:
+            c['dur'] = rem / len(flex)
+        ct = b['t0']
+        for c in clips:
+            c['start'] = ct
+            c['end'] = ct + c['dur']
+            c['crop2'] = c.get('crop2', c['crop'])
+            ct = c['end']
+    S = dict(cfg=cfg, DUR=DUR, BEATS=BEATS, R1_T=R1_T, R2_T=R2_T, R3_T=R3_T, TOTAL=TOTAL, NFRAMES=NFRAMES)
+    STATE[key] = S
+    return S
+
+
+# ------------------------------------------------------------------ doodles
+def doodle_clock(w=300, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cx, cy, r = w / 2, 140, 105
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=CREAM, width=10)
+    d.ellipse([cx - r + 18, cy - r + 18, cx + r - 18, cy + r - 18], outline=(120, 100, 80), width=3)
+    for i in range(12):
+        a = math.radians(i * 30)
+        r0 = r - 20 if i % 3 == 0 else r - 14
+        d.line([(cx + math.sin(a) * r0, cy - math.cos(a) * r0), (cx + math.sin(a) * (r - 6), cy - math.cos(a) * (r - 6))],
+               fill=CREAM, width=6 if i % 3 == 0 else 3)
+    # hands: 3:17
+    ha = math.radians((3 + 17 / 60.0) * 30)
+    ma = math.radians(17 * 6)
+    d.line([(cx, cy), (cx + math.sin(ha) * 50, cy - math.cos(ha) * 50)], fill=YELLOW, width=9)
+    d.line([(cx, cy), (cx + math.sin(ma) * 78, cy - math.cos(ma) * 78)], fill=CREAM, width=7)
+    d.ellipse([cx - 9, cy - 9, cx + 9, cy + 9], fill=RED)
+    f = font('marker', 52)
+    d.text((cx, 286), "3:17", font=f, fill=YELLOW, anchor='mm')
+    return layer
+
+
+def build_assets(S):
+    cfg, BEATS = S['cfg'], S['BEATS']
+    A = {}
+    A['bg'] = cfg['bg']()
+    A['bg_reveal'] = cfg['bg_rev']()
+
+    # header
+    hdr = Image.new('RGBA', (W, 110), (0, 0, 0, 0))
+    tp = tape(330, 62, color=cfg['hdr_l_bg'], alpha=236, seed=23).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(hdr, tp, 34, 22)
+    d = ImageDraw.Draw(hdr)
+    d.text((34 + 165, 22 + 31), "BLITZ ARCADE", font=font('archivo', 30), fill=cfg['hdr_l_fg'], anchor='mm')
+    tp2 = tape(330, 62, color=cfg['hdr_r_bg'], alpha=240, seed=24).rotate(2.0, resample=Image.BICUBIC, expand=True)
+    blit(hdr, tp2, 712, 22)
+    d = ImageDraw.Draw(hdr)
+    gsize = 28 if len(cfg['game']) > 15 else 31
+    d.text((712 + 165, 22 + 31), cfg['game'], font=font('type', gsize), fill=cfg['hdr_r_fg'], anchor='mm')
+    d.text((540, 56), cfg['hdr_sub'], font=font('type', 26), fill=CREAM, anchor='mm', stroke_width=3, stroke_fill=INK)
+    A['header'] = hdr
+
+    # footer
+    strip, sp = torn_paper(1040, 96, cfg['footer_bg'], seed=141, edge=6, pad=14, shadow_alpha=0.55)
+    d = ImageDraw.Draw(strip)
+    d.text((strip.width / 2, sp + 28), cfg['game'] + "  ·  PLAY FREE AT ARCADE VAULT", font=font('marker', 34),
+           fill=cfg['cream'], anchor='mm')
+    d.text((strip.width / 2, sp + 68), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 30),
+           fill=cfg['accent'], anchor='mm')
+    A['footer'] = strip
+    A['footer_pos'] = (20, 1782)
+
+    # progress strip
+    sp_img, sp_pad = torn_paper(900, 84, cfg['strip_paper'], seed=151, edge=5, pad=10, shadow_alpha=0.42)
+    A['strip'] = sp_img
+    A['strip_pos'] = (90 - sp_pad, 978 - sp_pad)
+
+    for bi, b in enumerate(BEATS):
+        rot = (-1.1, 1.0, -0.8, 1.1, -0.9)[bi % 5]
+        head, hpad = text_card(b['head'], 'marker', b.get('head_size', 76), cfg['ink'], 1000, cfg['cream'], seed=500 + bi,
+                               hl_lines=b['hl'], hl_color=cfg['accent'], pad_x=44, pad_y=26, rot=rot, edge=10, gap=2)
+        b['head_layer'] = head
+        b['head_pos'] = (540 - head.width / 2, 100 - hpad)
+        name, detail, verdict, vcol = b['card']
+        b['card_layer'] = C.build_card(name, detail, verdict, vcol, seed=600 + bi * 7)
+        if b['stamp']:
+            st_txt, st_col, st_t = b['stamp']
+            st_size = 76 if len(st_txt) <= 5 else (56 if len(st_txt) <= 8 else 40)
+            b['stamp_layer'] = stamp_layer(st_txt, st_col, st_size, 'archivo', seed=700 + bi, angle=(-9 if bi % 2 else 8))
+            b['stamp_t'] = st_t
+        else:
+            b['stamp_layer'] = None
+            b['stamp_t'] = 0.0
+        b['punch_layer'] = D.marker_line(b['punch'], 50, cfg['ink'], hl_color=cfg['accent'], maxw=960, seed=800 + bi)
+        b['punch_pos'] = (540 - b['punch_layer'].width / 2, 1470 - b['punch_layer'].height / 2)
+
+    # ---------------- reveal assets
+    rh = Image.new('RGBA', (W, 110), (0, 0, 0, 0))
+    tp = tape(560, 62, color=cfg['rev_hdr_bg'], alpha=236, seed=113).rotate(-1.5, resample=Image.BICUBIC, expand=True)
+    blit(rh, tp, 260, 24)
+    d = ImageDraw.Draw(rh)
+    d.text((540, 24 + 31), "BLITZ ARCADE  ·  ONE MORE THING", font=font('archivo', 28), fill=cfg['rev_hdr_fg'], anchor='mm')
+    A['rev_header'] = rh
+
+    if cfg['doodle'] == 'clock':
+        A['doodle'] = doodle_clock()
+    elif cfg['doodle'] == 'eye':
+        A['doodle'] = D.doodle_eye(210, MINT)
+    else:
+        A['doodle'] = C.doodle_door(240, 310)
+
+    A['compact'] = D.marker_line(cfg['compact'], 46, cfg['cream'], hl_color=cfg['hl_dark'], maxw=1000, seed=171)
+    r1a_size = 48 if len(cfg['r1a']) <= 36 else 42
+    r1b_size = 52 if len(cfg['r1b']) <= 34 else 44
+    r1c_size = 74 if len(cfg['r1c']) <= 22 else 64
+    A['r1a'] = D.marker_line(cfg['r1a'], r1a_size, cfg['cream'], hl_color=cfg['hl_dark'], maxw=980, seed=172)
+    A['r1b'] = D.marker_line(cfg['r1b'], r1b_size, cfg['cream'], hl_color=cfg['hl_dark'], maxw=980, seed=173)
+    A['r1c'] = D.marker_line(cfg['r1c'], r1c_size, cfg['accent'], maxw=980, seed=174, hl_all=False)
+
+    verse, vp = text_card(cfg['verse'], 'lora', cfg['verse_size'], cfg['ink'], 980, cfg['cream'], seed=181,
+                          hl_lines=(), pad_x=42, pad_y=28, rot=-0.6, edge=10, gap=4, line_spacing=cfg['verse_ls'])
+    A['verse_card'] = verse
+    A['verse_pos'] = (540 - verse.width / 2, 214 - vp)
+    A['verse_ref'] = stamp_layer(cfg['verse_ref'], RED, 44, 'archivo', seed=182, angle=-3)
+    A['verse_ref_pos'] = (540 - A['verse_ref'].width / 2, 200 - A['verse_ref'].height / 2)
+
+    gospel_lines = cfg['gospel']
+    f = font('marker', 38)
+    d0 = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+    lh = sum(f.getmetrics()) + 8
+    gw = 1000
+    gh = int(lh * len(gospel_lines) + 64)
+    gcard, gp = torn_paper(gw, gh, (238, 226, 200), seed=183, edge=10, pad=16, shadow_alpha=0.45)
+    A['gospel_card'] = gcard
+    A['gospel_pos'] = (540 - gcard.width / 2, 560 - gp)
+    A['gospel_lines'] = []
+    for i, ln in enumerate(gospel_lines):
+        lw = d0.textlength(ln, font=f)
+        lay = Image.new('RGBA', (int(lw) + 60, int(lh) + 20), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(lay)
+        if i in cfg['gospel_hl']:
+            hl = highlight(int(lw + 24), int(lh * 0.62), color=YELLOW, seed=190 + i)
+            lay.alpha_composite(hl, (10, 14))
+            dd = ImageDraw.Draw(lay)
+        dd.text((30, 8), ln, font=f, fill=INK)
+        A['gospel_lines'].append((lay, 540 - lay.width / 2, 560 + 30 + i * lh - 8))
+
+    qsize = 66 if len(cfg['question']) <= 30 else 54
+    q, qp = text_card(cfg['question'], 'marker', qsize, cfg['ink'], 980, cfg['accent'], seed=185,
+                      hl_lines=(), pad_x=44, pad_y=30, rot=1.2, edge=10, gap=2)
+    A['q_card'] = q
+    A['q_pos'] = (540 - q.width / 2, 1120 - qp)
+    A['q_comment'] = stamp_layer("COMMENT BELOW", RED, 44, 'archivo', seed=186, angle=-4)
+    A['q_arrow'] = doodle_arrow(120, color=RED, width=9, seed=8, curve=0.2).rotate(-90, expand=True)
+
+    ec, ep = torn_paper(1000, 290, cfg['end_bg'], seed=187, edge=8, pad=16, shadow_alpha=0.6)
+    d = ImageDraw.Draw(ec)
+    d.text((ec.width / 2, ep + 62), cfg['end_name'], font=font('anton', cfg['end_name_size']), fill=cfg['end_name_col'], anchor='mm')
+    d.text((ec.width / 2, ep + 150), "Play free at Arcade Vault", font=font('marker', 52), fill=CREAM, anchor='mm')
+    d.text((ec.width / 2, ep + 222), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 34), fill=CREAM, anchor='mm')
+    A['end_card'] = ec
+    A['end_pos'] = (540 - ec.width / 2, 1556 - ep)
+    return A
+
+
+# ------------------------------------------------------------------ per-ad render helpers
+def current_beat(S, t):
+    for b in S['BEATS']:
+        if b['t0'] <= t < b['t1']:
+            return b
+    return S['BEATS'][-1]
+
+
+_cache = {'key': None, 'idx': -1, 'img': None}
+
+
+def load_src(S, idx):
+    idx = max(0, min(S['cfg']['max_frame'], int(idx)))
+    k = (S['cfg']['frames_dir'], idx)
+    if _cache['key'] != k:
+        _cache['img'] = Image.open(os.path.join(S['cfg']['frames_dir'], f'f_{idx:05d}.jpg')).convert('RGB')
+        _cache['key'] = k
+    return _cache['img']
+
+
+def clip_for(b, t):
+    for c in b['clips']:
+        if c['start'] <= t < c['end'] or c is b['clips'][-1]:
+            u = clamp((t - c['start']) / max(1e-6, c['end'] - c['start']))
+            a, bb = c['src']
+            idx = int(round(a + (bb - 1 - a) * u))
+            crop = tuple(lerp(c['crop'][k], c['crop2'][k], u) for k in range(3))
+            return idx, crop
+    c = b['clips'][-1]
+    return c['src'][0], c['crop']
+
+
+def compose_gameplay(S, A, t):
+    cfg, BEATS = S['cfg'], S['BEATS']
+    b = current_beat(S, t)
+    canvas = A['bg'].copy()
+    if cfg['style'] in ('clock', 'guest'):
+        C.draw_rain(canvas, t)
+    else:
+        # slow drifting scan-line haze on the drafting grid
+        pass
+    lt = t - b['t0']
+    shake_x = shake_y = 0
+    if b['stamp_layer'] is not None:
+        dt = t - (b['t0'] + b['stamp_t'])
+        if 0 <= dt < 0.22:
+            amp = 10 * (1 - dt / 0.22)
+            shake_x = amp * math.sin(dt * 90)
+            shake_y = amp * math.cos(dt * 70)
+
+    idx, crop = clip_for(b, t)
+    src = load_src(S, idx)
+    grade = (1.05, 1.05) if cfg['style'] == 'brain' else (1.04, 1.02)
+    ang = -0.7 if cfg['style'] == 'brain' else 0.7
+    panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
+    blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
+    if cfg['style'] == 'clock':
+        C.flicker_tube(canvas, t)
+    blit(canvas, A['header'], 0, 0)
+
+    # headline
+    if b is BEATS[0]:
+        sc, al = 1.0, 1.0
+    else:
+        u = clamp(lt / 0.16)
+        sc = 1.14 - 0.14 * ease_out(u)
+        al = clamp(u * 2.5)
+    blit_scaled(canvas, b['head_layer'], 540 + shake_x, 100 + b['head_layer'].height / 2 + shake_y, scale=sc, alpha=al)
+
+    # note card
+    cu = 1.0 if b is BEATS[0] else clamp((lt - 0.08) / 0.16)
+    if cu > 0:
+        csc = 1.15 - 0.15 * ease_out(cu)
+        blit_scaled(canvas, b['card_layer'], 540 + shake_x, 1290 + shake_y, scale=csc, alpha=clamp(cu * 2.5))
+
+    # stamp
+    if b['stamp_layer'] is not None:
+        su = clamp((lt - b['stamp_t']) / 0.11)
+        if su > 0:
+            sc = 1.9 - 0.9 * ease_out(su)
+            blit_scaled(canvas, b['stamp_layer'], 862 + shake_x, 1374 + shake_y, scale=sc, alpha=clamp(su * 3))
+
+    # punch line
+    pu = 1.0 if b is BEATS[0] else clamp((lt - 0.22) / 0.16)
+    if pu > 0:
+        sc = 1.12 - 0.12 * ease_out(pu)
+        blit_scaled(canvas, b['punch_layer'], 540 + shake_x, 1470 + shake_y, scale=sc, alpha=clamp(pu * 2.5))
+
+    # progress strip
+    blit(canvas, A['strip'], *A['strip_pos'])
+    d = ImageDraw.Draw(canvas)
+    left, right = b['strip']
+    d.text((120, 1020), left, font=font('type', 29), fill=INK, anchor='lm')
+    d.text((960, 1020), right, font=font('marker', 34), fill=cfg['strip_hi'], anchor='rm')
+
+    blit(canvas, A['footer'], *A['footer_pos'])
+    return canvas
+
+
+def compose_reveal(S, A, t):
+    cfg = S['cfg']
+    R1_T, R2_T, R3_T = S['R1_T'], S['R2_T'], S['R3_T']
+    canvas = A['bg_reveal'].copy()
+    blit(canvas, A['rev_header'], 0, 0)
+
+    if t < R2_T + 0.25:
+        fade = 1.0 if t < R2_T else clamp(1 - (t - R2_T) / 0.25)
+        u = clamp((t - (R1_T + 0.10)) / 0.3)
+        if u > 0:
+            blit_scaled(canvas, A['doodle'], 540, 350, scale=0.7 + 0.3 * ease_out_back(u), alpha=clamp(u * 2.5) * fade)
+        for (key, tt, yy) in [('r1a', R1_T + 0.30, 650), ('r1b', R1_T + 1.00, 790), ('r1c', R1_T + 1.55, 1000)]:
+            u = clamp((t - tt) / 0.2)
+            if u > 0:
+                lay = A[key]
+                blit_scaled(canvas, lay, 540, yy, scale=1.1 - 0.1 * ease_out(u), alpha=clamp(u * 2.5) * fade)
+    else:
+        u = clamp((t - (R2_T + 0.15)) / 0.2)
+        blit_scaled(canvas, A['compact'], 540, 124, scale=1.06 - 0.06 * ease_out(u), alpha=clamp(u * 2.5))
+
+    if t >= R2_T:
+        u = clamp((t - R2_T) / 0.18)
+        sc = 1.12 - 0.12 * ease_out(u)
+        blit_scaled(canvas, A['verse_card'], 540, 214 + A['verse_card'].height / 2, scale=sc, alpha=clamp(u * 2.5))
+        blit_scaled(canvas, A['verse_ref'], 540, 200, scale=sc, alpha=clamp(u * 2.5))
+        gu = clamp((t - (R2_T + 0.35)) / 0.2)
+        if gu > 0:
+            blit_scaled(canvas, A['gospel_card'], 540, 560 + A['gospel_card'].height / 2, scale=1.08 - 0.08 * ease_out(gu), alpha=clamp(gu * 2.5))
+            times = [0.15, 1.15, 2.15, 3.15, 4.15]
+            sc_t = min(1.0, max(0.55, (S['DUR']['r2'] - 0.4) / 4.4))
+            for i, (lay, lx, ly) in enumerate(A['gospel_lines']):
+                lu = clamp((t - (R2_T + times[i] * sc_t)) / 0.18)
+                if lu > 0:
+                    blit_scaled(canvas, lay, lx + lay.width / 2, ly + lay.height / 2, scale=1.1 - 0.1 * ease_out(lu), alpha=clamp(lu * 2.5))
+
+    if t >= R3_T:
+        u = clamp((t - R3_T) / 0.16)
+        sc = 1.16 - 0.16 * ease_out(u)
+        qy = 1110 + A['q_card'].height / 2
+        blit_scaled(canvas, A['q_card'], 540, qy, scale=sc, alpha=clamp(u * 2.5))
+        cu = clamp((t - (R3_T + 0.30)) / 0.18)
+        if cu > 0:
+            blit_scaled(canvas, A['q_comment'], 540, 1110 + A['q_card'].height + 52, scale=1.2 - 0.2 * ease_out(cu), alpha=clamp(cu * 2.5))
+            blit_scaled(canvas, A['q_arrow'], 540, 1110 + A['q_card'].height + 142, scale=1.0, alpha=clamp(cu * 2.5))
+
+    eu = clamp((t - (R1_T + 0.25)) / 0.22)
+    if eu > 0:
+        pulse = 1.0
+        if t >= R3_T:
+            pulse = 1.0 + 0.035 * math.sin((t - R3_T) * 9.0) * clamp(1 - (t - R3_T) / 1.2)
+        sc = (1.12 - 0.12 * ease_out(eu)) * pulse
+        blit_scaled(canvas, A['end_card'], 540, 1556 + A['end_card'].height / 2, scale=sc, alpha=clamp(eu * 2.5))
+    return canvas
+
+
+def compose(S, A, f):
+    t = f / FPS
+    if t < S['R1_T']:
+        canvas = compose_gameplay(S, A, t)
+    else:
+        canvas = compose_reveal(S, A, t)
+    return finish_frame(canvas, f)
+
+
+# ------------------------------------------------------------------ audio
+def build_audio(S, A):
+    cfg = S['cfg']
+    BEATS, R1_T, R2_T, R3_T, TOTAL = S['BEATS'], S['R1_T'], S['R2_T'], S['R3_T'], S['TOTAL']
+    AUDIO_DIR = cfg['audio_dir']
+    dur = TOTAL
+    vo_tr = Track(dur)
+    vo_events = [(b['t0'], b['vo']) for b in BEATS] + [(R1_T, 'r1'), (R2_T, 'r2'), (R3_T, 'r3')]
+    for (t0, lid) in vo_events:
+        wav = load_wav_mono(os.path.join(AUDIO_DIR, lid + '.wav'))
+        wav = wav / (np.max(np.abs(wav)) + 1e-9) * 0.92
+        vo_tr.add(wav, t0, 1.0, 0.0)
+
+    mus = Track(dur)
+    end_groove = R1_T + 0.15
+    style = cfg['style']
+
+    if style == 'brain':
+        # 116 BPM puzzle-box synth (same family as Short 03)
+        bpm = 116.0
+        beat = 60.0 / bpm
+        chords = [(57, [57, 60, 64]), (64, [64, 67, 71]), (53, [53, 57, 60]), (55, [55, 59, 62])]
+        nbars = int(end_groove / (4 * beat)) + 1
+        for bar in range(nbars):
+            t_bar = bar * 4 * beat
+            if t_bar >= end_groove:
+                break
+            root, triad = chords[bar % 4]
+            for k in range(4):
+                tk = t_bar + k * beat
+                n = int(0.2 * SR); tt = np.arange(n) / SR
+                kick = np.sin(2 * np.pi * (52 + 80 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 16)
+                mus.add(kick.astype(np.float32), tk, 0.52, 0.0)
+                if k in (1, 3):
+                    sn = fft_filter(noise(0.15, 300 + bar * 5 + k), lo=1200, hi=7000, order=2) * np.exp(-np.arange(int(0.15 * SR)) / SR * 30)
+                    mus.add(sn.astype(np.float32), tk, 0.26, 0.05)
+                for h in (0.0, 0.5):
+                    th = tk + h * beat
+                    hn = int(0.045 * SR); ht = np.arange(hn) / SR
+                    hat = fft_filter(noise(0.045, int(th * 900) % 9999), lo=6500, hi=12000, order=2) * np.exp(-ht * 80)
+                    mus.add(hat.astype(np.float32), th, 0.10 if h == 0 else 0.06, -0.25 if h == 0 else 0.25)
+            bass_pat = [(0.0, 0, 0.4), (0.5, 0, 0.3), (1.0, 7, 0.3), (1.5, 0, 0.35), (2.0, 12, 0.3), (2.5, 7, 0.3), (3.0, 0, 0.35), (3.5, 7, 0.3)]
+            for (bt, semi, d) in bass_pat:
+                f0 = midi(root - 12 + semi)
+                s = osc(f0, d * beat, 'tri') * adsr(int(d * beat * SR), 0.004, 0.05, 0.6, 0.04)
+                s = fft_filter(s, hi=700, order=2)
+                mus.add(s, t_bar + bt * beat, 0.46, 0.0)
+            arp = [(0.0, 69), (0.25, 76), (0.5, 72), (0.75, 76), (1.0, 69), (1.25, 79), (1.5, 72), (1.75, 76),
+                   (2.0, 69), (2.25, 76), (2.5, 74), (2.75, 72), (3.0, 69), (3.25, 72), (3.5, 76), (3.75, 72)]
+            if bar % 2 == 1:
+                arp = [(bt, m + 2) for (bt, m) in arp]
+            for (bt, m) in arp:
+                s = osc(midi(m + 12), 0.2, 'square') * adsr(int(0.2 * SR), 0.003, 0.04, 0.25, 0.05)
+                s = fft_filter(s, hi=3200, order=2)
+                mus.add(s, t_bar + bt * beat, 0.095, 0.3 if bt % 0.5 == 0 else -0.3)
+            for m in triad:
+                s = osc(midi(m + 12), 0.7, 'soft') * adsr(int(0.7 * SR), 0.005, 0.15, 0.2, 0.3)
+                mus.add(s, t_bar, 0.075, (m - 63) / 40.0)
+    else:
+        # rainy noir bed: clock = 80 BPM Dm/Bb/Gm/A (Short 04 family), guest = 76 BPM Am/F/Dm/E (Short 02 family)
+        if style == 'clock':
+            bpm, prog, high = 80.0, [(38, [50, 53, 57, 60]), (46, [53, 58, 62, 65]), (43, [55, 58, 62, 65]), (45, [57, 61, 64, 67])], [74, 70, 73, 69]
+            bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
+            hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
+        else:
+            bpm, prog, high = 76.0, [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
+            bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
+            hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)
+        beat = 60.0 / bpm
+        rn = int(end_groove * SR)
+        rain_l = fft_filter(noise(end_groove, 301), lo=hi_lo, hi=hi_hi, order=2)
+        rain_r = fft_filter(noise(end_groove, 302), lo=hi_lo, hi=hi_hi, order=2)
+        tt = np.arange(rn, dtype=np.float32) / SR
+        mod = 0.74 + 0.26 * np.sin(2 * np.pi * 0.13 * tt) * np.sin(2 * np.pi * 0.041 * tt + 1)
+        mus.buf[:rn, 0] += rain_l * mod * 0.09
+        mus.buf[:rn, 1] += rain_r * mod * 0.09
+        dr = (osc(drone[0], end_groove, 'sine') + 0.5 * osc(drone[1], end_groove, 'sine') + 0.25 * osc(drone[2], end_groove, 'tri'))
+        dr *= (0.8 + 0.2 * np.sin(2 * np.pi * 0.075 * np.arange(len(dr)) / SR))
+        mus.add(dr, 0.0, 0.12, 0.0)
+        nbars = int(end_groove / (4 * beat)) + 1
+        for bar in range(nbars):
+            t_bar = bar * 4 * beat
+            if t_bar >= end_groove:
+                break
+            root, chord = prog[bar % 4]
+            for k in range(8):
+                tk = t_bar + k * beat * 0.5
+                n = int(0.05 * SR)
+                t = np.arange(n, dtype=np.float32) / SR
+                tick = fft_filter(noise(0.05, 400 + bar * 11 + k), lo=1800, hi=5200, order=2) * np.exp(-t * 95)
+                tick += np.sin(2 * np.pi * (1450 if k % 2 == 0 else 1110) * t) * np.exp(-t * 125) * 0.5
+                mus.add(tick.astype(np.float32), tk, 0.09 if k % 2 == 0 else 0.06, -0.3 if k % 2 == 0 else 0.3)
+            for (bt, semi, d) in bass_pat:
+                f0 = midi(root - 12 + semi)
+                s = (osc(f0, d * beat, 'tri') + 0.4 * osc(f0, d * beat, 'sine')) * adsr(int(d * beat * SR), 0.008, 0.12, 0.45, 0.08)
+                s = fft_filter(s, hi=520, order=2)
+                mus.add(s, t_bar + bt * beat, 0.42, 0.0)
+            for bt, d in [(0.0, 1.6), (2.5, 1.2)]:
+                for j, m in enumerate(chord):
+                    s = osc(midi(m), d * beat, 'soft') * adsr(int(d * beat * SR), 0.02, 0.25, 0.35, 0.25)
+                    tt2 = np.arange(len(s), dtype=np.float32) / SR
+                    s *= 0.85 + 0.15 * np.sin(2 * np.pi * 4.2 * tt2)
+                    mus.add(s, t_bar + bt * beat, 0.085, (j - 1.5) * 0.22)
+            if bar % 2 == 1:
+                m = high[(bar // 2) % 4]
+                s = osc(midi(m), 2.2 * beat, 'sine', vibrato=0.006, vib_rate=4.0) * adsr(int(2.2 * beat * SR), 0.4, 0.3, 0.5, 0.6)
+                mus.add(s, t_bar + 2.0 * beat, 0.05, 0.35)
+    tt = np.arange(mus.n, dtype=np.float32) / SR
+    fade = np.clip((end_groove - tt) / 0.7, 0, 1)
+    mus.buf *= fade[:, None]
+
+    # reveal bed
+    rev = Track(dur)
+    rev_chords = [(48, [60, 64, 67, 72]), (55, [59, 62, 67, 71]), (57, [60, 64, 69, 72]), (53, [60, 65, 69, 72])]
+    seg = 2.75
+    t_r = R1_T
+    k = 0
+    while t_r < dur:
+        root, notes = rev_chords[k % 4]
+        for m in notes:
+            s = osc(midi(m), seg + 0.6, 'soft') * adsr(int((seg + 0.6) * SR), 0.25, 0.3, 0.7, 0.5)
+            rev.add(s, t_r, 0.075, (m - 64) / 30.0)
+        s = osc(midi(root - 12), seg, 'sine') * adsr(int(seg * SR), 0.05, 0.2, 0.7, 0.3)
+        rev.add(s, t_r, 0.22, 0.0)
+        for i in range(8):
+            m = notes[i % len(notes)] + 12
+            s = osc(midi(m), 0.32, 'soft') * adsr(int(0.32 * SR), 0.004, 0.08, 0.3, 0.12)
+            rev.add(s, t_r + i * (seg / 8), 0.085, 0.25 if i % 2 else -0.25)
+        t_r += seg
+        k += 1
+    rv = reverb(rev.buf[:, 0], decay=1.4, mix=0.3, seed=6)
+    rev.buf = np.stack([rv, np.roll(rv, 240)], axis=1)
+
+    # SFX
+    sfx = Track(dur)
+
+    def whoosh(t, g=0.2):
+        sfx.add(sfx_whoosh(0.26, int(t * 100) % 999), t - 0.06, g, 0.0)
+
+    for b in BEATS:
+        whoosh(b['t0'])
+        sfx.add(sfx_pop(470), b['t0'] + 0.02, 0.2, -0.2)
+        if b['stamp_layer'] is not None:
+            sfx.add(sfx_thud(), b['t0'] + b['stamp_t'], 0.5, 0.0)
+    for (bi, kind, off, gain) in cfg['beat_sfx']:
+        tb = BEATS[min(bi, len(BEATS) - 1)]['t0'] + off
+        if kind == 'heartbeat':
+            sfx.add(sfx_heartbeat(), tb, gain, 0.0)
+        elif kind == 'bell':
+            sfx.add(sfx_bell(659.3 if style == 'guest' else 880.0, 1.0), tb, gain, 0.0)
+        elif kind == 'whoosh':
+            sfx.add(sfx_whoosh(0.4, int(tb * 10) % 99), tb, gain, 0.0)
+        elif kind == 'fanfare':
+            sfx.add(sfx_fanfare(), tb, gain, 0.0)
+        elif kind == 'chime':
+            sfx.add(sfx_chime(1318.5, 1.4), tb, gain, 0.0)
+    for (t, f0) in [(R1_T, 1046.5), (R2_T, 1318.5), (R3_T, 1568.0)]:
+        sfx.add(sfx_chime(f0, 1.2), t, 0.16, 0.0)
+        whoosh(t, 0.15)
+
+    music = mus.buf + rev.buf * 0.95
+    rv2 = reverb(music[:, 0], decay=0.9, mix=0.12, seed=10)
+    music = np.stack([rv2, rv2], axis=1)
+    music = duck(music, vo_tr.buf, depth=0.5)
+    mix = vo_tr.buf * 1.0 + music * 0.62 + sfx.buf * 0.9
+    mix = master(mix, peak=0.93)
+    out_wav = os.path.join(AUDIO_DIR, 'mix.wav')
+    write_wav(out_wav, mix)
+    return out_wav
+
+
+def main():
+    key = sys.argv[1] if len(sys.argv) > 1 else 'clock'
+    mode = sys.argv[2] if len(sys.argv) > 2 else 'render'
+    S = setup(key)
+    A = build_assets(S)
+    if mode == 'stills':
+        os.makedirs(STILLS_DIR, exist_ok=True)
+        for i, ts in enumerate(sys.argv[3:]):
+            t = float(ts)
+            f = int(round(t * FPS))
+            img = compose(S, A, f)
+            p = os.path.join(STILLS_DIR, f'{key}_{i:02d}_{t:05.2f}.png')
+            img.save(p)
+            print(p)
+        return
+    print(f'[{key}] story end / reveal at {S["R1_T"]:.2f}s, r2 {S["R2_T"]:.2f}s, r3 {S["R3_T"]:.2f}s, total {S["TOTAL"]:.2f}s, frames {S["NFRAMES"]}')
+    wav = build_audio(S, A)
+    print('audio:', wav)
+    out = S['cfg']['out']
+    if len(sys.argv) > 3:
+        out = sys.argv[3]
+
+    def gen():
+        for f in range(S['NFRAMES']):
+            yield compose(S, A, f)
+            if f % 150 == 0:
+                print(f'frame {f}/{S["NFRAMES"]}', flush=True)
+
+    n = encode_video(gen(), wav, out, S['NFRAMES'])
+    print('encoded', n, 'frames ->', out)
+
+
+if __name__ == '__main__':
+    main()

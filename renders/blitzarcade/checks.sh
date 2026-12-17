@@ -8,7 +8,7 @@ FF="$R/showcase/3d/node_modules/ffmpeg-static/ffmpeg"
 PARTS="$R/renders/blitzarcade/checks-out"
 mkdir -p "$PARTS"
 
-for NAME in scrap-king-ad-short the-vacancy-ad-short wrong-dimension-ad-short the-last-customer-ad-short; do
+for NAME in scrap-king-ad-short the-vacancy-ad-short wrong-dimension-ad-short the-last-customer-ad-short clock-never-moves-ad-short broke-my-brain-ad-short guest-shouldnt-admit-ad-short; do
   OUT="$R/renders/blitzarcade/$NAME.mp4"
   echo "############################################################"
   echo "### $NAME.mp4"

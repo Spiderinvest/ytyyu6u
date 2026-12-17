@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+16%",
+ "outdir": "brain",
+ "lines": [
+  { "id": "b01", "text": "This game actually broke my brain.", "rate": "+12%" },
+  { "id": "b02", "text": "I thought I understood how this room worked.", "rate": "+14%" },
+  { "id": "b03", "text": "Then I moved two inches...", "rate": "+8%" },
+  { "id": "b04", "text": "And the entire room changed.", "rate": "+10%" },
+  { "id": "b05", "text": "Wrong Dimension. My brain needs a refund.", "rate": "+12%" },
+  { "id": "r1", "text": "Two inches. A whole new room. God's view is higher than mine.", "rate": "+12%" },
+  { "id": "r2", "text": "I see two inches. Jesus sees the whole room. He gave his life on the cross and rose again, so I can trust a view higher than mine.", "rate": "+20%" },
+  { "id": "r3", "text": "What are you trying to see from two inches away?", "rate": "+8%" }
+ ]
+}

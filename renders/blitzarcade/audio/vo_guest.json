@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "guest",
+ "lines": [
+  { "id": "g01", "text": "Would you let this guy stay at your motel?", "rate": "+8%" },
+  { "id": "g02", "text": "He says he's just here for one night.", "rate": "+10%" },
+  { "id": "g03", "text": "But something about him doesn't add up.", "rate": "+10%" },
+  { "id": "g04", "text": "And if you make the wrong choice...", "rate": "+6%" },
+  { "id": "g05", "text": "The Vacancy. Would you let him in?", "rate": "+8%" },
+  { "id": "r1", "text": "I checked the book. I checked the glass. God does not check a list. He looks at the heart.", "rate": "+10%" },
+  { "id": "r2", "text": "People look at the outside. God looks at the heart. Jesus took our place on the cross and rose again, so nobody is turned away for good.", "rate": "+22%" },
+  { "id": "r3", "text": "Who have you judged too fast?", "rate": "+8%" }
+ ]
+}

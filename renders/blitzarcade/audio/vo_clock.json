@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "clock",
+ "lines": [
+  { "id": "k01", "text": "The clock in this store never moves.", "rate": "+12%" },
+  { "id": "k02", "text": "I've worked here for six nights.", "rate": "+12%" },
+  { "id": "k03", "text": "And every night, something gets stranger.", "rate": "+14%" },
+  { "id": "k04", "text": "But tonight... someone's waiting outside.", "rate": "+14%" },
+  { "id": "k05", "text": "The Last Customer. Who's coming in?", "rate": "+10%" },
+  { "id": "r1", "text": "Six nights. One clock stuck at three seventeen. God is not stuck. He is patient.", "rate": "+10%" },
+  { "id": "r2", "text": "God does not count time like we do. Jesus gave his life on the cross and rose again, so nobody has to wait alone.", "rate": "+20%" },
+  { "id": "r3", "text": "What are you waiting for God to do?", "rate": "+6%" }
+ ]
+}
