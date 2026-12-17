@@ -1,0 +1,18 @@
+=== container ===
+  Duration: 00:00:37.40, start: 0.000000, bitrate: 5496 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5304 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 196 kb/s (default)
+=== size ===
+25693413 bytes
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 1
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== unique frames ===
+total frames: 1119
+unique frames: 1119
+--- unique frames per 30-frame block (min / max / blocks) ---
+blocks: 38  min: 9  max: 30
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x772944001e00] mean_volume: -17.7 dB
+[Parsed_volumedetect_0 @ 0x772944001e00] max_volume: -1.3 dB

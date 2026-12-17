@@ -1,0 +1,761 @@
+{
+ "provider": "free",
+ "voice": "en-US-AnaNeural",
+ "duration": 37.396,
+ "lines": [
+  {
+   "index": 0,
+   "text": "My skin was rotting, and I almost said no to the cure.",
+   "start": 0,
+   "end": 2.699,
+   "words": [
+    {
+     "word": "My",
+     "start": 0.04,
+     "end": 0.19
+    },
+    {
+     "word": "skin",
+     "start": 0.198,
+     "end": 0.482
+    },
+    {
+     "word": "was",
+     "start": 0.49,
+     "end": 0.623
+    },
+    {
+     "word": "rotting,",
+     "start": 0.632,
+     "end": 0.982
+    },
+    {
+     "word": "and",
+     "start": 1.19,
+     "end": 1.307
+    },
+    {
+     "word": "I",
+     "start": 1.315,
+     "end": 1.407
+    },
+    {
+     "word": "almost",
+     "start": 1.415,
+     "end": 1.732
+    },
+    {
+     "word": "said",
+     "start": 1.74,
+     "end": 1.923
+    },
+    {
+     "word": "no",
+     "start": 1.932,
+     "end": 2.098
+    },
+    {
+     "word": "to",
+     "start": 2.107,
+     "end": 2.19
+    },
+    {
+     "word": "the",
+     "start": 2.198,
+     "end": 2.282
+    },
+    {
+     "word": "cure.",
+     "start": 2.29,
+     "end": 2.598
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "I was a commander. Rich. Famous. And sick.",
+   "start": 2.849,
+   "end": 6.793,
+   "words": [
+    {
+     "word": "I",
+     "start": 2.889,
+     "end": 2.997
+    },
+    {
+     "word": "was",
+     "start": 3.006,
+     "end": 3.139
+    },
+    {
+     "word": "a",
+     "start": 3.147,
+     "end": 3.197
+    },
+    {
+     "word": "commander.",
+     "start": 3.206,
+     "end": 3.681
+    },
+    {
+     "word": "Rich.",
+     "start": 4.239,
+     "end": 4.572
+    },
+    {
+     "word": "Famous.",
+     "start": 5.143,
+     "end": 5.635
+    },
+    {
+     "word": "And",
+     "start": 6.202,
+     "end": 6.368
+    },
+    {
+     "word": "sick.",
+     "start": 6.377,
+     "end": 6.693
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "A servant girl said a prophet could heal me.",
+   "start": 6.943,
+   "end": 8.975,
+   "words": [
+    {
+     "word": "A",
+     "start": 6.983,
+     "end": 7.05
+    },
+    {
+     "word": "servant",
+     "start": 7.058,
+     "end": 7.4
+    },
+    {
+     "word": "girl",
+     "start": 7.408,
+     "end": 7.666
+    },
+    {
+     "word": "said",
+     "start": 7.675,
+     "end": 7.85
+    },
+    {
+     "word": "a",
+     "start": 7.858,
+     "end": 7.908
+    },
+    {
+     "word": "prophet",
+     "start": 7.916,
+     "end": 8.316
+    },
+    {
+     "word": "could",
+     "start": 8.325,
+     "end": 8.458
+    },
+    {
+     "word": "heal",
+     "start": 8.466,
+     "end": 8.683
+    },
+    {
+     "word": "me.",
+     "start": 8.691,
+     "end": 8.875
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "So I went to the prophet with silver and gold.",
+   "start": 9.125,
+   "end": 11.232,
+   "words": [
+    {
+     "word": "So",
+     "start": 9.165,
+     "end": 9.348
+    },
+    {
+     "word": "I",
+     "start": 9.357,
+     "end": 9.44
+    },
+    {
+     "word": "went",
+     "start": 9.448,
+     "end": 9.615
+    },
+    {
+     "word": "to",
+     "start": 9.623,
+     "end": 9.69
+    },
+    {
+     "word": "the",
+     "start": 9.698,
+     "end": 9.773
+    },
+    {
+     "word": "prophet",
+     "start": 9.782,
+     "end": 10.14
+    },
+    {
+     "word": "with",
+     "start": 10.148,
+     "end": 10.273
+    },
+    {
+     "word": "silver",
+     "start": 10.282,
+     "end": 10.665
+    },
+    {
+     "word": "and",
+     "start": 10.673,
+     "end": 10.765
+    },
+    {
+     "word": "gold.",
+     "start": 10.773,
+     "end": 11.132
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "He did not even come out. He sent a message.",
+   "start": 11.382,
+   "end": 13.956,
+   "words": [
+    {
+     "word": "He",
+     "start": 11.422,
+     "end": 11.547
+    },
+    {
+     "word": "did",
+     "start": 11.555,
+     "end": 11.672
+    },
+    {
+     "word": "not",
+     "start": 11.68,
+     "end": 11.847
+    },
+    {
+     "word": "even",
+     "start": 11.855,
+     "end": 12.055
+    },
+    {
+     "word": "come",
+     "start": 12.064,
+     "end": 12.214
+    },
+    {
+     "word": "out.",
+     "start": 12.222,
+     "end": 12.455
+    },
+    {
+     "word": "He",
+     "start": 13.014,
+     "end": 13.147
+    },
+    {
+     "word": "sent",
+     "start": 13.155,
+     "end": 13.364
+    },
+    {
+     "word": "a",
+     "start": 13.372,
+     "end": 13.405
+    },
+    {
+     "word": "message.",
+     "start": 13.414,
+     "end": 13.855
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Wash in the river seven times, and you will be clean.",
+   "start": 14.106,
+   "end": 16.605,
+   "words": [
+    {
+     "word": "Wash",
+     "start": 14.146,
+     "end": 14.413
+    },
+    {
+     "word": "in",
+     "start": 14.421,
+     "end": 14.513
+    },
+    {
+     "word": "the",
+     "start": 14.521,
+     "end": 14.596
+    },
+    {
+     "word": "river",
+     "start": 14.604,
+     "end": 14.846
+    },
+    {
+     "word": "seven",
+     "start": 14.854,
+     "end": 15.138
+    },
+    {
+     "word": "times,",
+     "start": 15.146,
+     "end": 15.513
+    },
+    {
+     "word": "and",
+     "start": 15.704,
+     "end": 15.821
+    },
+    {
+     "word": "you",
+     "start": 15.829,
+     "end": 15.946
+    },
+    {
+     "word": "will",
+     "start": 15.954,
+     "end": 16.046
+    },
+    {
+     "word": "be",
+     "start": 16.054,
+     "end": 16.154
+    },
+    {
+     "word": "clean.",
+     "start": 16.163,
+     "end": 16.504
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "I was furious. Our rivers are better than this muddy one!",
+   "start": 16.755,
+   "end": 19.916,
+   "words": [
+    {
+     "word": "I",
+     "start": 16.795,
+     "end": 16.912
+    },
+    {
+     "word": "was",
+     "start": 16.92,
+     "end": 17.087
+    },
+    {
+     "word": "furious.",
+     "start": 17.095,
+     "end": 17.637
+    },
+    {
+     "word": "Our",
+     "start": 18.191,
+     "end": 18.349
+    },
+    {
+     "word": "rivers",
+     "start": 18.357,
+     "end": 18.649
+    },
+    {
+     "word": "are",
+     "start": 18.657,
+     "end": 18.774
+    },
+    {
+     "word": "better",
+     "start": 18.782,
+     "end": 19.041
+    },
+    {
+     "word": "than",
+     "start": 19.049,
+     "end": 19.182
+    },
+    {
+     "word": "this",
+     "start": 19.191,
+     "end": 19.332
+    },
+    {
+     "word": "muddy",
+     "start": 19.341,
+     "end": 19.557
+    },
+    {
+     "word": "one!",
+     "start": 19.566,
+     "end": 19.816
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "I turned to leave. Then my servant stopped me.",
+   "start": 20.066,
+   "end": 22.719,
+   "words": [
+    {
+     "word": "I",
+     "start": 20.106,
+     "end": 20.214
+    },
+    {
+     "word": "turned",
+     "start": 20.223,
+     "end": 20.489
+    },
+    {
+     "word": "to",
+     "start": 20.498,
+     "end": 20.573
+    },
+    {
+     "word": "leave.",
+     "start": 20.581,
+     "end": 20.881
+    },
+    {
+     "word": "Then",
+     "start": 21.435,
+     "end": 21.61
+    },
+    {
+     "word": "my",
+     "start": 21.618,
+     "end": 21.735
+    },
+    {
+     "word": "servant",
+     "start": 21.743,
+     "end": 22.085
+    },
+    {
+     "word": "stopped",
+     "start": 22.093,
+     "end": 22.418
+    },
+    {
+     "word": "me.",
+     "start": 22.427,
+     "end": 22.618
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Sir, if he said something hard, you would do it.",
+   "start": 22.869,
+   "end": 25.201,
+   "words": [
+    {
+     "word": "Sir,",
+     "start": 22.909,
+     "end": 23.184
+    },
+    {
+     "word": "if",
+     "start": 23.359,
+     "end": 23.467
+    },
+    {
+     "word": "he",
+     "start": 23.476,
+     "end": 23.567
+    },
+    {
+     "word": "said",
+     "start": 23.576,
+     "end": 23.784
+    },
+    {
+     "word": "something",
+     "start": 23.792,
+     "end": 24.076
+    },
+    {
+     "word": "hard,",
+     "start": 24.084,
+     "end": 24.367
+    },
+    {
+     "word": "you",
+     "start": 24.576,
+     "end": 24.684
+    },
+    {
+     "word": "would",
+     "start": 24.692,
+     "end": 24.809
+    },
+    {
+     "word": "do",
+     "start": 24.817,
+     "end": 24.942
+    },
+    {
+     "word": "it.",
+     "start": 24.951,
+     "end": 25.101
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "So I went down into the river. One. Two. Three.",
+   "start": 25.351,
+   "end": 29.333,
+   "words": [
+    {
+     "word": "So",
+     "start": 25.391,
+     "end": 25.583
+    },
+    {
+     "word": "I",
+     "start": 25.591,
+     "end": 25.674
+    },
+    {
+     "word": "went",
+     "start": 25.683,
+     "end": 25.874
+    },
+    {
+     "word": "down",
+     "start": 25.883,
+     "end": 26.083
+    },
+    {
+     "word": "into",
+     "start": 26.091,
+     "end": 26.266
+    },
+    {
+     "word": "the",
+     "start": 26.274,
+     "end": 26.349
+    },
+    {
+     "word": "river.",
+     "start": 26.358,
+     "end": 26.666
+    },
+    {
+     "word": "One.",
+     "start": 27.224,
+     "end": 27.533
+    },
+    {
+     "word": "Two.",
+     "start": 28.099,
+     "end": 28.358
+    },
+    {
+     "word": "Three.",
+     "start": 28.924,
+     "end": 29.233
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "On the seventh time, my skin was new.",
+   "start": 29.483,
+   "end": 31.407,
+   "words": [
+    {
+     "word": "On",
+     "start": 29.523,
+     "end": 29.64
+    },
+    {
+     "word": "the",
+     "start": 29.648,
+     "end": 29.715
+    },
+    {
+     "word": "seventh",
+     "start": 29.723,
+     "end": 30.065
+    },
+    {
+     "word": "time,",
+     "start": 30.073,
+     "end": 30.34
+    },
+    {
+     "word": "my",
+     "start": 30.515,
+     "end": 30.623
+    },
+    {
+     "word": "skin",
+     "start": 30.631,
+     "end": 30.923
+    },
+    {
+     "word": "was",
+     "start": 30.931,
+     "end": 31.056
+    },
+    {
+     "word": "new.",
+     "start": 31.065,
+     "end": 31.306
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "This is not just an old story. It is yours too.",
+   "start": 31.557,
+   "end": 34.456,
+   "words": [
+    {
+     "word": "This",
+     "start": 31.597,
+     "end": 31.789
+    },
+    {
+     "word": "is",
+     "start": 31.797,
+     "end": 31.897
+    },
+    {
+     "word": "not",
+     "start": 31.905,
+     "end": 32.114
+    },
+    {
+     "word": "just",
+     "start": 32.122,
+     "end": 32.33
+    },
+    {
+     "word": "an",
+     "start": 32.339,
+     "end": 32.43
+    },
+    {
+     "word": "old",
+     "start": 32.439,
+     "end": 32.605
+    },
+    {
+     "word": "story.",
+     "start": 32.614,
+     "end": 33.005
+    },
+    {
+     "word": "It",
+     "start": 33.564,
+     "end": 33.68
+    },
+    {
+     "word": "is",
+     "start": 33.689,
+     "end": 33.814
+    },
+    {
+     "word": "yours",
+     "start": 33.822,
+     "end": 34.089
+    },
+    {
+     "word": "too.",
+     "start": 34.097,
+     "end": 34.355
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "What is God asking you to do that feels too small?",
+   "start": 34.606,
+   "end": 36.796,
+   "words": [
+    {
+     "word": "What",
+     "start": 34.646,
+     "end": 34.796
+    },
+    {
+     "word": "is",
+     "start": 34.804,
+     "end": 34.904
+    },
+    {
+     "word": "God",
+     "start": 34.913,
+     "end": 35.129
+    },
+    {
+     "word": "asking",
+     "start": 35.138,
+     "end": 35.421
+    },
+    {
+     "word": "you",
+     "start": 35.429,
+     "end": 35.529
+    },
+    {
+     "word": "to",
+     "start": 35.538,
+     "end": 35.613
+    },
+    {
+     "word": "do",
+     "start": 35.621,
+     "end": 35.754
+    },
+    {
+     "word": "that",
+     "start": 35.763,
+     "end": 35.921
+    },
+    {
+     "word": "feels",
+     "start": 35.929,
+     "end": 36.188
+    },
+    {
+     "word": "too",
+     "start": 36.196,
+     "end": 36.363
+    },
+    {
+     "word": "small?",
+     "start": 36.371,
+     "end": 36.696
+    }
+   ]
+  }
+ ]
+}

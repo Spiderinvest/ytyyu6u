@@ -1,25 +1,32 @@
 {
-  "title": "I Dropped My Only Axe in the River and It Came Back (Roblox Story)",
+  "title": "I Was Too Proud to Wash in the River and Almost Died (Roblox Story)",
   "format": "vertical",
   "genre": "heartfelt",
   "fps": 30,
   "captions": true,
   "keys": [
-    "dropped",
-    "only",
-    "axe",
+    "proud",
+    "wash",
     "river",
-    "came",
-    "back",
-    "borrowed",
-    "iron",
-    "sank",
-    "panicked",
-    "Eli",
-    "stick",
-    "wood",
-    "float",
-    "lost"
+    "almost",
+    "died",
+    "skin",
+    "rotting",
+    "cure",
+    "commander",
+    "sick",
+    "servant",
+    "prophet",
+    "heal",
+    "silver",
+    "gold",
+    "message",
+    "seven",
+    "clean",
+    "furious",
+    "stopped",
+    "seventh",
+    "new"
   ],
   "caption": {
     "words": 1,
@@ -41,13 +48,13 @@
     {
       "name": "me",
       "preset": "kid",
-      "why": "the woodcutter who lost the borrowed axe",
-      "personality": "nervous"
+      "why": "the sick commander who almost refused to wash in the river",
+      "personality": "cocky"
     },
     {
-      "name": "eli",
+      "name": "servant",
       "preset": "farmer",
-      "why": "the man of God who throws the stick in the river",
+      "why": "the servant who stops him and tells him to wash seven times",
       "personality": "kind"
     }
   ],
@@ -55,25 +62,35 @@
     {
       "name": "the riverbank",
       "lines": [
-        "1-18"
+        "1-3",
+        "10-13"
       ],
       "build": "world:hills",
-      "theme": "sunny",
-      "seed": 214
+      "theme": "autumn",
+      "seed": 318
     },
     {
-      "name": "the woods",
+      "name": "the prophet's house",
       "lines": [
-        "2-4"
+        "4-6"
+      ],
+      "build": "world:hills",
+      "theme": "pastel",
+      "seed": 91
+    },
+    {
+      "name": "the road out",
+      "lines": [
+        "7-9"
       ],
       "build": "world:forest",
       "theme": "sunny",
-      "seed": 77
+      "seed": 131
     }
   ],
   "beats": [
     {
-      "line": "I dropped my only axe in the river, and it came back.",
+      "line": "My skin was rotting, and I almost said no to the cure.",
       "place": "the riverbank",
       "scene": "story",
       "style": "town",
@@ -85,9 +102,9 @@
             "me"
           ],
           "face": {
-            "me": "shock"
+            "me": "sad"
           },
-          "does": "the kid stands at the riverbank holding a wooden handle while the blue river races past behind him",
+          "does": "the kid stands at the riverbank scratching his arm while the blue river races past behind him",
           "has": [
             {
               "thing": "river",
@@ -102,15 +119,93 @@
           ]
         },
         {
-          "on": "came",
+          "on": "cure",
           "frame": "face",
           "who": [
             "me"
           ],
           "face": {
-            "me": "smile"
+            "me": "scared"
           },
-          "does": "the kid grins and points down at the water",
+          "does": "the kid looks down at his hands",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "I was a commander. Rich. Famous. And sick.",
+      "place": "the riverbank",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the kid points at himself with a big grin",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        },
+        {
+          "on": "sick",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid holds his arm and frowns",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "A servant girl said a prophet could heal me.",
+      "place": "the riverbank",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "servant"
+          ],
+          "face": {
+            "me": "neutral",
+            "servant": "smile"
+          },
+          "does": "the servant runs up to the kid and points down the road",
           "has": [
             {
               "thing": "river",
@@ -120,20 +215,38 @@
               ]
             },
             {
-              "thing": "axe",
+              "thing": "speech bubble",
+              "text": "A prophet can heal you!"
+            }
+          ]
+        },
+        {
+          "on": "heal",
+          "frame": "medium",
+          "who": [
+            "me",
+            "servant"
+          ],
+          "face": {
+            "me": "shock",
+            "servant": "smile"
+          },
+          "does": "the kid and the servant stand together by the blue river",
+          "has": [
+            {
+              "thing": "river",
               "at": [
-                2.4,
-                0.6
-              ],
-              "headOn": false
+                0,
+                -15
+              ]
             }
           ]
         }
       ]
     },
     {
-      "line": "I was cutting trees by the water with a borrowed axe.",
-      "place": "the woods",
+      "line": "So I went to the prophet with silver and gold.",
+      "place": "the prophet's house",
       "scene": "story",
       "style": "town",
       "shots": [
@@ -146,54 +259,35 @@
           "face": {
             "me": "happy"
           },
-          "does": "the kid swings a big axe beside the blue river, wood chips at his feet",
+          "does": "the kid walks up to the river holding a heavy bag",
           "has": [
             {
               "thing": "river",
               "at": [
                 0,
                 -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.4,
-                0.5
-              ]
-            },
-            {
-              "thing": "stick",
-              "at": [
-                1.8,
-                -0.4
               ]
             }
           ]
         },
         {
-          "on": "borrowed",
-          "frame": "medium",
+          "on": "gold",
+          "frame": "wide",
           "who": [
-            "me"
+            "me",
+            "servant"
           ],
           "face": {
-            "me": "neutral"
+            "me": "happy",
+            "servant": "neutral"
           },
-          "does": "the kid pats the wooden handle carefully",
+          "does": "the kid stands at the riverbank holding a bag while the servant waits",
           "has": [
             {
               "thing": "river",
               "at": [
                 0,
                 -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.4,
-                0.5
               ]
             }
           ]
@@ -201,8 +295,112 @@
       ]
     },
     {
-      "line": "The iron head flew off the handle and sank straight down.",
-      "place": "the woods",
+      "line": "He did not even come out. He sent a message.",
+      "place": "the prophet's house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "servant"
+          ],
+          "face": {
+            "me": "neutral",
+            "servant": "neutral"
+          },
+          "does": "the servant walks up to the kid and hands him a small note",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        },
+        {
+          "on": "message",
+          "frame": "medium",
+          "who": [
+            "servant"
+          ],
+          "face": {
+            "servant": "neutral"
+          },
+          "does": "the servant points at the kid and talks",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Wash in the river seven times, and you will be clean.",
+      "place": "the prophet's house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "servant"
+          ],
+          "face": {
+            "servant": "smile"
+          },
+          "does": "the servant points down at the blue river",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            },
+            {
+              "thing": "speech bubble",
+              "text": "Wash seven times and you will be clean!"
+            }
+          ]
+        },
+        {
+          "on": "clean",
+          "frame": "wide",
+          "who": [
+            "me",
+            "servant"
+          ],
+          "face": {
+            "me": "neutral",
+            "servant": "smile"
+          },
+          "does": "the kid and the servant look at the blue river",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "I was furious. Our rivers are better than this muddy one!",
+      "place": "the road out",
       "scene": "story",
       "style": "town",
       "shots": [
@@ -215,7 +413,7 @@
           "face": {
             "me": "scream"
           },
-          "does": "the axe head spins off the handle and splashes into the river",
+          "does": "the kid throws his hands up and stomps away from the river",
           "has": [
             {
               "thing": "river",
@@ -223,130 +421,22 @@
                 0,
                 -15
               ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.6,
-                0.6
-              ],
-              "headOn": false
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.4,
-                -13.6
-              ],
-              "mode": "river"
             }
           ]
         },
         {
-          "on": "sank",
-          "frame": "wide",
+          "on": "rivers",
+          "frame": "low",
           "who": [
             "me"
           ],
-          "face": {
-            "me": "shock"
-          },
-          "does": "he leans over the riverbank, hunting for the sunken iron",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.6,
-                0.6
-              ],
-              "headOn": false
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.4,
-                -13.6
-              ],
-              "mode": "river"
-            }
-          ]
+          "does": "Me jumps, excited"
         }
       ]
     },
     {
-      "line": "I panicked. The axe was not mine.",
-      "place": "the woods",
-      "scene": "story",
-      "style": "town",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": {
-            "me": "scared"
-          },
-          "does": "the kid grabs his head and runs in a circle",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.6,
-                0.6
-              ],
-              "headOn": false
-            }
-          ]
-        },
-        {
-          "on": "mine",
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": {
-            "me": "sad"
-          },
-          "does": "he sits on the bank holding the handle, head down",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.6,
-                0.6
-              ],
-              "headOn": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "line": "Then Eli asked me where it fell.",
-      "place": "the riverbank",
+      "line": "I turned to leave. Then my servant stopped me.",
+      "place": "the road out",
       "scene": "story",
       "style": "town",
       "shots": [
@@ -355,13 +445,13 @@
           "frame": "wide",
           "who": [
             "me",
-            "eli"
+            "servant"
           ],
           "face": {
-            "me": "sad",
-            "eli": "smile"
+            "me": "scream",
+            "servant": "neutral"
           },
-          "does": "Eli walks up to the riverbank and kneels beside the crying kid",
+          "does": "the kid turns his back on the river and walks away while the servant runs after him",
           "has": [
             {
               "thing": "river",
@@ -369,29 +459,21 @@
                 0,
                 -15
               ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -2.2,
-                0.4
-              ],
-              "headOn": false
             }
           ]
         },
         {
-          "on": "fell",
+          "on": "stopped",
           "frame": "medium",
           "who": [
             "me",
-            "eli"
+            "servant"
           ],
           "face": {
-            "me": "shock",
-            "eli": "smile"
+            "me": "neutral",
+            "servant": "smile"
           },
-          "does": "the kid points to the exact spot where the iron went down",
+          "does": "the servant stands in front of the kid with both hands up",
           "has": [
             {
               "thing": "river",
@@ -399,22 +481,14 @@
                 0,
                 -15
               ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.6,
-                -13.4
-              ],
-              "mode": "river"
             }
           ]
         }
       ]
     },
     {
-      "line": "He cut a stick and threw it in the river.",
-      "place": "the riverbank",
+      "line": "Sir, if he said something hard, you would do it.",
+      "place": "the road out",
       "scene": "story",
       "style": "town",
       "shots": [
@@ -422,12 +496,12 @@
           "on": 0,
           "frame": "medium",
           "who": [
-            "eli"
+            "servant"
           ],
           "face": {
-            "eli": "neutral"
+            "servant": "smile"
           },
-          "does": "Eli snaps a branch off a tree and trims it into a stick",
+          "does": "the servant points at the kid and talks",
           "has": [
             {
               "thing": "river",
@@ -437,106 +511,21 @@
               ]
             },
             {
-              "thing": "stick",
-              "at": [
-                -3.6,
-                1
-              ]
+              "thing": "speech bubble",
+              "text": "If he said something hard, you would do it!"
             }
           ]
         },
         {
-          "on": "river",
-          "frame": "wide",
-          "who": [
-            "me",
-            "eli"
-          ],
-          "face": {
-            "me": "shock",
-            "eli": "smile"
-          },
-          "does": "both watch the stick bob on the water",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "stick",
-              "at": [
-                1.6,
-                -9.5
-              ],
-              "float": true
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.6,
-                -13.4
-              ],
-              "mode": "river"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "line": "The iron floated up to the top.",
-      "place": "the riverbank",
-      "scene": "story",
-      "style": "town",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": {
-            "me": "shock"
-          },
-          "does": "the iron axe head rises to the surface beside the floating stick",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.6,
-                -13.4
-              ],
-              "mode": "river"
-            },
-            {
-              "thing": "stick",
-              "at": [
-                1.6,
-                -9.5
-              ],
-              "float": true
-            }
-          ]
-        },
-        {
-          "on": "top",
+          "on": "hard",
           "frame": "face",
           "who": [
             "me"
           ],
           "face": {
-            "me": "shock"
+            "me": "neutral"
           },
-          "does": "the kid's jaw drops at the floating iron",
+          "does": "the kid looks down at the water and thinks",
           "has": [
             {
               "thing": "river",
@@ -544,35 +533,75 @@
                 0,
                 -15
               ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.6,
-                -13.4
-              ],
-              "mode": "river"
             }
           ]
         }
       ]
     },
     {
-      "line": "I reached in and grabbed it.",
+      "line": "So I went down into the river. One. Two. Three.",
       "place": "the riverbank",
       "scene": "story",
       "style": "town",
       "shots": [
         {
           "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid steps into the blue river",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        },
+        {
+          "on": "Three",
           "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid stands waist deep in the blue river",
+          "has": [
+            {
+              "thing": "river",
+              "at": [
+                0,
+                -15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "On the seventh time, my skin was new.",
+      "place": "the riverbank",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
           "who": [
             "me"
           ],
           "face": {
             "me": "happy"
           },
-          "does": "the kid kneels at the edge and reaches into the water",
+          "does": "the kid jumps out of the river with his arms up and grins",
           "has": [
             {
               "thing": "river",
@@ -580,19 +609,11 @@
                 0,
                 -15
               ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                0.6,
-                -13.4
-              ],
-              "mode": "river"
             }
           ]
         },
         {
-          "on": "grabbed",
+          "on": "new",
           "frame": "face",
           "who": [
             "me"
@@ -600,86 +621,13 @@
           "face": {
             "me": "smile"
           },
-          "does": "the kid laughs with relief",
+          "does": "the kid points at his clean arm and laughs",
           "has": [
             {
               "thing": "river",
               "at": [
                 0,
                 -15
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "line": "The axe came back on a piece of wood.",
-      "place": "the riverbank",
-      "scene": "story",
-      "style": "town",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me",
-            "eli"
-          ],
-          "face": {
-            "me": "happy",
-            "eli": "smile"
-          },
-          "does": "the kid fits the iron head back on the handle while Eli smiles",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.4,
-                0.5
-              ]
-            },
-            {
-              "thing": "stick",
-              "at": [
-                1.8,
-                -0.4
-              ]
-            }
-          ]
-        },
-        {
-          "on": "wood",
-          "frame": "medium",
-          "who": [
-            "me",
-            "eli"
-          ],
-          "face": {
-            "me": "smile",
-            "eli": "smile"
-          },
-          "does": "the kid holds the whole axe up and Eli nods",
-          "has": [
-            {
-              "thing": "river",
-              "at": [
-                0,
-                -15
-              ]
-            },
-            {
-              "thing": "axe",
-              "at": [
-                -1.4,
-                0.5
               ]
             }
           ]
@@ -715,6 +663,9 @@
           "who": [
             "me"
           ],
+          "face": {
+            "me": "neutral"
+          },
           "does": "the plain text card fills the screen while the kid stands still",
           "has": [
             {
@@ -726,7 +677,7 @@
       ]
     },
     {
-      "line": "What have you lost that only God could bring back?",
+      "line": "What is God asking you to do that feels too small?",
       "place": "the riverbank",
       "scene": "story",
       "style": "town",
@@ -740,20 +691,6 @@
           "face": {
             "me": "neutral"
           },
-          "does": "the plain text card fills the screen while the kid stands still",
-          "has": [
-            {
-              "thing": "reveal card",
-              "part": "2"
-            }
-          ]
-        },
-        {
-          "on": "God",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
           "does": "the plain text card fills the screen while the kid stands still",
           "has": [
             {
