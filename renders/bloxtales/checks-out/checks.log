@@ -1,0 +1,33 @@
+############################################################
+### bloxtales-suitcase-short.mp4
+############################################################
+=== file size ===
+45.19 MB (47388803 bytes)
+=== container ===
+  Duration: 00:02:41.43, start: 0.000000, bitrate: 2348 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2143 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 1
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 7
+--- freeze events ---
+frame=  310 fps=0.0 q=-0.0 size=N/A time=00:00:10.33 bitrate=N/A speed=20.7x    frame=  583 fps=583 q=-0.0 size=N/A time=00:00:19.43 bitrate=N/A speed=19.4x    frame=  842 fps=561 q=-0.0 size=N/A time=00:00:28.06 bitrate=N/A speed=18.7x    [freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 28.733333
+[freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 29.133333
+[freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 29.5
+[freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 30.066667
+[freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 30.166667
+frame= 1109 fps=554 q=-0.0 size=N/A time=00:00:36.96 bitrate=N/A speed=18.5x    frame= 1384 fps=553 q=-0.0 size=N/A time=00:00:46.13 bitrate=N/A speed=18.4x    frame= 1652 fps=550 q=-0.0 size=N/A time=00:00:55.06 bitrate=N/A speed=18.3x    frame= 1915 fps=546 q=-0.0 size=N/A time=00:01:03.83 bitrate=N/A speed=18.2x    frame= 2185 fps=546 q=-0.0 size=N/A time=00:01:12.83 bitrate=N/A speed=18.2x    frame= 2451 fps=544 q=-0.0 size=N/A time=00:01:21.70 bitrate=N/A speed=18.1x    frame= 2733 fps=546 q=-0.0 size=N/A time=00:01:31.10 bitrate=N/A speed=18.2x    frame= 3016 fps=547 q=-0.0 size=N/A time=00:01:40.53 bitrate=N/A speed=18.2x    frame= 3292 fps=548 q=-0.0 size=N/A time=00:01:49.73 bitrate=N/A speed=18.3x    frame= 3581 fps=550 q=-0.0 size=N/A time=00:01:59.36 bitrate=N/A speed=18.3x    [freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 123.166667
+frame= 3868 fps=552 q=-0.0 size=N/A time=00:02:08.93 bitrate=N/A speed=18.4x    [freezedetect @ 0x74d284002240] lavfi.freezedetect.freeze_start: 130.666667
+--- longest freeze duration ---
+0
+=== unique frames ===
+total frames: 4839
+unique frames: 4839
+--- unique frames per 30-frame scene block (min / max) ---
+full 30-frame blocks: 161  min: 30  max: 30
+partial last block: 9 unique of 9 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7ee70c001e00] mean_volume: -17.6 dB
+[Parsed_volumedetect_0 @ 0x7ee70c001e00] max_volume: -1.4 dB
+

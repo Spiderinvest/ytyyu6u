@@ -1,0 +1,189 @@
+line 1 at home: "I told my dad to give me my whole savings. Today. Not when I"
+  people: (no blocking)
+  things: (none)
+line 2 at home: "He just stared at me across the kitchen table."
+  people: (no blocking)
+  things: (none)
+line 3 at home: "I told him I was old enough to make my own choices."
+  people: (no blocking)
+  things: (none)
+line 4 at home: "I said I could spend it better than he ever could."
+  people: (no blocking)
+  things: (none)
+line 5 at home: "So he opened the safe and gave me every single coin."
+  people: (no blocking)
+  things: coin bag HELD by dad
+line 6 at home: "I packed one suitcase and walked out the front door."
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase HELD by me
+line 7 at the street: "I didn't look back. Not once."
+  people: (no blocking)
+  things: suitcase HELD by me
+line 8 at the street: "The city was huge and loud, and I was finally free."
+  people: (no blocking)
+  things: suitcase HELD by me
+line 9 at the street: "Nobody could tell me what to do anymore."
+  people: (no blocking)
+  things: suitcase HELD by me
+line 10 at the street: "My friend Max was waiting on the corner."
+  people: (no blocking)
+  things: suitcase HELD by me
+line 11 at the diner: "First stop was the burger place. I paid for everyone inside."
+  people: (no blocking)
+  things: coin bag HELD by me
+line 12 at the diner: "We ate until we couldn't move, and I ordered one more round."
+  people: (no blocking)
+  things: coin bag HELD by me
+line 13 at the diner: "Max said I was the most generous friend in the world."
+  people: (no blocking)
+  things: coin bag HELD by me
+line 14 at the street: "By the second day, half my money was gone."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag HELD by me
+line 15 at the street: "Max said we should throw a party. A huge one."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag HELD by me
+line 16 at the party hall: "We rented a whole party hall and invited the school."
+  people: (no blocking)
+  things: (none)
+line 17 at the party hall: "Everyone cheered my name. Nobody asked who paid."
+  people: (no blocking)
+  things: (none)
+line 18 at the party hall: "I paid for the music, the cake, and every light in the room."
+  people: (no blocking)
+  things: (none)
+line 19 at the party hall: "By the third day, I had ten coins left."
+  people: (no blocking)
+  things: coins HELD by me
+line 20 at the street: "I bought one last snack, and my pockets were empty."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag HELD by me
+line 21 at the street: "I turned around, and Max was gone."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag HELD by me
+line 22 at the street: "I called his name. Only the street answered."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag HELD by me
+line 23 at the street: "He left me one message. Text me when you're rich again."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag on the side (me); phone HELD by me
+line 24 at the street: "I had no money. No food. No ride home. And the sky was getti"
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag on the side (me); phone on the side (me); bag HELD by me
+line 25 at the street: "I was too proud to call my dad."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag on the side (me); phone HELD by me; bag HELD by me
+line 26 at the street: "I told myself I could fix this alone."
+  people: (no blocking)
+  things: suitcase on the side (me); coin bag on the side (me); phone HELD by me; bag HELD by me
+line 27 at the market: "So I walked until I found a market."
+  people: (no blocking)
+  things: bag HELD by me
+line 28 at the market: "A shop owner said he had one job for me."
+  people: (no blocking)
+  things: bag HELD by me
+line 29 at the market: "Carry these boxes all day, and you get one meal."
+  people: (no blocking)
+  things: bag HELD by me
+line 30 at the market: "I took it. My hands were soft. The boxes were not."
+  people: (no blocking)
+  things: bag on the side (me); box HELD by me
+line 31 at the market: "My back hurt. My arms shook. The work never ended."
+  people: (no blocking)
+  things: bag on the side (me); box HELD by me
+line 32 at the market: "All day I carried hot food past my nose."
+  people: (no blocking)
+  things: bag on the side (me); box HELD by me
+line 33 at the market: "One evening I sat behind the shop, holding my one bowl."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl HELD by me
+line 34 at the market: "It was cold. And it was not enough."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl HELD by me
+line 35 at the market: "That night my stomach hurt more than my back."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl HELD by me
+line 36 at the market: "Then I remembered my dad's house."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl HELD by me
+line 37 at the market: "Even the workers there ate warm dinner every night."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me)
+line 38 at the market: "I had said I didn't need him."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me)
+line 39 at the market: "Now I would beg to be his worker."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me)
+line 40 at the market: "I wrote a speech on a piece of paper."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me); paper HELD by me
+line 41 at the market: "Dad, I'm sorry. I don't deserve to be your son."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me); paper HELD by me
+line 42 at the market: "I said it to the boxes until I knew it by heart."
+  people: (no blocking)
+  things: bag on the side (me); box on the side (me); bowl on the side (me); paper HELD by me
+line 43 at the road home: "Then I picked up my empty bag and started walking home."
+  people: (no blocking)
+  things: bag HELD by me
+line 44 at the road home: "I walked past the hills. I walked past the shops."
+  people: (no blocking)
+  things: bag HELD by me
+line 45 at the road home: "I expected the gate locked. I expected him angry. I expected"
+  people: (no blocking)
+  things: bag HELD by me
+line 46 at the road home: "But when I reached the top of the road, I stopped."
+  people: (no blocking)
+  things: bag HELD by me
+line 47 at the road home: "My dad was standing at the end of the road."
+  people: (no blocking)
+  things: bag HELD by me
+line 48 at the road home: "Not inside. Not asleep. Standing there, looking out."
+  people: (no blocking)
+  things: bag HELD by me
+line 49 at the road home: "He had come out there every single morning."
+  people: (no blocking)
+  things: bag HELD by me
+line 50 at the road home: "Every morning since the day I left."
+  people: (no blocking)
+  things: bag HELD by me
+line 51 at the road home: "He had waited for me. Not to punish me. Just to see me."
+  people: (no blocking)
+  things: bag HELD by me
+line 52 at the road home: "Before I could say my speech, he ran."
+  people: (no blocking)
+  things: bag HELD by me
+line 53 at the road home: "My dad ran to me. My dad never runs."
+  people: (no blocking)
+  things: bag HELD by me
+line 54 at the road home: "He threw his arms around me and wouldn't let go."
+  people: (no blocking)
+  things: bag on the side (me)
+line 55 at the road home: "Dad, I'm sorry. I don't deserve to be your son."
+  people: (no blocking)
+  things: bag on the side (me); paper HELD by me
+line 56 at the road home: "He didn't even answer that."
+  people: (no blocking)
+  things: bag on the side (me); paper on the side (me)
+line 57 at home: "He gave me a new jacket and a ring for my finger."
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad)
+line 58 at home: "He lit every lamp in the house and opened the gate to the to"
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad)
+line 59 at home: "My son was gone, and now he is home."
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad)
+line 60 at home: "I lost everything I took. I almost lost everything that matt"
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad); bag HELD by me
+line 61 at home: "It's your story too."
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad); bag HELD by me
+line 62 at home: "We all walked away from God and wasted what he gave us."
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad); bag HELD by me
+line 63 at home: "Jesus took our punishment, rose again, and everyone who come"
+  people: (no blocking)
+  things: coin bag on the side (me); suitcase on the side (me); jacket HELD by dad; ring down (dad); bag HELD by me

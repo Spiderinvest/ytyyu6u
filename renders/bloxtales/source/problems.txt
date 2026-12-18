@@ -1,0 +1,35 @@
+line 19, 46.37-47.53 s: READ: the coins this line is about is not in the picture
+line 23, 57.47-58.27 s: READ: the phone this line is about is not in the picture
+line 23, 58.47-58.73 s: READ: the phone this line is about is not in the picture
+line 24, 60.93-61.77 s: READ: the bag this line is about is not in the picture
+line 24, 63.57-64.10 s: CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 25, 64.13-64.17 s: CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 25, 64.17-64.33 s: READ: the phone blocks me's face from the camera; CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 25, 64.33-65.50 s: READ: the phone blocks me's face from the camera
+line 27, 68.73-69.33 s: READ: the bag this line is about is not in the picture
+line 30, 76.73-77.47 s: READ: the box blocks me's face from the camera
+line 30, 77.47-77.60 s: READ: body blocks me's face from the camera
+line 30, 77.60-77.70 s: READ: the box blocks me's face from the camera
+line 32, 82.50-83.70 s: READ: the box this line is about is not in the picture
+line 35, 88.87-89.07 s: CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 37, 93.30-93.40 s: READ: body blocks me's face from the camera
+line 37, 93.60-93.80 s: READ: body blocks me's face from the camera
+line 40, 97.93-97.97 s: READ: the paper this line is about is not in the picture
+line 40, 97.97-98.17 s: READ: the paper this line is about is not in the picture; CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 40, 98.17-99.07 s: READ: the paper this line is about is not in the picture
+line 40, 99.10-99.13 s: READ: the paper blocks me's face from the camera
+line 41, 102.17-102.20 s: READ: the paper this line is about is not in the picture
+line 42, 102.70-104.43 s: READ: the box this line is about is not in the picture
+line 44, 109.97-110.63 s: READ: the bag this line is about is not in the picture
+line 45, 110.63-113.03 s: READ: the bag this line is about is not in the picture
+line 45, 115.40-115.97 s: READ: the bag this line is about is not in the picture
+line 46, 116.00-116.20 s: CLIP: me walks on the spot (use d.walk, which moves them the way they face)
+line 50, 126.00-126.20 s: CLIP: dad walks on the spot (use d.walk, which moves them the way they face)
+line 51, 127.73-127.87 s: CLIP: me walks on the spot (use d.walk, which moves them the way they face); CLIP: dad walks on the spot (use d.walk, which moves them the way they face)
+line 57, 144.07-145.13 s: READ: the ring this line is about is not in the picture
+line 60, 150.00-150.03 s: READ: the bag blocks me's face from the camera
+line 60, 152.00-152.10 s: READ: the bag blocks me's face from the camera
+line 60, 152.27-152.30 s: READ: the bag blocks me's face from the camera
+line 60, 152.70-152.87 s: READ: the bag blocks me's face from the camera
+line 63, 157.23-158.57 s: READ: the bag blocks me's face from the camera
+line 63, 158.80-159.10 s: READ: the bag blocks me's face from the camera
