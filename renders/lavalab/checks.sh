@@ -3,9 +3,11 @@
 set -uo pipefail
 R="$(cd "$(dirname "$0")/../.." && pwd)"
 FF="$R/showcase/3d/node_modules/ffmpeg-static/ffmpeg"
-NAME="lavalab-lava-vs-everything-short"
+for NAME in lavalab-lava-vs-everything-short lavalab-lava-never-loses-short; do
+
 OUT="$R/renders/lavalab/$NAME.mp4"
 PARTS="$R/renders/lavalab/checks-out"; mkdir -p "$PARTS"
+echo "##### $NAME #####"
 echo "=== file size ==="
 ls -l "$OUT" | awk '{printf "%.2f MB (%d bytes)\n", $5/1048576, $5}'
 echo "=== container ==="
@@ -30,3 +32,5 @@ echo "--- unique frames per 30-frame block ---"
 awk -f "$R/renders/lavalab/blocks.awk" "$PARTS/$NAME-frames.md5"
 echo "=== audio level ==="
 "$FF" -hide_banner -i "$OUT" -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+
+done

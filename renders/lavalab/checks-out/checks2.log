@@ -1,0 +1,40 @@
+##### lavalab-lava-vs-everything-short #####
+=== file size ===
+34.60 MB (36280537 bytes)
+=== container ===
+  Duration: 00:00:55.60, start: 0.000000, bitrate: 5220 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5006 kb/s, 30.02 fps, 30 tbr, 1000k tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 206 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== unique frames ===
+total frames: 1668
+unique frames: 1668
+--- unique frames per 30-frame block ---
+full 30-frame blocks: 55  min: 30  max: 30
+partial last block: 18 unique of 18 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7c68f0001e00] mean_volume: -17.2 dB
+[Parsed_volumedetect_0 @ 0x7c68f0001e00] max_volume: -4.7 dB
+##### lavalab-lava-never-loses-short #####
+=== file size ===
+37.36 MB (39170844 bytes)
+=== container ===
+  Duration: 00:00:59.43, start: 0.000000, bitrate: 5272 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5057 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 205 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== unique frames ===
+total frames: 1783
+unique frames: 1783
+--- unique frames per 30-frame block ---
+full 30-frame blocks: 59  min: 30  max: 30
+partial last block: 13 unique of 13 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7007c4001e00] mean_volume: -17.2 dB
+[Parsed_volumedetect_0 @ 0x7007c4001e00] max_volume: -4.1 dB
