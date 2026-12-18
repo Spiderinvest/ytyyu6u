@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–35
+# Blitz Arcade — Ad Shorts 01–36
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All thirty-five are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All thirty-six are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -224,6 +224,20 @@ All thirty-five are entertainment first, ad second: a real winning run from the 
 | Length | 37.13 s (1114 frames) | 47.70 s (1431 frames) |
 | File size | 32.53 MB | 41.31 MB |
 | Verse | James 1:19 | Psalm 34:8 |
+
+### Short 36 — second Blitz Studios ad
+
+| | Short 36 |
+| --- | --- |
+| Game | **BLITZ STUDIOS** (THE VACANCY · WRONG DIMENSION · THE LAST CUSTOMER) |
+| Script | Studio ad “Made by a Small Studio.” (~48 s) |
+| Title | **Made by a Small Studio** |
+| Final MP4 | `renders/blitzarcade/made-by-a-small-studio-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/made-by-a-small-studio-thumbnail.png` |
+| Title + description | `renders/blitzarcade/made-by-a-small-studio-description.md` |
+| Length | 48.20 s (1446 frames) |
+| File size | 41.78 MB |
+| Verse | Zechariah 4:10 |
 
 ---
 
@@ -890,6 +904,23 @@ All thirty-five are entertainment first, ad second: a real winning run from the 
 
 ---
 
+## Short 36 — BLITZ STUDIOS: "Made by a Small Studio." (Studio Ad)
+
+**Hook (first second):** "We are a small studio." A montage of the three PlayKovo games; the dark studio paper look.
+
+**Story (real gameplay from the three captures, 1280x720):** Beat 1 (0–1.9 s) montage of the three games: "We are a small studio." Beat 2 (1.9–4.3 s) WRONG DIMENSION and THE VACANCY: "We make strange games on our own." Beat 3 (4.3–11.9 s) six shots in turn — THE VACANCY (the lobby and the guest list), WRONG DIMENSION (the teal room and the puzzle room) and THE LAST CUSTOMER (the counter and June at the glass): "A motel where the guests are not what they seem. A room that breaks every rule. A store where the last customer knows too much." Beat 4 (11.9–14.5 s) THE VACANCY, WRONG DIMENSION and THE LAST CUSTOMER: "No big team. No big budget." Beat 5 (14.5–17.3 s) all three games: "Just three original games we made by hand." Beat 6 (17.3–20.1 s) the Blitz Studios title board: "Blitz Studios. Play something different."
+
+**Reveal (20.10–48.20 s):**
+- **We are a small studio. We make strange games on our own. A motel where the guests are not what they seem. A room that breaks every rule. A store where the last customer knows too much. No big team. No big budget. Just three original games we made by hand. God says, who dares despise the day of small things.**
+- Verse: **Zechariah 4:10** — *"Who dares despise the day of small things, for they will rejoice when they see the plumb line in Zerubbabel's hand."*
+- Gospel: "I think small things do not matter. God says: do not despise the day of small things. He rejoices to see the plumb line in Zerubbabel's hand. Jesus gave his life on the cross and rose again, so I can build small things for him."
+- Question: **"What small thing are you building right now?"**
+- End card (on screen for the whole reveal): **BLITZ STUDIOS · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/**
+
+**Script + capture:** six VO beats follow ACEwb's suggested studio lines (`audio/vo_small.json`, voice `en-US-AndrewNeural`, same as Shorts 28–35), story 20.1 s, then the reveal card. Clips come from the existing captures in `capture-vacancy/frames`, `capture-dimension/frames` and `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -1068,13 +1099,24 @@ All thirty-five are entertainment first, ad second: a real winning run from the 
 | Unique frames per 30-frame scene block | 37 full blocks, min 30, max 30; last partial 4 / 4 | 47 full blocks, min 30, max 30; last partial 21 / 21 |
 | Audio level (`volumedetect`) | mean -16.4 dB, max -0.5 dB | mean -15.4 dB, max -0.6 dB |
 
+| Check | Short 36 MADE BY A SMALL STUDIO |
+| --- | --- |
+| Container | 48.20 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 41.78 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events |
+| Unique frames (`framemd5`) | 1446 / 1446 |
+| Unique frames per 30-frame scene block | 48 full blocks, min 30, max 30; last partial 6 / 6 |
+| Audio level (`volumedetect`) | mean -14.9 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 34–35 add **James 1:19** and **Psalm 34:8**; neither was used before.
+Every verse used in the series so far, one per Short. Short 36 adds **Zechariah 4:10**; it was not used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -1113,6 +1155,7 @@ Every verse used in the series so far, one per Short. Shorts 34–35 add **James
 | 33 | Colossians 3:23 | THE LAST CUSTOMER |
 | 34 | James 1:19 | THE LAST CUSTOMER |
 | 35 | Psalm 34:8 | BLITZ STUDIOS |
+| 36 | Zechariah 4:10 | BLITZ STUDIOS |
 
 ---
 
@@ -1166,6 +1209,7 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_nightshift.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_attend.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_studio.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_small.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -1202,6 +1246,7 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py endings render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py nightshift render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py attend render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py studio render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py small render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -1220,6 +1265,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Short 36 follows the same pattern**: the second Blitz Studios ad “Made by a Small Studio.” follows ACEwb's suggested lines as written (story 20.1 s, then the reveal to 48.2 s), reuses the `studio` style with the dark studio background, the Blitz Studios title board and the Arcade Vault root link, and uses existing captures from the three games (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 28–35. Zechariah 4:10 is new to the series (none of the thirty-five earlier verses is reused); the full used list is above.
 - **Shorts 34–35 follow the same pattern**: Ad 28 keeps its VO lines as written and beat timings near the script (story 14.8 s), then the standing reveal card runs ~22 s. The studio ad “Three Games. Three Experiences.” follows ACEwb's suggested lines (story 20.6 s, then the reveal to 47.7 s) and uses the dark studio background, the Blitz Studios title board and the Arcade Vault root link. Both reuse existing captures (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 28–33. Short 35 is the studio ad, so its used-list game is BLITZ STUDIOS. The verses James 1:19 and Psalm 34:8 are new to the series (none of the thirty-three earlier verses is reused); the full used list is above.
 - **Shorts 32–33 follow the same pattern**: the 20 s Ad 26 and Ad 27 scripts keep their VO lines as written and beat timings near the script (story 20.0 s and 19.1 s), then the standing reveal card runs ~22–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28–31. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Proverbs 16:9 and Colossians 3:23 are new to the series (none of the thirty-one earlier verses is reused); the full used list is above. Short 32 adds three click hits on the three-ending beat; both use the 80 BPM store-family bed.
 - **Shorts 30–31 follow the same pattern**: the 25 s Ad 24 and 20 s Ad 25 scripts keep their VO lines as written and beat timings near the script (story 24.3 s and 19.7 s), then the standing reveal card runs ~18–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28 and 29. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Matthew 11:28 and Matthew 25:35 are new to the series (none of the twenty-nine earlier verses is reused); the full used list is above. Short 31 adds footstep clicks, heartbeat hits and a shop-door bell on the door beat; both use the 80 BPM store-family bed.

@@ -997,6 +997,37 @@ def make_studio():
     print(p, out.size)
 
 
+def make_small():
+    canvas = dark_bg()
+    tp = tape(300, 54, color=(20, 18, 16), alpha=235, seed=13).rotate(-2.5, resample=Image.BICUBIC, expand=True)
+    blit(canvas, tp, 36, 30)
+    d = ImageDraw.Draw(canvas)
+    d.text((36 + 150, 30 + 27), "BLITZ ARCADE", font=font('archivo', 27), fill=CREAM, anchor='mm')
+    head = marker_block("MADE BY A\nSMALL STUDIO.", 58, CREAM, YELLOW, 560, seed=79)
+    blit(canvas, head, 24, 100)
+    d = ImageDraw.Draw(canvas)
+    d.text((42, 400), "BLITZ STUDIOS", font=font('anton', 86), fill=YELLOW, stroke_width=5, stroke_fill=INK)
+    d.text((52, 520), "Play free at Arcade Vault", font=font('marker', 38), fill=CREAM)
+    d.text((52, 578), "https://arcade-vault-rzi4mf.freebuff.site/", font=font('type', 24), fill=(190, 170, 140))
+    src = Image.open(os.path.join(ROOT, 'capture-vacancy', 'frames', 'f_00070.jpg')).convert('RGB')
+    p2 = make_panel(src, (640, 360, 1180), 360, 203, angle=2.4, seed=93, border=10, pad=18, grade=(1.04, 1.02))
+    blit_scaled(canvas, p2, 690, 150)
+    src = Image.open(os.path.join(ROOT, 'capture-dimension', 'frames', 'f_01500.jpg')).convert('RGB')
+    p3 = make_panel(src, (960, 540, 1300), 360, 203, angle=-2.4, seed=95, border=10, pad=18, paper=(238, 226, 200), grade=(1.06, 1.08))
+    blit_scaled(canvas, p3, 880, 290)
+    src = Image.open(os.path.join(ROOT, 'capture-customer', 'frames', 'f_02748.jpg')).convert('RGB')
+    p1 = make_panel(src, (1120, 470, 1500), 400, 225, angle=1.8, seed=91, border=12, pad=22, grade=(1.06, 1.04))
+    blit_scaled(canvas, p1, 960, 436)
+    st = stamp_layer("3 GAMES", (200, 52, 46), 42, 'archivo', seed=97, angle=-7)
+    blit_scaled(canvas, st, 1050, 636)
+    st2 = stamp_layer("BY HAND", (240, 200, 80), 34, 'archivo', seed=99, angle=5)
+    blit_scaled(canvas, st2, 650, 654)
+    out = canvas.convert('RGB')
+    p = os.path.join(ROOT, 'made-by-a-small-studio-thumbnail.png')
+    out.save(p, 'PNG', optimize=True)
+    print(p, out.size)
+
+
 if __name__ == '__main__':
     make_scrap()
     make_vacancy()
@@ -1032,4 +1063,5 @@ if __name__ == '__main__':
     make_nightshift()
     make_attend()
     make_studio()
+    make_small()
     make_think()

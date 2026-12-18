@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "small",
+ "lines": [
+  { "id": "s01", "text": "We are a small studio.", "rate": "+2%" },
+  { "id": "s02", "text": "We make strange games on our own.", "rate": "+2%" },
+  { "id": "s03", "text": "A motel where the guests are not what they seem. A room that breaks every rule. A store where the last customer knows too much.", "rate": "+4%" },
+  { "id": "s04", "text": "No big team. No big budget.", "rate": "+2%" },
+  { "id": "s05", "text": "Just three original games we made by hand.", "rate": "+2%" },
+  { "id": "s06", "text": "Blitz Studios. Play something different.", "rate": "+2%" },
+  { "id": "r1", "text": "We are a small studio. We make strange games on our own. A motel where the guests are not what they seem. A room that breaks every rule. A store where the last customer knows too much. No big team. No big budget. Just three original games we made by hand. God says, who dares despise the day of small things.", "rate": "+32%" },
+  { "id": "r2", "text": "I think small things do not matter. God says, do not despise the day of small things. He rejoices when he sees the plumb line in Zerubbabel's hand. Jesus gave his life on the cross and rose again, so I can build small things for him.", "rate": "+30%" },
+  { "id": "r3", "text": "What small thing are you building right now?", "rate": "+8%" }
+ ]
+}
