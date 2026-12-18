@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "rules",
+ "lines": [
+  { "id": "r01", "text": "This motel has rules.", "rate": "+0%" },
+  { "id": "r02", "text": "Follow them, and maybe you'll survive.", "rate": "+2%" },
+  { "id": "r03", "text": "Break them...", "rate": "-4%" },
+  { "id": "r04", "text": "And you might discover why nobody wants to work here.", "rate": "+2%" },
+  { "id": "r05", "text": "The Vacancy. Your shift starts now.", "rate": "+2%" },
+  { "id": "r1", "text": "This motel has rules. I break them every day. God says, if you love me, keep my commands.", "rate": "+14%" },
+  { "id": "r2", "text": "I cannot keep them on my own. Jesus kept every command for me. He gave his life on the cross and rose again, so I can follow him.", "rate": "+26%" },
+  { "id": "r3", "text": "Which rule is hardest for you to keep?", "rate": "+8%" }
+ ]
+}

@@ -931,6 +931,130 @@ ADS = {
         beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'bell', 1.5, 0.18), (2, 'heartbeat', 0.4, 0.34),
                   (3, 'whoosh', 0.15, 0.3), (3, 'heartbeat', 0.55, 0.4), (4, 'bell', 1.6, 0.18)],
     ),
+    'rules': dict(
+        game='THE VACANCY', style='rules',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'rules'),
+        out=os.path.join(ROOT, 'the-motel-has-rules-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='MYSTERY TRAILER', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='rules',
+        verse="“If you love me, keep my commands.”",
+        verse_size=52, verse_ls=70, verse_ref='JOHN 14:15',
+        compact="THE RULES  ·  THE SHIFT  ·  KEEP THEM",
+        r1a="THIS MOTEL HAS RULES. I BREAK THEM.", r1b="IF YOU LOVE ME, KEEP MY COMMANDS.", r1c="SOUND FAMILIAR?",
+        gospel=["I break the rules every day.", "God says, if you love me, keep my commands.", "I cannot keep them alone.",
+                "Jesus kept them all, gave his life on the cross", "and rose again, so I can follow him."],
+        gospel_hl=(0, 1, 3),
+        question="WHICH RULE IS HARDEST FOR YOU TO KEEP?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='r01', min_dur=2.8, head="THIS MOTEL HAS RULES.", hl=(1, 3), head_size=84,
+                 card=("THE VACANCY", "OPEN ALL NIGHT · ROUTE 9", "THIS MOTEL HAS RULES", RED),
+                 stamp=("RULES.", RED, 1.15), punch="THIS MOTEL HAS RULES.",
+                 strip=("THE VACANCY · MOTEL", "THE RULES"),
+                 clips=[_clip('vacancy', (54, 76), (880, 250, 640), crop2=(872, 240, 540)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180))]),
+            dict(vo='r02', min_dur=3.8, head="FOLLOW THEM, AND MAYBE YOU'LL SURVIVE.", hl=(0, 5), head_size=62,
+                 card=("THE REGISTER", "CHECK THE BOOK · CHECK THE GLASS", "FOLLOW THE RULES", INK),
+                 stamp=("FOLLOW.", TEAL, 1.5), punch="FOLLOW THEM. SURVIVE.",
+                 strip=("THE RECEPTION", "FOLLOW THEM"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (78, 100), (640, 360, 1080)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180))]),
+            dict(vo='r03', min_dur=4.6, head="BREAK THEM...", hl=(0, 1), head_size=104,
+                 card=("THE GUEST", "MIRA HOLT · THEO BRANT", "BREAK THEM", RED),
+                 stamp=("BREAK.", RED, 1.9), punch="BREAK THEM...",
+                 strip=("GUESTS 01 & 12", "BREAK THEM"),
+                 clips=[_clip('vacancy', (1898, 1911), (590, 330, 1080)), _clip('vacancy', (1900, 1906), (610, 320, 760)),
+                        _clip('vacancy', (1904, 1910), (610, 400, 820)), _clip('vacancy', (1912, 1924), (660, 350, 920))]),
+            dict(vo='r04', min_dur=5.4, head="AND YOU MIGHT DISCOVER WHY NOBODY WANTS TO WORK HERE.", hl=(3, 5, 6, 8), head_size=48,
+                 card=("THE HALLWAY", "NOBODY WANTS TO WORK HERE", "NOW YOU KNOW WHY", RED),
+                 stamp=("WHY?", RED, 2.4), punch="WHY NOBODY WANTS TO WORK HERE.",
+                 strip=("THE HALLWAY", "NOBODY WANTS THIS JOB"),
+                 clips=[_clip('vacancy', (186, 214), (640, 360, 1180)), _clip('vacancy', (54, 76), (640, 360, 1100)),
+                        _clip('vacancy', (90, 130), (700, 360, 1000)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+            dict(vo='r05', min_dur=4.4, head="THE VACANCY. YOUR SHIFT STARTS NOW.", hl=(0, 1), head_size=68,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT", "YOUR SHIFT STARTS NOW", TEAL),
+                 stamp=("YOUR SHIFT", TEAL, 1.5), punch="YOUR SHIFT STARTS NOW.",
+                 strip=("THE VACANCY", "YOUR SHIFT STARTS NOW"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1898, 1911), (580, 330, 1080)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'bell', 1.5, 0.18), (2, 'whoosh', 0.12, 0.3),
+                  (3, 'heartbeat', 0.4, 0.4), (3, 'heartbeat', 1.6, 0.36), (3, 'whoosh', 0.15, 0.3),
+                  (3, 'bell', 2.6, 0.2), (4, 'bell', 1.6, 0.18)],
+    ),
+    'trailer2': dict(
+        game='THE VACANCY', style='trailer2',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'trailer2'),
+        out=os.path.join(ROOT, 'the-vacancy-cinematic-trailer-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='CINEMATIC TRAILER', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='sign',
+        verse="“Do not forget to show hospitality to strangers,\nfor by so doing some people have shown\nhospitality to angels without knowing it.”",
+        verse_size=34, verse_ls=50, verse_ref='HEBREWS 13:2',
+        compact="EVERY GUEST  ·  EVERY DOOR  ·  HOSPITALITY",
+        r1a="EVERY GUEST HAS A STORY. SOME SHOULD NEVER BE ADMITTED.", r1b="GOD SAYS: SHOW HOSPITALITY TO STRANGERS.", r1c="SOUND FAMILIAR?",
+        gospel=["I want to turn strangers away.", "God says, show hospitality to them.", "Some have welcomed angels without knowing it.",
+                "Jesus opened the door for me on the cross", "and rose again, so I can open it for others."],
+        gospel_hl=(0, 1, 3),
+        question="HAVE YOU EVER HELPED A STRANGER WHO TURNED OUT TO BE MORE THAN YOU THOUGHT?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='t01', min_dur=3.8, head="EVERY MOTEL HAS A STORY.", hl=(1, 4), head_size=80,
+                 card=("THE VACANCY", "OPEN ALL NIGHT · ROUTE 9", "EVERY MOTEL HAS A STORY", INK),
+                 stamp=("A STORY.", TEAL, 1.2), punch="EVERY MOTEL HAS A STORY.",
+                 strip=("THE VACANCY · NIGHT", "A STORY"),
+                 clips=[_clip('vacancy', (54, 76), (880, 250, 640), crop2=(872, 240, 540)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180))]),
+            dict(vo='t02', min_dur=4.6, head="EVERY GUEST HAS A REASON TO STAY.", hl=(1, 4, 6), head_size=66,
+                 card=("THE REGISTER", "CHECK THE BOOK · CHECK THE GLASS", "A REASON TO STAY", INK),
+                 stamp=("A REASON.", TEAL, 1.7), punch="EVERY GUEST HAS A REASON.",
+                 strip=("THE RECEPTION", "A REASON TO STAY"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (78, 100), (640, 360, 1080)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180))]),
+            dict(vo='t03', min_dur=5.4, head="BUT SOME STORIES SHOULD NEVER BE TOLD.", hl=(1, 4, 5, 6), head_size=62,
+                 card=("THE GUESTS", "MIRA HOLT · JUNE TALBOT · THEO BRANT", "NEVER BE TOLD", RED),
+                 stamp=("NEVER.", RED, 2.2), punch="SOME STORIES SHOULD NEVER BE TOLD.",
+                 strip=("GUESTS 01 · 02 · 12", "NEVER BE TOLD"),
+                 clips=[_clip('vacancy', (78, 100), (640, 360, 1080)), _clip('vacancy', (1900, 1906), (610, 320, 760)),
+                        _clip('vacancy', (1904, 1910), (610, 400, 820)), _clip('vacancy', (1898, 1911), (590, 330, 1080))]),
+            dict(vo='t04', min_dur=5.4, head="AND SOME GUESTS SHOULD NEVER BE ADMITTED.", hl=(1, 4, 5, 6), head_size=60,
+                 card=("THE CORRIDOR", "GUEST 12 · THEO BRANT · 6:20 AM", "NEVER BE ADMITTED", RED),
+                 stamp=("NEVER.", RED, 2.3), punch="SOME GUESTS SHOULD NEVER BE ADMITTED.",
+                 strip=("THE CORRIDOR · 6:20 AM", "NEVER ADMITTED"),
+                 clips=[_clip('vacancy', (1898, 1911), (580, 330, 1080)), _clip('vacancy', (1912, 1924), (660, 350, 920)),
+                        _clip('vacancy', (1912, 1928), (640, 360, 1000)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+            dict(vo='t05', min_dur=4.6, head="YOUR CHOICES. YOUR SHIFT. YOUR SURVIVAL.", hl=(1, 3, 5), head_size=70,
+                 card=("THE SHIFT", "INSPECT · JUDGE · CHOOSE", "YOUR CHOICES. YOUR SHIFT.", TEAL),
+                 stamp=("YOURS.", TEAL, 1.8), punch="YOUR CHOICES. YOUR SHIFT. YOUR SURVIVAL.",
+                 strip=("INSPECT · JUDGE · CHOOSE", "YOUR SURVIVAL"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1912, 1928), (640, 360, 1000)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+            dict(vo='t06', min_dur=4.4, head="THE VACANCY. AN ORIGINAL GAME FROM BLITZ STUDIOS.", hl=(0, 1, 6, 7), head_size=52,
+                 card=("THE VACANCY", "AN ORIGINAL GAME FROM BLITZ STUDIOS", "PLAY NOW", TEAL),
+                 stamp=("PLAY NOW", TEAL, 1.5), punch="AN ORIGINAL GAME FROM BLITZ STUDIOS.",
+                 strip=("THE VACANCY", "BLITZ STUDIOS"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1898, 1911), (580, 330, 1080)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'bell', 1.5, 0.18), (2, 'whoosh', 0.15, 0.28),
+                  (3, 'heartbeat', 0.4, 0.38), (3, 'heartbeat', 1.6, 0.34), (3, 'bell', 2.4, 0.2),
+                  (4, 'whoosh', 0.2, 0.3), (4, 'fanfare', 1.6, 0.24), (5, 'fanfare', 1.7, 0.28)],
+    ),
 }
 
 STATE = {}
@@ -1202,6 +1326,29 @@ def doodle_open(w=320, h=330):
     return layer
 
 
+def doodle_sign(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # post
+    d.line([(160, 190), (160, 306)], fill=(120, 100, 80), width=16)
+    d.line([(160, 190), (160, 306)], fill=CREAM, width=5)
+    # sign board
+    d.rounded_rectangle([30, 34, 290, 190], radius=16, fill=(20, 18, 16, 245), outline=CREAM, width=9)
+    d.rounded_rectangle([44, 48, 276, 176], radius=10, outline=YELLOW, width=5)
+    d.text((160, 86), "THE", font=font('marker', 34), fill=CREAM, anchor='mm')
+    d.text((160, 130), "VACANCY", font=font('anton', 54), fill=YELLOW, anchor='mm')
+    # little bulbs
+    for i in range(7):
+        bx = 52 + i * 36
+        d.ellipse([bx - 6, 160, bx + 6, 172], fill=(RED if i % 2 else TEAL) + (255,))
+    # arrow and note
+    d.line([(40, 232), (96, 232)], fill=YELLOW, width=9)
+    d.polygon([(96, 214), (128, 232), (96, 250)], fill=YELLOW + (255,))
+    d.text((210, 232), "OPEN", font=font('marker', 40), fill=RED, anchor='mm', stroke_width=4, stroke_fill=INK)
+    d.text((160, 314), "ALL NIGHT", font=font('marker', 30), fill=CREAM, anchor='mm', stroke_width=3, stroke_fill=INK)
+    return layer
+
+
 def build_assets(S):
     cfg, BEATS = S['cfg'], S['BEATS']
     A = {}
@@ -1293,6 +1440,8 @@ def build_assets(S):
         A['doodle'] = doodle_key()
     elif cfg['doodle'] == 'open':
         A['doodle'] = doodle_open()
+    elif cfg['doodle'] == 'sign':
+        A['doodle'] = doodle_sign()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -1332,7 +1481,7 @@ def build_assets(S):
         dd.text((30, 8), ln, font=f, fill=INK)
         A['gospel_lines'].append((lay, 540 - lay.width / 2, 560 + 30 + i * lh - 8))
 
-    qsize = 66 if len(cfg['question']) <= 30 else 54
+    qsize = 66 if len(cfg['question']) <= 30 else (54 if len(cfg['question']) <= 52 else 44)
     q, qp = text_card(cfg['question'], 'marker', qsize, cfg['ink'], 980, cfg['accent'], seed=185,
                       hl_lines=(), pad_x=44, pad_y=30, rot=1.2, edge=10, gap=2)
     A['q_card'] = q
@@ -1417,7 +1566,7 @@ def compose_gameplay(S, A, t):
             rfn(canvas, t)
     elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge', 'worst', 'shift', 'wrongin'):
+    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge', 'worst', 'shift', 'wrongin', 'rules', 'trailer2'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -1438,7 +1587,7 @@ def compose_gameplay(S, A, t):
         ang = -0.7 if cfg['style'] == 'brain' else 0.7
         panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
         blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
-    if cfg['style'] in ('clock', 'worst', 'shift', 'wrongin'):
+    if cfg['style'] in ('clock', 'worst', 'shift', 'wrongin', 'rules', 'trailer2'):
         C.flicker_tube(canvas, t)
     blit(canvas, A['header'], 0, 0)
 
@@ -1620,7 +1769,7 @@ def build_audio(S, A):
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 100.0 if style in ('fired', 'shift') else (96.0 if style == 'inspect' else (104.0 if style == 'worst' else (90.0 if style == 'judge' else (84.0 if style in ('mirror', 'wrongin') else 76.0))))
+            bpm = 100.0 if style in ('fired', 'shift') else (96.0 if style == 'inspect' else (104.0 if style == 'worst' else (90.0 if style in ('judge', 'rules') else (84.0 if style in ('mirror', 'wrongin') else (80.0 if style == 'trailer2' else 76.0)))))
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)

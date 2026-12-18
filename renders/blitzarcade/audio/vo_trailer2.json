@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "trailer2",
+ "lines": [
+  { "id": "t01", "text": "Every motel has a story.", "rate": "-2%" },
+  { "id": "t02", "text": "Every guest has a reason to stay.", "rate": "+0%" },
+  { "id": "t03", "text": "But some stories should never be told.", "rate": "+0%" },
+  { "id": "t04", "text": "And some guests should never be admitted.", "rate": "+0%" },
+  { "id": "t05", "text": "Your choices. Your shift. Your survival.", "rate": "+0%" },
+  { "id": "t06", "text": "The Vacancy. An original game from Blitz Studios.", "rate": "+2%" },
+  { "id": "r1", "text": "Every guest has a story. Some guests should never be admitted. But God says, show hospitality to strangers. Some people have welcomed angels without knowing it.", "rate": "+14%" },
+  { "id": "r2", "text": "I would rather turn strangers away. Jesus did not turn me away. He gave his life on the cross and rose again, so I can open the door for others.", "rate": "+26%" },
+  { "id": "r3", "text": "Have you ever helped a stranger who turned out to be more than you thought?", "rate": "+8%" }
+ ]
+}

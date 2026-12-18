@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–19
+# Blitz Arcade — Ad Shorts 01–21
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All nineteen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All twenty-one are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -112,6 +112,20 @@ All nineteen are entertainment first, ad second: a real winning run from the liv
 | Length | 40.33 s (1210 frames) | 33.77 s (1013 frames) |
 | File size | 34.95 MB | 29.38 MB |
 | Verse | Psalm 23:4 | Proverbs 4:23 |
+
+### Shorts 20–21 — next two scripts from the same pack
+
+| | Short 20 | Short 21 |
+| --- | --- | --- |
+| Game | **THE VACANCY** | **THE VACANCY** |
+| Script | Ad 09 “The Motel Has Rules” (25 s) | Ad 10 “The Vacancy Cinematic Trailer” (30 s) |
+| Title | **The Motel Has Rules** | **The Vacancy Cinematic Trailer** |
+| Final MP4 | `renders/blitzarcade/the-motel-has-rules-ad-short.mp4` | `renders/blitzarcade/the-vacancy-cinematic-trailer-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/the-motel-has-rules-thumbnail.png` | `renders/blitzarcade/the-vacancy-cinematic-trailer-thumbnail.png` |
+| Title + description | `renders/blitzarcade/the-motel-has-rules-description.md` | `renders/blitzarcade/the-vacancy-cinematic-trailer-description.md` |
+| Length | 35.33 s (1060 frames) | 47.03 s (1411 frames) |
+| File size | 30.76 MB | 40.62 MB |
+| Verse | John 14:15 | Hebrews 13:2 |
 
 ---
 
@@ -476,6 +490,44 @@ All nineteen are entertainment first, ad second: a real winning run from the liv
 
 ---
 
+## Short 20 — THE VACANCY: "The Motel Has Rules" (Ad 09)
+
+**Hook (first second):** "This motel has rules." The motel sign and night window in the lobby.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–2.8 s) the motel sign and night window: "This motel has rules." Beat 2 (2.8–6.6 s) the reception and the register book: "Follow them, and maybe you'll survive." Beat 3 (6.6–11.2 s) Mira Holt and Guest 12 Theo Brant at the desk, the close-up clues and the lobby glass: "Break them..." Beat 4 (11.2–16.6 s) the empty lobby and night window, heartbeat and deep sting: "And you might discover why nobody wants to work here." Beat 5 (16.6–21.0 s) the title: the lobby, Theo and the game's ending card "The night passes.": "The Vacancy. Your shift starts now."
+
+**Hidden beat (planted, not explained):** "This motel has rules", "Follow them, and maybe you'll survive", "Break them...", "why nobody wants to work here", "The Vacancy. Your shift starts now." The reveal says it: "This motel has rules. I break them every day. God says, if you love me, keep my commands."
+
+**Reveal (21.00–35.33 s):**
+- **This motel has rules. I break them every day. God says, if you love me, keep my commands.**
+- Verse: **John 14:15** — *"If you love me, keep my commands."*
+- Gospel: "I break the rules every day. God says, if you love me, keep my commands. I cannot keep them alone. Jesus kept them all, gave his life on the cross and rose again, so I can follow him."
+- Question: **"Which rule is hardest for you to keep?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** five VO lines from Ad 09 as written (`audio/vo_rules.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09, 11, 12, 14, 16, 18 and 19), story 21.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no exterior shot, so the "dark hallway" beat uses the game's own empty lobby and night window.
+
+---
+
+## Short 21 — THE VACANCY: "The Vacancy Cinematic Trailer" (Ad 10)
+
+**Hook (first second):** "Every motel has a story." The empty lobby and night window.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–3.8 s) the empty lobby and night window: "Every motel has a story." Beat 2 (3.8–8.4 s) the reception desk and register book: "Every guest has a reason to stay." Beat 3 (8.4–13.8 s) Mira Holt, June Talbot and Guest 12 Theo Brant, the close-up clues: "But some stories should never be told." Beat 4 (13.8–19.2 s) Theo at the desk, the lobby glass, the phone decision and the ending card: "And some guests should never be admitted." Beat 5 (19.2–23.8 s) the gameplay montage: the register book, the phone decision, the empty lobby and the ending card: "Your choices. Your shift. Your survival." Beat 6 (23.8–28.2 s) the logo and gameplay: the lobby, Theo and the ending card: "The Vacancy. An original game from Blitz Studios."
+
+**Hidden beat (planted, not explained):** "Every motel has a story", "Every guest has a reason to stay", "some stories should never be told", "some guests should never be admitted", "Your choices. Your shift. Your survival", "An original game from Blitz Studios." The reveal says it: "Every guest has a story. Some guests should never be admitted. But God says, show hospitality to strangers. Some people have welcomed angels without knowing it."
+
+**Reveal (28.20–47.03 s):**
+- **Every guest has a story. Some guests should never be admitted. But God says, show hospitality to strangers. Some people have welcomed angels without knowing it.**
+- Verse: **Hebrews 13:2** — *"Do not forget to show hospitality to strangers, for by so doing some people have shown hospitality to angels without knowing it."*
+- Gospel: "I want to turn strangers away. God says, show hospitality to them. Some have welcomed angels without knowing it. Jesus opened the door for me on the cross and rose again, so I can open it for others."
+- Question: **"Have you ever helped a stranger who turned out to be more than you thought?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** six VO lines from Ad 10 as written (`audio/vo_trailer2.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09, 11, 12, 14, 16, 18, 19 and 20), story 28.2 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no exterior shot, so the "dark corridor" beat uses the game's own empty lobby, night window and Theo Brant at the desk.
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -566,13 +618,24 @@ All nineteen are entertainment first, ad second: a real winning run from the liv
 | Unique frames per 30-frame scene block | 40 full blocks, min 30, max 30; last partial 10 / 10 | 33 full blocks, min 30, max 30; last partial 23 / 23 |
 | Audio level (`volumedetect`) | mean -15.9 dB, max -0.7 dB | mean -15.3 dB, max -0.6 dB |
 
+| Check | Short 20 MOTEL RULES | Short 21 CINEMATIC TRAILER |
+| --- | --- | --- |
+| Container | 35.33 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 47.03 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.0 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 30.76 MB (under 50 MB) | 40.62 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1060 / 1060 | 1411 / 1411 |
+| Unique frames per 30-frame scene block | 35 full blocks, min 30, max 30; last partial 10 / 10 | 47 full blocks, min 30, max 30; last partial 1 / 1 |
+| Audio level (`volumedetect`) | mean -15.3 dB, max -0.5 dB | mean -16.5 dB, max -0.7 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 18–19 add **Psalm 23:4** and **Proverbs 4:23**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 20–21 add **John 14:15** and **Hebrews 13:2**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -595,6 +658,8 @@ Every verse used in the series so far, one per Short. Shorts 18–19 add **Psalm
 | 17 | Romans 12:2 | WRONG DIMENSION |
 | 18 | Psalm 23:4 | THE VACANCY |
 | 19 | Proverbs 4:23 | THE VACANCY |
+| 20 | John 14:15 | THE VACANCY |
+| 21 | Hebrews 13:2 | THE VACANCY |
 
 ---
 
@@ -632,6 +697,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_think.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_shift.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_wrongin.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_rules.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer2.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -652,6 +719,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py worst render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py think render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py shift render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py wrongin render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py rules render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer2 render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -670,6 +739,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 20–21 follow the same pattern**: the 25 s Ad 09 and 30 s Ad 10 scripts keep their VO lines as written and beat timings near the script (story 21.0 s and 28.2 s), then the standing reveal card runs ~14–19 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "dark corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses John 14:15 and Hebrews 13:2 are new to the series (none of the nineteen earlier verses is reused); the full used list is above.
 - **Shorts 18–19 follow the same pattern**: the 25 s Ad 06 and 20 s Ad 07 scripts keep their VO lines as written and beat timings near the script (story 25.0 s and 20.0 s), then the standing reveal card runs ~14–15 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "empty corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses Psalm 23:4 and Proverbs 4:23 are new to the series (none of the seventeen earlier verses is reused); the full used list is above.
 - **Shorts 16–17 follow the same pattern**: the 20 s Ad 05 and Ad 14 scripts keep their VO lines as written and beat timings near the script (story 19.8 s and 20.2 s), then the standing reveal card runs ~16–18 s. No new live capture was made; Short 16 reuses THE VACANCY capture (the game's own night window and sign stand in for "dark motel exterior", because the capture is the lobby) and Short 17 reuses the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/` and `.../games/wrong-dimension/`). The verses 1 Timothy 1:15 and Romans 12:2 are new to the series (none of the fifteen earlier verses is reused).
 - **Shorts 14–15 follow the same pattern**: the 20 s Ad 04 and Ad 13 scripts keep their VO lines as written and beat timings near the script (story 19.6 s and 20.0 s), then the standing reveal card runs ~17–20 s. No new live capture was made; Short 14 reuses THE VACANCY capture and Short 15 reuses the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/` and `.../games/wrong-dimension/`). The verses Matthew 7:1-2 and Mark 10:31 are new to the series (none of the thirteen earlier verses is reused).
