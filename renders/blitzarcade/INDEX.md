@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–25
+# Blitz Arcade — Ad Shorts 01–27
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All twenty-five are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All twenty-seven are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -154,6 +154,20 @@ All twenty-five are entertainment first, ad second: a real winning run from the 
 | Length | 38.57 s (1157 frames) | 34.57 s (1037 frames) |
 | File size | 33.57 MB | 30.19 MB |
 | Verse | 1 Corinthians 1:27 | 2 Corinthians 4:18 |
+
+### Shorts 26–27 — next two scripts from the same pack
+
+| | Short 26 | Short 27 |
+| --- | --- | --- |
+| Game | **WRONG DIMENSION** | **WRONG DIMENSION** |
+| Script | Ad 19 “Reality Is a Suggestion” (25 s) | Ad 20 “Wrong Dimension Trailer” (30 s) |
+| Title | **Reality Is a Suggestion** | **Wrong Dimension Trailer** |
+| Final MP4 | `renders/blitzarcade/reality-is-a-suggestion-ad-short.mp4` | `renders/blitzarcade/wrong-dimension-trailer-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/reality-is-a-suggestion-thumbnail.png` | `renders/blitzarcade/wrong-dimension-trailer-thumbnail.png` |
+| Title + description | `renders/blitzarcade/reality-is-a-suggestion-description.md` | `renders/blitzarcade/wrong-dimension-trailer-description.md` |
+| Length | 45.40 s (1362 frames) | 53.70 s (1611 frames) |
+| File size | 39.41 MB | 46.39 MB |
+| Verse | 2 Kings 6:17 | 1 Corinthians 13:12 |
 
 ---
 
@@ -632,6 +646,44 @@ All twenty-five are entertainment first, ad second: a real winning run from the 
 
 ---
 
+## Short 26 — WRONG DIMENSION: "Reality Is a Suggestion" (Ad 19)
+
+**Hook (first second):** "What if reality was just a suggestion?" Room 01 THE GAP, with the glowing exit door across the gap.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–3.8 s) Room 01 THE GAP: "What if reality was just a suggestion?" Beat 2 (3.8–8.8 s) the eye mark over the walkway and the sideways doorways: "What if the walls could connect?" Beat 3 (8.8–13.8 s) the Room 13–14 eye mark, the upside-down door and the wall walk: "What if the impossible was just a different perspective?" Beat 4 (13.8–19.6 s) a six-shot montage of the run with a soft cinematic rise: "Explore a world where your eyes can't always be trusted." Beat 5 (19.6–24.4 s) the title: the wall walk and the ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15": "Wrong Dimension. See things differently."
+
+**Hidden beat (planted, not explained):** "What if reality was just a suggestion?", "What if the walls could connect?", "What if the impossible was just a different perspective?", "Explore a world where your eyes can't always be trusted", "Wrong Dimension. See things differently." The reveal says it: "What if reality was just a suggestion? What if the walls could connect? What if the impossible was just a different perspective? I looked again, and my eyes were opened. God says, open his eyes, so that he may see."
+
+**Reveal (24.40–45.40 s):**
+- **What if reality was just a suggestion? What if the walls could connect? What if the impossible was just a different perspective? I looked again, and my eyes were opened. God says, open his eyes, so that he may see.**
+- Verse: **2 Kings 6:17** — *"And Elisha prayed, 'Open his eyes, Lord, so that he may see.' Then the Lord opened the servant's eyes, and he looked and saw the hills full of horses and chariots of fire all around Elisha."*
+- Gospel: "I could not see the way out. Then God opened my eyes, and I saw what was always there. Jesus gave his life on the cross and rose again, so my eyes are open to him."
+- Question: **"What can you only see once your eyes are opened?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** five VO lines from Ad 19 as written (`audio/vo_reality.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06, 10, 13, 15, 17, 22–25), story 24.4 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; 1280x720 source; the live `lookOk()` quirk noted under Short 03 still applies to that existing capture).
+
+---
+
+## Short 27 — WRONG DIMENSION: "Wrong Dimension Trailer" (Ad 20)
+
+**Hook (first second):** "You think you understand the world." Room 01 THE GAP with the glowing exit door across the gap.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–4.8 s) Room 01 THE GAP: "You think you understand the world." Beat 2 (4.8–9.6 s) the staircase rooms and the sideways doorways: "You think you know how things connect." Beat 3 (9.6–15.4 s) the gap, the exit door, the eye mark and the upside-down door: "But what happens when reality stops following the rules?" Beat 4 (15.4–21.2 s) the Room 13–14 eye mark, the sideways doorway, the wall walk and the ending card, with the trailer bed rising: "Every room is a mystery. Every perspective is a possibility." Beat 5 (21.2–26.0 s) a six-shot montage of the run: "Find the path. Solve the impossible." Beat 6 (26.0–29.8 s) the title: the wall walk and the ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15": "Wrong Dimension. From Blitz Studios."
+
+**Hidden beat (planted, not explained):** "You think you understand the world", "You think you know how things connect", "But what happens when reality stops following the rules?", "Every room is a mystery. Every perspective is a possibility", "Find the path. Solve the impossible", "Wrong Dimension. From Blitz Studios." The reveal says it: "You think you understand the world. You think you know how things connect. But what happens when reality stops following the rules? Every room is a mystery. Every perspective is a possibility. God says, now we see only a reflection as in a mirror. Then we shall see face to face."
+
+**Reveal (29.80–53.70 s):**
+- **You think you understand the world. You think you know how things connect. But what happens when reality stops following the rules? Every room is a mystery. Every perspective is a possibility. God says, now we see only a reflection as in a mirror. Then we shall see face to face.**
+- Verse: **1 Corinthians 13:12** — *"For now we see only a reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully, even as I am fully known."*
+- Gospel: "I only see a reflection of what is true. One day I will see God face to face. Now I know in part. Then I will know fully. Jesus gave his life on the cross and rose again, so I can see him clearly."
+- Question: **"What do you think you are seeing wrong right now?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** six VO lines from Ad 20 as written (`audio/vo_trailer3.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06, 10, 13, 15, 17, 22–26), story 29.8 s, then the reveal card. Trailer music bed (80 BPM) with the cinematic rise under beats 4–6. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; 1280x720 source; the live `lookOk()` quirk noted under Short 03 still applies to that existing capture).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -755,13 +807,24 @@ All twenty-five are entertainment first, ad second: a real winning run from the 
 | Unique frames per 30-frame scene block | 38 full blocks, min 30, max 30; last partial 17 / 17 | 34 full blocks, min 30, max 30; last partial 17 / 17 |
 | Audio level (`volumedetect`) | mean -16.4 dB, max -0.6 dB | mean -17.0 dB, max -0.6 dB |
 
+| Check | Short 26 REALITY | Short 27 TRAILER |
+| --- | --- | --- |
+| Container | 45.40 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 53.70 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.0 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 191 kb/s | AAC LC, 48 kHz stereo, 191 kb/s |
+| File size | 39.41 MB (under 50 MB) | 46.39 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1362 / 1362 | 1611 / 1611 |
+| Unique frames per 30-frame scene block | 45 full blocks, min 30, max 30; last partial 12 / 12 | 53 full blocks, min 30, max 30; last partial 21 / 21 |
+| Audio level (`volumedetect`) | mean -15.9 dB, max -0.6 dB | mean -15.4 dB, max -0.7 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 24–25 add **1 Corinthians 1:27** and **2 Corinthians 4:18**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 26–27 add **2 Kings 6:17** and **1 Corinthians 13:12**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -790,6 +853,8 @@ Every verse used in the series so far, one per Short. Shorts 24–25 add **1 Cor
 | 23 | Proverbs 3:5-6 | WRONG DIMENSION |
 | 24 | 1 Corinthians 1:27 | WRONG DIMENSION |
 | 25 | 2 Corinthians 4:18 | WRONG DIMENSION |
+| 26 | 2 Kings 6:17 | WRONG DIMENSION |
+| 27 | 1 Corinthians 13:12 | WRONG DIMENSION |
 
 ---
 
@@ -833,6 +898,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_solve.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_logic.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_satisfy.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_reality.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer3.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -859,6 +926,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py path render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py solve render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py logic render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py satisfy render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py reality render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer3 render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -877,6 +946,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 26–27 follow the same pattern**: the 25 s Ad 19 and 30 s Ad 20 scripts keep their VO lines as written and beat timings near the script (story 24.4 s and 29.8 s), then the standing reveal card runs ~20 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 2 Kings 6:17 and 1 Corinthians 13:12 are new to the series (none of the twenty-five earlier verses is reused); the full used list is above. Short 27 uses the 80 BPM trailer music bed with the cinematic rise and fanfare hits; its 53.70 s length keeps the file at 46.39 MB, under the 50 MB limit.
 - **Shorts 24–25 follow the same pattern**: the 20 s Ad 17 and 15 s Ad 18 scripts keep their VO lines as written and beat timings near the script (story 19.4 s and 15.6 s), then the standing reveal card runs ~19 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 1 Corinthians 1:27 and 2 Corinthians 4:18 are new to the series (none of the twenty-three earlier verses is reused); the full used list is above. Short 24 adds a warp sweep on the "Except... it actually does" beat.
 - **Shorts 22–23 follow the same pattern**: the 20 s Ad 15 and 15 s Ad 16 scripts keep their VO lines as written and beat timings near the script (story 20.6 s and 16.6 s), then the standing reveal card runs ~16–18 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses Matthew 7:7 and Proverbs 3:5-6 are new to the series (none of the twenty-one earlier verses is reused); the full used list is above.
 - **Shorts 20–21 follow the same pattern**: the 25 s Ad 09 and 30 s Ad 10 scripts keep their VO lines as written and beat timings near the script (story 21.0 s and 28.2 s), then the standing reveal card runs ~14–19 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "dark corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses John 14:15 and Hebrews 13:2 are new to the series (none of the nineteen earlier verses is reused); the full used list is above.

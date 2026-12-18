@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "reality",
+ "lines": [
+  { "id": "e01", "text": "What if reality was just a suggestion?", "rate": "+0%" },
+  { "id": "e02", "text": "What if the walls could connect?", "rate": "+0%" },
+  { "id": "e03", "text": "What if the impossible was just a different perspective?", "rate": "+2%" },
+  { "id": "e04", "text": "Explore a world where your eyes can't always be trusted.", "rate": "+4%" },
+  { "id": "e05", "text": "Wrong Dimension. See things differently.", "rate": "+2%" },
+  { "id": "r1", "text": "What if reality was just a suggestion? What if the walls could connect? What if the impossible was just a different perspective? I looked again, and my eyes were opened. God says, open his eyes, so that he may see.", "rate": "+16%" },
+  { "id": "r2", "text": "I could not see the way out. Then God opened my eyes, and I saw what was always there. Jesus gave his life on the cross and rose again, so my eyes are open to him.", "rate": "+26%" },
+  { "id": "r3", "text": "What can you only see once your eyes are opened?", "rate": "+8%" }
+ ]
+}

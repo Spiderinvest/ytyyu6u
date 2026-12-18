@@ -1271,6 +1271,135 @@ ADS = {
         beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'whoosh', 0.2, 0.3), (1, 'click', 0.5, 0.3), (1, 'click', 1.2, 0.3),
                   (1, 'click', 1.9, 0.3), (2, 'chime', 0.5, 0.3), (2, 'fanfare', 1.4, 0.24), (3, 'fanfare', 1.7, 0.3)],
     ),
+    'reality': dict(
+        game='WRONG DIMENSION', style='reality',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'reality'),
+        out=os.path.join(ROOT, 'reality-is-a-suggestion-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='CINEMATIC · PUZZLE', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='eye',
+        verse="“And Elisha prayed, ‘Open his eyes, Lord,\nso that he may see.’ Then the Lord opened\nthe servant’s eyes, and he looked and saw\nthe hills full of horses and chariots of fire\nall around Elisha.”",
+        verse_size=34, verse_ls=48, verse_ref='2 KINGS 6:17',
+        compact="WHAT IF?  ·  LOOK AGAIN  ·  EYES OPEN",
+        r1a="THE WALLS DIDN'T CONNECT. THEN I LOOKED AGAIN.", r1b="GOD OPENED MY EYES, AND I SAW THE WAY.", r1c="SOUND FAMILIAR?",
+        gospel=["I could not see the way out.", "Then God opened my eyes,", "and I saw what was always there.",
+                "Jesus gave his life on the cross", "and rose again, so my eyes are open to him."],
+        gospel_hl=(0, 1, 3),
+        question="WHAT CAN YOU ONLY SEE ONCE YOUR EYES ARE OPENED?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='e01', min_dur=3.8, head="WHAT IF REALITY WAS JUST A SUGGESTION?", hl=(4, 5, 6), head_size=60,
+                 card=("ROOM 01 · THE GAP", "A DOOR · A GAP · A QUESTION", "WHAT IF?", RED),
+                 stamp=("WHAT IF?", RED, 1.6), punch="WHAT IF REALITY WAS A SUGGESTION?",
+                 strip=("ROOM 01 / 15", "WHAT IF?"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (92, 120), (960, 540, 1300))]),
+            dict(vo='e02', min_dur=5.0, head="WHAT IF THE WALLS COULD CONNECT?", hl=(3, 4, 5), head_size=62,
+                 card=("THE ROOM", "THE WALLS COULD CONNECT", "WHAT IF?", ORANGE),
+                 stamp=("CONNECT.", ORANGE, 2.0), punch="WHAT IF THE WALLS COULD CONNECT?",
+                 strip=("THE ROOM", "CONNECT"),
+                 clips=[_clip('dimension', (420, 462), (960, 540, 1300)), _clip('dimension', (1472, 1477), (960, 540, 1400)),
+                        _clip('dimension', (1499, 1512), (960, 540, 1500))]),
+            dict(vo='e03', min_dur=5.0, head="WHAT IF THE IMPOSSIBLE WAS JUST A DIFFERENT PERSPECTIVE?", hl=(7, 8), head_size=54,
+                 card=("ROOM 13–14 / 15", "THE WALL IS THE FLOOR", "PERSPECTIVE", TEAL),
+                 stamp=("PERSPECTIVE.", TEAL, 2.0), punch="JUST A DIFFERENT PERSPECTIVE.",
+                 strip=("ROOM 13–14 / 15", "PERSPECTIVE"),
+                 clips=[_clip('dimension', (1499, 1512), (960, 540, 1500)), _clip('dimension', (1748, 1766), (960, 540, 1400)),
+                        _clip('dimension', (1770, 1816), (960, 540, 1500)), _clip('dimension', (1864, 1896), (960, 540, 1450))]),
+            dict(vo='e04', min_dur=5.8, head="EXPLORE A WORLD WHERE YOUR EYES CAN'T ALWAYS BE TRUSTED.", hl=(5, 9), head_size=54,
+                 card=("ROOM 01 → 15", "FIFTEEN ROOMS · ONE WAY OUT", "EXPLORE THE WORLD", MINT),
+                 stamp=("EXPLORE.", MINT, 2.4), punch="YOUR EYES CAN'T ALWAYS BE TRUSTED.",
+                 strip=("ROOM 01 → 15", "EXPLORE"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (60, 76), (960, 540, 1200)), _clip('dimension', (176, 208), (960, 560, 1450)),
+                        _clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2000), (960, 560, 1250)),
+                        _clip('dimension', (2000, 2030), (960, 560, 1250))]),
+            dict(vo='e05', min_dur=4.8, head="WRONG DIMENSION. SEE THINGS DIFFERENTLY.", hl=(0, 1), head_size=64,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "SEE THINGS DIFFERENTLY", TEAL),
+                 stamp=("15 / 15", TEAL, 1.6), punch="SEE THINGS DIFFERENTLY.",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[_clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(0, 'whoosh', 0.4, 0.28), (0, 'chime', 1.8, 0.22), (1, 'whoosh', 1.0, 0.28),
+                  (2, 'whoosh', 1.2, 0.28), (2, 'chime', 2.2, 0.24), (3, 'whoosh', 0.3, 0.3),
+                  (3, 'heartbeat', 1.0, 0.32), (3, 'fanfare', 4.2, 0.26), (4, 'fanfare', 1.8, 0.3)],
+    ),
+    'trailer3': dict(
+        game='WRONG DIMENSION', style='trailer3',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'trailer3'),
+        out=os.path.join(ROOT, 'wrong-dimension-trailer-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='OFFICIAL TRAILER', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='mirror',
+        verse="“For now we see only a reflection as in a mirror;\nthen we shall see face to face. Now I know in part;\nthen I shall know fully, even as I am fully known.”",
+        verse_size=34, verse_ls=48, verse_ref='1 CORINTHIANS 13:12',
+        compact="A MYSTERY  ·  A PERSPECTIVE  ·  A PATH",
+        r1a="YOU THINK YOU KNOW HOW THINGS CONNECT.", r1b="NOW WE SEE A REFLECTION. THEN, FACE TO FACE.", r1c="SOUND FAMILIAR?",
+        gospel=["I only see a reflection of what is true.", "One day I will see God face to face.", "Now I know in part. Then I will know fully.",
+                "Jesus gave his life on the cross", "and rose again, so I can see him clearly."],
+        gospel_hl=(0, 1, 3),
+        question="WHAT DO YOU THINK YOU ARE SEEING WRONG RIGHT NOW?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='f01', min_dur=4.8, head="YOU THINK YOU UNDERSTAND THE WORLD.", hl=(3, 4, 5), head_size=60,
+                 card=("ROOM 01 · THE GAP", "A DOOR · A GAP · NO WAY ACROSS", "YOU THINK YOU KNOW", RED),
+                 stamp=("YOU THINK.", RED, 1.8), punch="YOU THINK YOU UNDERSTAND THE WORLD.",
+                 strip=("ROOM 01 / 15", "THE WORLD"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (92, 120), (960, 540, 1300)), _clip('dimension', (176, 208), (960, 560, 1450))]),
+            dict(vo='f02', min_dur=4.8, head="YOU THINK YOU KNOW HOW THINGS CONNECT.", hl=(5, 6), head_size=60,
+                 card=("THE ROOM", "THE STAIRS DON'T MAKE SENSE", "THINGS CONNECT?", ORANGE),
+                 stamp=("CONNECT?", ORANGE, 1.8), punch="HOW THINGS CONNECT.",
+                 strip=("THE ROOM", "CONNECT"),
+                 clips=[_clip('dimension', (176, 208), (960, 560, 1450)), _clip('dimension', (420, 462), (960, 540, 1300)),
+                        _clip('dimension', (1472, 1477), (960, 540, 1400)), _clip('dimension', (1499, 1512), (960, 540, 1500))]),
+            dict(vo='f03', min_dur=5.8, head="BUT WHAT HAPPENS WHEN REALITY STOPS FOLLOWING THE RULES?", hl=(5, 6, 7, 8), head_size=54,
+                 card=("WRONG DIMENSION", "REALITY STOPS FOLLOWING THE RULES", "WHAT HAPPENS?", RED),
+                 stamp=("NO RULES.", RED, 2.4), punch="REALITY STOPS FOLLOWING THE RULES.",
+                 strip=("WRONG DIMENSION", "NO RULES"),
+                 clips=[_clip('dimension', (60, 92), (960, 540, 1400)), _clip('dimension', (92, 120), (960, 540, 1300)),
+                        _clip('dimension', (1499, 1512), (960, 540, 1500)), _clip('dimension', (1748, 1766), (960, 540, 1400)),
+                        _clip('dimension', (1770, 1816), (960, 540, 1500))]),
+            dict(vo='f04', min_dur=5.8, head="EVERY ROOM IS A MYSTERY. EVERY PERSPECTIVE IS A POSSIBILITY.", hl=(6, 9), head_size=52,
+                 card=("ROOM 13–15 / 15", "THE WALL IS THE FLOOR", "A POSSIBILITY", TEAL),
+                 stamp=("POSSIBILITY.", TEAL, 2.3), punch="EVERY PERSPECTIVE IS A POSSIBILITY.",
+                 strip=("ROOM 13–15 / 15", "MYSTERY"),
+                 clips=[_clip('dimension', (1472, 1477), (960, 540, 1400)), _clip('dimension', (1748, 1766), (960, 540, 1400)),
+                        _clip('dimension', (1770, 1816), (960, 540, 1500)), _clip('dimension', (1864, 1896), (960, 540, 1450)),
+                        _clip('dimension', (1902, 1926), (960, 540, 1450))]),
+            dict(vo='f05', min_dur=4.8, head="FIND THE PATH. SOLVE THE IMPOSSIBLE.", hl=(3, 4, 5), head_size=68,
+                 card=("ROOM 01 → 15", "FIFTEEN ROOMS · ONE PATH", "SOLVE IT", MINT),
+                 stamp=("SOLVE IT.", MINT, 1.8), punch="FIND THE PATH. SOLVE THE IMPOSSIBLE.",
+                 strip=("ROOM 01 → 15", "SOLVE IT"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (176, 208), (960, 560, 1450)), _clip('dimension', (1864, 1896), (960, 540, 1450)),
+                        _clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2000), (960, 560, 1250)),
+                        _clip('dimension', (2000, 2030), (960, 560, 1250))]),
+            dict(vo='f06', min_dur=3.8, head="WRONG DIMENSION. FROM BLITZ STUDIOS.", hl=(0, 1, 3, 4), head_size=60,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "FROM BLITZ STUDIOS", TEAL),
+                 stamp=("15 / 15", TEAL, 1.4), punch="FROM BLITZ STUDIOS.",
+                 strip=("BLITZ ARCADE", "FROM BLITZ STUDIOS"),
+                 clips=[_clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(0, 'whoosh', 0.4, 0.28), (0, 'heartbeat', 1.0, 0.3), (1, 'whoosh', 1.0, 0.26),
+                  (2, 'whoosh', 0.2, 0.3), (2, 'heartbeat', 1.2, 0.32), (3, 'whoosh', 0.3, 0.3),
+                  (3, 'chime', 1.2, 0.24), (4, 'fanfare', 1.4, 0.26), (4, 'fanfare', 3.0, 0.24),
+                  (5, 'fanfare', 1.6, 0.3)],
+    ),
 }
 
 STATE = {}
@@ -1936,7 +2065,7 @@ def build_audio(S, A):
     end_groove = R1_T + 0.15
     style = cfg['style']
 
-    if style in ('brain', 'door', 'ceiling', 'think', 'path', 'solve', 'logic', 'satisfy'):
+    if style in ('brain', 'door', 'ceiling', 'think', 'path', 'solve', 'logic', 'satisfy', 'reality', 'trailer3'):
         # 116 BPM puzzle-box synth (same family as Short 03)
         bpm = 116.0
         beat = 60.0 / bpm
@@ -1980,7 +2109,7 @@ def build_audio(S, A):
     else:
         # rainy noir bed: clock/store = 80 BPM Dm/Bb/Gm/A (Short 04 family), guest = 76 BPM Am/F/Dm/E (Short 02 family),
         # inspect = 96 BPM ticking countdown bed
-        if style in ('clock', 'store', 'trailer'):
+        if style in ('clock', 'store', 'trailer', 'trailer3'):
             bpm, prog, high = 80.0, [(38, [50, 53, 57, 60]), (46, [53, 58, 62, 65]), (43, [55, 58, 62, 65]), (45, [57, 61, 64, 67])], [74, 70, 73, 69]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
@@ -2028,7 +2157,7 @@ def build_audio(S, A):
                 m = high[(bar // 2) % 4]
                 s = osc(midi(m), 2.2 * beat, 'sine', vibrato=0.006, vib_rate=4.0) * adsr(int(2.2 * beat * SR), 0.4, 0.3, 0.5, 0.6)
                 mus.add(s, t_bar + 2.0 * beat, 0.05, 0.35)
-    if style == 'trailer':
+    if style in ('trailer', 'trailer3'):
         # cinematic rise under the montage (beats 4-5)
         t_rise = BEATS[3]['t0']
         span = max(0.5, R1_T - t_rise)

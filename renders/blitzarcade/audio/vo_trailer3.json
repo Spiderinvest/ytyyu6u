@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "trailer3",
+ "lines": [
+  { "id": "f01", "text": "You think you understand the world.", "rate": "+0%" },
+  { "id": "f02", "text": "You think you know how things connect.", "rate": "+0%" },
+  { "id": "f03", "text": "But what happens when reality stops following the rules?", "rate": "+2%" },
+  { "id": "f04", "text": "Every room is a mystery. Every perspective is a possibility.", "rate": "+2%" },
+  { "id": "f05", "text": "Find the path. Solve the impossible.", "rate": "+2%" },
+  { "id": "f06", "text": "Wrong Dimension. From Blitz Studios.", "rate": "+0%" },
+  { "id": "r1", "text": "You think you understand the world. You think you know how things connect. But what happens when reality stops following the rules? Every room is a mystery. Every perspective is a possibility. God says, now we see only a reflection as in a mirror. Then we shall see face to face.", "rate": "+18%" },
+  { "id": "r2", "text": "I only see a reflection of what is true. One day I will see God face to face. Jesus gave his life on the cross and rose again, so I can see him clearly.", "rate": "+26%" },
+  { "id": "r3", "text": "What do you think you are seeing wrong right now?", "rate": "+8%" }
+ ]
+}
