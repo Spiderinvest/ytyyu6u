@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "path",
+ "lines": [
+  { "id": "a01", "text": "I was stuck in this room for ten minutes.", "rate": "+4%" },
+  { "id": "a02", "text": "I tried everything.", "rate": "+0%" },
+  { "id": "a03", "text": "Then I noticed THIS.", "rate": "+2%" },
+  { "id": "a04", "text": "The solution was right in front of me.", "rate": "+2%" },
+  { "id": "a05", "text": "Wrong Dimension. Find your way out.", "rate": "+4%" },
+  { "id": "r1", "text": "I was stuck in the same room for ten minutes. I tried everything. Then the answer was right in front of me. God says, ask, seek, knock.", "rate": "+14%" },
+  { "id": "r2", "text": "I look everywhere except to God. Jesus is the door that opens. He gave his life on the cross and rose again, so everyone who knocks finds him.", "rate": "+26%" },
+  { "id": "r3", "text": "What were you looking for that was right in front of you?", "rate": "+8%" }
+ ]
+}

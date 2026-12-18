@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "solve",
+ "lines": [
+  { "id": "b01", "text": "I'll give you five seconds to solve this.", "rate": "+4%" },
+  { "id": "b02", "text": "Three... two... one...", "rate": "-4%" },
+  { "id": "b03", "text": "Did you get it?", "rate": "+4%" },
+  { "id": "b04", "text": "Wrong Dimension. Try it for yourself.", "rate": "+4%" },
+  { "id": "r1", "text": "Five seconds. The room looked impossible. Then I looked again and the path was straight. God says, trust me with all your heart. Do not lean on your own understanding.", "rate": "+14%" },
+  { "id": "r2", "text": "My own way of seeing things is too small. Jesus trusted the Father all the way to the cross, and rose again, so I can trust him with the road ahead.", "rate": "+26%" },
+  { "id": "r3", "text": "When was your own way of seeing something wrong?", "rate": "+8%" }
+ ]
+}
