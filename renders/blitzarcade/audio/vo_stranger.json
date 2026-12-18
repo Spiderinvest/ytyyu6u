@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "stranger",
+ "lines": [
+  { "id": "j01", "text": "There's someone outside my store.", "rate": "+4%" },
+  { "id": "j02", "text": "I've seen them every night.", "rate": "+4%" },
+  { "id": "j03", "text": "But they never come inside.", "rate": "+4%" },
+  { "id": "j04", "text": "Tonight, I decided to find out why.", "rate": "+2%" },
+  { "id": "j05", "text": "The Last Customer. Would you open the door?", "rate": "+2%" },
+  { "id": "r1", "text": "There was someone outside my store. I saw them every night. But they never came inside. Tonight, I decided to find out why. God says, I was a stranger and you invited me in.", "rate": "+10%" },
+  { "id": "r2", "text": "I keep the door closed when I am afraid. Jesus came to me when I was far away. He gave his life on the cross and rose again, so I can open the door for others.", "rate": "+22%" },
+  { "id": "r3", "text": "Would you open the door for a stranger?", "rate": "+8%" }
+ ]
+}

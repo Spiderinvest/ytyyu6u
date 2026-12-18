@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "feel",
+ "lines": [
+  { "id": "i01", "text": "I thought this was just a game about working in a store.", "rate": "+4%" },
+  { "id": "i02", "text": "Then I started meeting the people who came in.", "rate": "+6%" },
+  { "id": "i03", "text": "Some were funny. Some were strange.", "rate": "+6%" },
+  { "id": "i04", "text": "And some made me stop and think.", "rate": "+2%" },
+  { "id": "i05", "text": "The Last Customer. Some stories stay with you.", "rate": "+4%" },
+  { "id": "r1", "text": "I thought this was just a game about working in a store. Then I started meeting the people who came in. Some were funny. Some were strange. And some made me stop and think. God says, come to me, all you who are weary and burdened, and I will give you rest.", "rate": "+10%" },
+  { "id": "r2", "text": "I carry more than I show. Jesus sees the tired heart. He gives rest to everyone who comes to him. He gave his life on the cross and rose again, so I can rest in him.", "rate": "+22%" },
+  { "id": "r3", "text": "Which story stayed with you?", "rate": "+8%" }
+ ]
+}
