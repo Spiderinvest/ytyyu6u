@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–31
+# Blitz Arcade — Ad Shorts 01–33
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All thirty-one are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All thirty-three are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -196,6 +196,20 @@ All thirty-one are entertainment first, ad second: a real winning run from the l
 | Length | 47.90 s (1437 frames) | 39.80 s (1194 frames) |
 | File size | 41.51 MB | 34.62 MB |
 | Verse | Matthew 11:28 | Matthew 25:35 |
+
+### Shorts 32–33 — next two scripts from the same pack (THE LAST CUSTOMER)
+
+| | Short 32 | Short 33 |
+| --- | --- | --- |
+| Game | **THE LAST CUSTOMER** | **THE LAST CUSTOMER** |
+| Script | Ad 26 “Three Endings, One Store” (20 s) | Ad 27 “The Most Unusual Night Shift” (20 s) |
+| Title | **Three Endings, One Store** | **The Most Unusual Night Shift** |
+| Final MP4 | `renders/blitzarcade/three-endings-one-store-ad-short.mp4` | `renders/blitzarcade/the-most-unusual-night-shift-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/three-endings-one-store-thumbnail.png` | `renders/blitzarcade/the-most-unusual-night-shift-thumbnail.png` |
+| Title + description | `renders/blitzarcade/three-endings-one-store-description.md` | `renders/blitzarcade/the-most-unusual-night-shift-description.md` |
+| Length | 41.87 s (1256 frames) | 42.30 s (1269 frames) |
+| File size | 36.43 MB | 36.75 MB |
+| Verse | Proverbs 16:9 | Colossians 3:23 |
 
 ---
 
@@ -788,6 +802,44 @@ All thirty-one are entertainment first, ad second: a real winning run from the l
 
 ---
 
+## Short 32 — THE LAST CUSTOMER: "Three Endings, One Store" (Ad 26)
+
+**Hook (first second):** "This little store has THREE endings." The Last Mart title card and store.
+
+**Story (real gameplay, from the live capture, 1280x720):** Beat 1 (0–2.0 s) the Last Mart card: "This little store has THREE endings." Beat 2 (2.0–6.9 s) the customers at the counter: "Every customer changes your story." Beat 3 (6.9–11.8 s) three ending shots (the register card, the "YOU FOUND IT / $12.40" result and the door card) with three click hits: "You can leave with answers..." Beat 4 (11.8–16.0 s) June at the glass, with heartbeat hits: "Or more questions than you started with." Beat 5 (16.0–20.0 s) the title: the door ending card "OPEN AGAIN · THE STREET": "The Last Customer. Find all three endings."
+
+**Hidden beat (planted, not explained):** "This little store has THREE endings", "Every customer changes your story", "You can leave with answers...", "Or more questions than you started with", "The Last Customer. Find all three endings." The reveal says it: "This little store has three endings. Every customer changes your story. You can leave with answers, or with more questions than you started with. God says, in their hearts humans plan their course, but the Lord establishes their steps."
+
+**Reveal (20.00–41.87 s):**
+- **This little store has three endings. Every customer changes your story. You can leave with answers, or with more questions than you started with. God says, in their hearts humans plan their course, but the Lord establishes their steps.**
+- Verse: **Proverbs 16:9** — *"In their hearts humans plan their course, but the Lord establishes their steps."*
+- Gospel: "I plan my own road. God establishes my steps. He writes a better ending than I could. Jesus gave his life on the cross and rose again, so my story ends with him."
+- Question: **"Which ending would you pick?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/**
+
+**Script + capture:** five VO lines from Ad 26 as written (`audio/vo_endings.json`, voice `en-US-AndrewNeural`, same as Shorts 04, 05, 09, 28–31), story 20.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
+## Short 33 — THE LAST CUSTOMER: "The Most Unusual Night Shift" (Ad 27)
+
+**Hook (first second):** "I got the easiest job ever." The Last Mart store interior.
+
+**Story (real gameplay, from the live capture, 1280x720):** Beat 1 (0–2.4 s) the store interior: "I got the easiest job ever." Beat 2 (2.4–6.3 s) the store and the register screen: "Sit at a counter." Beat 3 (6.3–10.2 s) the shelves and a customer at the counter: "Sell a few things." Beat 4 (10.2–15.1 s) the glass, June and the taller man in the grey coat, with a heartbeat and click: "And apparently solve a mystery that makes absolutely no sense." Beat 5 (15.1–19.1 s) the title: the door ending card "OPEN AGAIN · THE STREET": "The Last Customer. Best worst job ever."
+
+**Hidden beat (planted, not explained):** "I got the easiest job ever", "Sit at a counter", "Sell a few things", "And apparently solve a mystery that makes absolutely no sense", "The Last Customer. Best worst job ever." The reveal says it: "I got the easiest job ever. Sit at a counter. Sell a few things. And apparently solve a mystery that makes absolutely no sense. God says, whatever you do, work at it with all your heart, as working for the Lord."
+
+**Reveal (19.10–42.30 s):**
+- **I got the easiest job ever. Sit at a counter. Sell a few things. And apparently solve a mystery that makes absolutely no sense. God says, whatever you do, work at it with all your heart, as working for the Lord.**
+- Verse: **Colossians 3:23** — *"Whatever you do, work at it with all your heart, as working for the Lord, not for human masters."*
+- Gospel: "I wanted an easy job. God says: work at it with all your heart. As working for the Lord, not for people. Jesus worked faithfully to the cross and rose again, so I can work for him."
+- Question: **"What is the strangest job you ever had?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/**
+
+**Script + capture:** five VO lines from Ad 27 as written (`audio/vo_nightshift.json`, voice `en-US-AndrewNeural`, same as Shorts 04, 05, 09, 28–32), story 19.1 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -944,13 +996,24 @@ All thirty-one are entertainment first, ad second: a real winning run from the l
 | Unique frames per 30-frame scene block | 47 full blocks, min 30, max 30; last partial 27 / 27 | 39 full blocks, min 30, max 30; last partial 24 / 24 |
 | Audio level (`volumedetect`) | mean -15.3 dB, max -0.6 dB | mean -16.4 dB, max -0.6 dB |
 
+| Check | Short 32 THREE ENDINGS | Short 33 NIGHT SHIFT |
+| --- | --- | --- |
+| Container | 41.87 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 42.30 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 191 kb/s | AAC LC, 48 kHz stereo, 191 kb/s |
+| File size | 36.43 MB (under 50 MB) | 36.75 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1256 / 1256 | 1269 / 1269 |
+| Unique frames per 30-frame scene block | 41 full blocks, min 30, max 30; last partial 26 / 26 | 42 full blocks, min 30, max 30; last partial 9 / 9 |
+| Audio level (`volumedetect`) | mean -15.0 dB, max -0.6 dB | mean -15.5 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 30–31 add **Matthew 11:28** and **Matthew 25:35**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 32–33 add **Proverbs 16:9** and **Colossians 3:23**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -985,6 +1048,8 @@ Every verse used in the series so far, one per Short. Shorts 30–31 add **Matth
 | 29 | Proverbs 20:5 | THE LAST CUSTOMER |
 | 30 | Matthew 11:28 | THE LAST CUSTOMER |
 | 31 | Matthew 25:35 | THE LAST CUSTOMER |
+| 32 | Proverbs 16:9 | THE LAST CUSTOMER |
+| 33 | Colossians 3:23 | THE LAST CUSTOMER |
 
 ---
 
@@ -1034,6 +1099,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_everycustomer.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_feel.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_stranger.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_endings.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_nightshift.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -1066,6 +1133,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py gohome render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py everycustomer render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py feel render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py stranger render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py endings render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py nightshift render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -1084,6 +1153,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 32–33 follow the same pattern**: the 20 s Ad 26 and Ad 27 scripts keep their VO lines as written and beat timings near the script (story 20.0 s and 19.1 s), then the standing reveal card runs ~22–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28–31. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Proverbs 16:9 and Colossians 3:23 are new to the series (none of the thirty-one earlier verses is reused); the full used list is above. Short 32 adds three click hits on the three-ending beat; both use the 80 BPM store-family bed.
 - **Shorts 30–31 follow the same pattern**: the 25 s Ad 24 and 20 s Ad 25 scripts keep their VO lines as written and beat timings near the script (story 24.3 s and 19.7 s), then the standing reveal card runs ~18–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28 and 29. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Matthew 11:28 and Matthew 25:35 are new to the series (none of the twenty-nine earlier verses is reused); the full used list is above. Short 31 adds footstep clicks, heartbeat hits and a shop-door bell on the door beat; both use the 80 BPM store-family bed.
 - **Shorts 28–29 follow the same pattern**: the 25 s Ad 22 and 20 s Ad 23 scripts keep their VO lines as written and beat timings near the script (story 25.1 s and 19.3 s), then the standing reveal card runs ~20 s. The pair returns to THE LAST CUSTOMER and reuses its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05 and 09. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Psalm 139:1-2 and Proverbs 20:5 are new to the series (none of the twenty-seven earlier verses is reused); the full used list is above. Short 28 adds heartbeat hits on the strange-interaction and door beats; the music bed is the 80 BPM store-family bed.
 - **Shorts 26–27 follow the same pattern**: the 25 s Ad 19 and 30 s Ad 20 scripts keep their VO lines as written and beat timings near the script (story 24.4 s and 29.8 s), then the standing reveal card runs ~20 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 2 Kings 6:17 and 1 Corinthians 13:12 are new to the series (none of the twenty-five earlier verses is reused); the full used list is above. Short 27 uses the 80 BPM trailer music bed with the cinematic rise and fanfare hits; its 53.70 s length keeps the file at 46.39 MB, under the 50 MB limit.

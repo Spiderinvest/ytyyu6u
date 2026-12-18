@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "nightshift",
+ "lines": [
+  { "id": "l01", "text": "I got the easiest job ever.", "rate": "+8%" },
+  { "id": "l02", "text": "Sit at a counter.", "rate": "+8%" },
+  { "id": "l03", "text": "Sell a few things.", "rate": "+8%" },
+  { "id": "l04", "text": "And apparently solve a mystery that makes absolutely no sense.", "rate": "+10%" },
+  { "id": "l05", "text": "The Last Customer. Best worst job ever.", "rate": "+6%" },
+  { "id": "r1", "text": "I got the easiest job ever. Sit at a counter. Sell a few things. And apparently solve a mystery that makes absolutely no sense. God says, whatever you do, work at it with all your heart, as working for the Lord.", "rate": "+10%" },
+  { "id": "r2", "text": "Work was boring, so I complained. But every job is a place to serve God. Jesus worked faithfully all the way to the cross, and rose again, so I can work for him.", "rate": "+22%" },
+  { "id": "r3", "text": "What is the strangest job you ever had?", "rate": "+8%" }
+ ]
+}

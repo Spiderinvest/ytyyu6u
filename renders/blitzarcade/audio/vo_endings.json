@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "endings",
+ "lines": [
+  { "id": "k01", "text": "This little store has three endings.", "rate": "+6%" },
+  { "id": "k02", "text": "Every customer changes your story.", "rate": "+6%" },
+  { "id": "k03", "text": "You can leave with answers...", "rate": "+4%" },
+  { "id": "k04", "text": "Or more questions than you started with.", "rate": "+4%" },
+  { "id": "k05", "text": "The Last Customer. Find all three endings.", "rate": "+6%" },
+  { "id": "r1", "text": "This little store has three endings. Every customer changes your story. You can leave with answers, or with more questions than you started with. God says, in their hearts humans plan their course, but the Lord establishes their steps.", "rate": "+10%" },
+  { "id": "r2", "text": "I plan my own road. God directs my steps. He writes a better ending than I could. Jesus gave his life on the cross and rose again, so my story ends with him.", "rate": "+22%" },
+  { "id": "r3", "text": "Which ending would you pick?", "rate": "+8%" }
+ ]
+}
