@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "attend",
+ "lines": [
+  { "id": "n01", "text": "Don't ignore this customer.", "rate": "+4%" },
+  { "id": "n02", "text": "Listen carefully to what they say.", "rate": "+4%" },
+  { "id": "n03", "text": "Because there's something important hidden in this conversation.", "rate": "+6%" },
+  { "id": "n04", "text": "The Last Customer. Pay attention.", "rate": "+4%" },
+  { "id": "r1", "text": "I almost ignored this customer. Then I listened carefully to what they said. There was something important hidden in the conversation. God says, everyone should be quick to listen, slow to speak, and slow to become angry.", "rate": "+10%" },
+  { "id": "r2", "text": "I talk too much and listen too little. God says be quick to listen. Jesus listened to the Father, and gave his life on the cross and rose again, so I can listen like him.", "rate": "+22%" },
+  { "id": "r3", "text": "When did listening save you from a mistake?", "rate": "+8%" }
+ ]
+}

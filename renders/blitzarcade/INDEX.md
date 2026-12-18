@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–33
+# Blitz Arcade — Ad Shorts 01–35
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All thirty-three are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All thirty-five are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -210,6 +210,20 @@ All thirty-three are entertainment first, ad second: a real winning run from the
 | Length | 41.87 s (1256 frames) | 42.30 s (1269 frames) |
 | File size | 36.43 MB | 36.75 MB |
 | Verse | Proverbs 16:9 | Colossians 3:23 |
+
+### Shorts 34–35 — last single ad of the pack + first Blitz Studios ad
+
+| | Short 34 | Short 35 |
+| --- | --- | --- |
+| Game | **THE LAST CUSTOMER** | **BLITZ STUDIOS** (THE VACANCY · WRONG DIMENSION · THE LAST CUSTOMER) |
+| Script | Ad 28 “Don't Ignore This Customer” (15 s script) | Studio ad “Three Games. Three Experiences.” (~48 s) |
+| Title | **Don't Ignore This Customer** | **Three Games. Three Experiences.** |
+| Final MP4 | `renders/blitzarcade/dont-ignore-this-customer-ad-short.mp4` | `renders/blitzarcade/three-games-three-experiences-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/dont-ignore-this-customer-thumbnail.png` | `renders/blitzarcade/three-games-three-experiences-thumbnail.png` |
+| Title + description | `renders/blitzarcade/dont-ignore-this-customer-description.md` | `renders/blitzarcade/three-games-three-experiences-description.md` |
+| Length | 37.13 s (1114 frames) | 47.70 s (1431 frames) |
+| File size | 32.53 MB | 41.31 MB |
+| Verse | James 1:19 | Psalm 34:8 |
 
 ---
 
@@ -840,6 +854,42 @@ All thirty-three are entertainment first, ad second: a real winning run from the
 
 ---
 
+## Short 34 — THE LAST CUSTOMER: "Don't Ignore This Customer" (Ad 28)
+
+**Hook (first second):** "Don't ignore this customer." A customer at the counter in Last Mart.
+
+**Story (real gameplay, from the live capture, 1280x720):** Beat 1 (0–2.0 s) the counter: "Don't ignore this customer." Beat 2 (2.0–5.9 s) customer dialogue at the counter: "Listen carefully to what they say." Beat 3 (5.9–10.8 s) the shelf close-ups, June and the taller man in the grey coat, with reveal chimes: "Because there's something important hidden in this conversation." Beat 4 (10.8–14.8 s) the title, the door ending card "OPEN AGAIN · THE STREET": "The Last Customer. Pay attention."
+
+**Hidden beat (planted, not explained):** "Don't ignore this customer", "Listen carefully to what they say", "Because there's something important hidden in this conversation", "The Last Customer. Pay attention." The reveal says it: "I almost ignored this customer. Then I listened carefully to what they said. There was something important hidden in the conversation. God says, everyone should be quick to listen, slow to speak, and slow to become angry."
+
+**Reveal (14.80–37.13 s):**
+- **I almost ignored this customer. Then I listened carefully to what they said. There was something important hidden in the conversation. God says, everyone should be quick to listen, slow to speak, and slow to become angry.**
+- Verse: **James 1:19** — *"My dear brothers and sisters, take note of this: Everyone should be quick to listen, slow to speak and slow to become angry."*
+- Gospel: "I talk too much and listen too little. God says: be quick to listen. Slow to speak. Slow to become angry. Jesus listened to the Father all the way to the cross and rose again, so I can listen like him."
+- Question: **"When did listening save you from a mistake?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/**
+
+**Script + capture:** four VO lines from Ad 28 as written (`audio/vo_attend.json`, voice `en-US-AndrewNeural`, same as Shorts 04, 05, 09, 28–33), story 14.8 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
+## Short 35 — BLITZ STUDIOS: "Three Games. Three Experiences." (Studio Ad)
+
+**Hook (first second):** "Three games. Three experiences." A fast cross-game montage from all three PlayKovo games.
+
+**Story (real gameplay from the three captures, 1280x720):** Beat 1 (0–3.0 s) montage of the three games: "Three games. Three experiences." Beat 2 (3.0–6.6 s) THE VACANCY, the night desk and the motel lobby and room, with the motel rain: "One night in a motel where every guest is hiding something." Beat 3 (6.6–9.6 s) WRONG DIMENSION, the teal room and the puzzle rooms: "One room that breaks every rule you know." Beat 4 (9.6–12.8 s) THE LAST CUSTOMER, the store, June at the glass and the grey coat man, with the store rain: "One store with a customer who knows too much." Beat 5 (12.8–16.2 s) cross-game montage of the key moments: "Mystery. Horror. The impossible." Beat 6 (16.2–20.6 s) the Blitz Studios title board: "Three original games from Blitz Studios. Play free at Arcade Vault."
+
+**Reveal (20.60–47.70 s):**
+- **Three games. Three experiences. One night in a motel where every guest is hiding something. One room that breaks every rule you know. One store with a customer who knows too much. Mystery. Horror. The impossible. God says, taste and see that the Lord is good.**
+- Verse: **Psalm 34:8** — *"Taste and see that the Lord is good; blessed is the one who takes refuge in him."*
+- Gospel: "I pick what looks good to me. God says: taste and see that I am good. Blessed is the one who takes refuge in him. Jesus gave his life on the cross and rose again, so I can taste and see."
+- Question: **"Which of the three would you try first?"**
+- End card (on screen for the whole reveal): **BLITZ STUDIOS · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/**
+
+**Script + capture:** six VO beats follow ACEwb's suggested studio lines (`audio/vo_studio.json`, voice `en-US-AndrewNeural`), story 20.6 s, then the reveal card. Clips come from the existing captures in `capture-vacancy/frames`, `capture-dimension/frames` and `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -1007,13 +1057,24 @@ All thirty-three are entertainment first, ad second: a real winning run from the
 | Unique frames per 30-frame scene block | 41 full blocks, min 30, max 30; last partial 26 / 26 | 42 full blocks, min 30, max 30; last partial 9 / 9 |
 | Audio level (`volumedetect`) | mean -15.0 dB, max -0.6 dB | mean -15.5 dB, max -0.6 dB |
 
+| Check | Short 34 DON'T IGNORE | Short 35 THREE GAMES |
+| --- | --- | --- |
+| Container | 37.13 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 47.70 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 32.53 MB (under 50 MB) | 41.31 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1114 / 1114 | 1431 / 1431 |
+| Unique frames per 30-frame scene block | 37 full blocks, min 30, max 30; last partial 4 / 4 | 47 full blocks, min 30, max 30; last partial 21 / 21 |
+| Audio level (`volumedetect`) | mean -16.4 dB, max -0.5 dB | mean -15.4 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 32–33 add **Proverbs 16:9** and **Colossians 3:23**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 34–35 add **James 1:19** and **Psalm 34:8**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -1050,6 +1111,8 @@ Every verse used in the series so far, one per Short. Shorts 32–33 add **Prove
 | 31 | Matthew 25:35 | THE LAST CUSTOMER |
 | 32 | Proverbs 16:9 | THE LAST CUSTOMER |
 | 33 | Colossians 3:23 | THE LAST CUSTOMER |
+| 34 | James 1:19 | THE LAST CUSTOMER |
+| 35 | Psalm 34:8 | BLITZ STUDIOS |
 
 ---
 
@@ -1101,6 +1164,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_stranger.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_endings.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_nightshift.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_attend.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_studio.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -1135,6 +1200,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py feel render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py stranger render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py endings render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py nightshift render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py attend render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py studio render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -1153,6 +1220,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 34–35 follow the same pattern**: Ad 28 keeps its VO lines as written and beat timings near the script (story 14.8 s), then the standing reveal card runs ~22 s. The studio ad “Three Games. Three Experiences.” follows ACEwb's suggested lines (story 20.6 s, then the reveal to 47.7 s) and uses the dark studio background, the Blitz Studios title board and the Arcade Vault root link. Both reuse existing captures (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 28–33. Short 35 is the studio ad, so its used-list game is BLITZ STUDIOS. The verses James 1:19 and Psalm 34:8 are new to the series (none of the thirty-three earlier verses is reused); the full used list is above.
 - **Shorts 32–33 follow the same pattern**: the 20 s Ad 26 and Ad 27 scripts keep their VO lines as written and beat timings near the script (story 20.0 s and 19.1 s), then the standing reveal card runs ~22–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28–31. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Proverbs 16:9 and Colossians 3:23 are new to the series (none of the thirty-one earlier verses is reused); the full used list is above. Short 32 adds three click hits on the three-ending beat; both use the 80 BPM store-family bed.
 - **Shorts 30–31 follow the same pattern**: the 25 s Ad 24 and 20 s Ad 25 scripts keep their VO lines as written and beat timings near the script (story 24.3 s and 19.7 s), then the standing reveal card runs ~18–23 s. Both stay on THE LAST CUSTOMER and reuse its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05, 09, 28 and 29. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Matthew 11:28 and Matthew 25:35 are new to the series (none of the twenty-nine earlier verses is reused); the full used list is above. Short 31 adds footstep clicks, heartbeat hits and a shop-door bell on the door beat; both use the 80 BPM store-family bed.
 - **Shorts 28–29 follow the same pattern**: the 25 s Ad 22 and 20 s Ad 23 scripts keep their VO lines as written and beat timings near the script (story 25.1 s and 19.3 s), then the standing reveal card runs ~20 s. The pair returns to THE LAST CUSTOMER and reuses its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05 and 09. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Psalm 139:1-2 and Proverbs 20:5 are new to the series (none of the twenty-seven earlier verses is reused); the full used list is above. Short 28 adds heartbeat hits on the strange-interaction and door beats; the music bed is the 80 BPM store-family bed.

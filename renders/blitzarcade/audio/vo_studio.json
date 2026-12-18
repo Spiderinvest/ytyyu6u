@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "studio",
+ "lines": [
+  { "id": "m01", "text": "Three games. Three experiences.", "rate": "+4%" },
+  { "id": "m02", "text": "One night in a motel where every guest is hiding something.", "rate": "+4%" },
+  { "id": "m03", "text": "One room that breaks every rule you know.", "rate": "+4%" },
+  { "id": "m04", "text": "One store with a customer who knows too much.", "rate": "+4%" },
+  { "id": "m05", "text": "Mystery. Horror. The impossible.", "rate": "+2%" },
+  { "id": "m06", "text": "Three original games from Blitz Studios. Play free at Arcade Vault.", "rate": "+4%" },
+  { "id": "r1", "text": "Three games. Three experiences. One night in a motel where every guest is hiding something. One room that breaks every rule you know. One store with a customer who knows too much. Mystery. Horror. The impossible. God says, taste and see that the Lord is good.", "rate": "+14%" },
+  { "id": "r2", "text": "I pick what looks good to me. God says, taste and see that I am good. Blessed is the one who takes refuge in him. Jesus gave his life on the cross and rose again, so I can taste and see.", "rate": "+22%" },
+  { "id": "r3", "text": "Which of the three would you try first?", "rate": "+8%" }
+ ]
+}
