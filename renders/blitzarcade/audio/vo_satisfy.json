@@ -1,0 +1,15 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "satisfy",
+ "lines": [
+  { "id": "d01", "text": "Watch this puzzle go from impossible...", "rate": "+4%" },
+  { "id": "d02", "text": "...to completely obvious.", "rate": "-2%" },
+  { "id": "d03", "text": "That was way too satisfying.", "rate": "+2%" },
+  { "id": "d04", "text": "Wrong Dimension. More puzzles await.", "rate": "+4%" },
+  { "id": "r1", "text": "This puzzle went from impossible to completely obvious. I looked from another angle, and saw what I could not see before. God says, fix your eyes on what is unseen.", "rate": "+14%" },
+  { "id": "r2", "text": "What is seen is temporary. What is unseen is eternal. Jesus went to the cross, and rose again. So I fix my eyes on him, not on what is seen.", "rate": "+26%" },
+  { "id": "r3", "text": "What did you only see once you looked from a different angle?", "rate": "+8%" }
+ ]
+}

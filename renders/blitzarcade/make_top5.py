@@ -1164,6 +1164,113 @@ ADS = {
         beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'heartbeat', 0.4, 0.32), (2, 'chime', 0.4, 0.26),
                   (2, 'fanfare', 1.4, 0.24), (3, 'fanfare', 1.8, 0.3)],
     ),
+    'logic': dict(
+        game='WRONG DIMENSION', style='logic',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'logic'),
+        out=os.path.join(ROOT, 'this-puzzle-has-no-logic-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='CURIOSITY · PUZZLE', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='stairs',
+        verse="“But God chose the foolish things of the world\nto shame the wise; God chose the weak things\nof the world to shame the strong.”",
+        verse_size=40, verse_ls=56, verse_ref='1 CORINTHIANS 1:27',
+        compact="NO LOGIC  ·  ANOTHER ANGLE  ·  IT WORKS",
+        r1a="THE BRIDGE DIDN'T CONNECT. THE STAIRS DIDN'T MAKE SENSE.", r1b="GOD CHOSE THE FOOLISH THINGS. THEY SHAME THE WISE.", r1c="SOUND FAMILIAR?",
+        gospel=["The world calls it foolish. God chose it.", "The weak things shame the strong.", "God's wisdom is not my logic.",
+                "Jesus looked weak on the cross,", "and rose again, so I can trust what looks foolish."],
+        gospel_hl=(0, 1, 3),
+        question="WHAT LOOKED FOOLISH TO YOU UNTIL IT WORKED?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='c01', min_dur=2.3, head="THIS PUZZLE HAS ABSOLUTELY NO LOGIC.", hl=(4, 5), head_size=60,
+                 card=("ROOM 01 · THE GAP", "A DOOR · A GAP · NO LOGIC", "NO LOGIC", RED),
+                 stamp=("NO LOGIC.", RED, 1.0), punch="THIS PUZZLE HAS NO LOGIC.",
+                 strip=("ROOM 01 / 15", "NO LOGIC"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (92, 120), (960, 540, 1300))]),
+            dict(vo='c02', min_dur=3.9, head="THE BRIDGE DOESN'T CONNECT.", hl=(1, 3), head_size=64,
+                 card=("ROOM 01 · THE GAP", "THE BRIDGE DOESN'T CONNECT", "NO BRIDGE", ORANGE),
+                 stamp=("NO BRIDGE.", ORANGE, 1.0), punch="THE BRIDGE DOESN'T CONNECT.",
+                 strip=("ROOM 01 · THE GAP", "NO BRIDGE"),
+                 clips=[_clip('dimension', (44, 60), (960, 560, 1200)), _clip('dimension', (60, 76), (960, 560, 1200))]),
+            dict(vo='c03', min_dur=4.0, head="THE STAIRS DON'T MAKE SENSE.", hl=(1, 3, 4), head_size=64,
+                 card=("THE ROOM", "THE STAIRS DON'T MAKE SENSE", "IMPOSSIBLE", INK),
+                 stamp=("IMPOSSIBLE.", ORANGE, 1.0), punch="THE STAIRS DON'T MAKE SENSE.",
+                 strip=("ROOM 01 · THE GAP", "STAIRS"),
+                 clips=[_clip('dimension', (176, 208), (960, 560, 1450)), _clip('dimension', (420, 462), (960, 540, 1300))]),
+            dict(vo='c04', min_dur=4.8, head="EXCEPT... IT ACTUALLY DOES.", hl=(1, 2, 3), head_size=76,
+                 card=("ROOM 13–14 / 15", "LOOK FROM ANOTHER ANGLE", "IT WORKS", TEAL),
+                 stamp=("IT WORKS.", MINT, 1.2), punch="EXCEPT... IT ACTUALLY DOES.",
+                 strip=("ROOM 13–14 / 15", "IT WORKS"),
+                 clips=[_clip('dimension', (1472, 1477), (960, 540, 1400)), _clip('dimension', (1499, 1512), (960, 540, 1500)),
+                        _clip('dimension', (1748, 1766), (960, 540, 1400)), _clip('dimension', (1770, 1816), (960, 540, 1500))]),
+            dict(vo='c05', min_dur=4.4, head="WRONG DIMENSION. CAN YOU UNDERSTAND IT?", hl=(0, 1), head_size=62,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "UNDERSTAND IT?", TEAL),
+                 stamp=("15 / 15", TEAL, 1.6), punch="CAN YOU UNDERSTAND IT?",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[_clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'whoosh', 0.8, 0.26), (2, 'click', 0.2, 0.3),
+                  (2, 'click', 1.1, 0.3), (3, 'warp', 0.25, 0.34), (3, 'chime', 1.4, 0.26),
+                  (4, 'fanfare', 1.8, 0.3)],
+    ),
+    'satisfy': dict(
+        game='WRONG DIMENSION', style='satisfy',
+        frames_dir=GAME_FRAMES['dimension'][0], max_frame=GAME_FRAMES['dimension'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'satisfy'),
+        out=os.path.join(ROOT, 'the-satisfying-solution-ad-short.mp4'),
+        bg=D.make_bg_draft, bg_rev=D.make_bg_reveal,
+        ink=(26, 22, 54), cream=(251, 241, 218), accent=(255, 210, 92), hl_dark=(68, 60, 124),
+        footer_bg=(20, 18, 44), footer_link=CREAM,
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/',
+        hdr_sub='SATISFYING PAYOFF', hdr_l_bg=(254, 246, 228), hdr_l_fg=INK, hdr_r_bg=(255, 210, 92), hdr_r_fg=INK,
+        rev_hdr_bg=(254, 246, 228), rev_hdr_fg=INK,
+        strip_paper=(244, 234, 212), strip_hi=RED,
+        doodle='eye',
+        verse="“So we fix our eyes not on what is seen,\nbut on what is unseen, since what is seen is\ntemporary, but what is unseen is eternal.”",
+        verse_size=38, verse_ls=52, verse_ref='2 CORINTHIANS 4:18',
+        compact="IMPOSSIBLE  ·  ANOTHER ANGLE  ·  OBVIOUS",
+        r1a="IMPOSSIBLE BECAME OBVIOUS FROM ONE NEW ANGLE.", r1b="FIX YOUR EYES ON WHAT IS UNSEEN. IT LASTS.", r1c="SOUND FAMILIAR?",
+        gospel=["What is seen is temporary.", "What is unseen is eternal.", "I looked from a different angle and saw it.",
+                "Jesus went to the cross for me,", "and rose again, so I fix my eyes on him."],
+        gospel_hl=(0, 1, 3),
+        question="WHAT DID YOU ONLY SEE ONCE YOU LOOKED FROM A DIFFERENT ANGLE?",
+        end_name="WRONG DIMENSION", end_name_size=78,
+        end_bg=(20, 18, 44), end_name_col=(255, 210, 92),
+        beats=[
+            dict(vo='d01', min_dur=2.9, head="WATCH THIS PUZZLE GO FROM IMPOSSIBLE...", hl=(4, 5), head_size=60,
+                 card=("ROOM 01 · THE GAP", "IMPOSSIBLE?", "WATCH THIS", RED),
+                 stamp=("IMPOSSIBLE.", RED, 1.0), punch="IMPOSSIBLE...",
+                 strip=("ROOM 01 / 15", "IMPOSSIBLE"),
+                 clips=[_clip('dimension', (24, 44), (960, 540, 1300), crop2=(960, 530, 1000)),
+                        _clip('dimension', (92, 120), (960, 540, 1300))]),
+            dict(vo='d02', min_dur=4.0, head="...TO COMPLETELY OBVIOUS.", hl=(1, 2), head_size=84,
+                 card=("THE ROOM", "THE BRIDGE DOESN'T CONNECT", "IT SHIFTS", ORANGE),
+                 stamp=("IT SHIFTS.", ORANGE, 1.0), punch="...TO COMPLETELY OBVIOUS.",
+                 strip=("ROOM 01 · THE GAP", "IT SHIFTS"),
+                 clips=[_clip('dimension', (60, 92), (960, 540, 1400)), _clip('dimension', (176, 208), (960, 560, 1450)),
+                        _clip('dimension', (420, 462), (960, 540, 1300))]),
+            dict(vo='d03', min_dur=4.9, head="THAT WAS WAY TOO SATISFYING.", hl=(2, 3, 4), head_size=76,
+                 card=("ROOM 13–15 / 15", "IT WAS THERE ALL ALONG", "SO SATISFYING", TEAL),
+                 stamp=("SO GOOD.", MINT, 1.2), punch="THAT WAS WAY TOO SATISFYING.",
+                 strip=("ROOM 13–15 / 15", "SO SATISFYING"),
+                 clips=[_clip('dimension', (1770, 1816), (960, 540, 1500)), _clip('dimension', (1864, 1896), (960, 540, 1450)),
+                        _clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2000), (960, 560, 1250))]),
+            dict(vo='d04', min_dur=3.8, head="WRONG DIMENSION. MORE PUZZLES AWAIT.", hl=(0, 1), head_size=64,
+                 card=("WRONG DIMENSION", "FIFTEEN ROOMS · ONE WAY OUT", "MORE PUZZLES AWAIT", TEAL),
+                 stamp=("15 / 15", TEAL, 1.5), punch="MORE PUZZLES AWAIT.",
+                 strip=("ROOMS DONE", "15 / 15"),
+                 clips=[_clip('dimension', (1902, 1926), (960, 540, 1450)), _clip('dimension', (1968, 2030), (960, 560, 1250))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'whoosh', 0.2, 0.3), (1, 'click', 0.5, 0.3), (1, 'click', 1.2, 0.3),
+                  (1, 'click', 1.9, 0.3), (2, 'chime', 0.5, 0.3), (2, 'fanfare', 1.4, 0.24), (3, 'fanfare', 1.7, 0.3)],
+    ),
 }
 
 STATE = {}
@@ -1829,7 +1936,7 @@ def build_audio(S, A):
     end_groove = R1_T + 0.15
     style = cfg['style']
 
-    if style in ('brain', 'door', 'ceiling', 'think', 'path', 'solve'):
+    if style in ('brain', 'door', 'ceiling', 'think', 'path', 'solve', 'logic', 'satisfy'):
         # 116 BPM puzzle-box synth (same family as Short 03)
         bpm = 116.0
         beat = 60.0 / bpm
@@ -1981,6 +2088,11 @@ def build_audio(S, A):
             sfx.add(sfx_fanfare(), tb, gain, 0.0)
         elif kind == 'chime':
             sfx.add(sfx_chime(1318.5, 1.4), tb, gain, 0.0)
+        elif kind == 'warp':
+            sfx.add(sfx_whoosh(0.55, 7), tb, gain, 0.0)
+            for i, fr in enumerate([440.0, 587.3, 880.0, 1174.7, 1568.0]):
+                sfx.add(sfx_chime(fr, 0.45), tb + i * 0.07, gain * 0.42, -0.32 if i % 2 else 0.32)
+            sfx.add(sfx_whoosh(0.3, 11), tb + 0.38, gain * 0.6, 0.0)
     if cfg.get('countdown'):
         cd = cfg['countdown']
         cb = BEATS[cd['beat']]

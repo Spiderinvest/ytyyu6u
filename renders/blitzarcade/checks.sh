@@ -8,7 +8,7 @@ FF="$R/showcase/3d/node_modules/ffmpeg-static/ffmpeg"
 PARTS="$R/renders/blitzarcade/checks-out"
 mkdir -p "$PARTS"
 
-for NAME in scrap-king-ad-short the-vacancy-ad-short wrong-dimension-ad-short the-last-customer-ad-short clock-never-moves-ad-short broke-my-brain-ad-short guest-shouldnt-admit-ad-short 5-second-inspection-ad-short one-store-six-nights-ad-short blitz-studios-story-trailer-ad-short fired-on-first-night-ad-short dont-trust-the-mirror-ad-short the-door-is-right-there-ad-short your-job-is-to-judge-people-ad-short the-floor-is-the-ceiling-ad-short the-worst-motel-ever-ad-short stop-thinking-normally-ad-short would-you-survive-this-shift-ad-short i-let-the-wrong-person-in-ad-short the-motel-has-rules-ad-short the-vacancy-cinematic-trailer-ad-short i-found-a-secret-path-ad-short can-you-solve-it-before-me-ad-short; do
+for NAME in scrap-king-ad-short the-vacancy-ad-short wrong-dimension-ad-short the-last-customer-ad-short clock-never-moves-ad-short broke-my-brain-ad-short guest-shouldnt-admit-ad-short 5-second-inspection-ad-short one-store-six-nights-ad-short blitz-studios-story-trailer-ad-short fired-on-first-night-ad-short dont-trust-the-mirror-ad-short the-door-is-right-there-ad-short your-job-is-to-judge-people-ad-short the-floor-is-the-ceiling-ad-short the-worst-motel-ever-ad-short stop-thinking-normally-ad-short would-you-survive-this-shift-ad-short i-let-the-wrong-person-in-ad-short the-motel-has-rules-ad-short the-vacancy-cinematic-trailer-ad-short i-found-a-secret-path-ad-short can-you-solve-it-before-me-ad-short this-puzzle-has-no-logic-ad-short the-satisfying-solution-ad-short; do
   OUT="$R/renders/blitzarcade/$NAME.mp4"
   echo "############################################################"
   echo "### $NAME.mp4"

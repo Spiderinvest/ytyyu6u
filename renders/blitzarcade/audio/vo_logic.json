@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "logic",
+ "lines": [
+  { "id": "c01", "text": "This puzzle has absolutely no logic.", "rate": "+4%" },
+  { "id": "c02", "text": "The bridge doesn't connect.", "rate": "+2%" },
+  { "id": "c03", "text": "The stairs don't make sense.", "rate": "+2%" },
+  { "id": "c04", "text": "Except... it actually does.", "rate": "+0%" },
+  { "id": "c05", "text": "Wrong Dimension. Can you understand it?", "rate": "+4%" },
+  { "id": "r1", "text": "This puzzle had no logic. The bridge did not connect. The stairs did not make sense. Then I looked from another angle, and it worked. God says, he chose the foolish things to shame the wise.", "rate": "+14%" },
+  { "id": "r2", "text": "What looks foolish to the world is God's wisdom. Jesus looked weak on the cross. God raised him from the dead, so the weak things shame the strong.", "rate": "+26%" },
+  { "id": "r3", "text": "What looked foolish to you until it worked?", "rate": "+8%" }
+ ]
+}

@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–23
+# Blitz Arcade — Ad Shorts 01–25
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All twenty-three are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All twenty-five are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -140,6 +140,20 @@ All twenty-three are entertainment first, ad second: a real winning run from the
 | Length | 37.07 s (1112 frames) | 34.47 s (1034 frames) |
 | File size | 32.15 MB | 29.83 MB |
 | Verse | Matthew 7:7 | Proverbs 3:5-6 |
+
+### Shorts 24–25 — next two scripts from the same pack
+
+| | Short 24 | Short 25 |
+| --- | --- | --- |
+| Game | **WRONG DIMENSION** | **WRONG DIMENSION** |
+| Script | Ad 17 “This Puzzle Has No Logic” (20 s) | Ad 18 “The Satisfying Solution” (15 s) |
+| Title | **This Puzzle Has No Logic** | **The Satisfying Solution** |
+| Final MP4 | `renders/blitzarcade/this-puzzle-has-no-logic-ad-short.mp4` | `renders/blitzarcade/the-satisfying-solution-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/this-puzzle-has-no-logic-thumbnail.png` | `renders/blitzarcade/the-satisfying-solution-thumbnail.png` |
+| Title + description | `renders/blitzarcade/this-puzzle-has-no-logic-description.md` | `renders/blitzarcade/the-satisfying-solution-description.md` |
+| Length | 38.57 s (1157 frames) | 34.57 s (1037 frames) |
+| File size | 33.57 MB | 30.19 MB |
+| Verse | 1 Corinthians 1:27 | 2 Corinthians 4:18 |
 
 ---
 
@@ -580,6 +594,44 @@ All twenty-three are entertainment first, ad second: a real winning run from the
 
 ---
 
+## Short 24 — WRONG DIMENSION: "This Puzzle Has No Logic" (Ad 17)
+
+**Hook (first second):** "This puzzle has absolutely NO logic." Room 01 THE GAP, with the floating eye mark and the glowing exit door across the gap.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–2.3 s) Room 01 THE GAP: "This puzzle has absolutely NO logic." Beat 2 (2.3–6.2 s) the gap and the stairs: "The bridge doesn't connect." Beat 3 (6.2–10.2 s) the staircase rooms and the eye mark over the walkway: "The stairs don't make sense." Beat 4 (10.2–15.0 s) the Room 13–14 eye mark, sideways doorways and the upside-down door, with a warp sweep: "Except... it actually does." Beat 5 (15.0–19.4 s) the title: the wall walk and the ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15": "Wrong Dimension. Can you understand it?"
+
+**Hidden beat (planted, not explained):** "This puzzle has absolutely NO logic", "The bridge doesn't connect", "The stairs don't make sense", "Except... it actually does", "Wrong Dimension. Can you understand it?" The reveal says it: "This puzzle had no logic. The bridge did not connect. The stairs did not make sense. Then I looked from another angle, and it worked. God says, he chose the foolish things to shame the wise."
+
+**Reveal (19.40–38.57 s):**
+- **This puzzle had no logic. The bridge did not connect. The stairs did not make sense. Then I looked from another angle, and it worked. God says, he chose the foolish things to shame the wise.**
+- Verse: **1 Corinthians 1:27** — *"But God chose the foolish things of the world to shame the wise; God chose the weak things of the world to shame the strong."*
+- Gospel: "The world calls it foolish. God chose it. The weak things shame the strong. God's wisdom is not my logic. Jesus looked weak on the cross and rose again, so I can trust what looks foolish."
+- Question: **"What looked foolish to you until it worked?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** five VO lines from Ad 17 as written (`audio/vo_logic.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06, 10, 13, 15, 17, 22 and 23), story 19.4 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; 1280x720 source; the live `lookOk()` quirk noted under Short 03 still applies to that existing capture).
+
+---
+
+## Short 25 — WRONG DIMENSION: "The Satisfying Solution" (Ad 18)
+
+**Hook (first second):** "Watch this puzzle go from impossible..." Room 01 THE GAP, with the floating eye mark and the glowing exit door across the gap.
+
+**Story (real gameplay, from the 15/15 winning run, live page):** Beat 1 (0–2.9 s) Room 01 THE GAP: "Watch this puzzle go from impossible..." Beat 2 (2.9–6.9 s) the gap, the stairs and the eye mark over the walkway, with click ticks: "...to completely obvious." Beat 3 (6.9–11.8 s) the Room 14 sideways doorway, the wall walk and the ending card "YOU FOUND THE WAY OUT · ROOMS DONE 15/15", with a success chime: "That was WAY too satisfying." Beat 4 (11.8–15.6 s) the title: the wall walk and the ending card: "Wrong Dimension. More puzzles await."
+
+**Hidden beat (planted, not explained):** "Watch this puzzle go from impossible...", "...to completely obvious", "That was WAY too satisfying", "Wrong Dimension. More puzzles await." The reveal says it: "This puzzle went from impossible to completely obvious. I looked from another angle, and saw what I could not see before. God says, fix your eyes on what is unseen."
+
+**Reveal (15.60–34.57 s):**
+- **This puzzle went from impossible to completely obvious. I looked from another angle, and saw what I could not see before. God says, fix your eyes on what is unseen.**
+- Verse: **2 Corinthians 4:18** — *"So we fix our eyes not on what is seen, but on what is unseen, since what is seen is temporary, but what is unseen is eternal."*
+- Gospel: "What is seen is temporary. What is unseen is eternal. I looked from a different angle and saw it. Jesus went to the cross for me, and rose again, so I fix my eyes on him."
+- Question: **"What did you only see once you looked from a different angle?"**
+- End card (on screen for the whole reveal): **WRONG DIMENSION · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/**
+
+**Script + capture:** four VO lines from Ad 18 as written (`audio/vo_satisfy.json`, voice `en-US-BrianNeural`, same as Shorts 01, 03, 06, 10, 13, 15, 17, 22, 23 and 24), story 15.6 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-dimension/frames` (no new capture; 1280x720 source; the live `lookOk()` quirk noted under Short 03 still applies to that existing capture).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -692,13 +744,24 @@ All twenty-three are entertainment first, ad second: a real winning run from the
 | Unique frames per 30-frame scene block | 37 full blocks, min 30, max 30; last partial 2 / 2 | 34 full blocks, min 30, max 30; last partial 14 / 14 |
 | Audio level (`volumedetect`) | mean -16.3 dB, max -0.6 dB | mean -15.6 dB, max -0.6 dB |
 
+| Check | Short 24 NO LOGIC | Short 25 SATISFYING |
+| --- | --- | --- |
+| Container | 38.57 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 34.57 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 33.57 MB (under 50 MB) | 30.19 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1157 / 1157 | 1037 / 1037 |
+| Unique frames per 30-frame scene block | 38 full blocks, min 30, max 30; last partial 17 / 17 | 34 full blocks, min 30, max 30; last partial 17 / 17 |
+| Audio level (`volumedetect`) | mean -16.4 dB, max -0.6 dB | mean -17.0 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 22–23 add **Matthew 7:7** and **Proverbs 3:5-6**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 24–25 add **1 Corinthians 1:27** and **2 Corinthians 4:18**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -725,6 +788,8 @@ Every verse used in the series so far, one per Short. Shorts 22–23 add **Matth
 | 21 | Hebrews 13:2 | THE VACANCY |
 | 22 | Matthew 7:7 | WRONG DIMENSION |
 | 23 | Proverbs 3:5-6 | WRONG DIMENSION |
+| 24 | 1 Corinthians 1:27 | WRONG DIMENSION |
+| 25 | 2 Corinthians 4:18 | WRONG DIMENSION |
 
 ---
 
@@ -766,6 +831,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer2.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_path.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_solve.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_logic.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_satisfy.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -790,6 +857,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py rules render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer2 render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py path render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py solve render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py logic render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py satisfy render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -808,6 +877,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 24–25 follow the same pattern**: the 20 s Ad 17 and 15 s Ad 18 scripts keep their VO lines as written and beat timings near the script (story 19.4 s and 15.6 s), then the standing reveal card runs ~19 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 1 Corinthians 1:27 and 2 Corinthians 4:18 are new to the series (none of the twenty-three earlier verses is reused); the full used list is above. Short 24 adds a warp sweep on the "Except... it actually does" beat.
 - **Shorts 22–23 follow the same pattern**: the 20 s Ad 15 and 15 s Ad 16 scripts keep their VO lines as written and beat timings near the script (story 20.6 s and 16.6 s), then the standing reveal card runs ~16–18 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses Matthew 7:7 and Proverbs 3:5-6 are new to the series (none of the twenty-one earlier verses is reused); the full used list is above.
 - **Shorts 20–21 follow the same pattern**: the 25 s Ad 09 and 30 s Ad 10 scripts keep their VO lines as written and beat timings near the script (story 21.0 s and 28.2 s), then the standing reveal card runs ~14–19 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "dark corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses John 14:15 and Hebrews 13:2 are new to the series (none of the nineteen earlier verses is reused); the full used list is above.
 - **Shorts 18–19 follow the same pattern**: the 25 s Ad 06 and 20 s Ad 07 scripts keep their VO lines as written and beat timings near the script (story 25.0 s and 20.0 s), then the standing reveal card runs ~14–15 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "empty corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses Psalm 23:4 and Proverbs 4:23 are new to the series (none of the seventeen earlier verses is reused); the full used list is above.
