@@ -1,0 +1,754 @@
+{
+ "slug": "lavalab",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 2,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1668,
+ "seconds": 55.6,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "crater",
+   "from": 0,
+   "to": 270,
+   "params": {
+    "T0": 0.0,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  },
+  {
+   "id": "steel",
+   "scene": "crater",
+   "from": 270,
+   "to": 450,
+   "params": {
+    "T0": 9.0,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  },
+  {
+   "id": "food",
+   "scene": "crater",
+   "from": 450,
+   "to": 660,
+   "params": {
+    "T0": 15.0,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  },
+  {
+   "id": "statue",
+   "scene": "crater",
+   "from": 660,
+   "to": 972,
+   "params": {
+    "T0": 22.0,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  },
+  {
+   "id": "story",
+   "scene": "crater",
+   "from": 972,
+   "to": 1314,
+   "params": {
+    "T0": 32.4,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  },
+  {
+   "id": "card",
+   "scene": "card",
+   "from": 1314,
+   "to": 1668,
+   "params": {
+    "T0": 43.8,
+    "ev": {
+     "ice": 0.45,
+     "steel": 9.8,
+     "food": 16.55,
+     "statue": 25.0
+    }
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 6,
+   "to": 15,
+   "text": "One:",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 15,
+   "to": 20,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 20,
+   "to": 23,
+   "text": "block",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 22,
+   "to": 25,
+   "text": "of",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 25,
+   "to": 43,
+   "text": "ice.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 46,
+   "to": 55,
+   "text": "Gone",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 55,
+   "to": 58,
+   "text": "in",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 55,
+   "to": 66,
+   "text": "one",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 66,
+   "to": 82,
+   "text": "second.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 85,
+   "to": 88,
+   "text": "We",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 88,
+   "to": 100,
+   "text": "dropped",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 100,
+   "to": 108,
+   "text": "four",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 108,
+   "to": 116,
+   "text": "things",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 116,
+   "to": 123,
+   "text": "into",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 123,
+   "to": 137,
+   "text": "lava",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 137,
+   "to": 145,
+   "text": "heated",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 145,
+   "to": 159,
+   "text": "seven",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 159,
+   "to": 170,
+   "text": "times",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 170,
+   "to": 190,
+   "text": "hotter.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 276,
+   "to": 284,
+   "text": "Two:",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 284,
+   "to": 295,
+   "text": "solid",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 295,
+   "to": 311,
+   "text": "steel.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 314,
+   "to": 317,
+   "text": "It",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 316,
+   "to": 325,
+   "text": "melted",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 325,
+   "to": 335,
+   "text": "like",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 335,
+   "to": 354,
+   "text": "butter.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 456,
+   "to": 466,
+   "text": "Three:",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 466,
+   "to": 469,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 466,
+   "to": 474,
+   "text": "whole",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 474,
+   "to": 483,
+   "text": "roast",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 483,
+   "to": 500,
+   "text": "dinner.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 503,
+   "to": 514,
+   "text": "Nothing",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 514,
+   "to": 521,
+   "text": "left",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 521,
+   "to": 524,
+   "text": "but",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 524,
+   "to": 545,
+   "text": "smoke.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 666,
+   "to": 676,
+   "text": "Four:",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 676,
+   "to": 692,
+   "text": "something",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 692,
+   "to": 706,
+   "text": "giant.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 710,
+   "to": 713,
+   "text": "A",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 713,
+   "to": 724,
+   "text": "giant",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 724,
+   "to": 734,
+   "text": "golden",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 734,
+   "to": 758,
+   "text": "statue.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 761,
+   "to": 764,
+   "text": "It",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 763,
+   "to": 772,
+   "text": "sank",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 772,
+   "to": 782,
+   "text": "without",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 782,
+   "to": 785,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 782,
+   "to": 802,
+   "text": "trace.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 978,
+   "to": 985,
+   "text": "Three",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 985,
+   "to": 993,
+   "text": "young",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 993,
+   "to": 999,
+   "text": "men",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 999,
+   "to": 1013,
+   "text": "refused",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1013,
+   "to": 1017,
+   "text": "to",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1017,
+   "to": 1025,
+   "text": "bow",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1025,
+   "to": 1031,
+   "text": "to",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1031,
+   "to": 1034,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1032,
+   "to": 1041,
+   "text": "giant",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1041,
+   "to": 1063,
+   "text": "statue.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1067,
+   "to": 1072,
+   "text": "They",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1072,
+   "to": 1082,
+   "text": "were",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1082,
+   "to": 1086,
+   "text": "thrown",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1086,
+   "to": 1093,
+   "text": "into",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1093,
+   "to": 1101,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1101,
+   "to": 1111,
+   "text": "furnace",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1111,
+   "to": 1120,
+   "text": "seven",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1120,
+   "to": 1130,
+   "text": "times",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1130,
+   "to": 1150,
+   "text": "hotter.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1153,
+   "to": 1156,
+   "text": "A",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1155,
+   "to": 1164,
+   "text": "fourth",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1164,
+   "to": 1175,
+   "text": "figure",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1175,
+   "to": 1182,
+   "text": "walked",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1182,
+   "to": 1187,
+   "text": "with",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1187,
+   "to": 1202,
+   "text": "them.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1206,
+   "to": 1209,
+   "text": "They",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1209,
+   "to": 1223,
+   "text": "came",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1223,
+   "to": 1226,
+   "text": "out",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1224,
+   "to": 1235,
+   "text": "without",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1235,
+   "to": 1245,
+   "text": "even",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1245,
+   "to": 1250,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1250,
+   "to": 1258,
+   "text": "smell",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1258,
+   "to": 1262,
+   "text": "of",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 1262,
+   "to": 1280,
+   "text": "smoke.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  }
+ ]
+}

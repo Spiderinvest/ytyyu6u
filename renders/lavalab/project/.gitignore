@@ -1,0 +1,9 @@
+node_modules
+.venv
+models
+public
+.cache
+out
+*.log
+__pycache__
+*.pyc

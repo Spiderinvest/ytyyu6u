@@ -1,0 +1,265 @@
+{
+  "title": "Lava vs Everything 🌋",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 73,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.5,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "scene": "crater",
+      "ambience": "lavaroar",
+      "amb_gain": 0.55,
+      "music": {
+        "mood": "tense",
+        "gain": 0.9
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.03,
+          "gain": 0.32
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.45,
+          "gain": 0.55
+        },
+        {
+          "name": "sizzle",
+          "at": 0.47,
+          "gain": 0.5
+        },
+        {
+          "name": "flare",
+          "at": 0.48,
+          "gain": 0.25
+        }
+      ],
+      "lines": [
+        "One: a block of ice.",
+        "Gone in one second.",
+        "We dropped four things into lava heated seven times hotter."
+      ],
+      "min_s": 9.0
+    },
+    {
+      "id": "steel",
+      "scene": "crater",
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 9.0,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.18,
+          "gain": 0.34
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.8,
+          "gain": 0.5
+        },
+        {
+          "name": "sizzle",
+          "at": 0.84,
+          "gain": 0.4
+        },
+        {
+          "name": "flare",
+          "at": 1.2,
+          "gain": 0.35
+        }
+      ],
+      "lines": [
+        "Two: solid steel.",
+        "It melted like butter."
+      ],
+      "min_s": 6.0
+    },
+    {
+      "id": "food",
+      "scene": "crater",
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 15.0,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.9,
+          "gain": 0.32
+        },
+        {
+          "name": "flare",
+          "at": 1.55,
+          "gain": 0.62
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.55,
+          "gain": 0.36
+        },
+        {
+          "name": "sizzle",
+          "at": 2.05,
+          "gain": 0.32
+        }
+      ],
+      "lines": [
+        "Three: a whole roast dinner.",
+        "Nothing left but smoke."
+      ],
+      "min_s": 7.0
+    },
+    {
+      "id": "statue",
+      "scene": "crater",
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 22.0,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 0.7,
+          "gain": 0.4
+        },
+        {
+          "name": "whoosh",
+          "at": 2.25,
+          "gain": 0.45
+        },
+        {
+          "name": "lava_splash",
+          "at": 3.0,
+          "gain": 0.85
+        },
+        {
+          "name": "flare",
+          "at": 3.02,
+          "gain": 0.62
+        },
+        {
+          "name": "explosion",
+          "at": 3.05,
+          "gain": 0.32
+        },
+        {
+          "name": "sizzle",
+          "at": 3.4,
+          "gain": 0.44
+        },
+        {
+          "name": "rumble",
+          "at": 3.1,
+          "gain": 0.42
+        }
+      ],
+      "lines": [
+        "Four: something giant.",
+        "A giant golden statue.",
+        "It sank without a trace."
+      ],
+      "min_s": 10.4
+    },
+    {
+      "id": "story",
+      "scene": "crater",
+      "ambience": "lavaroar",
+      "amb_gain": 0.42,
+      "music": {
+        "mood": "dread",
+        "gain": 0.85
+      },
+      "params": {
+        "T0": 32.4,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 1.6,
+          "gain": 0.24
+        }
+      ],
+      "lines": [
+        "Three young men refused to bow to a giant statue.",
+        "They were thrown into a furnace seven times hotter.",
+        "A fourth figure walked with them.",
+        "They came out without even a smell of smoke."
+      ],
+      "min_s": 11.4
+    },
+    {
+      "id": "card",
+      "scene": "card",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.14,
+      "music": {
+        "mood": "wonder",
+        "gain": 0.8
+      },
+      "sfx": [],
+      "lines": [
+        "We all deserve the fire. Jesus walked through it for us, rose again, and everyone who trusts him comes out unharmed.",
+        "Would you bow, or would you walk into the fire?"
+      ],
+      "min_s": 11.8,
+      "params": {
+        "T0": 43.8,
+        "ev": {
+          "ice": 0.45,
+          "steel": 9.8,
+          "food": 16.55,
+          "statue": 25.0
+        }
+      }
+    }
+  ]
+}
