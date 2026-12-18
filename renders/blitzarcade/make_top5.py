@@ -810,6 +810,127 @@ ADS = {
         ],
         beat_sfx=[(1, 'whoosh', 1.2, 0.3), (3, 'chime', 0.5, 0.26), (3, 'fanfare', 1.3, 0.26), (4, 'fanfare', 1.8, 0.3)],
     ),
+    'shift': dict(
+        game='THE VACANCY', style='shift',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'shift'),
+        out=os.path.join(ROOT, 'would-you-survive-this-shift-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='NIGHT SHIFT CHALLENGE', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='key',
+        verse="“Even though I walk through the darkest valley,\nI will fear no evil, for you are with me;\nyour rod and your staff, they comfort me.”",
+        verse_size=38, verse_ls=54, verse_ref='PSALM 23:4',
+        compact="ONE NIGHT  ·  ONE SHIFT  ·  NOT ALONE",
+        r1a="ONE NIGHT. EVERY GUEST. ONE WRONG CALL.", r1b="GOD IS WITH ME IN THE DARKEST VALLEY.", r1c="SOUND FAMILIAR?",
+        gospel=["I do not have to fear the dark.", "God is with me in the darkest valley.", "His rod and staff comfort me.",
+                "Jesus gave his life on the cross", "and rose again, so I never walk alone."],
+        gospel_hl=(0, 2, 3),
+        question="WHAT GETS YOU THROUGH A SCARY NIGHT?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='s01', min_dur=2.8, head="YOU HAVE ONE NIGHT TO SURVIVE.", hl=(2, 3, 5), head_size=76,
+                 card=("THE VACANCY", "10:40 PM · THE NIGHT DESK", "ONE NIGHT TO SURVIVE", RED),
+                 stamp=("ONE NIGHT", RED, 1.15), punch="ONE NIGHT. SURVIVE IT.",
+                 strip=("THE VACANCY · 10:40 PM", "ONE NIGHT"),
+                 clips=[_clip('vacancy', (54, 76), (880, 250, 640), crop2=(872, 240, 540)),
+                        _clip('vacancy', (186, 214), (640, 360, 1180))]),
+            dict(vo='s02', min_dur=3.8, head="EVERY GUEST HAS SOMETHING SUSPICIOUS ABOUT THEM.", hl=(1, 4), head_size=58,
+                 card=("GUEST 01", "MIRA HOLT · ASKS FOR ROOM 2", "SOMETHING IS OFF", INK),
+                 stamp=("SUSPICIOUS.", RED, 1.5), punch="EVERY GUEST. SOMETHING OFF.",
+                 strip=("GUEST 01 / 12", "SUSPICIOUS"),
+                 clips=[_clip('vacancy', (78, 100), (640, 360, 1080)), _clip('vacancy', (100, 118), (700, 350, 1000)),
+                        _clip('vacancy', (1898, 1911), (590, 330, 1080))]),
+            dict(vo='s03', min_dur=4.6, head="YOU HAVE TO FIND OUT WHO'S NORMAL...", hl=(3, 4, 6), head_size=66,
+                 card=("THE CLUES", "THE BOOK · THE GLASS · THE NAME CARD", "WHO'S NORMAL?", TEAL),
+                 stamp=("CHECK.", TEAL, 1.9), punch="FIND OUT WHO'S NORMAL.",
+                 strip=("INSPECTING GUEST 12", "WHO'S NORMAL?"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1900, 1906), (610, 320, 760)),
+                        _clip('vacancy', (1904, 1910), (610, 400, 820)), _clip('vacancy', (1899, 1911), (700, 360, 1100))]),
+            dict(vo='s04', min_dur=4.6, head="AND WHO'S A PROBLEM.", hl=(1, 3), head_size=88,
+                 card=("THE DECISION", "STAY · OR LIFT THE PHONE", "WHO'S A PROBLEM?", INK),
+                 stamp=("PROBLEM.", RED, 2.0), punch="AND WHO'S A PROBLEM.",
+                 strip=("STAY OR CALL", "WHO'S A PROBLEM?"),
+                 clips=[_clip('vacancy', (1912, 1928), (640, 360, 1000)), _clip('vacancy', (1898, 1911), (600, 340, 980)),
+                        _clip('vacancy', (1918, 1930), (660, 360, 900))]),
+            dict(vo='s05', min_dur=4.8, head="BUT ONE MISTAKE COULD END YOUR SHIFT.", hl=(2, 4, 6), head_size=62,
+                 card=("THE HALLWAY", "ONE WRONG CALL · SHIFT OVER", "ONE MISTAKE ENDS IT", RED),
+                 stamp=("END IT.", RED, 2.2), punch="ONE MISTAKE ENDS YOUR SHIFT.",
+                 strip=("THE HALLWAY", "ONE MISTAKE"),
+                 clips=[_clip('vacancy', (186, 214), (640, 360, 1180)), _clip('vacancy', (54, 76), (640, 360, 1100)),
+                        _clip('vacancy', (90, 130), (700, 360, 1000))]),
+            dict(vo='s06', min_dur=4.4, head="THE VACANCY. PLAY NOW.", hl=(0, 1), head_size=80,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT", "PLAY NOW", TEAL),
+                 stamp=("PLAY NOW", TEAL, 1.5), punch="PLAY NOW.",
+                 strip=("THE VACANCY", "PLAY NOW"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1898, 1911), (580, 330, 1080)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'bell', 1.5, 0.18), (3, 'whoosh', 0.12, 0.28),
+                  (4, 'heartbeat', 0.35, 0.38), (4, 'heartbeat', 1.35, 0.34), (4, 'bell', 2.1, 0.2),
+                  (5, 'bell', 1.6, 0.18)],
+    ),
+    'wrongin': dict(
+        game='THE VACANCY', style='wrongin',
+        frames_dir=GAME_FRAMES['vacancy'][0], max_frame=GAME_FRAMES['vacancy'][1],
+        audio_dir=os.path.join(ROOT, 'audio', 'wrongin'),
+        out=os.path.join(ROOT, 'i-let-the-wrong-person-in-ad-short.mp4'),
+        bg=V.make_bg_vac, bg_rev=V.make_bg_reveal,
+        ink=INK, cream=CREAM, accent=YELLOW, hl_dark=(86, 70, 50), footer_bg=(16, 14, 12),
+        footer_link=(190, 170, 140),
+        url='https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/',
+        hdr_sub='STORY · SUSPENSE', hdr_l_bg=(20, 18, 16), hdr_l_fg=CREAM, hdr_r_bg=(244, 234, 210), hdr_r_fg=INK,
+        rev_hdr_bg=(20, 18, 16), rev_hdr_fg=CREAM,
+        strip_paper=(246, 236, 214), strip_hi=RED,
+        doodle='open',
+        verse="“Above all else, guard your heart,\nfor everything you do flows from it.”",
+        verse_size=46, verse_ls=64, verse_ref='PROVERBS 4:23',
+        compact="THE WRONG DOOR  ·  THE HEART  ·  GUARD IT",
+        r1a="I LET THE WRONG PERSON IN. I MISSED THE CLUE.", r1b="GUARD YOUR HEART. EVERYTHING FLOWS FROM IT.", r1c="SOUND FAMILIAR?",
+        gospel=["I let the wrong things in.", "I missed what mattered most.", "God says guard your heart.",
+                "Jesus gave his life on the cross", "and rose again, so my heart can be his."],
+        gospel_hl=(0, 2, 3),
+        question="WHO DID YOU LET IN THAT YOU SHOULDN'T HAVE?",
+        end_name="THE VACANCY", end_name_size=86,
+        end_bg=(16, 14, 12), end_name_col=YELLOW,
+        beats=[
+            dict(vo='n01', min_dur=2.6, head="I LET THE WRONG PERSON IN.", hl=(3, 4, 5), head_size=80,
+                 card=("THE ADMIT", "ONE CLICK · THE DOOR OPENS", "WRONG PERSON", RED),
+                 stamp=("WRONG.", RED, 1.05), punch="I LET THE WRONG PERSON IN.",
+                 strip=("THE VACANCY · NIGHT DESK", "LET IN"),
+                 clips=[_clip('vacancy', (1912, 1928), (640, 360, 1000), crop2=(632, 350, 860)),
+                        _clip('vacancy', (1898, 1911), (600, 340, 980))]),
+            dict(vo='n02', min_dur=3.8, head="AT FIRST, EVERYTHING SEEMED FINE.", hl=(2, 3, 4), head_size=70,
+                 card=("THE GUEST", "THEO BRANT · ROOM 7", "SEEMED FINE", INK),
+                 stamp=("FINE.", TEAL, 1.6), punch="EVERYTHING SEEMED FINE.",
+                 strip=("GUEST 12 / 12", "SEEMED FINE"),
+                 clips=[_clip('vacancy', (1898, 1911), (590, 330, 1080)), _clip('vacancy', (1911, 1934), (640, 360, 900))]),
+            dict(vo='n03', min_dur=4.6, head="THEN I NOTICED SOMETHING I SHOULD'VE SEEN EARLIER.", hl=(2, 3, 6, 7), head_size=52,
+                 card=("THE CLUE", "NO REFLECTION IN THE GLASS", "I MISSED IT", RED),
+                 stamp=("MISSED IT.", RED, 2.2), punch="SOMETHING I SHOULD'VE SEEN.",
+                 strip=("THE GLASS", "MISSED IT"),
+                 clips=[_clip('vacancy', (8, 44), (640, 400, 700)), _clip('vacancy', (1912, 1924), (660, 350, 920)),
+                        _clip('vacancy', (90, 130), (700, 360, 1000))]),
+            dict(vo='n04', min_dur=4.6, head="AND SUDDENLY, THIS WASN'T JUST A MOTEL ANYMORE.", hl=(1, 4, 6, 7), head_size=54,
+                 card=("THE HORROR", "THE NIGHT DESK · 6:20 AM", "NOT JUST A MOTEL", RED),
+                 stamp=("NOT A MOTEL.", RED, 2.0), punch="NOT JUST A MOTEL ANYMORE.",
+                 strip=("THE VACANCY · 6:20 AM", "NOT JUST A MOTEL"),
+                 clips=[_clip('vacancy', (1898, 1911), (580, 330, 1080)), _clip('vacancy', (1912, 1928), (640, 360, 1000)),
+                        _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+            dict(vo='n05', min_dur=4.4, head="THE VACANCY. DON'T MAKE MY MISTAKE.", hl=(0, 1, 4, 5), head_size=66,
+                 card=("THE VACANCY", "TWELVE GUESTS · ONE NIGHT", "DON'T MAKE MY MISTAKE", TEAL),
+                 stamp=("DON'T.", TEAL, 1.5), punch="DON'T MAKE MY MISTAKE.",
+                 strip=("THE VACANCY", "DON'T MAKE MY MISTAKE"),
+                 clips=[_clip('vacancy', (60, 84), (640, 360, 1180)), _clip('vacancy', (1944, 1957), (640, 360, 880))]),
+        ],
+        beat_sfx=[(0, 'heartbeat', 0.3, 0.3), (1, 'bell', 1.5, 0.18), (2, 'heartbeat', 0.4, 0.34),
+                  (3, 'whoosh', 0.15, 0.3), (3, 'heartbeat', 0.55, 0.4), (4, 'bell', 1.6, 0.18)],
+    ),
 }
 
 STATE = {}
@@ -1045,6 +1166,42 @@ def doodle_checklist(w=320, h=330):
     return layer
 
 
+def doodle_key(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # motel key ring and tag
+    d.ellipse([40, 46, 116, 122], outline=CREAM, width=12)
+    d.ellipse([40, 46, 116, 122], outline=(120, 100, 80), width=4)
+    d.line([(116, 84), (176, 84)], fill=CREAM, width=12)
+    d.rounded_rectangle([170, 40, 292, 128], radius=12, fill=(246, 236, 214, 245), outline=CREAM, width=8)
+    d.text((231, 84), "ROOM 7", font=font('marker', 34), fill=INK, anchor='mm')
+    # key blade
+    d.line([(84, 122), (84, 250)], fill=YELLOW, width=18)
+    d.line([(84, 122), (84, 250)], fill=CREAM, width=5)
+    d.rectangle([84, 200, 136, 220], fill=YELLOW + (255,), outline=CREAM + (255,), width=5)
+    d.rectangle([84, 232, 126, 250], fill=YELLOW + (255,), outline=CREAM + (255,), width=5)
+    d.text((160, 286), "ONE NIGHT", font=font('marker', 40), fill=YELLOW, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
+def doodle_open(w=320, h=330):
+    layer = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # door frame and a door standing open on a dark room
+    d.rectangle([74, 34, 246, 286], fill=(14, 12, 16, 245), outline=CREAM, width=10)
+    # dark figure in the doorway
+    d.ellipse([138, 92, 182, 136], fill=(60, 52, 48, 255), outline=(120, 100, 80), width=4)
+    d.rounded_rectangle([120, 138, 200, 286], radius=18, fill=(60, 52, 48, 255), outline=(120, 100, 80), width=4)
+    d.ellipse([148, 108, 158, 118], fill=RED + (255,))
+    d.ellipse([164, 108, 174, 118], fill=RED + (255,))
+    # open door leaf swung to the left
+    d.polygon([(74, 34), (30, 62), (30, 258), (74, 286)], fill=(150, 96, 52, 255), outline=CREAM + (255,))
+    d.line([(74, 34), (30, 62), (30, 258), (74, 286)], fill=CREAM, width=8)
+    d.ellipse([44, 156, 58, 170], fill=YELLOW + (255,))
+    d.text((160, 312), "LET IN?", font=font('marker', 40), fill=RED, anchor='mm', stroke_width=4, stroke_fill=INK)
+    return layer
+
+
 def build_assets(S):
     cfg, BEATS = S['cfg'], S['BEATS']
     A = {}
@@ -1132,6 +1289,10 @@ def build_assets(S):
         A['doodle'] = doodle_worst()
     elif cfg['doodle'] == 'think':
         A['doodle'] = doodle_think()
+    elif cfg['doodle'] == 'key':
+        A['doodle'] = doodle_key()
+    elif cfg['doodle'] == 'open':
+        A['doodle'] = doodle_open()
     else:
         A['doodle'] = C.doodle_door(240, 310)
 
@@ -1256,7 +1417,7 @@ def compose_gameplay(S, A, t):
             rfn(canvas, t)
     elif cfg['style'] in ('clock', 'guest', 'store'):
         C.draw_rain(canvas, t)
-    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge', 'worst'):
+    elif cfg['style'] in ('inspect', 'fired', 'mirror', 'judge', 'worst', 'shift', 'wrongin'):
         V.draw_rain(canvas, t)
     lt = t - b['t0']
     shake_x = shake_y = 0
@@ -1277,7 +1438,7 @@ def compose_gameplay(S, A, t):
         ang = -0.7 if cfg['style'] == 'brain' else 0.7
         panel = make_panel(src, crop, 1000, 562, angle=ang, seed=13, paper=(238, 226, 200), grade=grade)
         blit(canvas, panel, 540 - panel.width / 2 + shake_x, 632 - panel.height / 2 + shake_y)
-    if cfg['style'] in ('clock', 'worst'):
+    if cfg['style'] in ('clock', 'worst', 'shift', 'wrongin'):
         C.flicker_tube(canvas, t)
     blit(canvas, A['header'], 0, 0)
 
@@ -1459,7 +1620,7 @@ def build_audio(S, A):
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.45), (2.0, 0, 0.9), (3.5, 5, 0.45)]
             hi_lo, hi_hi, drone = 650, 5400, (49.0, 73.4, 98.0)
         else:
-            bpm = 100.0 if style == 'fired' else (96.0 if style == 'inspect' else (104.0 if style == 'worst' else (90.0 if style == 'judge' else (84.0 if style == 'mirror' else 76.0))))
+            bpm = 100.0 if style in ('fired', 'shift') else (96.0 if style == 'inspect' else (104.0 if style == 'worst' else (90.0 if style == 'judge' else (84.0 if style in ('mirror', 'wrongin') else 76.0))))
             prog, high = [(45, [57, 60, 64, 67]), (41, [53, 57, 60, 64]), (38, [50, 53, 57, 60]), (40, [52, 56, 59, 62])], [76, 72, 74, 71]
             bass_pat = [(0.0, 0, 1.1), (1.5, 7, 0.5), (2.0, 0, 0.9), (3.5, -2, 0.4)]
             hi_lo, hi_hi, drone = 700, 5200, (55.0, 82.4, 110.0)

@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–17
+# Blitz Arcade — Ad Shorts 01–19
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All seventeen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All nineteen are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -98,6 +98,20 @@ All seventeen are entertainment first, ad second: a real winning run from the li
 | Length | 35.60 s (1068 frames) | 37.70 s (1131 frames) |
 | File size | 30.87 MB | 32.68 MB |
 | Verse | 1 Timothy 1:15 | Romans 12:2 |
+
+### Shorts 18–19 — next two scripts from the same pack
+
+| | Short 18 | Short 19 |
+| --- | --- | --- |
+| Game | **THE VACANCY** | **THE VACANCY** |
+| Script | Ad 06 “Would You Survive This Shift?” (25 s) | Ad 07 “I Let the Wrong Person In” (20 s) |
+| Title | **Would You Survive This Shift?** | **I Let the Wrong Person In** |
+| Final MP4 | `renders/blitzarcade/would-you-survive-this-shift-ad-short.mp4` | `renders/blitzarcade/i-let-the-wrong-person-in-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/would-you-survive-this-shift-thumbnail.png` | `renders/blitzarcade/i-let-the-wrong-person-in-thumbnail.png` |
+| Title + description | `renders/blitzarcade/would-you-survive-this-shift-description.md` | `renders/blitzarcade/i-let-the-wrong-person-in-description.md` |
+| Length | 40.33 s (1210 frames) | 33.77 s (1013 frames) |
+| File size | 34.95 MB | 29.38 MB |
+| Verse | Psalm 23:4 | Proverbs 4:23 |
 
 ---
 
@@ -424,6 +438,44 @@ All seventeen are entertainment first, ad second: a real winning run from the li
 
 ---
 
+## Short 18 — THE VACANCY: "Would You Survive This Shift?" (Ad 06)
+
+**Hook (first second):** "You have one night to survive." The motel lobby, the night window and the 10:40 PM clock.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–2.8 s) the lobby and night window: "You have one night to survive." Beat 2 (2.8–6.6 s) Mira Holt at the desk and Guest 12 Theo Brant at the desk: "Every guest has something suspicious about them." Beat 3 (6.6–11.2 s) the register book, the close-up clues, the name card: "You have to find out who's normal..." Beat 4 (11.2–15.8 s) the phone decision at the desk: "And who's a problem." Beat 5 (15.8–20.6 s) the empty lobby and night window, heartbeat and sting: "But one mistake could end your shift." Beat 6 (20.6–25.0 s) the title: the lobby, Theo and the game's ending card "The night passes.": "The Vacancy. Play now."
+
+**Hidden beat (planted, not explained):** "You have one night to survive", "Every guest has something suspicious about them", "who's normal... and who's a problem", "one mistake could end your shift", "The Vacancy. Play now." The reveal says it: "One night. Every guest. One wrong call. I walk through the dark valley and I am not alone. God is with me."
+
+**Reveal (25.00–40.32 s):**
+- **One night. Every guest. One wrong call. I walk through the dark valley and I am not alone. God is with me.**
+- Verse: **Psalm 23:4** — *"Even though I walk through the darkest valley, I will fear no evil, for you are with me; your rod and your staff, they comfort me."*
+- Gospel: "I do not have to fear the dark. God is with me in the darkest valley. His rod and staff comfort me. Jesus gave his life on the cross and rose again, so I never walk alone."
+- Question: **"What gets you through a scary night?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** six VO lines from Ad 06 as written (`audio/vo_shift.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09, 11, 12, 14 and 16), story 25.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no exterior shot, so the "dark hallway" beat uses the game's own empty lobby and night window.
+
+---
+
+## Short 19 — THE VACANCY: "I Let the Wrong Person In" (Ad 07)
+
+**Hook (first second):** "I let the wrong person in." The decision at the night desk.
+
+**Story (real gameplay, from the 12/12 winning night, live page):** Beat 1 (0–2.6 s) the decision at the night desk: "I let the wrong person in." Beat 2 (2.6–6.4 s) Theo Brant at the desk and walking away: "At first, everything seemed fine." Beat 3 (6.4–11.0 s) the register book, the lobby glass and the empty lobby: "Then I noticed something I should've seen earlier." Beat 4 (11.0–15.6 s) Theo at the desk, the phone and the ending card: "And suddenly, this wasn't just a motel anymore." Beat 5 (15.6–20.0 s) the title: the lobby and the ending card: "The Vacancy. Don't make my mistake."
+
+**Hidden beat (planted, not explained):** "I let the wrong person in", "everything seemed fine", "something I should've seen earlier", "this wasn't just a motel anymore", "Don't make my mistake." The reveal says it: "I let the wrong person in. I missed the clue. I need to guard my heart. God says everything I do flows from it."
+
+**Reveal (20.00–33.78 s):**
+- **I let the wrong person in. I missed the clue. I need to guard my heart. God says everything I do flows from it.**
+- Verse: **Proverbs 4:23** — *"Above all else, guard your heart, for everything you do flows from it."*
+- Gospel: "I let the wrong things in. I missed what mattered most. God says guard your heart. Jesus gave his life on the cross and rose again, so my heart can be his."
+- Question: **"Who did you let in that you shouldn't have?"**
+- End card (on screen for the whole reveal): **THE VACANCY · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/**
+
+**Script + capture:** five VO lines from Ad 07 as written (`audio/vo_wrongin.json`, voice `en-US-AndrewNeural`, same as Shorts 02, 04, 05, 07, 08, 09, 11, 12, 14, 16 and 18), story 20.0 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-vacancy/frames` (no new capture; 1280x720 source). The capture has no exterior shot, so the "empty corridor" beat uses the game's own empty lobby and night window.
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -503,7 +555,46 @@ All seventeen are entertainment first, ad second: a real winning run from the li
 | Unique frames per 30-frame scene block | 35 full blocks, min 30, max 30; last partial 18 / 18 | 37 full blocks, min 30, max 30; last partial 21 / 21 |
 | Audio level (`volumedetect`) | mean -15.2 dB, max -0.5 dB | mean -16.5 dB, max -0.6 dB |
 
+| Check | Short 18 SURVIVE THE SHIFT | Short 19 WRONG PERSON |
+| --- | --- | --- |
+| Container | 40.33 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 33.77 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 192 kb/s | AAC LC, 48 kHz stereo, 192 kb/s |
+| File size | 34.95 MB (under 50 MB) | 29.38 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1210 / 1210 | 1013 / 1013 |
+| Unique frames per 30-frame scene block | 40 full blocks, min 30, max 30; last partial 10 / 10 | 33 full blocks, min 30, max 30; last partial 23 / 23 |
+| Audio level (`volumedetect`) | mean -15.9 dB, max -0.7 dB | mean -15.3 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
+
+---
+
+## Used verses (do not reuse)
+
+Every verse used in the series so far, one per Short. Shorts 18–19 add **Psalm 23:4** and **Proverbs 4:23**; neither was used before.
+
+| # | Verse | Short |
+| --- | --- | --- |
+| 01 | John 6:12 | SCRAP KING |
+| 02 | Luke 10:20 | THE VACANCY |
+| 03 | 2 Corinthians 5:7 | WRONG DIMENSION |
+| 04 | Revelation 3:20 | THE LAST CUSTOMER |
+| 05 | 2 Peter 3:8 | THE LAST CUSTOMER |
+| 06 | Isaiah 55:8-9 | WRONG DIMENSION |
+| 07 | 1 Samuel 16:7 | THE VACANCY |
+| 08 | James 1:5 | THE VACANCY |
+| 09 | Luke 16:10 | THE LAST CUSTOMER |
+| 10 | 2 Corinthians 5:17 | BLITZ STUDIOS |
+| 11 | Titus 3:5 | THE VACANCY |
+| 12 | Proverbs 14:12 | THE VACANCY |
+| 13 | John 10:9 | WRONG DIMENSION |
+| 14 | Matthew 7:1-2 | THE VACANCY |
+| 15 | Mark 10:31 | WRONG DIMENSION |
+| 16 | 1 Timothy 1:15 | THE VACANCY |
+| 17 | Romans 12:2 | WRONG DIMENSION |
+| 18 | Psalm 23:4 | THE VACANCY |
+| 19 | Proverbs 4:23 | THE VACANCY |
 
 ---
 
@@ -539,6 +630,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_ceiling.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_worst.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_think.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_shift.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_wrongin.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -557,6 +650,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py judge render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py ceiling render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py worst render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py think render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py shift render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py wrongin render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -575,6 +670,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 18–19 follow the same pattern**: the 25 s Ad 06 and 20 s Ad 07 scripts keep their VO lines as written and beat timings near the script (story 25.0 s and 20.0 s), then the standing reveal card runs ~14–15 s. No new live capture was made; both reuse THE VACANCY capture (the game's own lobby, night window and ending card stand in for the "dark hallway" and "empty corridor", because the capture is the lobby). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`). The verses Psalm 23:4 and Proverbs 4:23 are new to the series (none of the seventeen earlier verses is reused); the full used list is above.
 - **Shorts 16–17 follow the same pattern**: the 20 s Ad 05 and Ad 14 scripts keep their VO lines as written and beat timings near the script (story 19.8 s and 20.2 s), then the standing reveal card runs ~16–18 s. No new live capture was made; Short 16 reuses THE VACANCY capture (the game's own night window and sign stand in for "dark motel exterior", because the capture is the lobby) and Short 17 reuses the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/` and `.../games/wrong-dimension/`). The verses 1 Timothy 1:15 and Romans 12:2 are new to the series (none of the fifteen earlier verses is reused).
 - **Shorts 14–15 follow the same pattern**: the 20 s Ad 04 and Ad 13 scripts keep their VO lines as written and beat timings near the script (story 19.6 s and 20.0 s), then the standing reveal card runs ~17–20 s. No new live capture was made; Short 14 reuses THE VACANCY capture and Short 15 reuses the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/` and `.../games/wrong-dimension/`). The verses Matthew 7:1-2 and Mark 10:31 are new to the series (none of the thirteen earlier verses is reused).
 - **Shorts 12–13 follow the same pattern**: the 15 s Ad 03 and Ad 12 scripts keep their VO lines as written and beat timings near the script (story 15.0 s and 14.8 s), then the standing reveal card runs ~16–19 s. No new live capture was made; Short 12 reuses THE VACANCY capture (the lobby glass stands in for the "mirror", because the game is played at the reception desk) and Short 13 reuses the WRONG DIMENSION capture. Short 12's revelation is one beat of a 15 s hook, extended by the reveal card; its end card and footer show `https://arcade-vault-rzi4mf.freebuff.site/games/the-vacancy/`, and Short 13's show `https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`. The verses Proverbs 14:12 and John 10:9 are new to the series (none of the eleven earlier verses is reused).

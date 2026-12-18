@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "wrongin",
+ "lines": [
+  { "id": "n01", "text": "I let the wrong person in.", "rate": "+2%" },
+  { "id": "n02", "text": "At first, everything seemed fine.", "rate": "+4%" },
+  { "id": "n03", "text": "Then I noticed something I should've seen earlier.", "rate": "+4%" },
+  { "id": "n04", "text": "And suddenly, this wasn't just a motel anymore.", "rate": "+2%" },
+  { "id": "n05", "text": "The Vacancy. Don't make my mistake.", "rate": "+4%" },
+  { "id": "r1", "text": "I let the wrong person in. I missed the clue. I need to guard my heart. God says everything I do flows from it.", "rate": "+14%" },
+  { "id": "r2", "text": "I cannot guard my heart alone. Jesus gave his life on the cross and rose again, so my heart can belong to him.", "rate": "+26%" },
+  { "id": "r3", "text": "Who did you let in that you shouldn't have?", "rate": "+8%" }
+ ]
+}

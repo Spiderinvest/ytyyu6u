@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "outdir": "shift",
+ "lines": [
+  { "id": "s01", "text": "You have one night to survive.", "rate": "+2%" },
+  { "id": "s02", "text": "Every guest has something suspicious about them.", "rate": "+6%" },
+  { "id": "s03", "text": "You have to find out who's normal...", "rate": "+4%" },
+  { "id": "s04", "text": "And who's a problem.", "rate": "+2%" },
+  { "id": "s05", "text": "But one mistake could end your shift.", "rate": "+2%" },
+  { "id": "s06", "text": "The Vacancy. Play now.", "rate": "+6%" },
+  { "id": "r1", "text": "One night. Every guest. One wrong call. I walk through the dark valley and I am not alone. God is with me.", "rate": "+14%" },
+  { "id": "r2", "text": "I do not have to be afraid of the dark. Jesus walked through death for me. He gave his life on the cross and rose again, so I never walk alone.", "rate": "+26%" },
+  { "id": "r3", "text": "What gets you through a scary night?", "rate": "+8%" }
+ ]
+}

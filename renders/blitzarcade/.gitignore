@@ -16,3 +16,4 @@ checks-out/
 render_*.log
 *_render.log
 __pycache__/
+preview/
