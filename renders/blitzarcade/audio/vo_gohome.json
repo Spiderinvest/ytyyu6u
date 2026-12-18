@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "gohome",
+ "lines": [
+  { "id": "g01", "text": "I should have gone home.", "rate": "+2%" },
+  { "id": "g02", "text": "It was late. The store was empty.", "rate": "+6%" },
+  { "id": "g03", "text": "Then someone came in.", "rate": "+4%" },
+  { "id": "g04", "text": "They knew something about me.", "rate": "+2%" },
+  { "id": "g05", "text": "And I realized I wasn't alone.", "rate": "+4%" },
+  { "id": "g06", "text": "The Last Customer.", "rate": "+2%" },
+  { "id": "r1", "text": "I should have gone home. It was late. The store was empty. Then someone came in, and they knew something about me. I realized I was not alone. God says, you have searched me and you know me.", "rate": "+10%" },
+  { "id": "r2", "text": "I thought nobody saw me. God sees everything. He knows when I sit and when I rise. Jesus gave his life on the cross and rose again, so I am never alone.", "rate": "+22%" },
+  { "id": "r3", "text": "Who really knows you?", "rate": "+8%" }
+ ]
+}

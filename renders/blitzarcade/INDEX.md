@@ -1,8 +1,8 @@
-# Blitz Arcade — Ad Shorts 01–27
+# Blitz Arcade — Ad Shorts 01–29
 
 Organic ad Shorts for ACEwb's channel **Blitz Arcade** (@BlitzArcadeAds, UC9lC_UMFQ0UGkW1BvYwF_cg), for the live games at **Arcade Vault**: https://arcade-vault-rzi4mf.freebuff.site/
 
-All twenty-seven are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
+All twenty-nine are entertainment first, ad second: a real winning run from the live game, jokes and fast cuts, the game and Arcade Vault at the end, and ACEwb's hidden Bible beat that only lands on the reveal card in the last ~10–18 seconds.
 
 | | Short 01 | Short 02 | Short 03 | Short 04 |
 | --- | --- | --- | --- | --- |
@@ -168,6 +168,20 @@ All twenty-seven are entertainment first, ad second: a real winning run from the
 | Length | 45.40 s (1362 frames) | 53.70 s (1611 frames) |
 | File size | 39.41 MB | 46.39 MB |
 | Verse | 2 Kings 6:17 | 1 Corinthians 13:12 |
+
+### Shorts 28–29 — next two scripts from the same pack (THE LAST CUSTOMER)
+
+| | Short 28 | Short 29 |
+| --- | --- | --- |
+| Game | **THE LAST CUSTOMER** | **THE LAST CUSTOMER** |
+| Script | Ad 22 “I Should Have Gone Home” (25 s) | Ad 23 “Every Customer Is Different” (20 s) |
+| Title | **I Should Have Gone Home** | **Every Customer Is Different** |
+| Final MP4 | `renders/blitzarcade/i-should-have-gone-home-ad-short.mp4` | `renders/blitzarcade/every-customer-is-different-ad-short.mp4` |
+| Thumbnail (1280x720) | `renders/blitzarcade/i-should-have-gone-home-thumbnail.png` | `renders/blitzarcade/every-customer-is-different-thumbnail.png` |
+| Title + description | `renders/blitzarcade/i-should-have-gone-home-description.md` | `renders/blitzarcade/every-customer-is-different-description.md` |
+| Length | 45.73 s (1372 frames) | 40.63 s (1219 frames) |
+| File size | 39.69 MB | 35.24 MB |
+| Verse | Psalm 139:1-2 | Proverbs 20:5 |
 
 ---
 
@@ -684,6 +698,44 @@ All twenty-seven are entertainment first, ad second: a real winning run from the
 
 ---
 
+## Short 28 — THE LAST CUSTOMER: "I Should Have Gone Home" (Ad 22)
+
+**Hook (first second):** "I should have gone home." The empty Last Mart store at night.
+
+**Story (real gameplay, from the live capture, 1280x720):** Beat 1 (0–2.9 s) the empty store: "I should have gone home." Beat 2 (2.9–6.8 s) the store, the clock and the counter: "It was late. The store was empty." Beat 3 (6.8–11.7 s) the door and a customer at the counter, with the bell: "Then someone came in." Beat 4 (11.7–16.6 s) the customer at the counter, with low heartbeat hits: "They knew something about me." Beat 5 (16.6–21.5 s) June at the glass and the store: "And I realized I wasn't alone." Beat 6 (21.5–25.1 s) the title: the door ending card: "The Last Customer."
+
+**Hidden beat (planted, not explained):** "I should have gone home", "It was late. The store was empty", "Then someone came in", "They knew something about me", "And I realized I wasn't alone", "The Last Customer." The reveal says it: "I should have gone home. It was late. The store was empty. Then someone came in, and they knew something about me. I realized I was not alone. God says, you have searched me and you know me."
+
+**Reveal (25.10–45.73 s):**
+- **I should have gone home. It was late. The store was empty. Then someone came in, and they knew something about me. I realized I was not alone. God says, you have searched me and you know me.**
+- Verse: **Psalm 139:1-2** — *"You have searched me, Lord, and you know me. You know when I sit and when I rise; you perceive my thoughts from afar."*
+- Gospel: "I thought nobody saw me. God knows when I sit and when I rise. He perceives my thoughts from afar. Jesus gave his life on the cross and rose again, so I am never alone."
+- Question: **"Who really knows you?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/**
+
+**Script + capture:** six VO lines from Ad 22 as written (`audio/vo_gohome.json`, voice `en-US-AndrewNeural`, same as Shorts 04, 05 and 09, the other THE LAST CUSTOMER ads), story 25.1 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
+## Short 29 — THE LAST CUSTOMER: "Every Customer Is Different" (Ad 23)
+
+**Hook (first second):** "Every customer has a story." The Last Mart title card and the store.
+
+**Story (real gameplay, from the live capture, 1280x720):** Beat 1 (0–2.2 s) the store opening card: "Every customer has a story." Beat 2 (2.2–6.1 s) a customer at the counter: "Some just want something to drink." Beat 3 (6.1–10.0 s) the second customer at the counter: "Some want to talk." Beat 4 (10.0–14.9 s) June at the glass and the rain on the window, with a heartbeat: "And some know things they shouldn't." Beat 5 (14.9–19.3 s) the title: the store and the door ending card: "The Last Customer. Every choice matters."
+
+**Hidden beat (planted, not explained):** "Every customer has a story", "Some just want something to drink", "Some want to talk", "And some know things they shouldn't", "The Last Customer. Every choice matters." The reveal says it: "Every customer has a story. Some just want a drink. Some want to talk. And some know things they should not. God says, the purposes of a heart are deep waters. One who has insight draws them out."
+
+**Reveal (19.30–40.63 s):**
+- **Every customer has a story. Some just want a drink. Some want to talk. And some know things they should not. God says, the purposes of a heart are deep waters. One who has insight draws them out.**
+- Verse: **Proverbs 20:5** — *"The purposes of a person's heart are deep waters, but one who has insight draws them out."*
+- Gospel: "I judge people too fast. God sees deep water in every heart. One who has insight draws it out. Jesus gave his life on the cross and rose again, so I can see people like he does."
+- Question: **"Whose story did you judge too fast?"**
+- End card (on screen for the whole reveal): **THE LAST CUSTOMER · Play free at Arcade Vault · https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/**
+
+**Script + capture:** five VO lines from Ad 23 as written (`audio/vo_everycustomer.json`, voice `en-US-AndrewNeural`, same as Shorts 04, 05, 09 and 28), story 19.3 s, then the reveal card. Gameplay clips reuse the real capture frames in `capture-customer/frames` (no new capture; 1280x720 source).
+
+---
+
 ## Video checks (ffmpeg on the final MP4s, `checks.sh`)
 
 | Check | SCRAP KING | THE VACANCY | WRONG DIMENSION | THE LAST CUSTOMER |
@@ -818,13 +870,24 @@ All twenty-seven are entertainment first, ad second: a real winning run from the
 | Unique frames per 30-frame scene block | 45 full blocks, min 30, max 30; last partial 12 / 12 | 53 full blocks, min 30, max 30; last partial 21 / 21 |
 | Audio level (`volumedetect`) | mean -15.9 dB, max -0.6 dB | mean -15.4 dB, max -0.7 dB |
 
+| Check | Short 28 GONE HOME | Short 29 EVERY CUSTOMER |
+| --- | --- | --- |
+| Container | 45.73 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s | 40.63 s, H.264 High yuv420p, 1080x1920, 30 fps, ~7.1 Mb/s |
+| Audio | AAC LC, 48 kHz stereo, 191 kb/s | AAC LC, 48 kHz stereo, 191 kb/s |
+| File size | 39.69 MB (under 50 MB) | 35.24 MB (under 50 MB) |
+| Black frames (`blackdetect=d=0.01:pix_th=0.10`) | 0 | 0 |
+| Freeze (`freezedetect=n=0.003:d=0.1`) | 0 events | 0 events |
+| Unique frames (`framemd5`) | 1372 / 1372 | 1219 / 1219 |
+| Unique frames per 30-frame scene block | 45 full blocks, min 30, max 30; last partial 22 / 22 | 40 full blocks, min 30, max 30; last partial 19 / 19 |
+| Audio level (`volumedetect`) | mean -15.8 dB, max -0.6 dB | mean -16.7 dB, max -0.6 dB |
+
 Full log: `checks-out/checks.log` (not committed; regenerate with `bash renders/blitzarcade/checks.sh`).
 
 ---
 
 ## Used verses (do not reuse)
 
-Every verse used in the series so far, one per Short. Shorts 26–27 add **2 Kings 6:17** and **1 Corinthians 13:12**; neither was used before.
+Every verse used in the series so far, one per Short. Shorts 28–29 add **Psalm 139:1-2** and **Proverbs 20:5**; neither was used before.
 
 | # | Verse | Short |
 | --- | --- | --- |
@@ -855,6 +918,8 @@ Every verse used in the series so far, one per Short. Shorts 26–27 add **2 Kin
 | 25 | 2 Corinthians 4:18 | WRONG DIMENSION |
 | 26 | 2 Kings 6:17 | WRONG DIMENSION |
 | 27 | 1 Corinthians 13:12 | WRONG DIMENSION |
+| 28 | Psalm 139:1-2 | THE LAST CUSTOMER |
+| 29 | Proverbs 20:5 | THE LAST CUSTOMER |
 
 ---
 
@@ -900,6 +965,8 @@ PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_satisfy.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_reality.json
 PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_trailer3.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_gohome.json
+PYTHONPATH=/tmp/tts-deps python3 renders/blitzarcade/tts.py renders/blitzarcade/audio/vo_everycustomer.json
 # picture + sound + encode
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_scrap.py render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_vacancy.py render
@@ -928,6 +995,8 @@ PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py logic render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py satisfy render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py reality render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py trailer3 render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py gohome render
+PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_top5.py everycustomer render
 PYTHONPATH="$R/.pydeps" python3 renders/blitzarcade/make_thumbs.py
 bash renders/blitzarcade/checks.sh
 ```
@@ -946,6 +1015,7 @@ bash renders/blitzarcade/checks.sh
 - **Thumbnails** are 1280x720 PNGs with the game name, hook and "Play free at Arcade Vault"; no Bible words appear before the reveal in any video's story part, title, thumbnail or description.
 - **Shorts 05–07 are 20-second scripts extended to ~32 s** by the standing reveal card: the five scripted VO lines run 18.2 s, then the reveal (verse, gospel line, comment question, end card) runs ~13.7–14.4 s. VO words are the script's words; no line was trimmed. The reveal uses the game's own captured frames again (no new live capture was made for 05–07). The verses 2 Peter 3:8, Isaiah 55:8-9 and 1 Samuel 16:7 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20 is reused).
 - **Shorts 08–09 follow the same pattern**: the 15 s Ad 08 and 25 s Ad 29 scripts keep their VO lines as written and timings close to the script (story 15.6 s and 24.3 s), then the standing reveal card runs ~14–18 s. No new live capture was made; both reuse the existing THE VACANCY and THE LAST CUSTOMER captures. The verses James 1:5 and Luke 16:10 are new to the series (none of John 6:12, Luke 10:20, 2 Corinthians 5:7, Revelation 3:20, 2 Peter 3:8, Isaiah 55:8-9, 1 Samuel 16:7 is reused).
+- **Shorts 28–29 follow the same pattern**: the 25 s Ad 22 and 20 s Ad 23 scripts keep their VO lines as written and beat timings near the script (story 25.1 s and 19.3 s), then the standing reveal card runs ~20 s. The pair returns to THE LAST CUSTOMER and reuses its existing capture (no new live capture). The voice is en-US-AndrewNeural, the same as Shorts 04, 05 and 09. Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/last-customer/`). The verses Psalm 139:1-2 and Proverbs 20:5 are new to the series (none of the twenty-seven earlier verses is reused); the full used list is above. Short 28 adds heartbeat hits on the strange-interaction and door beats; the music bed is the 80 BPM store-family bed.
 - **Shorts 26–27 follow the same pattern**: the 25 s Ad 19 and 30 s Ad 20 scripts keep their VO lines as written and beat timings near the script (story 24.4 s and 29.8 s), then the standing reveal card runs ~20 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 2 Kings 6:17 and 1 Corinthians 13:12 are new to the series (none of the twenty-five earlier verses is reused); the full used list is above. Short 27 uses the 80 BPM trailer music bed with the cinematic rise and fanfare hits; its 53.70 s length keeps the file at 46.39 MB, under the 50 MB limit.
 - **Shorts 24–25 follow the same pattern**: the 20 s Ad 17 and 15 s Ad 18 scripts keep their VO lines as written and beat timings near the script (story 19.4 s and 15.6 s), then the standing reveal card runs ~19 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses 1 Corinthians 1:27 and 2 Corinthians 4:18 are new to the series (none of the twenty-three earlier verses is reused); the full used list is above. Short 24 adds a warp sweep on the "Except... it actually does" beat.
 - **Shorts 22–23 follow the same pattern**: the 20 s Ad 15 and 15 s Ad 16 scripts keep their VO lines as written and beat timings near the script (story 20.6 s and 16.6 s), then the standing reveal card runs ~16–18 s. No new live capture was made; both reuse the WRONG DIMENSION capture (its live `lookOk()` quirk still applies to that existing capture). Both end cards and footers show the game link (`https://arcade-vault-rzi4mf.freebuff.site/games/wrong-dimension/`). The verses Matthew 7:7 and Proverbs 3:5-6 are new to the series (none of the twenty-one earlier verses is reused); the full used list is above.

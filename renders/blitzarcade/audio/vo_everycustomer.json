@@ -1,0 +1,16 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+14%",
+ "pitch": "-2Hz",
+ "outdir": "everycustomer",
+ "lines": [
+  { "id": "h01", "text": "Every customer has a story.", "rate": "+8%" },
+  { "id": "h02", "text": "Some just want something to drink.", "rate": "+10%" },
+  { "id": "h03", "text": "Some want to talk.", "rate": "+10%" },
+  { "id": "h04", "text": "And some know things they shouldn't.", "rate": "+6%" },
+  { "id": "h05", "text": "The Last Customer. Every choice matters.", "rate": "+6%" },
+  { "id": "r1", "text": "Every customer has a story. Some just want a drink. Some want to talk. And some know things they should not. God says, the purposes of a heart are deep waters. One who has insight draws them out.", "rate": "+10%" },
+  { "id": "r2", "text": "I judge people too fast. God sees the deep water in every heart. Jesus gave his life on the cross and rose again, so I can look at people the way he does.", "rate": "+22%" },
+  { "id": "r3", "text": "Whose story did you judge too fast?", "rate": "+8%" }
+ ]
+}
