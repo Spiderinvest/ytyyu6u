@@ -1,0 +1,175 @@
+{
+ "slug": "king-grass",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1523,
+ "seconds": 50.77,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 165,
+   "params": {}
+  },
+  {
+   "id": "boast",
+   "scene": "boast",
+   "from": 165,
+   "to": 355,
+   "params": {}
+  },
+  {
+   "id": "voice",
+   "scene": "voice",
+   "from": 355,
+   "to": 498,
+   "params": {}
+  },
+  {
+   "id": "fall",
+   "scene": "fall",
+   "from": 498,
+   "to": 673,
+   "params": {}
+  },
+  {
+   "id": "years",
+   "scene": "years",
+   "from": 673,
+   "to": 891,
+   "params": {}
+  },
+  {
+   "id": "look",
+   "scene": "look",
+   "from": 891,
+   "to": 1053,
+   "params": {}
+  },
+  {
+   "id": "restore",
+   "scene": "restore",
+   "from": 1053,
+   "to": 1226,
+   "params": {}
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "from": 1226,
+   "to": 1331,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1331,
+   "to": 1523,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 97,
+   "text": "The most powerful king alive spent seven years",
+   "kind": "phrase"
+  },
+  {
+   "from": 97,
+   "to": 160,
+   "text": "eating grass like an animal.",
+   "kind": "phrase"
+  },
+  {
+   "from": 170,
+   "to": 260,
+   "text": "He stood on his palace roof and looked over his city.",
+   "kind": "phrase"
+  },
+  {
+   "from": 260,
+   "to": 351,
+   "text": "He said: I built all of this. By my own power.",
+   "kind": "phrase"
+  },
+  {
+   "from": 360,
+   "to": 429,
+   "text": "A voice came from somewhere above.",
+   "kind": "phrase"
+  },
+  {
+   "from": 429,
+   "to": 493,
+   "text": "It said: you will lose your mind.",
+   "kind": "phrase"
+  },
+  {
+   "from": 503,
+   "to": 601,
+   "text": "That same hour, the king was driven away from people.",
+   "kind": "phrase"
+  },
+  {
+   "from": 601,
+   "to": 668,
+   "text": "He lived with the wild animals.",
+   "kind": "phrase"
+  },
+  {
+   "from": 678,
+   "to": 726,
+   "text": "Seven years passed.",
+   "kind": "phrase"
+  },
+  {
+   "from": 726,
+   "to": 822,
+   "text": "His hair grew long. His nails grew like claws.",
+   "kind": "phrase"
+  },
+  {
+   "from": 822,
+   "to": 886,
+   "text": "Nobody came to bring him back.",
+   "kind": "phrase"
+  },
+  {
+   "from": 896,
+   "to": 953,
+   "text": "Then one day he looked up.",
+   "kind": "phrase"
+  },
+  {
+   "from": 953,
+   "to": 1048,
+   "text": "His reason came back. And he praised the Most High.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1058,
+   "to": 1125,
+   "text": "The kingdom was returned to him.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1125,
+   "to": 1222,
+   "text": "He was greater than before. But he never bragged again.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1231,
+   "to": 1326,
+   "text": "It is a true story, written down by a king himself.",
+   "kind": "phrase"
+  }
+ ]
+}

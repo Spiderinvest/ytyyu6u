@@ -31,6 +31,21 @@ function spec(c, W, H, k) {
   return {font: `${Math.round(16 * k)}px "VT323"`, top: 0.19 * H, step: 14 * k, radius: 1, strike: 0};
 }
 
+function fit(g, text, baseFont, maxW) {
+  let font = baseFont;
+  for (let i = 0; i < 22; i++) {
+    g.font = font;
+    const lines = wrap(g, text, maxW);
+    if (lines.every((l) => g.measureText(l).width <= maxW)) return {font, lines};
+    const m = /(\d+)px/.exec(font);
+    const px = m ? Number(m[1]) : 16;
+    if (px <= 8) return {font, lines};
+    font = font.replace(/\d+px/, (px - 1) + 'px');
+  }
+  g.font = font;
+  return {font, lines: wrap(g, text, maxW)};
+}
+
 function paint(canvas, captions, W, H) {
   const g = canvas.getContext('2d', {willReadFrequently: true});
   g.clearRect(0, 0, W, H);
@@ -38,12 +53,14 @@ function paint(canvas, captions, W, H) {
   const k = Math.min(W, H) / 270;
   const out = g.createImageData(W, H);
   for (const c of captions) {
-    const {font, top, step, radius, strike} = spec(c, W, H, k);
+    const sp = spec(c, W, H, k);
+    const {top, step, radius, strike} = sp;
     g.clearRect(0, 0, W, H);
-    g.font = font;
     g.textBaseline = 'top';
     g.fillStyle = '#fff';
-    wrap(g, c.text, W - 24).forEach((line, n) => {
+    const fitR = fit(g, c.text, sp.font, W - 30);
+    g.font = fitR.font;
+    fitR.lines.forEach((line, n) => {
       const x = Math.round((W - g.measureText(line).width) / 2);
       for (let dx = 0; dx <= strike; dx++) g.fillText(line, x + dx, Math.round(top + n * step));
     });
@@ -78,15 +95,17 @@ function paintSmooth(canvas, captions, W, H) {
   g.clearRect(0, 0, W, H);
   const k = Math.min(W, H) / 270;
   for (const c of captions) {
-    const {font, top, step, radius} = spec(c, W, H, k);
-    g.font = font;
+    const sp = spec(c, W, H, k);
+    const {top, step, radius} = sp;
     g.textBaseline = 'top';
     g.textAlign = 'center';
     g.lineJoin = 'round';
     g.lineWidth = Math.max(2, radius * 2.2);
     g.strokeStyle = 'rgba(0, 0, 0, 0.9)';
     g.fillStyle = c.hi ? `rgb(${YELLOW.join(',')})` : `rgb(${WHITE.join(',')})`;
-    wrap(g, c.text, W - 36).forEach((line, n) => {
+    const fitR = fit(g, c.text, sp.font, W - 44);
+    g.font = fitR.font;
+    fitR.lines.forEach((line, n) => {
       const y = Math.round(top + n * step);
       g.strokeText(line, W / 2, y);
       g.fillText(line, W / 2, y);

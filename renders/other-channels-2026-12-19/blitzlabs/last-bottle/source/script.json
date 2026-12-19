@@ -1,0 +1,157 @@
+{
+ "title": "Can One Free Tool Make a Single Bottle Last All Week?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 1223,
+ "mood": "playful",
+ "root": "E",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_puck",
+  "rate": 1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "One bottle of oil. No money left.",
+    "Then a neighbor handed her a free tool."
+   ],
+   "min_s": 3.8,
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.12,
+     "gain": 0.34
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "scene": "setup",
+   "lines": [
+    "PourMore is free.",
+    "You lend it your jars, and it keeps pouring."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.42
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "scene": "pour",
+   "lines": [
+    "She fills one jar. Then another. And another."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "scene": "ask",
+   "lines": [
+    "Her son keeps bringing jars. Every pot in the house.",
+    "She says: bring me another one."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "stop",
+   "scene": "stop",
+   "lines": [
+    "He says: there are no more jars.",
+    "And the bottle stops."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "money",
+   "scene": "money",
+   "lines": [
+    "The tool is free. The jars cost nothing.",
+    "She sold the oil and paid every debt."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "So was it the tool, or the one who sent it?"
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

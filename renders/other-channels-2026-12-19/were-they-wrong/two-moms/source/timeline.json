@@ -1,0 +1,181 @@
+{
+ "slug": "two-moms",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1342,
+ "seconds": 44.73,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 136,
+   "params": {}
+  },
+  {
+   "id": "case",
+   "scene": "case",
+   "from": 136,
+   "to": 333,
+   "params": {}
+  },
+  {
+   "id": "claim",
+   "scene": "claim",
+   "from": 333,
+   "to": 549,
+   "params": {}
+  },
+  {
+   "id": "verdict",
+   "scene": "verdict",
+   "from": 549,
+   "to": 692,
+   "params": {}
+  },
+  {
+   "id": "real",
+   "scene": "real",
+   "from": 692,
+   "to": 858,
+   "params": {}
+  },
+  {
+   "id": "other",
+   "scene": "other",
+   "from": 858,
+   "to": 982,
+   "params": {}
+  },
+  {
+   "id": "ruling",
+   "scene": "ruling",
+   "from": 982,
+   "to": 1075,
+   "params": {}
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "from": 1075,
+   "to": 1150,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1150,
+   "to": 1342,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 79,
+   "text": "Two women, one baby, one judge.",
+   "kind": "phrase"
+  },
+  {
+   "from": 79,
+   "to": 131,
+   "text": "He said: bring me a sword.",
+   "kind": "phrase"
+  },
+  {
+   "from": 141,
+   "to": 229,
+   "text": "The first woman said the living baby was hers.",
+   "kind": "phrase"
+  },
+  {
+   "from": 229,
+   "to": 283,
+   "text": "The second woman said the same.",
+   "kind": "phrase"
+  },
+  {
+   "from": 283,
+   "to": 328,
+   "text": "They shared one house.",
+   "kind": "phrase"
+  },
+  {
+   "from": 338,
+   "to": 408,
+   "text": "One of their babies had died in the night.",
+   "kind": "phrase"
+  },
+  {
+   "from": 408,
+   "to": 490,
+   "text": "Each woman said the sleeping baby was hers.",
+   "kind": "phrase"
+  },
+  {
+   "from": 490,
+   "to": 544,
+   "text": "Nobody could prove a thing.",
+   "kind": "phrase"
+  },
+  {
+   "from": 554,
+   "to": 638,
+   "text": "So the judge said: cut the child in two.",
+   "kind": "phrase"
+  },
+  {
+   "from": 638,
+   "to": 688,
+   "text": "Give half to each woman.",
+   "kind": "phrase"
+  },
+  {
+   "from": 697,
+   "to": 756,
+   "text": "One woman begged him to stop.",
+   "kind": "phrase"
+  },
+  {
+   "from": 756,
+   "to": 810,
+   "text": "Give the baby to her, she said.",
+   "kind": "phrase"
+  },
+  {
+   "from": 810,
+   "to": 854,
+   "text": "Just let him live.",
+   "kind": "phrase"
+  },
+  {
+   "from": 863,
+   "to": 945,
+   "text": "The other woman said: neither of us gets him.",
+   "kind": "phrase"
+  },
+  {
+   "from": 945,
+   "to": 977,
+   "text": "Divide him.",
+   "kind": "phrase"
+  },
+  {
+   "from": 987,
+   "to": 1070,
+   "text": "Then everyone knew who the real mother was.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1080,
+   "to": 1146,
+   "text": "Was the judge right to scare them?",
+   "kind": "phrase"
+  }
+ ]
+}

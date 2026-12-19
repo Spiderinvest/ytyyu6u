@@ -1,0 +1,175 @@
+{
+ "title": "The King Who Ate Grass Like an Ox",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 929,
+ "mood": "wonder",
+ "root": "C",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_onyx",
+  "rate": -1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "The most powerful king alive spent seven years",
+    "eating grass like an animal."
+   ],
+   "min_s": 4.0,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "boast",
+   "scene": "boast",
+   "lines": [
+    "He stood on his palace roof and looked over his city.",
+    "He said: I built all of this. By my own power."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "voice",
+   "scene": "voice",
+   "lines": [
+    "A voice came from somewhere above.",
+    "It said: you will lose your mind."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "at": 0.25,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "scene": "fall",
+   "lines": [
+    "That same hour, the king was driven away from people.",
+    "He lived with the wild animals."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "years",
+   "scene": "years",
+   "lines": [
+    "Seven years passed.",
+    "His hair grew long. His nails grew like claws.",
+    "Nobody came to bring him back."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "look",
+   "scene": "look",
+   "lines": [
+    "Then one day he looked up.",
+    "His reason came back. And he praised the Most High."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "restore",
+   "scene": "restore",
+   "lines": [
+    "The kingdom was returned to him.",
+    "He was greater than before. But he never bragged again."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.46
+   }
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "It is a true story, written down by a king himself."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "C",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+== historycaps/prison-midnight/prison-midnight-short.mp4
+size: 38097689 bytes
+Duration: 00:00:54.51, start: 0.000000, bitrate: 5591 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5266 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+mean_volume: -17.1 dB
+max_volume: -5.7 dB
+lavfi.freezedetect.freeze_start: 5.033333 lavfi.freezedetect.freeze_duration: 0.133333 lavfi.freezedetect.freeze_start: 8 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 10.466667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 16.333333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 21.233333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 32.066667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 37.7 lavfi.freezedetect.freeze_duration: 0.166667 lavfi.freezedetect.freeze_start: 44.566667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 44.7 lavfi.freezedetect.freeze_duration: 0.166667 lavfi.freezedetect.freeze_start: 48.1 lavfi.freezedetect.freeze_duration: 0.166667 lavfi.freezedetect.freeze_start: 48.266667 lavfi.freezedetect.freeze_duration: 0.1 
+frames: 1635 unique: 1635 holds: 0

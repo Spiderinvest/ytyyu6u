@@ -1,0 +1,9 @@
+== ahapop/apple-eye/apple-eye-short.mp4
+size: 20842084 bytes
+Duration: 00:00:29.50, start: 0.000000, bitrate: 5651 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5325 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+mean_volume: -17.2 dB
+max_volume: -3.7 dB
+lavfi.freezedetect.freeze_start: 8 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 10.8 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 10.9 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 12.2 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 16.4 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 23.1 lavfi.freezedetect.freeze_duration: 0.233333 lavfi.freezedetect.freeze_start: 23.333333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 23.433333 lavfi.freezedetect.freeze_duration: 0.1 
+frames: 885 unique: 885 holds: 0

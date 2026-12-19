@@ -1,0 +1,9 @@
+== were-they-wrong/brothers-food/brothers-food-short.mp4
+size: 31126206 bytes
+Duration: 00:00:44.37, start: 0.000000, bitrate: 5611 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5286 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+mean_volume: -17.2 dB
+max_volume: -5.0 dB
+lavfi.freezedetect.freeze_start: 7.266667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 8 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 13.033333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 13.3 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 24.9 lavfi.freezedetect.freeze_duration: 0.166667 lavfi.freezedetect.freeze_start: 29.666667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 34.133333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 34.3 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 37.966667 lavfi.freezedetect.freeze_duration: 0.166667 lavfi.freezedetect.freeze_start: 38.133333 lavfi.freezedetect.freeze_duration: 0.1 
+frames: 1331 unique: 1331 holds: 0

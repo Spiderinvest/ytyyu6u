@@ -1,0 +1,9 @@
+== blitzlabs/water-wine/water-wine-short.mp4
+size: 25235921 bytes
+Duration: 00:00:36.08, start: 0.000000, bitrate: 5596 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5271 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+mean_volume: -17.2 dB
+max_volume: -5.5 dB
+lavfi.freezedetect.freeze_start: 8.033333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 8.133333 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 31.2 lavfi.freezedetect.freeze_duration: 0.133333 lavfi.freezedetect.freeze_start: 35.9 
+frames: 1082 unique: 1082 holds: 0

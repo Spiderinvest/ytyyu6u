@@ -1,0 +1,198 @@
+{
+ "title": "The Prison That Broke at Midnight",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 911,
+ "mood": "wonder",
+ "root": "D",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_onyx",
+  "rate": -1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "At midnight, in the worst jail in the city,",
+    "two men started to sing."
+   ],
+   "min_s": 4.0,
+   "word_y": "high",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "cell",
+   "scene": "cell",
+   "lines": [
+    "They had been beaten and locked in the deepest cell.",
+    "Their feet were held in wooden stocks."
+   ],
+   "word_y": "low",
+   "ambience": "cave",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "sing",
+   "scene": "sing",
+   "lines": [
+    "Everyone could hear them.",
+    "The other prisoners listened in the dark."
+   ],
+   "word_y": "high",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "quake",
+   "scene": "quake",
+   "lines": [
+    "Then the ground moved.",
+    "The doors flew open.",
+    "Every chain came loose."
+   ],
+   "word_y": "low",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.46
+   },
+   "sfx": [
+    {
+     "name": "rumble",
+     "at": 0.2,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "jailer",
+   "scene": "jailer",
+   "lines": [
+    "The jailer woke, saw the open doors, and drew his sword.",
+    "He thought every prisoner had run."
+   ],
+   "word_y": "high",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "shout",
+   "scene": "shout",
+   "lines": [
+    "One of the singing men shouted:",
+    "do not hurt yourself! We are all here."
+   ],
+   "word_y": "low",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "ask",
+   "scene": "ask",
+   "lines": [
+    "The jailer called for a light and fell down shaking.",
+    "He asked: what must I do to be saved?"
+   ],
+   "word_y": "high",
+   "ambience": "cave",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "answer",
+   "scene": "answer",
+   "lines": [
+    "They told him to believe in the Lord Jesus.",
+    "That night he washed their wounds, and his whole house believed."
+   ],
+   "word_y": "low",
+   "ambience": "cave",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "By morning, the men who sang in chains walked out free."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

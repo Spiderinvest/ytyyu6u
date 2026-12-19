@@ -1,0 +1,133 @@
+{
+ "title": "Why Do We Say \"The Apple of My Eye\"?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 1123,
+ "mood": "mystery",
+ "root": "D",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "female",
+  "name": "af_nicole",
+  "rate": 4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "Why do we call someone the apple of my eye?"
+   ],
+   "min_s": 3.4,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.12,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "scene": "meaning",
+   "lines": [
+    "It means the one you guard most."
+   ],
+   "min_s": 3.0,
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "origin",
+   "scene": "origin",
+   "lines": [
+    "Long ago, people thought the eye's center was a tiny ball.",
+    "Like an apple."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "keep",
+   "scene": "keep",
+   "lines": [
+    "An old song asks: keep me as the apple of your eye."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "twist",
+   "scene": "twist",
+   "lines": [
+    "It is not about fruit.",
+    "It is about the one thing you cannot lose."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "Who is the apple of your eye?"
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

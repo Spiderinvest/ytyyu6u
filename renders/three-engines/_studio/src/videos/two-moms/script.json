@@ -1,0 +1,176 @@
+{
+ "title": "Two Moms, One Baby. The Judge Said Cut It in Half.",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 1011,
+ "mood": "uneasy",
+ "root": "A",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_michael",
+  "rate": 1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "Two women, one baby, one judge.",
+    "He said: bring me a sword."
+   ],
+   "min_s": 4.0,
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.34
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "scene": "case",
+   "lines": [
+    "The first woman said the living baby was hers.",
+    "The second woman said the same.",
+    "They shared one house."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "claim",
+   "scene": "claim",
+   "lines": [
+    "One of their babies had died in the night.",
+    "Each woman said the sleeping baby was hers.",
+    "Nobody could prove a thing."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "verdict",
+   "scene": "verdict",
+   "lines": [
+    "So the judge said: cut the child in two.",
+    "Give half to each woman."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.34
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "scene": "real",
+   "lines": [
+    "One woman begged him to stop.",
+    "Give the baby to her, she said.",
+    "Just let him live."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "other",
+   "scene": "other",
+   "lines": [
+    "The other woman said: neither of us gets him.",
+    "Divide him."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "ruling",
+   "scene": "ruling",
+   "lines": [
+    "Then everyone knew who the real mother was."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "Was the judge right to scare them?"
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

@@ -5,6 +5,12 @@ export const BG0 = '#0a0c12';
 
 export function textPlane(ctx, text, { w = 900, h = 104, bg = BG0, fg = IVORY, font = 'bold 60px sans-serif', pw = 5.4, ph = 0.62 } = {}) {
   const { THREE, tex, add } = ctx;
+  try {
+    const cv = document.createElement('canvas'); const g = cv.getContext('2d'); g.font = font;
+    const m = /(\d+)px/.exec(font); const px = m ? Number(m[1]) : 40;
+    const tw = g.measureText(text).width;
+    if (tw > w * 0.93) { const npx = Math.max(14, Math.floor(px * (w * 0.93) / tw)); font = font.replace(/\d+px/, npx + 'px'); }
+  } catch (e) {}
   const t = tex.label(text, { w, h, bg, fg, font });
   const mesh = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), new THREE.MeshBasicMaterial({ map: t }));
   add(mesh);
@@ -12,7 +18,8 @@ export function textPlane(ctx, text, { w = 900, h = 104, bg = BG0, fg = IVORY, f
 }
 
 // Plain dark end card: story name, verse reference, verse text, divider, gospel lines, question, footer.
-// No cross, no "Bible" label, no story picture. Slow camera drift + small dust keeps every frame alive.
+// No cross, no "Bible" label, no story picture. Long lines wrap at word boundaries on a 2D canvas
+// measured with the same font; the layout compresses slightly if a card runs tall.
 export function revealCard(ctx, cfg) {
   const { cam, add, G, THREE } = ctx;
   ctx.LOC.space();
@@ -21,22 +28,39 @@ export function revealCard(ctx, cfg) {
   const ACC = cfg.accent || GOLD;
   const bg = new THREE.Mesh(new THREE.PlaneGeometry(12, 22), new THREE.MeshBasicMaterial({ color: BG }));
   bg.position.set(0, 0, -1.2); add(bg);
-  let y = 4.35;
-  const put = (text, { fg = IVORY, font = 'bold 40px sans-serif', pw = 5.8, ph = 0.54, w = 1040, h = 96, step = 0.6 } = {}) => {
-    const p = textPlane(ctx, text, { w, h, bg: BG, fg, font, pw, ph });
-    p.position.set(0, y, 0); y -= step; return p;
+  const mg = document.createElement('canvas').getContext('2d');
+  const wrapLines = (text, font, maxW = 1000) => {
+    mg.font = font;
+    const words = String(text).split(/\s+/);
+    const lines = []; let line = '';
+    for (const w of words) {
+      const next = line ? line + ' ' + w : w;
+      if (line && mg.measureText(next).width > maxW) { lines.push(line); line = w; } else line = next;
+    }
+    if (line) lines.push(line);
+    return lines;
   };
-  put(cfg.story, { fg: ACC, font: 'bold 44px sans-serif', pw: 5.6, ph: 0.52, w: 1040, h: 96, step: 0.72 });
-  put(cfg.ref, { fg: ACC, font: 'bold 52px sans-serif', pw: 4.8, ph: 0.58, w: 900, h: 88, step: 0.72 });
-  for (const l of cfg.verse) put(l, { fg: '#e8e4d8', font: 'bold 40px sans-serif', step: 0.56 });
-  y -= 0.12;
-  add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: ACC }), [0, y + 0.05, 0.02]));
-  y -= 0.55;
-  for (const l of cfg.gospel) put(l, { fg: IVORY, font: 'bold 38px sans-serif', pw: 5.9, ph: 0.52, step: 0.56 });
-  y -= 0.25;
-  for (const l of cfg.question) put(l, { fg: IVORY, font: 'bold 48px sans-serif', pw: 5.9, ph: 0.64, step: 0.64 });
-  y -= 0.16;
-  put(cfg.footer || 'Y O U R   T U R N   ·   C O M M E N T', { fg: ACC, font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64, step: 0.5 });
+  const items = [];
+  const push = (text, o, maxW = 1000) => { for (const ln of wrapLines(text, o.font, maxW)) items.push({ text: ln, ...o }); };
+  push(cfg.story, { fg: ACC, font: 'bold 44px sans-serif', pw: 5.6, ph: 0.52, w: 1040, h: 96, step: 0.72, gap: 0 });
+  push(cfg.ref, { fg: ACC, font: 'bold 52px sans-serif', pw: 4.8, ph: 0.58, w: 900, h: 88, step: 0.72, gap: 0 });
+  for (const l of cfg.verse) push(l, { fg: '#e8e4d8', font: 'bold 37px sans-serif', pw: 5.8, ph: 0.54, w: 1040, h: 96, step: 0.56, gap: 0 });
+  items.push({ divider: true, gap: 0.67 });
+  for (const l of cfg.gospel) push(l, { fg: IVORY, font: 'bold 35px sans-serif', pw: 5.9, ph: 0.52, w: 1040, h: 96, step: 0.54, gap: 0 });
+  items.push({ gap: 0.25 });
+  for (const l of cfg.question) push(l, { fg: IVORY, font: 'bold 44px sans-serif', pw: 5.9, ph: 0.64, w: 1040, h: 96, step: 0.64, gap: 0 });
+  items.push({ gap: 0.16 });
+  push(cfg.footer || 'Y O U R   T U R N   ·   C O M M E N T', { fg: ACC, font: 'bold 30px sans-serif', pw: 5.0, ph: 0.36, w: 900, h: 64, step: 0.5, gap: 0 });
+  const total = items.reduce((a, it) => a + (it.step ?? 0) + (it.gap ?? 0), 0) + 0.35;
+  const k = Math.min(1, 8.35 / total);
+  let y = 4.35 - (8.35 - total * k) / 2;
+  for (const it of items) {
+    if (it.divider) { y -= 0.12; add(G.box(1.1, 0.035, 0.02, new THREE.MeshBasicMaterial({ color: ACC }), [0, y + 0.05, 0.02])); y -= (0.55) * k; continue; }
+    if (it.text === undefined) { y -= (it.gap ?? 0) * k; continue; }
+    const p = textPlane(ctx, it.text, { w: it.w, h: it.h, bg: BG, fg: it.fg, font: it.font, pw: it.pw, ph: it.ph });
+    p.position.set(0, y, 0);
+    y -= it.step * k;
+  }
   const dm = ctx.particles({ count: 70, area: [7, 9, 2], center: [0, 0, 1.5], velocity: [0.04, 0.12, 0], color: cfg.dust || '#ffe6a8', size: 0.025, opacity: 0.35, additive: true });
   return (t, p) => { dm(t); cam.move(p, [0, 0.15, 15.5], [0, -0.1, 14.2], [0, 0, 0], [0, 0, 0]); };
 }
@@ -121,7 +145,7 @@ export function makeBolt(ctx, { x = 0, z = 0, s = 1, ry = 0 } = {}) {
 
 // Small bread loaf and a clay jar, reused in the loaves / jars / wedding stories.
 export function makeLoaf(ctx, p = [0, 0, 0], s = 1) {
-  const { G, mat, add } = ctx;
+  const { G, mat, add, THREE } = ctx;
   const g = new THREE.Group();
   g.add(G.ball(0.2 * s, mat('#b97a3c', { rough: 0.8 }), [0, 0.1 * s, 0], 10));
   g.children[0].scale.set(1.45, 0.72, 0.85);
@@ -130,14 +154,14 @@ export function makeLoaf(ctx, p = [0, 0, 0], s = 1) {
 }
 
 export function makeJar(ctx, p = [0, 0, 0], s = 1, c = '#b56a3c') {
-  const { G, mat, add } = ctx;
+  const { G, mat, add, THREE } = ctx;
   const g = new THREE.Group();
   g.add(G.lathe([[0.05, 0], [0.2, 0.03], [0.26, 0.22], [0.22, 0.46], [0.12, 0.56], [0.15, 0.62]].map(([x, y]) => [x * s, y * s]), mat(c, { rough: 0.75 }), null, 12));
   g.position.set(...p); add(g); return g;
 }
 
 export function makeBasket(ctx, p = [0, 0, 0], s = 1) {
-  const { G, mat, add } = ctx;
+  const { G, mat, add, THREE } = ctx;
   const g = new THREE.Group();
   g.add(G.cyl(0.3 * s, 0.22 * s, 0.3 * s, mat('#a9854a', { rough: 0.9 }), [0, 0.15 * s, 0], 12));
   g.position.set(...p); add(g); return g;

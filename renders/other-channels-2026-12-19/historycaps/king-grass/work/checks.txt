@@ -1,0 +1,9 @@
+== historycaps/king-grass/king-grass-short.mp4
+size: 35471812 bytes
+Duration: 00:00:50.77, start: 0.000000, bitrate: 5589 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5264 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+mean_volume: -17.2 dB
+max_volume: -5.7 dB
+lavfi.freezedetect.freeze_start: 5.5 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 21.266667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 22.6 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 29.6 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 29.7 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 39.766667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 39.866667 lavfi.freezedetect.freeze_duration: 0.1 lavfi.freezedetect.freeze_start: 41.033333 lavfi.freezedetect.freeze_duration: 0.166667 
+frames: 1523 unique: 1523 holds: 0

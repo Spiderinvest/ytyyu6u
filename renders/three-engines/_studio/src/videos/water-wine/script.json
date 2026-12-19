@@ -1,0 +1,166 @@
+{
+ "title": "Can a Free Tap Turn Water Into the Best Drink Ever?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 1211,
+ "mood": "playful",
+ "root": "E",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_puck",
+  "rate": 1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "Can a free tap turn plain water into the best drink ever?"
+   ],
+   "min_s": 3.6,
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.12,
+     "gain": 0.34
+    }
+   ]
+  },
+  {
+   "id": "lab",
+   "scene": "lab",
+   "lines": [
+    "Today we test TapTonic.",
+    "One free tool. One jug of tap water."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.42
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "scene": "setup",
+   "lines": [
+    "No filters. No bottles.",
+    "Just water, and one button."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "test",
+   "scene": "test",
+   "lines": [
+    "It stirs. Then the color turns deep red.",
+    "We pour a cup."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "taste",
+   "scene": "taste",
+   "lines": [
+    "The host tastes it. His eyes go wide.",
+    "He says: everyone serves the good stuff first.",
+    "You saved the best for last."
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "scene": "money",
+   "lines": [
+    "The tap is free.",
+    "The host who trusted it got the best drink of the night."
+   ],
+   "word_y": "low",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "Would you have poured it?",
+    "Or did something bigger happen that day?"
+   ],
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "playful",
+    "root": "E",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

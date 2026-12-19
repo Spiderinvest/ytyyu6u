@@ -1,0 +1,150 @@
+{
+ "slug": "brothers-food",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1331,
+ "seconds": 44.37,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 213,
+   "params": {}
+  },
+  {
+   "id": "pit",
+   "scene": "pit",
+   "from": 213,
+   "to": 394,
+   "params": {}
+  },
+  {
+   "id": "rise",
+   "scene": "rise",
+   "from": 394,
+   "to": 574,
+   "params": {}
+  },
+  {
+   "id": "arrive",
+   "scene": "arrive",
+   "from": 574,
+   "to": 742,
+   "params": {}
+  },
+  {
+   "id": "test",
+   "scene": "test",
+   "from": 742,
+   "to": 885,
+   "params": {}
+  },
+  {
+   "id": "reveal2",
+   "scene": "reveal2",
+   "from": 885,
+   "to": 1029,
+   "params": {}
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "from": 1029,
+   "to": 1139,
+   "params": {}
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "from": 1139,
+   "to": 1331,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 109,
+   "text": "My brothers threw me in a pit and sold me to strangers.",
+   "kind": "phrase"
+  },
+  {
+   "from": 109,
+   "to": 208,
+   "text": "Years later, they stood in front of me, begging for food.",
+   "kind": "phrase"
+  },
+  {
+   "from": 218,
+   "to": 307,
+   "text": "I was the favorite son. They hated me for it.",
+   "kind": "phrase"
+  },
+  {
+   "from": 307,
+   "to": 389,
+   "text": "They tore my coat and sold me for silver.",
+   "kind": "phrase"
+  },
+  {
+   "from": 399,
+   "to": 525,
+   "text": "I worked as a slave. Then a prisoner. Then I ran a whole country.",
+   "kind": "phrase"
+  },
+  {
+   "from": 525,
+   "to": 570,
+   "text": "Then a famine came.",
+   "kind": "phrase"
+  },
+  {
+   "from": 579,
+   "to": 677,
+   "text": "My brothers came to buy grain. They bowed low.",
+   "kind": "phrase"
+  },
+  {
+   "from": 677,
+   "to": 737,
+   "text": "They did not know who I was.",
+   "kind": "phrase"
+  },
+  {
+   "from": 747,
+   "to": 799,
+   "text": "I could have taken revenge.",
+   "kind": "phrase"
+  },
+  {
+   "from": 799,
+   "to": 880,
+   "text": "Instead I sent everyone out, and I cried.",
+   "kind": "phrase"
+  },
+  {
+   "from": 890,
+   "to": 941,
+   "text": "I said: I am your brother.",
+   "kind": "phrase"
+  },
+  {
+   "from": 941,
+   "to": 1024,
+   "text": "You meant it for evil. God meant it for good.",
+   "kind": "phrase"
+  },
+  {
+   "from": 1034,
+   "to": 1135,
+   "text": "Were they wrong to sell me? Was I wrong to forgive them?",
+   "kind": "phrase"
+  }
+ ]
+}
