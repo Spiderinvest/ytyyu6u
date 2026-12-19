@@ -20,12 +20,12 @@ img = Image.alpha_composite(img, ov); d = ImageDraw.Draw(img)
 anton = lambda s: ImageFont.truetype(os.path.join(FONTS, "Anton-Regular.ttf"), s)
 inter = lambda s: ImageFont.truetype(os.path.join(FONTS, "Inter.ttf"), s)
 def title(text, y, size, fill, stroke=11):
-    d.text((44, y), text, font=anton(size), fill=fill, stroke_width=stroke, stroke_fill=(8, 9, 14)); return y + size + 2
+    d.text((44, y), text, font=anton(size), fill=fill, stroke_width=stroke, stroke_fill=(8, 9, 14)); return y + size + 14
 y = 44
 y = title(heading, y, 62, (255, 255, 255))
 ll = lines_s.split("|")
 for i, ln in enumerate(ll):
-    y = title(ln, y - (4 if i else 0), 92 if len(ll) == 1 else 76, acc, 13)
+    y = title(ln, y - (4 if i else 0), 92 if len(ll) == 1 else (76 if len(ll) == 2 else 64), acc, 13)
 d.text((46, y + 16), tag, font=inter(30), fill=(243, 239, 230), stroke_width=5, stroke_fill=(8, 9, 14))
 d.text((46, 720 - 56), label, font=anton(32), fill=acc, stroke_width=5, stroke_fill=(8, 9, 14))
 img.convert("RGB").save(out); print("wrote", out, img.size)

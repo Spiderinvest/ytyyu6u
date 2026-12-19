@@ -6,8 +6,8 @@ import { drawOverlay } from './overlay.js';
 
 export const OUT_W = 1080;
 export const OUT_H = 1920;
-const GL_W = 540;
-const GL_H = 960;
+const GL_W = 384;
+const GL_H = 683;
 
 const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
 const ease = (t) => t * t * (3 - 2 * t);
@@ -27,13 +27,13 @@ export function createShow(project, { canvas = null } = {}) {
   glCanvas.width = GL_W;
   glCanvas.height = GL_H;
 
-  const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
+  const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: false, alpha: false, powerPreference: 'high-performance' });
   renderer.setPixelRatio(1);
   renderer.setSize(GL_W, GL_H, false);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.16;
-  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.enabled = false;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
   const scene = new THREE.Scene();
@@ -43,7 +43,7 @@ export function createShow(project, { canvas = null } = {}) {
   const hero = createFighter('hero');
   const rival = createFighter('rival');
   scene.add(hero.root, rival.root);
-  const crowd = createCrowd(450);
+  const crowd = createCrowd(260);
   scene.add(crowd.root);
 
   function setCamera(t, beat, p, reveal) {

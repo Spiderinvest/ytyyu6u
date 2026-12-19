@@ -85,7 +85,7 @@ function drawTopHud(c, project, t) {
   c.fillStyle = '#ffffff'; c.font = `400 42px ${DISPLAY}`;
   c.fillText('BLITZSTUDIOS', 80, 36);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, `FURNACE  ·  ${String(project.episode || 'EPISODE 04').toUpperCase()}`, 82, 65, 2.6);
+  spaced(c, `${String(project.subtitle || 'FURNACE').toUpperCase()}  ·  ${String(project.episode || 'EPISODE 04').toUpperCase()}`, 82, 65, 2.6);
   c.restore();
 
   // beat counter pill
@@ -344,10 +344,11 @@ function drawReveal(c, project, t) {
   c.fillRect(56 + shift, 74, W - 112, 3);
   c.fillRect(56 - shift, H - 104, W - 112, 3);
 
-  // verse reference (plain text only, no story name)
+  // story name, then verse reference (plain text only)
   c.textAlign = 'center';
+  if (rv.story) { c.fillStyle = '#e8eef9'; c.font = `800 34px ${SANS}`; spaced(c, String(rv.story).toUpperCase(), W / 2, 322, 3.4, 'center'); }
   c.fillStyle = '#f1b84a'; c.font = `800 44px ${SANS}`;
-  spaced(c, String(rv.verseRef || '').toUpperCase(), W / 2, 470, 4.0, 'center');
+  spaced(c, String(rv.verseRef || '').toUpperCase(), W / 2, 452, 4.0, 'center');
 
   // verse text, wrapped, plain
   c.textAlign = 'center';
@@ -360,6 +361,12 @@ function drawReveal(c, project, t) {
   const divY = vy + 16;
   const barW = 110 + Math.sin(es * 2.6) * 34;
   c.fillStyle = '#f1b84a'; c.fillRect(W / 2 - barW / 2, divY, barW, 6);
+
+  // gospel lines, shared plainly
+  const gLines = Array.isArray(rv.gospel) ? rv.gospel : (rv.gospel ? [rv.gospel] : []);
+  c.textAlign = 'center'; c.fillStyle = '#dfe6f2'; c.font = `800 31px ${SANS}`;
+  let gy = divY + 82;
+  gLines.forEach((l) => { wrapWords(c, String(l), W - 120).forEach((ln) => { c.fillText(ln, W / 2, gy); gy += 42; }); });
 
   // comment section
   const qy = 1190;
