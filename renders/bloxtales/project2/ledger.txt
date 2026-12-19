@@ -1,0 +1,195 @@
+line 1 at the road home: "I worked twelve hours in a field. Then the boss paid me the "
+  people: (no blocking)
+  things: coin HELD by me
+line 2 at the corner: "At six in the morning, the boss climbed on a wooden crate at"
+  people: (no blocking)
+  things: box HELD by boss
+line 3 at the corner: "He held up one gold coin so everyone in line could see it."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 4 at the corner: "One coin for a whole day of picking berries. Who wants it?"
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 5 at the corner: "I raised my hand so fast I almost hit my dad in the face."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 6 at the corner: "Dad took the deal too. We both needed that coin."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 7 at the corner: "My friend Max was still asleep when we started."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 8 at the field: "The sun was barely up when we started picking."
+  people: (no blocking)
+  things: basket HELD by me
+line 9 at the field: "The rows went on forever. The berries were small and hard to"
+  people: (no blocking)
+  things: basket HELD by me
+line 10 at the field: "My basket was heavy by breakfast. Dad's basket was heavier."
+  people: (no blocking)
+  things: basket HELD by dad
+line 11 at the field: "I didn't stop. I wanted the boss to see I was the best worke"
+  people: (no blocking)
+  things: basket HELD by dad
+line 12 at the field: "I picked faster than anyone. That coin was already mine."
+  people: (no blocking)
+  things: basket HELD by me
+line 13 at the corner: "At mid-morning, the boss walked back to the corner."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 14 at the corner: "He found three more pickers and pointed them down the road."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 15 at the corner: "Same deal. One coin for the whole day."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 16 at the corner: "They ran to the field like it was a party."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 17 at the field: "At noon, the sun was hot and my back was sore."
+  people: (no blocking)
+  things: basket on the side (dad)
+line 18 at the field: "That's when the boss went back to the corner again."
+  people: (no blocking)
+  things: basket on the side (dad)
+line 19 at the field: "He came back with four more workers."
+  people: (no blocking)
+  things: basket on the side (dad)
+line 20 at the field: "One coin for the whole day. The same as me."
+  people: (no blocking)
+  things: basket on the side (dad); coin HELD by boss
+line 21 at the field: "The new workers picked slower than me. I didn't care."
+  people: (no blocking)
+  things: basket on the side (dad); coin HELD by boss
+line 22 at the field: "We kept picking. The baskets kept getting heavier."
+  people: (no blocking)
+  things: basket HELD by me; coin HELD by boss
+line 23 at the field: "My hands were red. My arms were shaking."
+  people: (no blocking)
+  things: basket HELD by me; coin HELD by boss
+line 24 at the field: "I kept thinking about that one gold coin."
+  people: (no blocking)
+  things: basket HELD by me; coin HELD by boss
+line 25 at the field: "Just before sunset, the boss went out one last time."
+  people: (no blocking)
+  things: basket HELD by me; coin HELD by boss
+line 26 at the corner: "He found one more worker at the corner. My friend Max."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 27 at the corner: "Max had been sleeping all day. Now he wanted a coin too."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 28 at the corner: "The boss hired him for the last hour of the day."
+  people: (no blocking)
+  things: box on the side (boss); coin HELD by boss
+line 29 at the field: "Max walked into the field with a big grin on his face."
+  people: (no blocking)
+  things: basket HELD by me; coin HELD by boss
+line 30 at the field: "Max worked one hour. He picked one small basket."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss
+line 31 at the field: "Then the sun touched the hills, and the boss waved us to a t"
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss)
+line 32 at the field: "Everyone lined up at the table, last one first."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 33 at the field: "He started with Max, who stood at the back for one hour."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 34 at the field: "One coin. Max had worked one hour."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 35 at the field: "Then the boss paid the workers who came at five."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by june; table down (boss); coin bag down (boss)
+line 36 at the field: "One coin each. Everybody got the same."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by marcus; table down (boss); coin bag down (boss)
+line 37 at the field: "At noon, one coin."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by marcus; table down (boss); coin bag down (boss)
+line 38 at the field: "At mid-morning, one coin."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 39 at the field: "Then Dad got one coin. We had worked since six."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by marcus; table down (boss); coin bag down (boss)
+line 40 at the field: "Then it was my turn."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 41 at the field: "The boss dropped one coin into my palm."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by boss; table down (boss); coin bag down (boss)
+line 42 at the field: "One coin. I had worked twelve hours."
+  people: (no blocking)
+  things: basket HELD by max; coin HELD by me; table down (boss); coin bag down (boss)
+line 43 at the field: "I looked at Max. He was still grinning at his coin."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 44 at the field: "I did not put my coin away."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 45 at the field: "I walked back up to the boss with my fist closed."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 46 at the field: "I asked why Max got the same as me. I worked all day."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 47 at the field: "Max worked one hour. One hour!"
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 48 at the field: "My voice was loud. My dad grabbed my arm."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 49 at the field: "The boss did not shout back."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 50 at the field: "He looked at me for a long moment."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 51 at the field: "Then he said one thing."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 52 at the field: "Take your pay and go. I choose to give the last one the same"
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 53 at the field: "I opened my mouth, but nothing came out."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 54 at the field: "He never promised me more than one coin."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 55 at the field: "I was not mad about my coin. I was mad that Max got one."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 56 at the field: "Max caught my eye and held up his coin with both hands."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by max; table down (boss); coin bag down (boss)
+line 57 at the field: "He had worked for one hour and he looked so proud."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by max; table down (boss); coin bag down (boss)
+line 58 at the field: "I wanted to throw my coin at the boss. I didn't."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 59 at the field: "I closed my fist around it and stepped back in line."
+  people: (no blocking)
+  things: basket on the side (max); coin HELD by me; table down (boss); coin bag down (boss)
+line 60 at the road home: "Dad put his arm around me and we walked to the road."
+  people: (no blocking)
+  things: coin HELD by me
+line 61 at the road home: "For twelve hours I thought the boss had cheated me."
+  people: (no blocking)
+  things: coin HELD by me
+line 62 at the road home: "But he never lied. He gave me exactly what he promised."
+  people: (no blocking)
+  things: coin HELD by me
+line 63 at the road home: "I still didn't like it. But I put the coin in my pocket."
+  people: (no blocking)
+  things: coin HELD by me
+line 64 at the road home: "Would you have taken the coin, or said something?"
+  people: (no blocking)
+  things: coin HELD by me
+line 65 at the road home: ""
+  people: (no blocking)
+  things: coin HELD by me

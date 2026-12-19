@@ -1,0 +1,2 @@
+[freezedetect @ 0x7d5edc002240] lavfi.freezedetect.freeze_start: 3.2
+[freezedetect @ 0x7d5edc002240] lavfi.freezedetect.freeze_start: 3.633333

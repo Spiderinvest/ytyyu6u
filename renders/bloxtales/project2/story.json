@@ -1,0 +1,2936 @@
+{
+  "title": "The Paycheck 💵",
+  "format": "vertical",
+  "genre": "heartfelt",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.6
+  },
+  "seed": 8452,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "make": {
+    "coin": [
+      {
+        "shape": "ball",
+        "color": "#f2c94c",
+        "size": 0.55,
+        "at": [
+          0,
+          0.35,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#e0b23a",
+        "size": 0.3,
+        "at": [
+          0,
+          0.35,
+          0.3
+        ]
+      }
+    ],
+    "coin bag": [
+      {
+        "shape": "egg",
+        "color": "#b98a4a",
+        "size": 1.1,
+        "at": [
+          0,
+          0.7,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#f2c94c",
+        "size": 0.3,
+        "at": [
+          0,
+          1.25,
+          0.25
+        ]
+      }
+    ],
+    "basket": [
+      {
+        "shape": "box",
+        "color": "#b07a42",
+        "w": 1.4,
+        "h": 0.8,
+        "d": 1.2,
+        "at": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 1.5,
+        "h": 0.16,
+        "d": 1.3,
+        "at": [
+          0,
+          0.9,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#c8372d",
+        "size": 0.28,
+        "at": [
+          -0.35,
+          1,
+          0.1
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#c8372d",
+        "size": 0.28,
+        "at": [
+          0.25,
+          1,
+          -0.1
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#7a2f8f",
+        "size": 0.26,
+        "at": [
+          0,
+          1.05,
+          0.2
+        ]
+      }
+    ],
+    "table": [
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 2.8,
+        "h": 0.22,
+        "d": 1.3,
+        "at": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          -1.1,
+          0.5,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          1.1,
+          0.5,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          0,
+          0.5,
+          -0.5
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          0,
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the kid who works all day and gets one coin",
+      "personality": "cocky"
+    },
+    {
+      "name": "dad",
+      "preset": "dad",
+      "why": "the kid's dad who takes the same deal and keeps him calm",
+      "personality": "kind"
+    },
+    {
+      "name": "max",
+      "preset": "drip teen",
+      "why": "the kid's friend hired for the last hour who gets the same coin",
+      "personality": "sly"
+    },
+    {
+      "name": "boss",
+      "preset": "businessman",
+      "why": "the field owner who pays every worker one coin",
+      "personality": "strict"
+    },
+    {
+      "name": "marcus",
+      "preset": "farmer",
+      "role": "worker",
+      "why": "a picker hired at mid-morning at the corner",
+      "personality": "calm"
+    },
+    {
+      "name": "june",
+      "preset": "cozy girl",
+      "role": "worker",
+      "gender": "girl",
+      "why": "a picker hired at mid-morning at the corner",
+      "personality": "cheerful"
+    },
+    {
+      "name": "troy",
+      "preset": "track kid",
+      "role": "worker",
+      "why": "a picker hired at noon at the corner",
+      "personality": "brave"
+    }
+  ],
+  "places": [
+    {
+      "name": "the corner",
+      "build": "city:street",
+      "seed": 842,
+      "lines": [
+        "2-7",
+        "13-16",
+        "26-28"
+      ]
+    },
+    {
+      "name": "the field",
+      "build": "world:meadow",
+      "theme": "sunny",
+      "seed": 915,
+      "lines": [
+        "8-12",
+        "17-25",
+        "29-59"
+      ]
+    },
+    {
+      "name": "the road home",
+      "build": "world:hills",
+      "theme": "golden",
+      "seed": 736,
+      "lines": [
+        "1",
+        "60-65"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "I worked twelve hours in a field. Then the boss paid me the same as a guy who worked one.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "neutral"
+          },
+          "does": "the kid holds up one gold coin on the road while his dad stands beside him",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "worried",
+            "max": "grin"
+          },
+          "does": "Max flips his coin in the air and laughs while the kid watches and frowns",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "twelve",
+        "one"
+      ]
+    },
+    {
+      "line": "At six in the morning, the boss climbed on a wooden crate at the corner.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "boss": "neutral",
+            "me": "neutral",
+            "dad": "neutral"
+          },
+          "does": "the boss climbs on a wooden crate and waves the line of workers over",
+          "has": [
+            {
+              "thing": "box"
+            }
+          ]
+        },
+        {
+          "on": "corner",
+          "frame": "medium",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "grin"
+          },
+          "does": "the boss points down the road with a big grin"
+        }
+      ],
+      "keys": [
+        "six"
+      ]
+    },
+    {
+      "line": "He held up one gold coin so everyone in line could see it.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "boss": "grin",
+            "me": "happy",
+            "dad": "neutral"
+          },
+          "does": "the boss holds up one gold coin high in the air",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid stares at the coin and grins",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "coin"
+      ]
+    },
+    {
+      "line": "One coin for a whole day of picking berries. Who wants it?",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "boss": "grin",
+            "me": "happy",
+            "dad": "happy"
+          },
+          "does": "the boss points at the field down the road and waves everyone forward"
+        },
+        {
+          "on": "wants",
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "happy",
+            "dad": "smile"
+          },
+          "does": "the kid and his dad step forward together"
+        }
+      ],
+      "keys": [
+        "wants"
+      ]
+    },
+    {
+      "line": "I raised my hand so fast I almost hit my dad in the face.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "happy",
+            "dad": "laugh"
+          },
+          "does": "the kid throws his hand up fast and his dad laughs"
+        },
+        {
+          "on": "face",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "laugh"
+          },
+          "does": "the dad laughs and pushes the kid's hand down"
+        }
+      ],
+      "keys": [
+        "hand"
+      ]
+    },
+    {
+      "line": "Dad took the deal too. We both needed that coin.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "boss"
+          ],
+          "face": {
+            "dad": "determined",
+            "boss": "neutral"
+          },
+          "does": "the dad nods at the boss and shakes his hand"
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid nods and clenches his fist"
+        }
+      ],
+      "keys": [
+        "needed"
+      ]
+    },
+    {
+      "line": "My friend Max was still asleep when we started.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "cool",
+            "dad": "neutral"
+          },
+          "does": "the kid looks down the empty street and shrugs"
+        },
+        {
+          "on": "started",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid smirks and points down the street"
+        }
+      ],
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "The sun was barely up when we started picking.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "neutral"
+          },
+          "does": "the kid and his dad walk into the field carrying baskets",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "picking",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid picks berries off a bush into his basket",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "picking"
+      ]
+    },
+    {
+      "line": "The rows went on forever. The berries were small and hard to reach.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "neutral"
+          },
+          "does": "the kid and his dad work down a long row of bushes with baskets",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "reach",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid leans into a bush and stretches for the berries",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "rows"
+      ]
+    },
+    {
+      "line": "My basket was heavy by breakfast. Dad's basket was heavier.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid lifts his heavy basket with both arms",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "heavier",
+          "frame": "medium",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "smile"
+          },
+          "does": "the dad lifts his full basket and smiles",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "heavy"
+      ]
+    },
+    {
+      "line": "I didn't stop. I wanted the boss to see I was the best worker he had.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid wipes his head and keeps picking fast",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "best",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid smirks and looks back at the road",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "stop"
+      ]
+    },
+    {
+      "line": "I picked faster than anyone. That coin was already mine.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "neutral"
+          },
+          "does": "the kid races down the row with his basket while his dad watches",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "mine",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid grins and rubs his hands together",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "faster"
+      ]
+    },
+    {
+      "line": "At mid-morning, the boss walked back to the corner.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "neutral"
+          },
+          "does": "the boss walks back to the corner and looks around"
+        },
+        {
+          "on": "corner",
+          "frame": "medium",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "grin"
+          },
+          "does": "the boss cups his hands and calls out"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "mid-morning"
+      ]
+    },
+    {
+      "line": "He found three more pickers and pointed them down the road.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "marcus",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "boss": "grin",
+            "marcus": "neutral",
+            "june": "happy",
+            "troy": "neutral"
+          },
+          "does": "the boss waves three new workers forward at the corner"
+        },
+        {
+          "on": "road",
+          "frame": "medium",
+          "who": [
+            "boss",
+            "marcus"
+          ],
+          "face": {
+            "boss": "neutral",
+            "marcus": "determined"
+          },
+          "does": "the boss points down the road and the new workers hurry off"
+        }
+      ],
+      "keys": [
+        "three"
+      ]
+    },
+    {
+      "line": "Same deal. One coin for the whole day.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "june"
+          ],
+          "face": {
+            "boss": "grin",
+            "june": "happy"
+          },
+          "does": "the boss holds up one coin in front of the new worker",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "day",
+          "frame": "face",
+          "who": [
+            "june"
+          ],
+          "face": {
+            "june": "smile"
+          },
+          "does": "the new worker nods and smiles"
+        }
+      ],
+      "keys": [
+        "deal"
+      ]
+    },
+    {
+      "line": "They ran to the field like it was a party.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "marcus",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "marcus": "happy",
+            "june": "happy",
+            "troy": "happy"
+          },
+          "does": "the new workers run down the road toward the field"
+        },
+        {
+          "on": "party",
+          "frame": "medium",
+          "who": [
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "troy": "laugh"
+          },
+          "does": "the new worker laughs and pumps his fist"
+        }
+      ],
+      "keys": [
+        "party"
+      ]
+    },
+    {
+      "line": "At noon, the sun was hot and my back was sore.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad",
+            "marcus"
+          ],
+          "face": {
+            "me": "sweat",
+            "dad": "sweat",
+            "marcus": "sweat"
+          },
+          "does": "the workers pick berries under the hot sun",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "sore",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid bends his back and winces"
+        }
+      ],
+      "time": "noon",
+      "keys": [
+        "noon"
+      ]
+    },
+    {
+      "line": "That's when the boss went back to the corner again.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "neutral"
+          },
+          "does": "the boss walks off down the road toward town"
+        },
+        {
+          "on": "again",
+          "frame": "face",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "determined"
+          },
+          "does": "the boss nods and walks faster"
+        }
+      ],
+      "keys": [
+        "again"
+      ]
+    },
+    {
+      "line": "He came back with four more workers.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "boss": "grin",
+            "june": "neutral",
+            "troy": "neutral"
+          },
+          "does": "the boss leads four more workers into the field"
+        },
+        {
+          "on": "workers",
+          "frame": "medium",
+          "who": [
+            "boss",
+            "troy"
+          ],
+          "face": {
+            "boss": "neutral",
+            "troy": "determined"
+          },
+          "does": "the boss points at the rows and the new workers start picking",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "four"
+      ]
+    },
+    {
+      "line": "One coin for the whole day. The same as me.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "troy"
+          ],
+          "face": {
+            "boss": "grin",
+            "troy": "happy"
+          },
+          "does": "the boss holds up a coin and the new worker takes it",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid watches from the row and frowns"
+        }
+      ],
+      "keys": [
+        "same"
+      ]
+    },
+    {
+      "line": "The new workers picked slower than me. I didn't care.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "june"
+          ],
+          "face": {
+            "me": "smirk",
+            "june": "neutral"
+          },
+          "does": "the kid picks fast beside a slower new worker",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "care",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "does": "the kid shrugs and keeps picking"
+        }
+      ],
+      "keys": [
+        "slower"
+      ]
+    },
+    {
+      "line": "We kept picking. The baskets kept getting heavier.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "sweat",
+            "dad": "sweat"
+          },
+          "does": "the kid and his dad carry two heavy baskets between them",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "heavier",
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad",
+            "marcus",
+            "june"
+          ],
+          "face": {
+            "me": "sweat",
+            "dad": "sweat",
+            "marcus": "sweat",
+            "june": "sweat"
+          },
+          "does": "all the workers carry baskets down the rows",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "kept"
+      ]
+    },
+    {
+      "line": "My hands were red. My arms were shaking.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid holds up his tired hands and rubs them"
+        },
+        {
+          "on": "shaking",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid tries to lift a full basket and his arms shake",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "shaking"
+      ]
+    },
+    {
+      "line": "I kept thinking about that one gold coin.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid stares ahead and smiles a little"
+        },
+        {
+          "on": "coin",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid pictures a coin in the air and grins"
+        }
+      ],
+      "keys": [
+        "coin"
+      ]
+    },
+    {
+      "line": "Just before sunset, the boss went out one last time.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "neutral"
+          },
+          "does": "the boss walks back toward town one last time"
+        },
+        {
+          "on": "last",
+          "frame": "medium",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "determined"
+          },
+          "does": "the boss hurries down the road"
+        }
+      ],
+      "keys": [
+        "last"
+      ]
+    },
+    {
+      "line": "He found one more worker at the corner. My friend Max.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "cool"
+          },
+          "does": "the boss finds Max leaning on the corner and points at him"
+        },
+        {
+          "on": "Max",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max grins and jogs over"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "Max had been sleeping all day. Now he wanted a coin too.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "boss"
+          ],
+          "face": {
+            "max": "happy",
+            "boss": "neutral"
+          },
+          "does": "Max stretches and yawns at the boss"
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max rubs his fingers together and smirks"
+        }
+      ],
+      "keys": [
+        "sleeping"
+      ]
+    },
+    {
+      "line": "The boss hired him for the last hour of the day.",
+      "place": "the corner",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "happy"
+          },
+          "does": "the boss taps his wrist and points at the field"
+        },
+        {
+          "on": "day",
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "cool"
+          },
+          "does": "the boss walks Max down the road toward the field"
+        }
+      ],
+      "keys": [
+        "hour"
+      ]
+    },
+    {
+      "line": "Max walked into the field with a big grin on his face.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "max": "happy",
+            "me": "neutral",
+            "dad": "neutral"
+          },
+          "does": "Max walks into the field with an empty basket while everyone stares",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "grin",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max waves at the kid and grins",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "grin"
+      ]
+    },
+    {
+      "line": "Max worked one hour. He picked one small basket.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "cool"
+          },
+          "does": "Max picks a few berries slowly and checks the sky",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        },
+        {
+          "on": "small",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "happy",
+            "me": "mad"
+          },
+          "does": "Max holds up his small basket while the kid watches",
+          "has": [
+            {
+              "thing": "basket"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "hour"
+      ]
+    },
+    {
+      "line": "Then the sun touched the hills, and the boss waved us to a table.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "determined"
+          },
+          "does": "the boss stands behind a wooden table and waves everyone over",
+          "has": [
+            {
+              "thing": "table"
+            }
+          ]
+        },
+        {
+          "on": "table",
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "dad": "neutral",
+            "max": "happy"
+          },
+          "does": "the workers stop and look up at the boss"
+        }
+      ],
+      "keys": [
+        "sun"
+      ]
+    },
+    {
+      "line": "Everyone lined up at the table, last one first.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad",
+            "max",
+            "boss",
+            "marcus",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "me": "neutral",
+            "dad": "neutral",
+            "max": "happy",
+            "boss": "determined",
+            "marcus": "neutral",
+            "june": "neutral",
+            "troy": "neutral"
+          },
+          "does": "all the workers line up in front of the boss at the wooden table",
+          "has": [
+            {
+              "thing": "table"
+            }
+          ]
+        },
+        {
+          "on": "table",
+          "frame": "medium",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "grin"
+          },
+          "does": "the boss opens a bag of coins on the table",
+          "has": [
+            {
+              "thing": "coin bag"
+            },
+            {
+              "thing": "table"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "table"
+      ]
+    },
+    {
+      "line": "He started with Max, who stood at the back for one hour.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "happy"
+          },
+          "does": "the boss drops one gold coin into Max's hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "back",
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad",
+            "max",
+            "boss"
+          ],
+          "face": {
+            "me": "neutral",
+            "dad": "neutral",
+            "max": "grin",
+            "boss": "neutral"
+          },
+          "does": "Max holds up his coin at the back of the line"
+        }
+      ],
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "One coin. Max had worked one hour.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max tosses his coin and grins",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "hour",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid watches Max and blinks"
+        }
+      ],
+      "keys": [
+        "one"
+      ]
+    },
+    {
+      "line": "Then the boss paid the workers who came at five.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "boss": "neutral",
+            "june": "happy",
+            "troy": "happy"
+          },
+          "does": "the boss gives one coin to each of the late workers",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "five",
+          "frame": "medium",
+          "who": [
+            "june",
+            "troy"
+          ],
+          "face": {
+            "june": "happy",
+            "troy": "grin"
+          },
+          "does": "the late workers hold up their coins and smile"
+        }
+      ],
+      "keys": [
+        "five"
+      ]
+    },
+    {
+      "line": "One coin each. Everybody got the same.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "marcus",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "boss": "neutral",
+            "marcus": "neutral",
+            "june": "happy",
+            "troy": "happy"
+          },
+          "does": "the boss hands out the same gold coin down the line",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "same",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the kid watches the coin and bites his lip"
+        }
+      ],
+      "keys": [
+        "same"
+      ]
+    },
+    {
+      "line": "At noon, one coin.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "troy"
+          ],
+          "face": {
+            "boss": "neutral",
+            "troy": "happy"
+          },
+          "does": "the boss drops a coin into the noon worker's hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "neutral"
+          },
+          "does": "the dad watches and says nothing"
+        }
+      ],
+      "keys": [
+        "noon"
+      ]
+    },
+    {
+      "line": "At mid-morning, one coin.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "marcus"
+          ],
+          "face": {
+            "boss": "neutral",
+            "marcus": "happy"
+          },
+          "does": "the boss hands a coin to the mid-morning worker",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "morning"
+      ]
+    },
+    {
+      "line": "Then Dad got one coin. We had worked since six.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "dad"
+          ],
+          "face": {
+            "boss": "neutral",
+            "dad": "neutral"
+          },
+          "does": "the boss puts one coin in the dad's hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "six",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "worried"
+          },
+          "does": "the dad looks at his one coin and frowns",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "six"
+      ]
+    },
+    {
+      "line": "Then it was my turn.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "neutral",
+            "me": "neutral"
+          },
+          "does": "the boss holds out one coin to the kid",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "turn"
+      ]
+    },
+    {
+      "line": "The boss dropped one coin into my palm.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "neutral",
+            "me": "neutral"
+          },
+          "does": "the boss drops a gold coin into the kid's hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "palm",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid opens his palm and stares at one coin",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "palm"
+      ]
+    },
+    {
+      "line": "One coin. I had worked twelve hours.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid holds the coin up next to his tired face",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "hours",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sweat",
+            "max": "grin"
+          },
+          "does": "the kid looks back at Max holding the same coin",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "twelve"
+      ]
+    },
+    {
+      "line": "I looked at Max. He was still grinning at his coin.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max tosses his coin and grins",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid's face turns red",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "grinning"
+      ]
+    },
+    {
+      "line": "I did not put my coin away.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid clenches the coin in his fist",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "away",
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "neutral"
+          },
+          "does": "the kid walks back up to the boss with his fist closed",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "away"
+      ]
+    },
+    {
+      "line": "I walked back up to the boss with my fist closed.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "neutral"
+          },
+          "does": "the kid stomps up to the boss and points at his coin",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "closed",
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "blank"
+          },
+          "does": "the kid holds his closed fist up to the boss",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "fist"
+      ]
+    },
+    {
+      "line": "I asked why Max got the same as me. I worked all day.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "neutral"
+          },
+          "does": "the kid points at Max and then at his own coin",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "day",
+          "frame": "wide",
+          "who": [
+            "me",
+            "boss",
+            "max",
+            "dad"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "neutral",
+            "max": "worried",
+            "dad": "worried"
+          },
+          "does": "the kid shouts and points at the field while the line watches"
+        }
+      ],
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "Max worked one hour. One hour!",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "mad",
+            "boss": "neutral"
+          },
+          "does": "the kid holds up one finger and then points at Max",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "hour",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid throws his arms out and shouts"
+        }
+      ],
+      "keys": [
+        "hour"
+      ]
+    },
+    {
+      "line": "My voice was loud. My dad grabbed my arm.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "worried",
+            "me": "mad"
+          },
+          "does": "the dad grabs the kid's arm to pull him back"
+        },
+        {
+          "on": "arm",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "worried"
+          },
+          "does": "the dad shakes his head and looks at the boss"
+        }
+      ],
+      "keys": [
+        "loud"
+      ]
+    },
+    {
+      "line": "The boss did not shout back.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "blank"
+          },
+          "does": "the boss stands still and looks at the kid"
+        },
+        {
+          "on": "back",
+          "frame": "face",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "stare"
+          },
+          "does": "the boss stares at the kid without moving"
+        }
+      ],
+      "keys": [
+        "shout"
+      ]
+    },
+    {
+      "line": "He looked at me for a long moment.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "boss"
+          ],
+          "face": {
+            "boss": "stare"
+          },
+          "does": "the boss stares at the kid and says nothing"
+        },
+        {
+          "on": "moment",
+          "frame": "wide",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "stare",
+            "me": "mad"
+          },
+          "does": "the whole line goes quiet behind them"
+        }
+      ],
+      "keys": [
+        "moment"
+      ]
+    },
+    {
+      "line": "Then he said one thing.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "neutral",
+            "me": "mad"
+          },
+          "does": "the boss points at the coin in the kid's hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "thing"
+      ]
+    },
+    {
+      "line": "Take your pay and go. I choose to give the last one the same as you.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "determined",
+            "me": "shock"
+          },
+          "does": "the boss points at the road and then at Max at the back of the line",
+          "has": [
+            {
+              "thing": "coin"
+            },
+            {
+              "thing": "speech bubble",
+              "text": "Take your pay and go. I choose to give the last one the same as you."
+            }
+          ]
+        },
+        {
+          "on": "same",
+          "frame": "wide",
+          "who": [
+            "boss",
+            "me",
+            "max",
+            "dad",
+            "marcus",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "boss": "determined",
+            "me": "shock",
+            "max": "worried",
+            "dad": "worried",
+            "marcus": "shock",
+            "june": "shock",
+            "troy": "shock"
+          },
+          "does": "the boss points at Max and the whole line stares",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "pay",
+        "same"
+      ]
+    },
+    {
+      "line": "I opened my mouth, but nothing came out.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid opens his mouth and no words come out"
+        },
+        {
+          "on": "out",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "worried"
+          },
+          "does": "the kid lowers his head and looks at Max",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "nothing"
+      ]
+    },
+    {
+      "line": "He never promised me more than one coin.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid stares down at the coin in his hand",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "coin",
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "sad",
+            "dad": "smile"
+          },
+          "does": "the dad puts a hand on the kid's shoulder",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "promised"
+      ]
+    },
+    {
+      "line": "I was not mad about my coin. I was mad that Max got one.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "worried"
+          },
+          "does": "the kid looks at Max across the field",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "one",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid looks at his coin and closes his eyes",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "mad"
+      ]
+    },
+    {
+      "line": "Max caught my eye and held up his coin with both hands.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "worried"
+          },
+          "does": "Max holds up his one coin with both hands",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "coin",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max gives the kid a small smile",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "He had worked for one hour and he looked so proud.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max holds his coin to his chest and stands tall",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "proud",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid watches Max and his face softens"
+        }
+      ],
+      "keys": [
+        "proud"
+      ]
+    },
+    {
+      "line": "I wanted to throw my coin at the boss. I didn't.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the kid raises his hand with the coin",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "didn't",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid lowers his hand and holds the coin to his chest",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "didn't"
+      ]
+    },
+    {
+      "line": "I closed my fist around it and stepped back in line.",
+      "place": "the field",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid closes his fist and steps back next to his dad",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "line",
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad",
+            "boss"
+          ],
+          "face": {
+            "me": "sad",
+            "dad": "smile",
+            "boss": "neutral"
+          },
+          "does": "the kid stands with his dad while the line breaks up"
+        }
+      ],
+      "keys": [
+        "fist"
+      ]
+    },
+    {
+      "line": "Dad put his arm around me and we walked to the road.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "smile",
+            "me": "sad"
+          },
+          "does": "the dad puts an arm around the kid and they walk toward the road",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "road",
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "smile",
+            "me": "smile"
+          },
+          "does": "the kid puts his coin in his pocket and smiles a little",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "Dad"
+      ],
+      "time": "evening"
+    },
+    {
+      "line": "For twelve hours I thought the boss had cheated me.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid walks down the road with his dad"
+        },
+        {
+          "on": "cheated",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid looks back at the field and shakes his head"
+        }
+      ],
+      "keys": [
+        "cheated"
+      ],
+      "time": "evening"
+    },
+    {
+      "line": "But he never lied. He gave me exactly what he promised.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid holds up his one gold coin in the sunset light",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "promised",
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "smile",
+            "dad": "smile"
+          },
+          "does": "the kid and his dad keep walking down the road together",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "promised"
+      ],
+      "time": "evening"
+    },
+    {
+      "line": "I still didn't like it. But I put the coin in my pocket.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid looks at his coin and then at the road home",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "pocket",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid smiles and puts the coin away in his pocket",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "pocket"
+      ],
+      "time": "evening"
+    },
+    {
+      "line": "Would you have taken the coin, or said something?",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid stops on the road and looks straight at the camera"
+        },
+        {
+          "on": "something",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid raises his eyebrows and waits"
+        }
+      ],
+      "keys": [
+        "coin"
+      ],
+      "time": "evening"
+    },
+    {
+      "line": "",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "time": "evening",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

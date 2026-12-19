@@ -1,0 +1,61 @@
+############################################################
+### bloxtales-suitcase-short.mp4
+############################################################
+=== file size ===
+45.19 MB (47388803 bytes)
+=== container ===
+  Duration: 00:02:41.43, start: 0.000000, bitrate: 2348 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2143 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 1
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 7
+--- freeze events ---
+frame=  331 fps=0.0 q=-0.0 size=N/A time=00:00:11.03 bitrate=N/A speed=  22x    frame=  558 fps=557 q=-0.0 size=N/A time=00:00:18.60 bitrate=N/A speed=18.6x    frame=  852 fps=567 q=-0.0 size=N/A time=00:00:28.40 bitrate=N/A speed=18.9x    [freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 28.733333
+[freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 29.133333
+[freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 29.5
+[freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 30.066667
+[freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 30.166667
+frame= 1166 fps=582 q=-0.0 size=N/A time=00:00:38.86 bitrate=N/A speed=19.4x    frame= 1486 fps=593 q=-0.0 size=N/A time=00:00:49.56 bitrate=N/A speed=19.8x    frame= 1773 fps=590 q=-0.0 size=N/A time=00:00:59.16 bitrate=N/A speed=19.7x    frame= 2079 fps=593 q=-0.0 size=N/A time=00:01:09.30 bitrate=N/A speed=19.8x    frame= 2368 fps=591 q=-0.0 size=N/A time=00:01:18.93 bitrate=N/A speed=19.7x    frame= 2672 fps=593 q=-0.0 size=N/A time=00:01:29.06 bitrate=N/A speed=19.8x    frame= 2997 fps=599 q=-0.0 size=N/A time=00:01:39.90 bitrate=N/A speed=  20x    frame= 3286 fps=597 q=-0.0 size=N/A time=00:01:49.53 bitrate=N/A speed=19.9x    frame= 3555 fps=592 q=-0.0 size=N/A time=00:01:58.50 bitrate=N/A speed=19.7x    [freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 123.166667
+frame= 3847 fps=591 q=-0.0 size=N/A time=00:02:08.23 bitrate=N/A speed=19.7x    [freezedetect @ 0x7b363c002240] lavfi.freezedetect.freeze_start: 130.666667
+--- longest freeze duration ---
+0
+=== unique frames ===
+total frames: 4839
+unique frames: 4839
+--- unique frames per 30-frame scene block (min / max) ---
+full 30-frame blocks: 161  min: 30  max: 30
+partial last block: 9 unique of 9 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7b1f24001e00] mean_volume: -17.6 dB
+[Parsed_volumedetect_0 @ 0x7b1f24001e00] max_volume: -1.4 dB
+
+############################################################
+### bloxtales-paycheck-short.mp4
+############################################################
+=== file size ===
+46.15 MB (48390536 bytes)
+=== container ===
+  Duration: 00:02:41.60, start: 0.000000, bitrate: 2395 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2192 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 2
+--- freeze events ---
+[freezedetect @ 0x7d5edc002240] lavfi.freezedetect.freeze_start: 3.2
+[freezedetect @ 0x7d5edc002240] lavfi.freezedetect.freeze_start: 3.633333
+--- longest freeze duration ---
+0
+=== unique frames ===
+total frames: 4845
+unique frames: 4845
+--- unique frames per 30-frame scene block (min / max) ---
+full 30-frame blocks: 161  min: 30  max: 30
+partial last block: 15 unique of 15 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x779250001e00] mean_volume: -18.5 dB
+[Parsed_volumedetect_0 @ 0x779250001e00] max_volume: -1.2 dB
+
