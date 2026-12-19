@@ -1,0 +1,80 @@
+{
+ "hook": {
+  "state": "throw",
+  "clips": [
+   {
+    "src0": 36,
+    "n": 78
+   }
+  ],
+  "speed": 1.0
+ },
+ "title": {
+  "state": "title",
+  "clips": [
+   {
+    "src0": 0,
+    "n": 81
+   }
+  ],
+  "speed": 1.0
+ },
+ "jump": {
+  "state": "throw",
+  "clips": [
+   {
+    "src0": 96,
+    "n": 61
+   }
+  ],
+  "speed": 1.0
+ },
+ "slide": {
+  "state": "throw",
+  "clips": [
+   {
+    "src0": 150,
+    "n": 48
+   }
+  ],
+  "speed": 1.0
+ },
+ "throw": {
+  "state": "throw",
+  "clips": [
+   {
+    "src0": 224,
+    "n": 105
+   }
+  ],
+  "speed": 1.0
+ },
+ "late": {
+  "state": "late",
+  "clips": [
+   {
+    "src0": 180,
+    "n": 89
+   },
+   {
+    "src0": 286,
+    "n": 25
+   }
+  ],
+  "speed": 1.0
+ },
+ "win": {
+  "state": "win",
+  "clips": [
+   {
+    "src0": 36,
+    "n": 83
+   },
+   {
+    "src0": 120,
+    "n": 39
+   }
+  ],
+  "speed": 1.0
+ }
+}

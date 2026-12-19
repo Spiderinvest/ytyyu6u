@@ -1,0 +1,23 @@
+=== file size ===
+24.46 MB (25648042 bytes)
+=== ffprobe ===
+  Duration: 00:00:28.00, start: 0.000000, bitrate: 7328 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 7127 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== unique frames ===
+total frames: 840
+unique frames: 840
+--- unique frames per 30-frame block (min / max) ---
+full 30-frame blocks: 28  min: 30  max: 30
+partial last block: 0 unique of 0 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x71b9c0001e00] mean_volume: -16.2 dB
+[Parsed_volumedetect_0 @ 0x71b9c0001e00] max_volume: -0.7 dB
+    I:         -14.5 LUFS
+    Peak:       -0.6 dBFS
+=== repeated 30-frame block signature check ===
+blocks: 28 unique block signatures: 28

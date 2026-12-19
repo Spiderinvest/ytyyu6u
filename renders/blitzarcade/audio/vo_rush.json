@@ -1,0 +1,49 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+12%",
+ "pitch": "-2Hz",
+ "outdir": "rush",
+ "lines": [
+  {
+   "id": "m01",
+   "text": "You have forty seconds to deliver this.",
+   "rate": "+6%"
+  },
+  {
+   "id": "m02",
+   "text": "Twelve letters. Five hazards. One deadline.",
+   "rate": "+10%"
+  },
+  {
+   "id": "m03",
+   "text": "Ride the lift. Jump the pit.",
+   "rate": "+12%"
+  },
+  {
+   "id": "m04",
+   "text": "Slide under the gate.",
+   "rate": "+12%"
+  },
+  {
+   "id": "m05",
+   "text": "Throw a letter. Smash the obstacle. Direct hit, bonus cash.",
+   "rate": "+12%"
+  },
+  {
+   "id": "m06",
+   "text": "Miss the clock? Late delivery. Less pay.",
+   "rate": "+10%"
+  },
+  {
+   "id": "m07",
+   "text": "Beat the clock, and every letter pays out.",
+   "rate": "+10%"
+  },
+  {
+   "id": "e1",
+   "text": "Last Second: Rush Delivery. Free to play on PlayKovo.",
+   "rate": "+18%",
+   "force": true
+  }
+ ]
+}
