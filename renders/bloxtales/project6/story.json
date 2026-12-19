@@ -1,0 +1,2963 @@
+{
+  "title": "The Tree 🌳",
+  "format": "vertical",
+  "genre": "heartfelt",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.7
+  },
+  "seed": 9644,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "make": {
+    "tree": [
+      {
+        "shape": "box",
+        "color": "#6b4a2a",
+        "w": 1,
+        "h": 5,
+        "d": 1,
+        "at": [
+          0,
+          2.5,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#3f8f3a",
+        "size": 3.4,
+        "at": [
+          0,
+          5.8,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#4aa344",
+        "size": 2.4,
+        "at": [
+          -1.5,
+          5,
+          0.4
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#357f32",
+        "size": 2.4,
+        "at": [
+          1.5,
+          5.1,
+          -0.3
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#5a3d22",
+        "w": 2.2,
+        "h": 0.3,
+        "d": 0.4,
+        "at": [
+          -0.8,
+          3.7,
+          0
+        ]
+      }
+    ],
+    "coin bag": [
+      {
+        "shape": "egg",
+        "color": "#b8a078",
+        "size": 1.2,
+        "at": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#f2c94c",
+        "size": 0.3,
+        "at": [
+          0,
+          1.45,
+          0.25
+        ]
+      }
+    ],
+    "coin": [
+      {
+        "shape": "ball",
+        "color": "#f2c94c",
+        "size": 0.5,
+        "at": [
+          0,
+          0.35,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#e0b23a",
+        "size": 0.28,
+        "at": [
+          0,
+          0.35,
+          0.25
+        ]
+      }
+    ],
+    "bread": [
+      {
+        "shape": "egg",
+        "color": "#c98a4a",
+        "size": 0.95,
+        "at": [
+          0,
+          0.6,
+          0
+        ]
+      },
+      {
+        "shape": "egg",
+        "color": "#e0b070",
+        "size": 0.7,
+        "at": [
+          0.35,
+          0.5,
+          0.1
+        ]
+      }
+    ],
+    "table": [
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 2.8,
+        "h": 0.22,
+        "d": 1.4,
+        "at": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          -1.1,
+          0.5,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          1.1,
+          0.5,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          0,
+          0.5,
+          -0.5
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6e4522",
+        "w": 0.25,
+        "h": 1,
+        "d": 0.25,
+        "at": [
+          0,
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "businessman",
+      "why": "the short, rich, hated tax collector who climbs a tree and tells the story",
+      "personality": "sly",
+      "look": {
+        "scale": 0.65,
+        "skin": "#f2c9a1",
+        "top": {
+          "kind": "suit",
+          "color": "#5a3a8a",
+          "tie": "#f2c230"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2b2338"
+        },
+        "hair": {
+          "style": "slick",
+          "color": "#2a1e1a"
+        }
+      }
+    },
+    {
+      "name": "man",
+      "preset": "teacher",
+      "why": "the kind teacher everyone loves, who stops under the tree and calls the tax collector by name",
+      "personality": "kind"
+    },
+    {
+      "name": "max",
+      "preset": "drip teen",
+      "why": "the kid in town who hates the tax man until he pays back his mother's shop",
+      "personality": "sly"
+    },
+    {
+      "name": "june",
+      "preset": "cozy girl",
+      "role": "worker",
+      "why": "the baker who gives the tax man a second chance and a loaf of bread",
+      "personality": "cheerful"
+    },
+    {
+      "name": "troy",
+      "preset": "track kid",
+      "role": "worker",
+      "why": "the kid in the crowd who shouts that the teacher is coming",
+      "personality": "brave"
+    },
+    {
+      "name": "marcus",
+      "preset": "farmer",
+      "role": "worker",
+      "why": "the shopkeeper who lost money to the tax man and gets paid back four times",
+      "personality": "calm"
+    }
+  ],
+  "places": [
+    {
+      "name": "the market",
+      "build": "world:market",
+      "theme": "sunny",
+      "seed": 4105,
+      "lines": [
+        "1-18",
+        "59-64",
+        "65"
+      ]
+    },
+    {
+      "name": "the road",
+      "build": "city:street",
+      "seed": 4213,
+      "lines": [
+        "19-39"
+      ]
+    },
+    {
+      "name": "my house",
+      "build": "building:house:living",
+      "seed": 4317,
+      "lines": [
+        "40-58"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "I was the most hated man in town. So I climbed a tree to see him.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the short tax collector in a purple suit stands alone in the market and looks at the camera with a sad face"
+        },
+        {
+          "on": "tree",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "mad",
+            "june": "mad",
+            "troy": "mad"
+          },
+          "does": "the short tax collector looks up at the tall tree beside the market while people glare at him",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "tree"
+      ]
+    },
+    {
+      "line": "My name is not important. Everyone just called me the tax man.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "june"
+          ],
+          "face": {
+            "me": "neutral",
+            "june": "mad"
+          },
+          "does": "the tax collector walks past the baker's stall while she crosses her arms",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "tax",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector looks down at the coin in his hand"
+        }
+      ],
+      "keys": [
+        "tax"
+      ]
+    },
+    {
+      "line": "I collected money for the city. People paid me, and they hated it.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "marcus"
+          ],
+          "face": {
+            "me": "neutral",
+            "marcus": "mad"
+          },
+          "does": "the tax collector holds out his hand for coins while a shopkeeper drops them in",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "hated",
+          "frame": "face",
+          "who": [
+            "marcus"
+          ],
+          "face": {
+            "marcus": "mad"
+          },
+          "does": "the shopkeeper scowls and turns away"
+        }
+      ],
+      "keys": [
+        "hated"
+      ]
+    },
+    {
+      "line": "I was rich. I had a big house, new shoes, and no friends.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector shows off his shiny new shoes and his heavy coin bag",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "friends",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "angry",
+            "troy": "mad"
+          },
+          "does": "the tax collector stands alone in the market while the kids walk away from him"
+        }
+      ],
+      "keys": [
+        "friends"
+      ]
+    },
+    {
+      "line": "Every morning I walked through the market and people turned their backs.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "june",
+            "marcus",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "june": "mad",
+            "marcus": "mad",
+            "max": "angry"
+          },
+          "does": "the tax collector walks down the market street and every person turns their back to him"
+        },
+        {
+          "on": "backs",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector stops and looks at the backs of the crowd"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "backs"
+      ]
+    },
+    {
+      "line": "Here he comes, they whispered. The little thief.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "june",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "june": "mad",
+            "marcus": "mad",
+            "me": "sad"
+          },
+          "does": "the baker and the shopkeeper whisper to each other while the tax collector walks past"
+        },
+        {
+          "on": "thief",
+          "frame": "face",
+          "who": [
+            "marcus"
+          ],
+          "face": {
+            "marcus": "angry"
+          },
+          "does": "the shopkeeper points at the tax collector and frowns"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "thief"
+      ]
+    },
+    {
+      "line": "I was short. They laughed at that too.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "laugh"
+          },
+          "does": "the tax collector glares up at Max while Max laughs down at him"
+        },
+        {
+          "on": "too",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the tax collector folds his arms and looks up"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "too"
+      ]
+    },
+    {
+      "line": "Hey, shorty! Can you even see over the counter?",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "troy",
+            "me"
+          ],
+          "face": {
+            "max": "laugh",
+            "troy": "laugh",
+            "me": "mad"
+          },
+          "does": "Max and Troy point down at the tax collector and laugh"
+        },
+        {
+          "on": "counter",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max holds his hand above the tax collector's head and grins"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "counter"
+      ]
+    },
+    {
+      "line": "I told myself I did not care. I counted my coins and kept walking.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector pulls out his coin bag and counts the gold coins in his hand",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "walking",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the tax collector walks alone down the market street with his head high"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "walking"
+      ]
+    },
+    {
+      "line": "Then one day, the whole town started running in the same direction.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "june",
+            "marcus",
+            "max",
+            "troy",
+            "me"
+          ],
+          "face": {
+            "june": "happy",
+            "marcus": "happy",
+            "max": "happy",
+            "troy": "happy",
+            "me": "confused"
+          },
+          "does": "the whole market runs down the street in one direction while the tax collector watches"
+        },
+        {
+          "on": "direction",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "confused"
+          },
+          "does": "the tax collector stands still as people rush past him"
+        }
+      ],
+      "keys": [
+        "direction"
+      ]
+    },
+    {
+      "line": "He's here! a kid shouted. The teacher is coming through town!",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "troy",
+            "max",
+            "me"
+          ],
+          "face": {
+            "troy": "shout",
+            "max": "happy",
+            "me": "confused"
+          },
+          "does": "Troy runs past shouting and waving while Max runs behind him"
+        },
+        {
+          "on": "town",
+          "frame": "wide",
+          "who": [
+            "troy",
+            "max",
+            "june",
+            "me"
+          ],
+          "face": {
+            "troy": "shout",
+            "max": "happy",
+            "june": "happy",
+            "me": "confused"
+          },
+          "does": "the crowd runs toward the town gate cheering"
+        }
+      ],
+      "keys": [
+        "town"
+      ]
+    },
+    {
+      "line": "I had heard about him. People said he talked to everyone.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "june"
+          ],
+          "face": {
+            "me": "neutral",
+            "june": "happy"
+          },
+          "does": "the tax collector stops the baker and asks her a question while she smiles"
+        },
+        {
+          "on": "everyone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the tax collector looks down the road and thinks"
+        }
+      ],
+      "keys": [
+        "everyone"
+      ]
+    },
+    {
+      "line": "Rich people. Poor people. People like me.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "june",
+            "marcus",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "june": "happy",
+            "marcus": "happy",
+            "max": "happy"
+          },
+          "does": "the tax collector watches the whole town hurry toward the road"
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector points at himself and looks down"
+        }
+      ],
+      "keys": [
+        "me"
+      ]
+    },
+    {
+      "line": "I wanted to see him. Just once.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the tax collector tucks his coin bag away and starts walking after the crowd",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "once",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the tax collector lifts his chin and nods"
+        }
+      ],
+      "keys": [
+        "once"
+      ]
+    },
+    {
+      "line": "I ran to the road and tried to push through the crowd.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "mad",
+            "june": "mad",
+            "marcus": "mad"
+          },
+          "does": "the tax collector pushes into the crowd on the road while people block him"
+        },
+        {
+          "on": "crowd",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sweat",
+            "max": "mad"
+          },
+          "does": "the tax collector squeezes between shoulders and gets pushed back"
+        }
+      ],
+      "keys": [
+        "crowd"
+      ]
+    },
+    {
+      "line": "Nobody moved. Nobody let me in.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "angry",
+            "troy": "mad",
+            "june": "mad",
+            "marcus": "mad"
+          },
+          "does": "the crowd stands shoulder to shoulder and blocks the tax collector from the road"
+        },
+        {
+          "on": "in",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector bumps into a wall of backs and stops"
+        }
+      ],
+      "keys": [
+        "in"
+      ]
+    },
+    {
+      "line": "Max stepped in front of me. We don't want you here.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "angry",
+            "me": "sad"
+          },
+          "does": "Max steps in front of the tax collector and folds his arms"
+        },
+        {
+          "on": "here",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "mad"
+          },
+          "does": "Max points back the way the tax collector came"
+        }
+      ],
+      "keys": [
+        "here"
+      ]
+    },
+    {
+      "line": "I stood on my toes. I still could not see over the shoulders.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "worried",
+            "max": "neutral"
+          },
+          "does": "the tax collector stretches up on his toes behind Max and still cannot see"
+        },
+        {
+          "on": "shoulders",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector drops back down and sighs"
+        }
+      ],
+      "keys": [
+        "shoulders"
+      ]
+    },
+    {
+      "line": "Then I saw it. A tall tree beside the road.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "june",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "shock",
+            "max": "happy",
+            "june": "happy",
+            "troy": "happy",
+            "marcus": "happy"
+          },
+          "does": "the tax collector looks up at a tall tree beside the road while the crowd waits below",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "road",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the tax collector looks up at the tall tree and smiles",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "tree"
+      ]
+    },
+    {
+      "line": "If I could not get through the crowd, I could go above it.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "neutral"
+          },
+          "does": "the tax collector points up at the branches and then at the crowd",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "above",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the tax collector grins up at the tree"
+        }
+      ],
+      "keys": [
+        "above"
+      ]
+    },
+    {
+      "line": "I climbed up the trunk and sat on a branch.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the tax collector hugs the trunk of the tall tree and hauls himself up",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "branch",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the tax collector pulls himself onto a thick branch and looks down",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "branch"
+      ]
+    },
+    {
+      "line": "I could see everything from up there. The crowd, the road, and him.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "june",
+            "troy",
+            "marcus",
+            "man"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "happy",
+            "june": "happy",
+            "troy": "happy",
+            "marcus": "happy",
+            "man": "smile"
+          },
+          "does": "the tax collector looks down from the tree at the crowd and the kind teacher walking up the road",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "him",
+          "frame": "medium",
+          "who": [
+            "man",
+            "june",
+            "troy"
+          ],
+          "face": {
+            "man": "smile",
+            "june": "happy",
+            "troy": "happy"
+          },
+          "does": "the teacher walks slowly up the road greeting the crowd"
+        }
+      ],
+      "keys": [
+        "him"
+      ]
+    },
+    {
+      "line": "He was walking slowly and talking to people as he came.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "man",
+            "marcus",
+            "june",
+            "max"
+          ],
+          "face": {
+            "man": "smile",
+            "marcus": "happy",
+            "june": "happy",
+            "max": "happy"
+          },
+          "does": "the teacher stops to talk with the shopkeeper and the baker while the crowd smiles"
+        },
+        {
+          "on": "came",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "face": {
+            "man": "smile"
+          },
+          "does": "the teacher pats the shopkeeper's shoulder and keeps walking"
+        }
+      ],
+      "keys": [
+        "came"
+      ]
+    },
+    {
+      "line": "He stopped to help an old man pick up his bread.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "marcus"
+          ],
+          "face": {
+            "man": "smile",
+            "marcus": "happy"
+          },
+          "does": "the teacher bends down and helps the shopkeeper pick up a loaf of bread",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "wide",
+          "who": [
+            "man",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "marcus": "happy",
+            "me": "happy"
+          },
+          "does": "the teacher hands the bread back and the crowd smiles up at him",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bread"
+      ]
+    },
+    {
+      "line": "He laughed with the kids. He put a hand on a man's shoulder.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "troy",
+            "max"
+          ],
+          "face": {
+            "man": "laugh",
+            "troy": "happy",
+            "max": "happy"
+          },
+          "does": "the teacher laughs with Max and Troy and puts a hand on Max's shoulder"
+        },
+        {
+          "on": "shoulder",
+          "frame": "wide",
+          "who": [
+            "man",
+            "max",
+            "june",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "max": "smile",
+            "june": "smile",
+            "me": "sad"
+          },
+          "does": "the crowd follows the teacher while the tax collector watches from the tree"
+        }
+      ],
+      "keys": [
+        "shoulder"
+      ]
+    },
+    {
+      "line": "Everyone wanted a piece of him. And he gave it.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "man",
+            "june",
+            "troy",
+            "marcus",
+            "max"
+          ],
+          "face": {
+            "man": "happy",
+            "june": "happy",
+            "troy": "happy",
+            "marcus": "happy",
+            "max": "happy"
+          },
+          "does": "the whole crowd presses around the teacher and he greets each one"
+        },
+        {
+          "on": "gave",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "face": {
+            "man": "smile"
+          },
+          "does": "the teacher puts a hand on a child's head and smiles"
+        }
+      ],
+      "keys": [
+        "gave"
+      ]
+    },
+    {
+      "line": "Then he looked up. Right at me.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "neutral",
+            "me": "shock"
+          },
+          "does": "the teacher stops under the tree and looks up into the branches at the tax collector",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "man"
+          ],
+          "face": {
+            "man": "smile"
+          },
+          "does": "the teacher smiles straight up at the tax collector",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "me"
+      ]
+    },
+    {
+      "line": "I froze. I thought he was going to tell me to get down.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "the tax collector clings to the branch with wide eyes",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "down",
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "scared",
+            "man": "smile"
+          },
+          "does": "the tax collector grips the branch while the teacher waits below",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "line": "Come down, he said. I know he said my name.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "me": "shock"
+          },
+          "does": "the teacher holds out a hand and calls up to the tax collector",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "name",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the tax collector puts a hand on his chest and stares down",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "name"
+      ]
+    },
+    {
+      "line": "He said my name. I had never told him my name.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the tax collector mouths his own name in surprise",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "name"
+      ]
+    },
+    {
+      "line": "The whole crowd went quiet.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "man",
+            "max",
+            "june",
+            "troy",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "max": "shock",
+            "june": "shock",
+            "troy": "shock",
+            "marcus": "shock",
+            "me": "shock"
+          },
+          "does": "the crowd stands still and stares up at the tax collector in the tree",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "quiet",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "shock"
+          },
+          "does": "Max looks up with his mouth open"
+        }
+      ],
+      "keys": [
+        "quiet"
+      ]
+    },
+    {
+      "line": "Nobody called me by my name. They called me the tax man.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector looks down at the crowd with wet eyes",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "man",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "sad"
+          },
+          "does": "the tax collector looks at Max, who looks down at the ground",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "man"
+      ]
+    },
+    {
+      "line": "I climbed down so fast I almost fell.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "sweat",
+            "man": "smile"
+          },
+          "does": "the tax collector scrambles down the trunk of the tall tree and nearly slips",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "fell",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "shock",
+            "max": "worried"
+          },
+          "does": "Max reaches out to steady the tax collector as he jumps down"
+        }
+      ],
+      "keys": [
+        "fell"
+      ]
+    },
+    {
+      "line": "My fancy shoes hit the dust. I did not even care.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the tax collector lands in the dust and looks down at his dusty shoes"
+        },
+        {
+          "on": "care",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the tax collector shrugs at his dirty shoes and looks up"
+        }
+      ],
+      "keys": [
+        "care"
+      ]
+    },
+    {
+      "line": "He was standing under the tree, smiling at me.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "me": "worried"
+          },
+          "does": "the teacher waits under the tree and smiles at the tax collector",
+          "has": [
+            {
+              "thing": "tree"
+            }
+          ]
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "man"
+          ],
+          "face": {
+            "man": "smile"
+          },
+          "does": "the teacher nods at the tax collector"
+        }
+      ],
+      "keys": [
+        "me"
+      ]
+    },
+    {
+      "line": "I'm coming to your house today, he said.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "happy",
+            "me": "shock"
+          },
+          "does": "the teacher points toward the tax collector's house and smiles"
+        },
+        {
+          "on": "today",
+          "frame": "wide",
+          "who": [
+            "man",
+            "me",
+            "max",
+            "june",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "man": "smile",
+            "me": "shock",
+            "max": "shock",
+            "june": "shock",
+            "troy": "shock",
+            "marcus": "shock"
+          },
+          "does": "the whole crowd stares at the teacher in shock"
+        }
+      ],
+      "keys": [
+        "today"
+      ]
+    },
+    {
+      "line": "The crowd gasped. Max's mouth fell open.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "june",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "max": "shock",
+            "june": "shock",
+            "troy": "shock",
+            "marcus": "shock"
+          },
+          "does": "the crowd gasps and Max's jaw drops"
+        },
+        {
+          "on": "open",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "shock"
+          },
+          "does": "Max points at the tax collector and then at the teacher"
+        }
+      ],
+      "keys": [
+        "open"
+      ]
+    },
+    {
+      "line": "He's going to a thief's house? someone said.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "june": "confused",
+            "marcus": "confused"
+          },
+          "does": "the baker and the shopkeeper lean their heads together and whisper"
+        },
+        {
+          "on": "house",
+          "frame": "face",
+          "who": [
+            "marcus"
+          ],
+          "face": {
+            "marcus": "mad"
+          },
+          "does": "the shopkeeper shakes his head and points at the tax collector"
+        }
+      ],
+      "keys": [
+        "house"
+      ]
+    },
+    {
+      "line": "I did not understand it either. But I ran home ahead of him.",
+      "place": "the road",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "confused"
+          },
+          "does": "the tax collector looks at the teacher, then turns and runs toward home"
+        },
+        {
+          "on": "him",
+          "frame": "wide",
+          "who": [
+            "me",
+            "man",
+            "max"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "smile",
+            "max": "confused"
+          },
+          "does": "the tax collector runs down the road while the teacher follows with the crowd"
+        }
+      ],
+      "keys": [
+        "him"
+      ]
+    },
+    {
+      "line": "I opened my big house and let him in.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "nervous",
+            "man": "smile"
+          },
+          "does": "the tax collector opens the big front door of his house and the teacher steps inside"
+        },
+        {
+          "on": "in",
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "nervous",
+            "man": "smile"
+          },
+          "does": "the teacher walks into the big living room and looks around"
+        }
+      ],
+      "keys": [
+        "in"
+      ]
+    },
+    {
+      "line": "The neighbors stood outside and watched.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "june",
+            "troy",
+            "marcus",
+            "me",
+            "man"
+          ],
+          "face": {
+            "max": "confused",
+            "june": "confused",
+            "troy": "confused",
+            "marcus": "mad",
+            "me": "nervous",
+            "man": "smile"
+          },
+          "does": "the neighbors crowd around the windows and stare inside at the teacher and the tax collector"
+        },
+        {
+          "on": "watched",
+          "frame": "medium",
+          "who": [
+            "max",
+            "marcus"
+          ],
+          "face": {
+            "max": "confused",
+            "marcus": "mad"
+          },
+          "does": "Max and the shopkeeper peer through the window"
+        }
+      ],
+      "keys": [
+        "watched"
+      ]
+    },
+    {
+      "line": "They could not believe he would sit at my table.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "man",
+            "me",
+            "max",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "man": "smile",
+            "me": "happy",
+            "max": "shock",
+            "june": "shock",
+            "marcus": "mad"
+          },
+          "does": "the teacher sits down at the tax collector's table while the neighbors watch through the window",
+          "has": [
+            {
+              "thing": "table"
+            }
+          ]
+        },
+        {
+          "on": "table",
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "smile",
+            "me": "happy"
+          },
+          "does": "the teacher takes a seat and the tax collector sits across from him",
+          "has": [
+            {
+              "thing": "table"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "table"
+      ]
+    },
+    {
+      "line": "I did not care. I made tea. I brought out my best bread.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "happy",
+            "man": "smile"
+          },
+          "does": "the tax collector hurries around the table with a tray of tea and warm bread",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "wide",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "happy",
+            "man": "smile"
+          },
+          "does": "the tax collector sets the best bread on the table and sits down",
+          "has": [
+            {
+              "thing": "bread"
+            },
+            {
+              "thing": "table"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bread"
+      ]
+    },
+    {
+      "line": "Then I stood up and said something I never thought I would say.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "neutral"
+          },
+          "does": "the tax collector stands up beside the table while the teacher looks up at him"
+        },
+        {
+          "on": "say",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the tax collector takes a breath and looks at the teacher"
+        }
+      ],
+      "keys": [
+        "say"
+      ]
+    },
+    {
+      "line": "I have been taking too much from people. I am sorry.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "sad",
+            "man": "smile"
+          },
+          "does": "the tax collector puts his hand on his chest and bows his head",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "sorry",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the tax collector looks up with sorry eyes"
+        }
+      ],
+      "keys": [
+        "sorry"
+      ]
+    },
+    {
+      "line": "I will give half of everything I own to the poor.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "smile"
+          },
+          "does": "the tax collector holds up his heavy coin bag and pushes it across the table",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "poor",
+          "frame": "wide",
+          "who": [
+            "me",
+            "man",
+            "max",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "smile",
+            "max": "shock",
+            "june": "shock",
+            "marcus": "shock"
+          },
+          "does": "the neighbors outside press their faces to the window in shock",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "poor"
+      ]
+    },
+    {
+      "line": "And if I cheated anyone, I will pay them back four times.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "happy"
+          },
+          "does": "the tax collector holds up four fingers and then points at the shopkeeper outside",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "times",
+          "frame": "wide",
+          "who": [
+            "me",
+            "man",
+            "marcus",
+            "max"
+          ],
+          "face": {
+            "me": "determined",
+            "man": "happy",
+            "marcus": "shock",
+            "max": "shock"
+          },
+          "does": "the shopkeeper outside the window grabs Max's arm in shock",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "times"
+      ]
+    },
+    {
+      "line": "The whole house went quiet.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "man",
+            "max",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "me": "nervous",
+            "man": "smile",
+            "max": "shock",
+            "june": "shock",
+            "marcus": "shock"
+          },
+          "does": "the teacher and the neighbors all stare at the tax collector in silence"
+        },
+        {
+          "on": "quiet",
+          "frame": "face",
+          "who": [
+            "man"
+          ],
+          "face": {
+            "man": "smile"
+          },
+          "does": "the teacher smiles and nods slowly"
+        }
+      ],
+      "keys": [
+        "quiet"
+      ]
+    },
+    {
+      "line": "The man smiled and said, Today, something good came to this house.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man",
+            "me"
+          ],
+          "face": {
+            "man": "happy",
+            "me": "worried"
+          },
+          "does": "the teacher reaches across the table and takes the tax collector's hand"
+        },
+        {
+          "on": "house",
+          "frame": "wide",
+          "who": [
+            "man",
+            "me",
+            "max",
+            "june",
+            "marcus"
+          ],
+          "face": {
+            "man": "happy",
+            "me": "smile",
+            "max": "smile",
+            "june": "smile",
+            "marcus": "smile"
+          },
+          "does": "the neighbors outside begin to smile too"
+        }
+      ],
+      "keys": [
+        "house"
+      ]
+    },
+    {
+      "line": "Max was at the door. He had followed us. He did not look angry anymore.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "sad",
+            "me": "nervous"
+          },
+          "does": "Max stands in the open doorway of the house and looks at the tax collector"
+        },
+        {
+          "on": "angry",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "sad"
+          },
+          "does": "Max shakes his head and softens"
+        }
+      ],
+      "keys": [
+        "angry"
+      ]
+    },
+    {
+      "line": "He looked at me like I was a person for the first time.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "sad"
+          },
+          "does": "Max walks up to the table and looks the tax collector in the eye"
+        },
+        {
+          "on": "time",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max gives a small smile and nods"
+        }
+      ],
+      "keys": [
+        "time"
+      ]
+    },
+    {
+      "line": "You're giving it all back? he asked.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "shock",
+            "me": "smile"
+          },
+          "does": "Max points at the coin bag on the table and asks in surprise",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "back"
+      ]
+    },
+    {
+      "line": "Not all of it, I said. But I'm starting today.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "man",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "man": "smile",
+            "max": "smile"
+          },
+          "does": "the tax collector smiles at Max and the teacher and pushes the coin bag toward the door",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "today",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the tax collector nods and laughs a little"
+        }
+      ],
+      "keys": [
+        "today"
+      ]
+    },
+    {
+      "line": "The next morning, I walked to Max's house with a bag of coins.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smile"
+          },
+          "does": "the tax collector walks up to Max's front door carrying a heavy bag of coins in the morning light",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "coins",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "happy"
+          },
+          "does": "the tax collector holds out the heavy bag to Max",
+          "has": [
+            {
+              "thing": "coin bag"
+            }
+          ]
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "coins"
+      ]
+    },
+    {
+      "line": "I gave him back every coin I had taken from his mom's shop.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max",
+            "june"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "happy",
+            "june": "happy"
+          },
+          "does": "the tax collector pours a pile of gold coins onto the table in front of Max and the baker",
+          "has": [
+            {
+              "thing": "coin"
+            },
+            {
+              "thing": "coin bag"
+            }
+          ]
+        },
+        {
+          "on": "shop",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "shock"
+          },
+          "does": "Max stares at the pile of coins with wide eyes"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "shop"
+      ]
+    },
+    {
+      "line": "Four times over, just like I said.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "happy"
+          },
+          "does": "the tax collector adds four more coins to each pile while Max counts",
+          "has": [
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "said",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the tax collector nods at Max"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "said"
+      ]
+    },
+    {
+      "line": "He stared at the bag. You really meant it.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "shock",
+            "me": "smile"
+          },
+          "does": "Max holds up a handful of coins and looks at the tax collector"
+        },
+        {
+          "on": "it",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max smiles and shakes his head in disbelief"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "it"
+      ]
+    },
+    {
+      "line": "I did, I said. I think I finally see myself.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "smile"
+          },
+          "does": "the tax collector holds out his hand to Max"
+        },
+        {
+          "on": "myself",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the tax collector smiles and touches his chest"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "myself"
+      ]
+    },
+    {
+      "line": "Later that week, I walked through the market again.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "june",
+            "marcus",
+            "troy"
+          ],
+          "face": {
+            "me": "nervous",
+            "max": "smile",
+            "june": "smile",
+            "marcus": "smile",
+            "troy": "smile"
+          },
+          "does": "the tax collector walks into the market and people turn to look at him"
+        },
+        {
+          "on": "again",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the tax collector takes a deep breath and keeps walking"
+        }
+      ],
+      "keys": [
+        "again"
+      ]
+    },
+    {
+      "line": "People still stared. But this time, the baker called my name.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "june",
+            "me"
+          ],
+          "face": {
+            "june": "happy",
+            "me": "shock"
+          },
+          "does": "the baker waves from her stall and calls out to the tax collector"
+        },
+        {
+          "on": "name",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the tax collector stops and points at himself"
+        }
+      ],
+      "keys": [
+        "name"
+      ]
+    },
+    {
+      "line": "Good morning, she said. And she offered me bread.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "june",
+            "me"
+          ],
+          "face": {
+            "june": "happy",
+            "me": "smile"
+          },
+          "does": "the baker holds out a warm loaf of bread to the tax collector",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the tax collector takes the bread and smiles",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bread"
+      ]
+    },
+    {
+      "line": "I took it. I paid for it. And I said thank you.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "june"
+          ],
+          "face": {
+            "me": "happy",
+            "june": "happy"
+          },
+          "does": "the tax collector puts coins on the counter and takes the bread",
+          "has": [
+            {
+              "thing": "bread"
+            },
+            {
+              "thing": "coin"
+            }
+          ]
+        },
+        {
+          "on": "thank",
+          "frame": "wide",
+          "who": [
+            "me",
+            "june",
+            "max",
+            "marcus"
+          ],
+          "face": {
+            "me": "happy",
+            "june": "happy",
+            "max": "happy",
+            "marcus": "happy"
+          },
+          "does": "the baker laughs and the whole market smiles with the tax collector"
+        }
+      ],
+      "keys": [
+        "thank"
+      ]
+    },
+    {
+      "line": "I did not need a tree to see him. He saw me first.",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "june",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "june": "smile",
+            "max": "smile"
+          },
+          "does": "the tax collector stands in the market with his bread and his friends around him"
+        },
+        {
+          "on": "first",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "love"
+          },
+          "does": "the tax collector smiles up at the sky and nods"
+        }
+      ],
+      "keys": [
+        "first"
+      ]
+    },
+    {
+      "line": "Would you have climbed the tree too?",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "smile"
+          },
+          "does": "the tax collector stops in the market and looks straight at the camera",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        },
+        {
+          "on": "too",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the tax collector raises his eyebrows and waits",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "too"
+      ]
+    },
+    {
+      "line": "",
+      "place": "the market",
+      "scene": "story",
+      "style": "town",
+      "time": "evening",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

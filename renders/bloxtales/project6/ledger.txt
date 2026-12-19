@@ -1,0 +1,195 @@
+line 1 at the market: "I was the most hated man in town. So I climbed a tree to see"
+  people: (no blocking)
+  things: tree down (me)
+line 2 at the market: "My name is not important. Everyone just called me the tax ma"
+  people: (no blocking)
+  things: tree down (me); coin down (me)
+line 3 at the market: "I collected money for the city. People paid me, and they hat"
+  people: (no blocking)
+  things: tree down (me); coin HELD by me
+line 4 at the market: "I was rich. I had a big house, new shoes, and no friends."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 5 at the market: "Every morning I walked through the market and people turned "
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 6 at the market: "Here he comes, they whispered. The little thief."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 7 at the market: "I was short. They laughed at that too."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 8 at the market: "Hey, shorty! Can you even see over the counter?"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me)
+line 9 at the market: "I told myself I did not care. I counted my coins and kept wa"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 10 at the market: "Then one day, the whole town started running in the same dir"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 11 at the market: "He's here! a kid shouted. The teacher is coming through town"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me
+line 12 at the market: "I had heard about him. People said he talked to everyone."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me; question down (me)
+line 13 at the market: "Rich people. Poor people. People like me."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me; question down (me)
+line 14 at the market: "I wanted to see him. Just once."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag HELD by me; question down (me)
+line 15 at the market: "I ran to the road and tried to push through the crowd."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 16 at the market: "Nobody moved. Nobody let me in."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 17 at the market: "Max stepped in front of me. We don't want you here."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 18 at the market: "I stood on my toes. I still could not see over the shoulders"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 19 at the road: "Then I saw it. A tall tree beside the road."
+  people: (no blocking)
+  things: tree down (me)
+line 20 at the road: "If I could not get through the crowd, I could go above it."
+  people: (no blocking)
+  things: tree down (me)
+line 21 at the road: "I climbed up the trunk and sat on a branch."
+  people: (no blocking)
+  things: tree down (me)
+line 22 at the road: "I could see everything from up there. The crowd, the road, a"
+  people: (no blocking)
+  things: tree down (me)
+line 23 at the road: "He was walking slowly and talking to people as he came."
+  people: (no blocking)
+  things: tree down (me)
+line 24 at the road: "He stopped to help an old man pick up his bread."
+  people: (no blocking)
+  things: tree down (me); bread HELD by man
+line 25 at the road: "He laughed with the kids. He put a hand on a man's shoulder."
+  people: (no blocking)
+  things: tree down (me); bread HELD by marcus
+line 26 at the road: "Everyone wanted a piece of him. And he gave it."
+  people: (no blocking)
+  things: tree down (me); bread HELD by marcus
+line 27 at the road: "Then he looked up. Right at me."
+  people: (no blocking)
+  things: tree down (me); bread HELD by marcus
+line 28 at the road: "I froze. I thought he was going to tell me to get down."
+  people: (no blocking)
+  things: tree down (me); bread HELD by marcus
+line 29 at the road: "Come down, he said. I know he said my name."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 30 at the road: "He said my name. I had never told him my name."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 31 at the road: "The whole crowd went quiet."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 32 at the road: "Nobody called me by my name. They called me the tax man."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 33 at the road: "I climbed down so fast I almost fell."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 34 at the road: "My fancy shoes hit the dust. I did not even care."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 35 at the road: "He was standing under the tree, smiling at me."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 36 at the road: "I'm coming to your house today, he said."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 37 at the road: "The crowd gasped. Max's mouth fell open."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 38 at the road: "He's going to a thief's house? someone said."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 39 at the road: "I did not understand it either. But I ran home ahead of him."
+  people: (no blocking)
+  things: tree HELD by man; bread HELD by marcus
+line 40 at my house: "I opened my big house and let him in."
+  people: (no blocking)
+  things: (none)
+line 41 at my house: "The neighbors stood outside and watched."
+  people: (no blocking)
+  things: (none)
+line 42 at my house: "They could not believe he would sit at my table."
+  people: (no blocking)
+  things: table down (man)
+line 43 at my house: "I did not care. I made tea. I brought out my best bread."
+  people: (no blocking)
+  things: table down (man); bread down (me)
+line 44 at my house: "Then I stood up and said something I never thought I would s"
+  people: (no blocking)
+  things: table down (man); bread down (me)
+line 45 at my house: "I have been taking too much from people. I am sorry."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag down (me)
+line 46 at my house: "I will give half of everything I own to the poor."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 47 at my house: "And if I cheated anyone, I will pay them back four times."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 48 at my house: "The whole house went quiet."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 49 at my house: "The man smiled and said, Today, something good came to this "
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 50 at my house: "Max was at the door. He had followed us. He did not look ang"
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 51 at my house: "He looked at me like I was a person for the first time."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag on the side (me)
+line 52 at my house: "You're giving it all back? he asked."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag on the side (me)
+line 53 at my house: "Not all of it, I said. But I'm starting today."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag on the side (me)
+line 54 at my house: "The next morning, I walked to Max's house with a bag of coin"
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me
+line 55 at my house: "I gave him back every coin I had taken from his mom's shop."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me; coin down (me)
+line 56 at my house: "Four times over, just like I said."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me; coin down (me)
+line 57 at my house: "He stared at the bag. You really meant it."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me; coin down (me)
+line 58 at my house: "I did, I said. I think I finally see myself."
+  people: (no blocking)
+  things: table down (man); bread down (me); coin bag HELD by me; coin down (me)
+line 59 at the market: "Later that week, I walked through the market again."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 60 at the market: "People still stared. But this time, the baker called my name"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me)
+line 61 at the market: "Good morning, she said. And she offered me bread."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me); bread HELD by june
+line 62 at the market: "I took it. I paid for it. And I said thank you."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me); bread HELD by june
+line 63 at the market: "I did not need a tree to see him. He saw me first."
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me); bread HELD by june
+line 64 at the market: "Would you have climbed the tree too?"
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me); bread HELD by me
+line 65 at the market: ""
+  people: (no blocking)
+  things: tree down (me); coin on the side (me); coin bag on the side (me); question down (me); bread HELD by me

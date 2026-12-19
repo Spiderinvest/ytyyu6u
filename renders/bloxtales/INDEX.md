@@ -199,3 +199,43 @@
 ## Not verified (Short 05)
 
 - Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
+
+---
+
+# BloxTales — "The Tree 🌳" (Short 06, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project6/` (Suitcase and earlier Shorts untouched). Butterbloxe packaging style only.
+- **Look:** title `The Tree 🌳` (two words + tree emoji). Hashtags-only description (`#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second: the short sad tax collector in a purple suit in the market ("I was the most hated man in town. So I climbed a tree to see him."). Cast: the short tax collector narrator (`me`, purple suit), the kind teacher (`man`), the kid's friend Max (`max`), the baker June (`june`), a kid on the road (`troy`), the farmer shopkeeper (`marcus`). Places: "the market" (`world:market`, sunny), "the road" (`city:street`), "my house" (`building:house:living`). Voice `en-US-AnaNeural` speed 1.7. Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (new, plain Roblox retelling of Zacchaeus, Luke 19, never named on screen):** a short tax collector everyone hates climbs a tree to see the kind teacher everyone loves. The teacher stops under the tree and calls him by name. The town is angry that he goes to the tax man's house. That evening the tax man gives half his money to the poor and pays back four times what he took. Next morning he repays Max's mom's shop four times and the farmer; the baker June calls him by name and gives him bread. "I did not need a tree to see him. He saw me first." 64 spoken lines, 668 words, 127 shots, 6 people, 3 places.
+- **No religious word, name, or hint before the last seconds.** No "Zacchaeus", "Jesus", "Lord", "God", "Bible" or "sin" in the voice. The biggest line is line 63: "I did not need a tree to see him. He saw me first." Comment question (line 64): "Would you have climbed the tree too?"
+  - **Silent final beat (65, 158.64–163.44 s, 4.80 s):** plain dark slate card, ONE short plain line of small text, no label, no reference, no cross, NO voice reads it: "For the Son of Man came to seek and to save the lost."
+  - Reveal card: `project6/custom/reveal-card.js` (source copy `source-tree/reveal-card.js`); card beat added by `source-tree/make_card_beat.py`.
+
+## Files (Short 06)
+
+- `bloxtales-tree-short.mp4` — final Short: 1080x1920, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 46.96 MB, 2:43.45 (163.44 s).
+- `bloxtales-tree-thumbnail.png` — 1280x720 PNG, frame at 0.5 s, text "THE MOST HATED / MAN IN TOWN / CLIMBED A TREE", footer "ROBLOX STORY · THE TREE".
+- `bloxtales-tree-description.txt` — hashtag-only description.
+- `tree-preview-*.jpg` — stills from the final MP4 (0.5, 1.6, 10, 25, 45, 65, 85, 105, 125, 145, 155, 160.5, 163.0 s).
+- `source-tree/` — `story.json` (65 beats), `build_story.py`, `make_card_beat.py`, `reveal-card.js`.
+- `project6/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`). `project6/out/video.mp4` is the 540p engine render (163.4 s).
+
+## Checks (final file, Short 06)
+
+- **Size:** 46.96 MB (49,242,542 bytes), under 50 MB.
+- **Container:** 2:43.45, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 4895 total, 4895 unique (framemd5); 163 full 30-frame blocks, min 30, max 30; last partial block 5/5.
+- **Black:** 0 segments.
+- **Freeze (n=0.003 d=0.1):** 1 brief event in the story at 103.27 s; 0 events in the reveal card (158.64–163.44 s). The final encode includes the card brightness breath for t >= 158.64 s and light temporal grain `noise=alls=10:allf=t`.
+- **Audio:** mean -17.8 dB, max -1.3 dB.
+- **Engine notes:** `project6/out/problems.txt` lists READ/CLIP/FRAME notes (custom tree/coin bag/bread props not always in picture, some people turning in one frame, short scenery pop notes); none stopped the plain non-strict render.
+
+## Encode notes (Short 06)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`), done in about 22 minutes. Final MP4 uses `minterpolate` 15->30 fps, upscales to 1080x1920 (lanczos, crf 24, maxrate 2200k, bufsize 4400k, preset veryfast), card brightness breath for t >= 158.64 s, and `noise=alls=10:allf=t`.
+- Hook fix: the first hook framed Max in front and hid the short narrator behind a stall. Line 1 shot 0 was changed to a clean medium shot of the sad tax collector alone (`who: ["me"]`, no props), shot 1 to a wide street shot with the tree prop; line 1 alone and the full video were redrawn with `--only 0-1` (44 s), then the final was encoded.
+- Audio: `mix.wav` with `afade=t=out:st=161.04:d=2.4`; no voice after 158.64 s. Voice: 64 spoken + 1 silent line, 163.44 s; `plan-scene.mjs story --force` wrote 65 lines, 127 shots, 6 people, 3 places.
+
+## Not verified (Short 06)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
