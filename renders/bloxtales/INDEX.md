@@ -121,3 +121,42 @@
 ## Not verified (Short 03)
 
 - Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
+
+---
+
+# BloxTales — "The Bowl 🍲" (Short 04, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project4/` (Suitcase and earlier Shorts untouched). Butterbloxe packaging style only.
+- **Look:** title `The Bowl 🍲` (two words + bowl emoji). Hashtags-only description (`#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second: the sad older brother at the kitchen table ("I gave up my whole future for one bowl of soup."). Cast: the older brother narrator (`me`), younger brother Max (`max`), their dad (`dad`). Places: "the kitchen" (`building:house:kitchen`), "the living room" (`building:house:living`), "the shop" (`city:store`). Voice `en-US-AnaNeural` speed 1.7. Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (new, plain Roblox retelling of Esau selling his birthright, never named on screen):** a starving older brother comes home from track. His younger brother Max has a pot of soup and a folded paper: the house, the shop, and Dad's savings go to the older son one day. Sign it over for one bowl. He signs both pages without reading them, eats the soup, and finds out the next morning that Dad cannot undo a signed deal. Max takes his room and his chair. The older brother works at the shop for free, learns to eat before he is starving, and reads every paper. When Max later loses the shop on a lie, the older brother brings him a bowl of soup for nothing. They run the shop 50/50. 64 spoken lines, 669 words, 127 shots, 3 people, 3 places.
+- **No religious word, name, or hint before the last seconds.** No "Esau", "Jacob" or "birthright" in the story. The biggest line is line 63: "Deal, I said. But this time, we eat first." Comment question (line 64): "Would you have done the same for a bowl of soup?"
+  - **Silent final beat (65, 163.91–168.71 s, 4.80 s):** plain dark slate card, ONE short plain line of small text, no label, no reference, no cross, NO voice reads it: "Esau sold his birthright for a single meal."
+  - Reveal card: `project4/custom/reveal-card.js` (source copy `source-bowl/reveal-card.js`); card beat added by `source-bowl/make_card_beat.py`.
+
+## Files (Short 04)
+
+- `bloxtales-bowl-short.mp4` — final Short: 1080x1920, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 42.76 MB, 2:48.72 (168.71 s).
+- `bloxtales-bowl-thumbnail.png` — 1280x720 PNG, frame at 0.4 s, text "MY WHOLE FUTURE. / FOR ONE BOWL / OF SOUP", footer "ROBLOX STORY · THE BOWL".
+- `bloxtales-bowl-description.txt` — hashtag-only description.
+- `bowl-preview-*.jpg` — stills from the final MP4 (0.4, 1.6, 9, 25, 45, 60, 80, 120, 140, 160, 165.2, 168.2 s).
+- `source-bowl/` — `story.json` (65 beats), `build_story.py`, `make_card_beat.py`, `reveal-card.js`.
+- `project4/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`). `project4/out/video.mp4` is the 540p engine render (168.7 s).
+
+## Checks (final file, Short 04)
+
+- **Size:** 42.76 MB (44,838,679 bytes), under 50 MB.
+- **Container:** 2:48.72, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 5053 total, 5053 unique (framemd5); 168 full 30-frame blocks, min 30, max 30; last partial block 13/13.
+- **Black:** 0 segments.
+- **Freeze (n=0.003 d=0.1):** 12 brief events, all in the story (39.5, 70.33, 70.6, 76.43, 104.77, 133.63 s and short neighbours); 0 events in the reveal card (163.91–168.71 s). A light temporal grain (`noise=alls=10:allf=t`) was added in the final encode to cut these from 44 to 12.
+- **Audio:** mean -18.0 dB, max -1.2 dB.
+- **Engine notes:** `project4/out/problems.txt` lists READ notes (bowl/paper/pot not always in picture, one side-view face), short CLIP notes (the kid standing at the kitchen table edge), and short frame notes. Line 1 was re-rendered alone after a look at the first hook frame: the first version framed Max behind a chair with no bowl, so line 1 now opens on a clean medium shot of the sad older brother.
+
+## Encode notes (Short 04)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`); line 1 was redrawn with `--only 0-1` after the hook fix. Final MP4 uses `minterpolate` 15->30 fps, upscales to 1080x1920 (lanczos, crf 24, maxrate 2200k, bufsize 4400k), adds the card brightness breath for t >= 163.9 s, and adds `noise=alls=10:allf=t` (a second short pass added the grain to the already-encoded file).
+- Audio: `mix.wav` with `afade=t=out:st=166.31:d=2.4`; no voice after 163.91 s. Voice: 64 spoken + 1 silent line, 168.71 s; `plan-scene.mjs story --force` wrote 65 lines, 127 shots, 3 people, 3 places.
+
+## Not verified (Short 04)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.

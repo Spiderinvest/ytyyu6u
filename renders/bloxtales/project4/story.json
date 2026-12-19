@@ -1,0 +1,2901 @@
+{
+  "title": "The Bowl 🍲",
+  "format": "vertical",
+  "genre": "heartfelt",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.7
+  },
+  "seed": 9422,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "make": {
+    "bowl": [
+      {
+        "shape": "box",
+        "color": "#f4f1e8",
+        "w": 1.15,
+        "h": 0.32,
+        "d": 1.15,
+        "at": [
+          0,
+          0.35,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#c8502a",
+        "size": 0.72,
+        "at": [
+          0,
+          0.52,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#e2b13a",
+        "size": 0.22,
+        "at": [
+          0.12,
+          0.62,
+          0.1
+        ]
+      }
+    ],
+    "pot": [
+      {
+        "shape": "box",
+        "color": "#7f8792",
+        "w": 1.6,
+        "h": 1.1,
+        "d": 1.6,
+        "at": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#c8502a",
+        "size": 0.95,
+        "at": [
+          0,
+          1.32,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#5a626d",
+        "w": 2.1,
+        "h": 0.16,
+        "d": 0.3,
+        "at": [
+          0,
+          1.42,
+          0
+        ]
+      }
+    ],
+    "spoon": [
+      {
+        "shape": "box",
+        "color": "#c9ced6",
+        "w": 0.16,
+        "h": 0.9,
+        "d": 0.1,
+        "at": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#c9ced6",
+        "size": 0.36,
+        "at": [
+          0,
+          0.95,
+          0
+        ]
+      }
+    ],
+    "paper": [
+      {
+        "shape": "box",
+        "color": "#f6f2e6",
+        "w": 1.05,
+        "h": 1.35,
+        "d": 0.08,
+        "at": [
+          0,
+          0.7,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#9a958a",
+        "w": 0.7,
+        "h": 0.08,
+        "d": 0.1,
+        "at": [
+          0,
+          1.05,
+          0.05
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#9a958a",
+        "w": 0.55,
+        "h": 0.08,
+        "d": 0.1,
+        "at": [
+          -0.07,
+          0.8,
+          0.05
+        ]
+      }
+    ],
+    "pen": [
+      {
+        "shape": "box",
+        "color": "#22242c",
+        "w": 0.14,
+        "h": 0.9,
+        "d": 0.14,
+        "at": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#d4a63a",
+        "size": 0.16,
+        "at": [
+          0,
+          0.92,
+          0
+        ]
+      }
+    ],
+    "bread": [
+      {
+        "shape": "egg",
+        "color": "#c98a4a",
+        "size": 0.9,
+        "at": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "shape": "egg",
+        "color": "#e0b070",
+        "size": 0.7,
+        "at": [
+          0.45,
+          0.5,
+          0.1
+        ]
+      }
+    ],
+    "broom": [
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 0.14,
+        "h": 2.4,
+        "d": 0.14,
+        "at": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#d9b45a",
+        "w": 0.7,
+        "h": 0.5,
+        "d": 0.2,
+        "at": [
+          0,
+          0.25,
+          0
+        ]
+      }
+    ],
+    "cloth": [
+      {
+        "shape": "box",
+        "color": "#7fb6ff",
+        "w": 0.7,
+        "h": 0.5,
+        "d": 0.18,
+        "at": [
+          0,
+          0.3,
+          0
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "brother",
+      "why": "the older brother who gives up his whole future for one bowl of soup and tells the story",
+      "personality": "cocky"
+    },
+    {
+      "name": "max",
+      "preset": "kid",
+      "why": "the younger brother who cooks the soup and takes the deal",
+      "personality": "sly"
+    },
+    {
+      "name": "dad",
+      "preset": "dad",
+      "why": "the father who built the house and the shop and cannot undo a signed deal",
+      "personality": "kind"
+    }
+  ],
+  "places": [
+    {
+      "name": "the kitchen",
+      "build": "building:house:kitchen",
+      "seed": 2111,
+      "lines": [
+        "1-23"
+      ]
+    },
+    {
+      "name": "the living room",
+      "build": "building:house:living",
+      "seed": 2213,
+      "lines": [
+        "24-42",
+        "55-60"
+      ]
+    },
+    {
+      "name": "the shop",
+      "build": "city:store",
+      "seed": 2311,
+      "lines": [
+        "43-54",
+        "61-64",
+        "65"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "I gave up my whole future for one bowl of soup.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother sits at the kitchen table and stares at the camera with a sad face"
+        },
+        {
+          "on": "soup",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "smirk"
+          },
+          "does": "Max grins at his brother across the table while the older brother looks down"
+        }
+      ],
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "I had not eaten all day. I came home from the track starving.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sweat",
+            "max": "neutral"
+          },
+          "does": "the older brother drags himself into the kitchen in running clothes while Max stands at the stove"
+        },
+        {
+          "on": "starving",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "hungry"
+          },
+          "does": "the older brother grabs his stomach and groans"
+        }
+      ],
+      "keys": [
+        "starving"
+      ]
+    },
+    {
+      "line": "My younger brother Max was standing at the stove with a pot.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "hungry"
+          },
+          "does": "Max lifts the lid off a big pot and steam rolls out",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "pot",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max stirs the pot slowly and watches his brother",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "pot"
+      ]
+    },
+    {
+      "line": "The whole kitchen smelled like garlic, tomatoes, and warm bread.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "hungry",
+            "max": "smile"
+          },
+          "does": "the older brother leans over the stove and smells the soup while Max watches",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "hungry"
+          },
+          "does": "the older brother closes his eyes and breathes in the smell"
+        }
+      ],
+      "keys": [
+        "bread"
+      ]
+    },
+    {
+      "line": "Smells good, doesn't it? Max said, and he stirred it slowly.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "hungry"
+          },
+          "does": "Max lifts the spoon and lets the soup drip back into the pot",
+          "has": [
+            {
+              "thing": "spoon"
+            },
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "slowly",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max smiles at his brother like he knows something"
+        }
+      ],
+      "keys": [
+        "slowly"
+      ]
+    },
+    {
+      "line": "I said I would eat anything. I did not care what it cost.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "hungry",
+            "max": "neutral"
+          },
+          "does": "the older brother slams his hands on the counter and leans toward the pot",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "cost",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother points at the pot and nods"
+        }
+      ],
+      "keys": [
+        "cost"
+      ]
+    },
+    {
+      "line": "Max smiled. Anything?",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "grin",
+            "me": "neutral"
+          },
+          "does": "Max raises one eyebrow and grins at his brother"
+        },
+        {
+          "on": "Anything",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max tilts his head and waits for an answer"
+        }
+      ],
+      "keys": [
+        "Anything"
+      ]
+    },
+    {
+      "line": "He pulled a folded paper from his pocket and set it down.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "confused"
+          },
+          "does": "Max unfolds a paper and lays it flat on the kitchen table",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "down",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "confused",
+            "max": "grin"
+          },
+          "does": "the older brother looks down at the paper and frowns",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "paper"
+      ]
+    },
+    {
+      "line": "Dad said the house and the shop go to you one day. Everything.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "neutral"
+          },
+          "does": "Max taps the paper and points around the kitchen",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "Everything",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max spreads his arms wide and grins"
+        }
+      ],
+      "keys": [
+        "Everything"
+      ]
+    },
+    {
+      "line": "I know, I said. I don't want the house. I want to run.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "cool",
+            "max": "neutral"
+          },
+          "does": "the older brother leans back and points at his running shoes"
+        },
+        {
+          "on": "run",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the older brother smiles and looks out the window"
+        }
+      ],
+      "keys": [
+        "run"
+      ]
+    },
+    {
+      "line": "Max set a pen on the paper. Sign it over. For one bowl.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "shock"
+          },
+          "does": "Max sets a pen on the paper and slides it toward his brother",
+          "has": [
+            {
+              "thing": "paper"
+            },
+            {
+              "thing": "pen"
+            }
+          ]
+        },
+        {
+          "on": "bowl",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "grin",
+            "me": "worried"
+          },
+          "does": "Max points at the pot and then at the paper",
+          "has": [
+            {
+              "thing": "pot"
+            },
+            {
+              "thing": "paper"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bowl"
+      ]
+    },
+    {
+      "line": "I laughed. I thought he was joking.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "laugh",
+            "max": "stare"
+          },
+          "does": "the older brother laughs and shakes his head while Max stares back"
+        },
+        {
+          "on": "joking",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the older brother stops laughing and looks at Max"
+        }
+      ],
+      "keys": [
+        "joking"
+      ]
+    },
+    {
+      "line": "He filled a bowl and set it in front of me.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "neutral",
+            "me": "hungry"
+          },
+          "does": "Max ladles soup into a bowl and slides it across the counter",
+          "has": [
+            {
+              "thing": "bowl"
+            },
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "front",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "hungry",
+            "max": "smirk"
+          },
+          "does": "the older brother stares at the steaming bowl in front of him",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "steaming"
+      ]
+    },
+    {
+      "line": "My stomach made a noise so loud we both heard it.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "shy",
+            "max": "laugh"
+          },
+          "does": "the older brother clutches his stomach while Max laughs"
+        },
+        {
+          "on": "heard",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max cups a hand to his ear and grins"
+        }
+      ],
+      "keys": [
+        "heard"
+      ]
+    },
+    {
+      "line": "One bowl, Max said. And the house, the shop, and Dad's savings are mine.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "determined",
+            "me": "worried"
+          },
+          "does": "Max points at the bowl and then at the paper on the table",
+          "has": [
+            {
+              "thing": "bowl"
+            },
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "mine",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max folds his arms and smiles"
+        }
+      ],
+      "keys": [
+        "mine"
+      ]
+    },
+    {
+      "line": "I picked up the pen.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "hungry",
+            "max": "smirk"
+          },
+          "does": "the older brother lifts the pen and looks at the bowl",
+          "has": [
+            {
+              "thing": "pen"
+            },
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "pen"
+      ]
+    },
+    {
+      "line": "I did not even read the paper.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "hungry",
+            "max": "neutral"
+          },
+          "does": "the older brother signs the paper without looking at it",
+          "has": [
+            {
+              "thing": "paper"
+            },
+            {
+              "thing": "pen"
+            }
+          ]
+        },
+        {
+          "on": "paper",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the older brother smiles and keeps signing"
+        }
+      ],
+      "keys": [
+        "paper"
+      ]
+    },
+    {
+      "line": "It was two pages long. I signed both pages in big letters.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "grin",
+            "me": "hungry"
+          },
+          "does": "Max flips the page and the older brother signs the second one too",
+          "has": [
+            {
+              "thing": "paper"
+            },
+            {
+              "thing": "pen"
+            }
+          ]
+        },
+        {
+          "on": "letters",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smirk"
+          },
+          "does": "the older brother pushes the signed paper back to Max",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "letters"
+      ]
+    },
+    {
+      "line": "Max smiled and slid the bowl across the table.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "happy"
+          },
+          "does": "Max takes the paper and pushes the bowl to his brother",
+          "has": [
+            {
+              "thing": "paper"
+            },
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "table",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the older brother pulls the bowl close with both hands",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bowl"
+      ]
+    },
+    {
+      "line": "It was the best thing I had ever eaten.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the older brother takes a big spoonful of soup and closes his eyes",
+          "has": [
+            {
+              "thing": "bowl"
+            },
+            {
+              "thing": "spoon"
+            }
+          ]
+        },
+        {
+          "on": "eaten",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "love"
+          },
+          "does": "the older brother grins with soup on his lips"
+        }
+      ],
+      "keys": [
+        "eaten"
+      ]
+    },
+    {
+      "line": "I finished it in four bites and wiped the bowl with bread.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "smile"
+          },
+          "does": "the older brother tips the bowl up and drinks the last drop",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the older brother wipes the bowl clean with a piece of bread",
+          "has": [
+            {
+              "thing": "bowl"
+            },
+            {
+              "thing": "bread"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "bread"
+      ]
+    },
+    {
+      "line": "Max folded the paper and put it in his pocket. Thanks, brother.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "happy"
+          },
+          "does": "Max folds the paper neatly and tucks it into his pocket",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "brother",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "wink"
+          },
+          "does": "Max taps his pocket and gives a wink"
+        }
+      ],
+      "keys": [
+        "brother"
+      ]
+    },
+    {
+      "line": "It's just soup, I said. He smiled. It's not the soup.",
+      "place": "the kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smirk"
+          },
+          "does": "the older brother shrugs at his empty bowl while Max shakes his head",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "smiled",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "does": "Max recoils, shocked"
+        }
+      ],
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "The next morning, Dad called us into the living room.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "dad",
+            "me",
+            "max"
+          ],
+          "face": {
+            "dad": "mad",
+            "me": "confused",
+            "max": "neutral"
+          },
+          "does": "the dad stands in the living room holding a paper while both sons walk in",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "room",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "worried",
+            "max": "neutral"
+          },
+          "does": "the older brother and Max sit down on the sofa"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "living"
+      ]
+    },
+    {
+      "line": "He held up the paper. Why is your name on this, Max?",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "max"
+          ],
+          "face": {
+            "dad": "mad",
+            "max": "blank"
+          },
+          "does": "the dad holds the paper up in front of Max",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "Max",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "mad"
+          },
+          "does": "the dad points at Max and waits"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "Max"
+      ]
+    },
+    {
+      "line": "Why did your brother sign it?",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "mad",
+            "me": "scared"
+          },
+          "does": "the dad turns to the older brother with the paper shaking in his hand",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "sign"
+      ]
+    },
+    {
+      "line": "I told him it was a joke. It was just for soup.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "nervous",
+            "dad": "mad"
+          },
+          "does": "the older brother holds up his hands and gives a weak smile"
+        },
+        {
+          "on": "soup",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "shock"
+          },
+          "does": "the dad closes his eyes and takes a long breath"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "Dad sat down slowly. The house. The shop. Everything I built.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me",
+            "max"
+          ],
+          "face": {
+            "dad": "sad",
+            "me": "sad",
+            "max": "neutral"
+          },
+          "does": "the dad sinks into his chair and looks around the living room",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "built",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "sad"
+          },
+          "does": "the dad stares at the paper and shakes his head"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "built"
+      ]
+    },
+    {
+      "line": "I reached for the paper. Dad stopped my hand. It's signed.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "mad",
+            "dad": "sad"
+          },
+          "does": "the older brother grabs for the paper and the dad catches his wrist",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "signed",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "sad"
+          },
+          "does": "the dad holds the paper out of reach"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "signed"
+      ]
+    },
+    {
+      "line": "Dad said Max had asked him about the rule weeks ago.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "max"
+          ],
+          "face": {
+            "dad": "mad",
+            "max": "neutral"
+          },
+          "does": "the dad points at Max while the older brother turns to stare",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "weeks",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "cool"
+          },
+          "does": "Max sits back on the sofa and does not blink"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "weeks"
+      ]
+    },
+    {
+      "line": "Max knew I would say yes. He just had to wait until I was hungry.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "shock"
+          },
+          "does": "Max shrugs while the older brother stares at him in shock"
+        },
+        {
+          "on": "hungry",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max taps his stomach and smiles"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "hungry"
+      ]
+    },
+    {
+      "line": "I looked at Max. He was eating the last of the soup.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "mad",
+            "dad": "sad"
+          },
+          "does": "Max sits on the sofa eating soup from the pot while his brother and dad stare",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "soup",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max lifts the pot and takes the last spoonful"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "pot"
+      ]
+    },
+    {
+      "line": "You planned this? He shrugged. You said you'd eat anything.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "mad",
+            "max": "cool"
+          },
+          "does": "the older brother stands over Max and points at the pot",
+          "has": [
+            {
+              "thing": "pot"
+            }
+          ]
+        },
+        {
+          "on": "anything",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smirk"
+          },
+          "does": "Max shrugs and licks the spoon"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "anything"
+      ]
+    },
+    {
+      "line": "By dinner, Max had taken my room. I slept on the couch.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "happy"
+          },
+          "does": "Max walks past the older brother carrying a pillow and a box into his old room"
+        },
+        {
+          "on": "couch",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother sits down on the couch with a thin blanket"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "couch"
+      ]
+    },
+    {
+      "line": "He did not even act mean. He just sat in my chair.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me",
+            "dad"
+          ],
+          "face": {
+            "max": "happy",
+            "me": "sad",
+            "dad": "sad"
+          },
+          "does": "Max sits at the head of the dinner table while the older brother eats on the couch"
+        },
+        {
+          "on": "chair",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max leans back in the big chair and smiles"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "chair"
+      ]
+    },
+    {
+      "line": "Dad still put food on my plate. He just looked tired.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "sad",
+            "me": "sad"
+          },
+          "does": "the dad sets a plate of food in front of the older brother and sits down"
+        },
+        {
+          "on": "tired",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "sad"
+          },
+          "does": "the dad rubs his eyes and looks older"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "tired"
+      ]
+    },
+    {
+      "line": "The big race came. I ran in borrowed shoes.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother ties up a pair of old borrowed running shoes"
+        },
+        {
+          "on": "shoes",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother runs out the front door alone in old shoes"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "shoes"
+      ]
+    },
+    {
+      "line": "I won second place. My legs felt like they belonged to someone else.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the older brother comes home with a silver medal around his neck and drops onto the sofa"
+        },
+        {
+          "on": "else",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother stares at the medal and does not smile"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "second"
+      ]
+    },
+    {
+      "line": "When I got home, Max was sitting in Dad's chair with a bowl of soup.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "sad"
+          },
+          "does": "Max sits in the dad's big chair with a bowl of soup while the older brother stands in the doorway",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "soup",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max lifts the bowl and takes a loud slurp",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "Want some? It costs one signed paper.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "mad"
+          },
+          "does": "Max holds out the bowl and points at the paper on the table",
+          "has": [
+            {
+              "thing": "bowl"
+            },
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "paper",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max waves the paper and laughs"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "paper"
+      ]
+    },
+    {
+      "line": "I wanted to hit him. I did not.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "mad"
+          },
+          "does": "the older brother clenches his fists and steps toward Max",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "not",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "neutral"
+          },
+          "does": "the older brother stops himself and drops his hands"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "not"
+      ]
+    },
+    {
+      "line": "I wanted to rip up the paper. I could not.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "mad",
+            "max": "neutral"
+          },
+          "does": "the older brother reaches for the paper on the table",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "not",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother pulls his hand back and looks away"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "not"
+      ]
+    },
+    {
+      "line": "I went out to Dad's shop and stood in front of the sign.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother stands alone in front of the family shop sign"
+        },
+        {
+          "on": "sign",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother looks up at the shop sign and puts his hands in his pockets"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "sign"
+      ]
+    },
+    {
+      "line": "Dad found me there. He did not shout.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "sad",
+            "me": "sad"
+          },
+          "does": "the dad walks up beside the older brother and stands quietly"
+        },
+        {
+          "on": "shout",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "sad"
+          },
+          "does": "the dad puts a hand on his son's shoulder"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "shout"
+      ]
+    },
+    {
+      "line": "I lost everything for soup, I said.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother looks down at the ground"
+        },
+        {
+          "on": "soup",
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "neutral",
+            "me": "sad"
+          },
+          "does": "the dad turns his son toward him"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "No, he said. You gave it away because you were hungry.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "determined",
+            "me": "sad"
+          },
+          "does": "the dad points at the shop door and then at his son"
+        },
+        {
+          "on": "hungry",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "sad"
+          },
+          "does": "the dad looks his son in the eye"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "hungry"
+      ]
+    },
+    {
+      "line": "Your brother did not beat you, Dad said. Your hunger did.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "determined",
+            "me": "shock"
+          },
+          "does": "the older brother looks up at his dad in surprise"
+        },
+        {
+          "on": "hunger",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "neutral"
+          },
+          "does": "the dad taps his own head and then his stomach"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "hunger"
+      ]
+    },
+    {
+      "line": "I asked if I could earn it back.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "neutral"
+          },
+          "does": "the older brother stands tall and holds out his hand"
+        },
+        {
+          "on": "back",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother nods and waits"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "back"
+      ]
+    },
+    {
+      "line": "Maybe, Dad said. Not with a bowl. With years.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "neutral",
+            "me": "determined"
+          },
+          "does": "the dad opens the shop door and points inside",
+          "has": [
+            {
+              "thing": "broom"
+            }
+          ]
+        },
+        {
+          "on": "years",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "determined"
+          },
+          "does": "the dad nods slowly and holds the door"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "years"
+      ]
+    },
+    {
+      "line": "So I worked at the shop for free.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "determined",
+            "dad": "smile"
+          },
+          "does": "the older brother sweeps the shop floor while his dad watches from the counter",
+          "has": [
+            {
+              "thing": "broom"
+            }
+          ]
+        },
+        {
+          "on": "free",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the older brother wipes his forehead and keeps sweeping",
+          "has": [
+            {
+              "thing": "broom"
+            }
+          ]
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "free"
+      ]
+    },
+    {
+      "line": "Max was the boss now. He loved saying it.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "sad"
+          },
+          "does": "Max leans on the counter with his arms crossed while the older brother sweeps",
+          "has": [
+            {
+              "thing": "broom"
+            }
+          ]
+        },
+        {
+          "on": "saying",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max grins and taps the counter"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "boss"
+      ]
+    },
+    {
+      "line": "Clean the counter, little brother. I was older. I cleaned it anyway.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smirk",
+            "me": "mad"
+          },
+          "does": "Max points at a dirty spot on the counter and the older brother wipes it",
+          "has": [
+            {
+              "thing": "cloth"
+            }
+          ]
+        },
+        {
+          "on": "anyway",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the older brother bites his lip and keeps wiping",
+          "has": [
+            {
+              "thing": "cloth"
+            }
+          ]
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "anyway"
+      ]
+    },
+    {
+      "line": "Weeks turned into months. I learned to eat before I was starving.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "neutral"
+          },
+          "does": "the older brother eats a sandwich behind the counter before his shift while Max counts coins"
+        },
+        {
+          "on": "starving",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother finishes his sandwich and nods"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "months"
+      ]
+    },
+    {
+      "line": "I read every paper before I signed it.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the older brother reads a delivery paper slowly under the shop light",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "signed",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the older brother signs it only after he finishes reading"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "read"
+      ]
+    },
+    {
+      "line": "One night, Max came home late with a paper of his own.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "worried",
+            "me": "neutral"
+          },
+          "does": "Max walks into the living room late at night holding a paper and looking sick",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "paper",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "scared"
+          },
+          "does": "Max stares at the paper in his hands and his hands shake"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "paper"
+      ]
+    },
+    {
+      "line": "He had traded the shop for a sure thing. The sure thing was a lie.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "sad",
+            "me": "shock"
+          },
+          "does": "Max drops onto the couch and holds out the paper to his brother",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        },
+        {
+          "on": "lie",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "cry"
+          },
+          "does": "Max covers his face with both hands"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "lie"
+      ]
+    },
+    {
+      "line": "He sat on the couch. I brought him a bowl of soup.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "sad"
+          },
+          "does": "the older brother sets a warm bowl of soup in Max's hands",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "soup",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "shock"
+          },
+          "does": "Max stares at the bowl and then up at his brother",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "He looked up. How much?",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "sad"
+          },
+          "does": "Max looks up with red eyes and asks quietly"
+        },
+        {
+          "on": "much",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "worried",
+            "me": "neutral"
+          },
+          "does": "Max holds the bowl out like he is afraid to take it",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "much"
+      ]
+    },
+    {
+      "line": "Nothing, I said. It's just soup.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "shock"
+          },
+          "does": "the older brother pushes the bowl back toward Max and smiles",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "soup",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the older brother sits down beside his brother"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "It's not the soup, Max said. And he finally got it.",
+      "place": "the living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "smile"
+          },
+          "does": "Max laughs through his tears and takes a spoonful of soup",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "got",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max nods and looks at his brother"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "got"
+      ]
+    },
+    {
+      "line": "We walked into the shop together the next morning.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "happy"
+          },
+          "does": "the two brothers walk into the shop together in the morning sun"
+        },
+        {
+          "on": "together",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smile"
+          },
+          "does": "the older brother unlocks the shop door and Max flips the sign"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "together"
+      ]
+    },
+    {
+      "line": "Fifty fifty, Max said. And we read every paper.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "smile"
+          },
+          "does": "Max holds out his hand to his brother across the counter"
+        },
+        {
+          "on": "paper",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smirk",
+            "max": "grin"
+          },
+          "does": "the older brother shakes Max's hand and holds up a paper in the other",
+          "has": [
+            {
+              "thing": "paper"
+            }
+          ]
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "paper"
+      ]
+    },
+    {
+      "line": "Dad came by and saw us both behind the counter. He smiled.",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "dad",
+            "me",
+            "max"
+          ],
+          "face": {
+            "dad": "happy",
+            "me": "happy",
+            "max": "happy"
+          },
+          "does": "the dad steps into the shop and sees both sons working behind the counter"
+        },
+        {
+          "on": "smiled",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "love"
+          },
+          "does": "the dad smiles and nods at his sons"
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "smiled"
+      ]
+    },
+    {
+      "line": "Would you have done the same for a bowl of soup?",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "neutral"
+          },
+          "does": "the older brother stops behind the counter and looks straight at the camera",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        },
+        {
+          "on": "soup",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the older brother raises his eyebrows and waits",
+          "has": [
+            {
+              "thing": "bowl"
+            }
+          ]
+        }
+      ],
+      "time": "day",
+      "keys": [
+        "soup"
+      ]
+    },
+    {
+      "line": "",
+      "place": "the shop",
+      "scene": "story",
+      "style": "town",
+      "time": "evening",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

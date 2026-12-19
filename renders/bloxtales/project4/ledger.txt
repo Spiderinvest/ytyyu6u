@@ -1,0 +1,195 @@
+line 1 at the kitchen: "I gave up my whole future for one bowl of soup."
+  people: (no blocking)
+  things: (none)
+line 2 at the kitchen: "I had not eaten all day. I came home from the track starving"
+  people: (no blocking)
+  things: (none)
+line 3 at the kitchen: "My younger brother Max was standing at the stove with a pot."
+  people: (no blocking)
+  things: pot HELD by max
+line 4 at the kitchen: "The whole kitchen smelled like garlic, tomatoes, and warm br"
+  people: (no blocking)
+  things: pot HELD by max
+line 5 at the kitchen: "Smells good, doesn't it? Max said, and he stirred it slowly."
+  people: (no blocking)
+  things: pot on the side (max); spoon HELD by max
+line 6 at the kitchen: "I said I would eat anything. I did not care what it cost."
+  people: (no blocking)
+  things: pot HELD by max; spoon on the side (max)
+line 7 at the kitchen: "Max smiled. Anything?"
+  people: (no blocking)
+  things: pot HELD by max; spoon on the side (max)
+line 8 at the kitchen: "He pulled a folded paper from his pocket and set it down."
+  people: (no blocking)
+  things: pot HELD by max; spoon on the side (max); paper down (max)
+line 9 at the kitchen: "Dad said the house and the shop go to you one day. Everythin"
+  people: (no blocking)
+  things: pot HELD by max; spoon on the side (max); paper down (max)
+line 10 at the kitchen: "I know, I said. I don't want the house. I want to run."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max)
+line 11 at the kitchen: "Max set a pen on the paper. Sign it over. For one bowl."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen down (max)
+line 12 at the kitchen: "I laughed. I thought he was joking."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen down (max)
+line 13 at the kitchen: "He filled a bowl and set it in front of me."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen down (max); bowl down (max)
+line 14 at the kitchen: "My stomach made a noise so loud we both heard it."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen down (max); bowl down (max)
+line 15 at the kitchen: "One bowl, Max said. And the house, the shop, and Dad's savin"
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen down (max); bowl down (max)
+line 16 at the kitchen: "I picked up the pen."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen HELD by me; bowl down (max)
+line 17 at the kitchen: "I did not even read the paper."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen HELD by me; bowl down (max)
+line 18 at the kitchen: "It was two pages long. I signed both pages in big letters."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max)
+line 19 at the kitchen: "Max smiled and slid the bowl across the table."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max)
+line 20 at the kitchen: "It was the best thing I had ever eaten."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max)
+line 21 at the kitchen: "I finished it in four bites and wiped the bowl with bread."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max); bread down (me)
+line 22 at the kitchen: "Max folded the paper and put it in his pocket. Thanks, broth"
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max); bread down (me)
+line 23 at the kitchen: "It's just soup, I said. He smiled. It's not the soup."
+  people: (no blocking)
+  things: pot on the side (max); spoon on the side (max); paper down (max); pen on the side (me); bowl down (max); bread down (me)
+line 24 at the living room: "The next morning, Dad called us into the living room."
+  people: (no blocking)
+  things: paper HELD by me
+line 25 at the living room: "He held up the paper. Why is your name on this, Max?"
+  people: (no blocking)
+  things: paper HELD by dad
+line 26 at the living room: "Why did your brother sign it?"
+  people: (no blocking)
+  things: paper HELD by dad
+line 27 at the living room: "I told him it was a joke. It was just for soup."
+  people: (no blocking)
+  things: paper on the side (dad)
+line 28 at the living room: "Dad sat down slowly. The house. The shop. Everything I built"
+  people: (no blocking)
+  things: paper on the side (dad)
+line 29 at the living room: "I reached for the paper. Dad stopped my hand. It's signed."
+  people: (no blocking)
+  things: paper HELD by me
+line 30 at the living room: "Dad said Max had asked him about the rule weeks ago."
+  people: (no blocking)
+  things: paper HELD by me
+line 31 at the living room: "Max knew I would say yes. He just had to wait until I was hu"
+  people: (no blocking)
+  things: paper HELD by me
+line 32 at the living room: "I looked at Max. He was eating the last of the soup."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 33 at the living room: "You planned this? He shrugged. You said you'd eat anything."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 34 at the living room: "By dinner, Max had taken my room. I slept on the couch."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 35 at the living room: "He did not even act mean. He just sat in my chair."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 36 at the living room: "Dad still put food on my plate. He just looked tired."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 37 at the living room: "The big race came. I ran in borrowed shoes."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max)
+line 38 at the living room: "I won second place. My legs felt like they belonged to someo"
+  people: (no blocking)
+  things: paper HELD by me; pot down (max); medal HELD by me
+line 39 at the living room: "When I got home, Max was sitting in Dad's chair with a bowl "
+  people: (no blocking)
+  things: paper HELD by me; pot down (max); medal HELD by me; bowl HELD by max
+line 40 at the living room: "Want some? It costs one signed paper."
+  people: (no blocking)
+  things: paper on the side (me); pot down (max); medal HELD by me; bowl HELD by max
+line 41 at the living room: "I wanted to hit him. I did not."
+  people: (no blocking)
+  things: paper on the side (me); pot down (max); medal HELD by me; bowl HELD by max
+line 42 at the living room: "I wanted to rip up the paper. I could not."
+  people: (no blocking)
+  things: paper on the side (me); pot down (max); medal HELD by me; bowl HELD by max
+line 43 at the shop: "I went out to Dad's shop and stood in front of the sign."
+  people: (no blocking)
+  things: (none)
+line 44 at the shop: "Dad found me there. He did not shout."
+  people: (no blocking)
+  things: (none)
+line 45 at the shop: "I lost everything for soup, I said."
+  people: (no blocking)
+  things: (none)
+line 46 at the shop: "No, he said. You gave it away because you were hungry."
+  people: (no blocking)
+  things: (none)
+line 47 at the shop: "Your brother did not beat you, Dad said. Your hunger did."
+  people: (no blocking)
+  things: (none)
+line 48 at the shop: "I asked if I could earn it back."
+  people: (no blocking)
+  things: (none)
+line 49 at the shop: "Maybe, Dad said. Not with a bowl. With years."
+  people: (no blocking)
+  things: broom down (dad)
+line 50 at the shop: "So I worked at the shop for free."
+  people: (no blocking)
+  things: broom HELD by me
+line 51 at the shop: "Max was the boss now. He loved saying it."
+  people: (no blocking)
+  things: broom HELD by max
+line 52 at the shop: "Clean the counter, little brother. I was older. I cleaned it"
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max)
+line 53 at the shop: "Weeks turned into months. I learned to eat before I was star"
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max)
+line 54 at the shop: "I read every paper before I signed it."
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper down (me)
+line 55 at the living room: "One night, Max came home late with a paper of his own."
+  people: (no blocking)
+  things: paper HELD by max; pot down (max); medal HELD by me; bowl on the side (max)
+line 56 at the living room: "He had traded the shop for a sure thing. The sure thing was "
+  people: (no blocking)
+  things: paper HELD by me; pot down (max); medal HELD by me; bowl on the side (max)
+line 57 at the living room: "He sat on the couch. I brought him a bowl of soup."
+  people: (no blocking)
+  things: paper HELD by me; pot down (max); medal HELD by me; bowl on the side (max)
+line 58 at the living room: "He looked up. How much?"
+  people: (no blocking)
+  things: paper HELD by me; pot down (max); medal HELD by me; bowl HELD by max
+line 59 at the living room: "Nothing, I said. It's just soup."
+  people: (no blocking)
+  things: paper on the side (me); pot down (max); medal HELD by me; bowl HELD by max
+line 60 at the living room: "It's not the soup, Max said. And he finally got it."
+  people: (no blocking)
+  things: paper on the side (me); pot down (max); medal HELD by me; bowl HELD by max
+line 61 at the shop: "We walked into the shop together the next morning."
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper down (me)
+line 62 at the shop: "Fifty fifty, Max said. And we read every paper."
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper HELD by me
+line 63 at the shop: "Dad came by and saw us both behind the counter. He smiled."
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper HELD by me
+line 64 at the shop: "Would you have done the same for a bowl of soup?"
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper on the side (me); bowl HELD by me
+line 65 at the shop: ""
+  people: (no blocking)
+  things: broom HELD by max; cloth down (max); paper on the side (me); bowl HELD by me
