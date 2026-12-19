@@ -9,7 +9,7 @@ FF="$R/renders/bloxtales/project2/node_modules/ffmpeg-static/ffmpeg"
 PARTS="$R/renders/bloxtales/checks-out"
 mkdir -p "$PARTS"
 
-for NAME in bloxtales-suitcase-short bloxtales-paycheck-short; do
+for NAME in bloxtales-suitcase-short bloxtales-paycheck-short bloxtales-giant-short bloxtales-bowl-short bloxtales-crowd-short bloxtales-tree-short; do
   OUT="$R/renders/bloxtales/$NAME.mp4"
   echo "############################################################"
   echo "### $NAME.mp4"

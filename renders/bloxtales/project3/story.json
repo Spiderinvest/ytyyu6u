@@ -1,0 +1,2964 @@
+{
+  "title": "The Giant 🪨",
+  "format": "vertical",
+  "genre": "heartfelt",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.65
+  },
+  "seed": 9311,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "make": {
+    "sling": [
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 0.18,
+        "h": 0.9,
+        "d": 0.18,
+        "at": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#8f949c",
+        "size": 0.32,
+        "at": [
+          0,
+          0.95,
+          0
+        ]
+      }
+    ],
+    "stone": [
+      {
+        "shape": "ball",
+        "color": "#9aa0a8",
+        "size": 0.42,
+        "at": [
+          0,
+          0.35,
+          0
+        ]
+      }
+    ],
+    "sword": [
+      {
+        "shape": "box",
+        "color": "#c9ced6",
+        "w": 0.22,
+        "h": 2.2,
+        "d": 0.12,
+        "at": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6b4a2a",
+        "w": 0.7,
+        "h": 0.18,
+        "d": 0.22,
+        "at": [
+          0,
+          0.2,
+          0
+        ]
+      }
+    ],
+    "armor": [
+      {
+        "shape": "box",
+        "color": "#7b8494",
+        "w": 1.5,
+        "h": 1.9,
+        "d": 0.8,
+        "at": [
+          0,
+          1.15,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#8b94a4",
+        "size": 0.95,
+        "at": [
+          0,
+          2.45,
+          0
+        ]
+      }
+    ],
+    "shield": [
+      {
+        "shape": "box",
+        "color": "#8a5a2e",
+        "w": 1.7,
+        "h": 2.1,
+        "d": 0.2,
+        "at": [
+          0,
+          1.15,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#d4a63a",
+        "w": 0.55,
+        "h": 0.55,
+        "d": 0.24,
+        "at": [
+          0,
+          1.15,
+          0.05
+        ]
+      }
+    ],
+    "spear": [
+      {
+        "shape": "box",
+        "color": "#6b4a2a",
+        "w": 0.16,
+        "h": 3.2,
+        "d": 0.16,
+        "at": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#c9ced6",
+        "w": 0.36,
+        "h": 0.7,
+        "d": 0.1,
+        "at": [
+          0,
+          3.45,
+          0
+        ]
+      }
+    ],
+    "gold": [
+      {
+        "shape": "egg",
+        "color": "#b98a4a",
+        "size": 1.1,
+        "at": [
+          0,
+          0.7,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#f2c94c",
+        "size": 0.3,
+        "at": [
+          0,
+          1.25,
+          0.25
+        ]
+      }
+    ],
+    "bread": [
+      {
+        "shape": "egg",
+        "color": "#c98a4a",
+        "size": 0.9,
+        "at": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "shape": "egg",
+        "color": "#b8793a",
+        "size": 0.8,
+        "at": [
+          -0.5,
+          0.5,
+          0.1
+        ]
+      }
+    ],
+    "bag": [
+      {
+        "shape": "egg",
+        "color": "#b8a078",
+        "size": 1.2,
+        "at": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#6b4a2a",
+        "w": 0.3,
+        "h": 0.5,
+        "d": 0.2,
+        "at": [
+          0,
+          1.45,
+          0
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the shepherd teenager who walks out to face the giant and tells the story",
+      "personality": "brave"
+    },
+    {
+      "name": "max",
+      "preset": "brother",
+      "why": "the kid's older brother in the army who tells him to go home",
+      "personality": "kind"
+    },
+    {
+      "name": "boss",
+      "preset": "businessman",
+      "why": "the scared army captain who offers gold to anyone who fights the giant",
+      "personality": "strict"
+    },
+    {
+      "name": "giant",
+      "preset": "gorilla dad",
+      "why": "the loud giant who dares the whole army to send one man",
+      "personality": "tough",
+      "look": {
+        "scale": 1.4,
+        "skin": "#c98f62",
+        "top": {
+          "kind": "tank",
+          "color": "#4a4238"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#3a2f28"
+        },
+        "hair": {
+          "style": "buzz",
+          "color": "#2a1e1a"
+        }
+      }
+    },
+    {
+      "name": "troy",
+      "preset": "track kid",
+      "role": "worker",
+      "why": "a young soldier in the army who watches the kid walk down the hill",
+      "personality": "brave"
+    },
+    {
+      "name": "marcus",
+      "preset": "farmer",
+      "role": "worker",
+      "why": "a soldier in the army who laughs around the camp fire",
+      "personality": "calm"
+    }
+  ],
+  "places": [
+    {
+      "name": "the valley",
+      "build": "world:forest",
+      "theme": "sunny",
+      "seed": 1103,
+      "lines": [
+        "1-4",
+        "21-43",
+        "56"
+      ]
+    },
+    {
+      "name": "the camp",
+      "build": "world:meadow",
+      "theme": "sunny",
+      "seed": 1207,
+      "lines": [
+        "5-19",
+        "44-55",
+        "57-59"
+      ]
+    },
+    {
+      "name": "the creek",
+      "build": "world:park",
+      "theme": "sunny",
+      "seed": 1319,
+      "lines": [
+        "20"
+      ]
+    },
+    {
+      "name": "the road home",
+      "build": "world:hills",
+      "theme": "golden",
+      "seed": 1423,
+      "lines": [
+        "60-64",
+        "65"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "Every soldier in our army was hiding from one man. One giant.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "shout"
+          },
+          "does": "the giant stands in the valley roaring with his spear and shield in the morning light"
+        },
+        {
+          "on": "giant",
+          "frame": "wide",
+          "who": [
+            "giant",
+            "boss",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "giant": "shout",
+            "boss": "scared",
+            "max": "scared",
+            "troy": "scared"
+          },
+          "does": "the giant roars while the whole army hides behind their shields",
+          "has": [
+            {
+              "thing": "shield"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "giant"
+      ]
+    },
+    {
+      "line": "He was twice my size, covered in armor, and he came out every morning.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "boss"
+          ],
+          "face": {
+            "giant": "shout",
+            "boss": "nervous"
+          },
+          "does": "the giant stomps across the valley in armor while the captain backs away",
+          "has": [
+            {
+              "thing": "shield"
+            }
+          ]
+        },
+        {
+          "on": "armor",
+          "frame": "face",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "teeth"
+          },
+          "does": "the giant grins through his helmet and bangs his chest"
+        }
+      ],
+      "keys": [
+        "armor"
+      ]
+    },
+    {
+      "line": "Send one man to fight me. Winner takes the war.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "giant",
+            "boss",
+            "max"
+          ],
+          "face": {
+            "giant": "shout",
+            "boss": "scared",
+            "max": "scared"
+          },
+          "does": "the giant points his spear at the army line and bellows",
+          "has": [
+            {
+              "thing": "spear"
+            }
+          ]
+        },
+        {
+          "on": "Winner",
+          "frame": "wide",
+          "who": [
+            "giant",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "giant": "grin",
+            "troy": "scared",
+            "marcus": "scared"
+          },
+          "does": "the giant slams his spear on the ground and the soldiers fall back"
+        }
+      ],
+      "keys": [
+        "Winner"
+      ]
+    },
+    {
+      "line": "For forty days he shouted the same thing. Nobody moved.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "giant": "shout",
+            "max": "nervous",
+            "troy": "scared",
+            "marcus": "scared"
+          },
+          "does": "the giant shouts across the valley while the whole army stands frozen",
+          "has": [
+            {
+              "thing": "spear"
+            }
+          ]
+        },
+        {
+          "on": "Nobody",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "scared"
+          },
+          "does": "Max stares at the giant and swallows hard"
+        }
+      ],
+      "keys": [
+        "forty"
+      ]
+    },
+    {
+      "line": "I was only a teenager. I came to camp to bring bread to my brothers.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "neutral",
+            "troy": "neutral"
+          },
+          "does": "the kid walks into the army camp carrying a bag of bread while his brothers wave",
+          "has": [
+            {
+              "thing": "bag"
+            }
+          ]
+        },
+        {
+          "on": "bread",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "worried"
+          },
+          "does": "the kid holds up the bread and his brother Max frowns",
+          "has": [
+            {
+              "thing": "bread"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "teenager"
+      ]
+    },
+    {
+      "line": "My brother Max saw me and grabbed my arm. Go home. Now.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "worried",
+            "me": "confused"
+          },
+          "does": "Max grabs the kid's arm and pulls him away from the camp",
+          "has": [
+            {
+              "thing": "bag"
+            }
+          ]
+        },
+        {
+          "on": "home",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "mad"
+          },
+          "does": "Max points back down the road and shouts"
+        }
+      ],
+      "keys": [
+        "home"
+      ]
+    },
+    {
+      "line": "I heard the giant shout from the valley. Why is nobody going out?",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "me": "shock",
+            "max": "nervous",
+            "troy": "scared"
+          },
+          "does": "the kid spins toward the valley and then back at his brothers"
+        },
+        {
+          "on": "nobody",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid throws his hands out and stares at the silent camp"
+        }
+      ],
+      "keys": [
+        "nobody"
+      ]
+    },
+    {
+      "line": "Max laughed. Look at him. Look at us. He has armor.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "sad",
+            "me": "worried"
+          },
+          "does": "Max points toward the valley and then at his own thin shirt"
+        },
+        {
+          "on": "armor",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "scared"
+          },
+          "does": "Max shakes his head and looks down at the ground"
+        }
+      ],
+      "keys": [
+        "armor"
+      ]
+    },
+    {
+      "line": "Our captain called the whole army together. He held up a bag of gold.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max",
+            "troy",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "boss": "determined",
+            "max": "neutral",
+            "troy": "neutral",
+            "marcus": "neutral",
+            "me": "neutral"
+          },
+          "does": "the captain stands on a crate and holds up a heavy bag of gold in front of the army",
+          "has": [
+            {
+              "thing": "gold"
+            }
+          ]
+        },
+        {
+          "on": "gold",
+          "frame": "medium",
+          "who": [
+            "boss",
+            "max"
+          ],
+          "face": {
+            "boss": "determined",
+            "max": "worried"
+          },
+          "does": "the captain shakes the gold bag and the soldiers whisper",
+          "has": [
+            {
+              "thing": "gold"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "gold"
+      ]
+    },
+    {
+      "line": "The man who beats him gets this gold. And his family never pays taxes again.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me",
+            "troy"
+          ],
+          "face": {
+            "boss": "grin",
+            "me": "determined",
+            "troy": "neutral"
+          },
+          "does": "the captain holds out the gold bag toward the soldiers",
+          "has": [
+            {
+              "thing": "gold"
+            }
+          ]
+        },
+        {
+          "on": "taxes",
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max",
+            "marcus",
+            "troy"
+          ],
+          "face": {
+            "boss": "neutral",
+            "max": "nervous",
+            "marcus": "nervous",
+            "troy": "worried"
+          },
+          "does": "the soldiers look at each other and step backward"
+        }
+      ],
+      "keys": [
+        "taxes"
+      ]
+    },
+    {
+      "line": "Nobody raised a hand. Not one soldier.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "boss": "worried",
+            "max": "scared",
+            "troy": "scared",
+            "marcus": "scared"
+          },
+          "does": "the captain looks down the line of soldiers and every head drops"
+        },
+        {
+          "on": "soldier",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "nervous"
+          },
+          "does": "Max keeps his hands behind his back and bites his lip"
+        }
+      ],
+      "keys": [
+        "soldier"
+      ]
+    },
+    {
+      "line": "I raised mine.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max",
+            "boss"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "shock",
+            "boss": "shock"
+          },
+          "does": "the kid lifts his hand high while Max and the captain stare"
+        }
+      ],
+      "keys": [
+        "mine"
+      ]
+    },
+    {
+      "line": "Max pulled me back. You are a kid. You herd sheep.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "mad",
+            "me": "determined"
+          },
+          "does": "Max yanks the kid back by the shoulder and points at the sheep hills",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "sheep",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "worried"
+          },
+          "does": "Max grabs the kid's face and makes him look at him"
+        }
+      ],
+      "keys": [
+        "sheep"
+      ]
+    },
+    {
+      "line": "I told him I fight bears and lions that steal my sheep.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "worried"
+          },
+          "does": "the kid points at his sling and then at the hills",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "lions",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "teeth"
+          },
+          "does": "the kid bares his teeth and swings his sling"
+        }
+      ],
+      "keys": [
+        "lions"
+      ]
+    },
+    {
+      "line": "If I can beat a lion, I can beat one loud giant.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "troy",
+            "max"
+          ],
+          "face": {
+            "me": "smirk",
+            "troy": "shock",
+            "max": "worried"
+          },
+          "does": "the kid smirks and taps his sling while his brothers stare",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "giant",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid grins like he already won"
+        }
+      ],
+      "keys": [
+        "giant"
+      ]
+    },
+    {
+      "line": "The captain looked at me and shook his head. You cannot even wear armor.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "worried",
+            "me": "determined"
+          },
+          "does": "the captain lifts a heavy metal chest piece and looks the kid up and down",
+          "has": [
+            {
+              "thing": "armor"
+            }
+          ]
+        },
+        {
+          "on": "armor",
+          "frame": "wide",
+          "who": [
+            "boss",
+            "me",
+            "max"
+          ],
+          "face": {
+            "boss": "neutral",
+            "me": "determined",
+            "max": "worried"
+          },
+          "does": "the captain drops the armor over the kid and it hangs down to his knees",
+          "has": [
+            {
+              "thing": "armor"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "armor"
+      ]
+    },
+    {
+      "line": "He put his own armor on me. I could barely walk.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "sweat",
+            "boss": "neutral"
+          },
+          "does": "the kid wobbles in a huge suit of armor while the captain holds his helmet",
+          "has": [
+            {
+              "thing": "armor"
+            }
+          ]
+        },
+        {
+          "on": "walk",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "me": "sweat",
+            "max": "worried",
+            "troy": "laugh"
+          },
+          "does": "the kid takes two tiny steps and nearly falls over",
+          "has": [
+            {
+              "thing": "armor"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "walk"
+      ]
+    },
+    {
+      "line": "It was too heavy. I took it off.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid pulls the heavy armor off his shoulders and drops it",
+          "has": [
+            {
+              "thing": "armor"
+            }
+          ]
+        },
+        {
+          "on": "off",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid stretches and grins with relief"
+        }
+      ],
+      "keys": [
+        "off"
+      ]
+    },
+    {
+      "line": "I did not take a sword. I took my sling.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss"
+          ],
+          "face": {
+            "me": "determined",
+            "boss": "worried"
+          },
+          "does": "the kid pushes away a sword on the table and picks up his small sling",
+          "has": [
+            {
+              "thing": "sword"
+            },
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "sling",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid holds up his sling and smiles",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "sling"
+      ]
+    },
+    {
+      "line": "I picked five smooth stones from the creek and put them in my bag.",
+      "place": "the creek",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid kneels by the creek and picks up smooth grey stones",
+          "has": [
+            {
+              "thing": "bag"
+            }
+          ]
+        },
+        {
+          "on": "bag",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid drops a stone into his bag and nods"
+        }
+      ],
+      "keys": [
+        "five"
+      ]
+    },
+    {
+      "line": "The whole army watched me walk down the hill. Nobody talked.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "boss",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "worried",
+            "boss": "worried",
+            "troy": "scared",
+            "marcus": "nervous"
+          },
+          "does": "the kid walks down the hill alone while the whole army watches from above"
+        },
+        {
+          "on": "hill",
+          "frame": "medium",
+          "who": [
+            "max",
+            "troy"
+          ],
+          "face": {
+            "max": "worried",
+            "troy": "scared"
+          },
+          "does": "Max grips his shield and watches the kid walk toward the giant"
+        }
+      ],
+      "keys": [
+        "army"
+      ]
+    },
+    {
+      "line": "The giant saw me and laughed so loud the birds flew away.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "laugh",
+            "me": "determined"
+          },
+          "does": "the giant throws his head back laughing as the kid keeps walking toward him"
+        },
+        {
+          "on": "birds",
+          "frame": "medium",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "laugh"
+          },
+          "does": "the giant slaps his knee and points at the kid"
+        }
+      ],
+      "keys": [
+        "birds"
+      ]
+    },
+    {
+      "line": "He looked at my sling. Am I a dog, that you come at me with a stick?",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "smirk",
+            "me": "determined"
+          },
+          "does": "the giant bends down to squint at the kid's sling",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "stick",
+          "frame": "face",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "shout"
+          },
+          "does": "the giant roars with laughter and points at the sling"
+        }
+      ],
+      "keys": [
+        "stick"
+      ]
+    },
+    {
+      "line": "Come closer, boy. I will feed you to the birds.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "shout",
+            "me": "determined"
+          },
+          "does": "the giant spreads his arms wide and stomps one foot"
+        },
+        {
+          "on": "birds",
+          "frame": "face",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "grin"
+          },
+          "does": "the giant grins down at the kid"
+        }
+      ],
+      "keys": [
+        "birds"
+      ]
+    },
+    {
+      "line": "My hands were shaking. I made my voice loud anyway.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the kid looks down at his shaking hand"
+        },
+        {
+          "on": "loud",
+          "frame": "medium",
+          "who": [
+            "me",
+            "giant"
+          ],
+          "face": {
+            "me": "shout",
+            "giant": "neutral"
+          },
+          "does": "the kid plants his feet and shouts back at the giant"
+        }
+      ],
+      "keys": [
+        "loud"
+      ]
+    },
+    {
+      "line": "You come with a sword and a spear. I come with a sling.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "giant"
+          ],
+          "face": {
+            "me": "determined",
+            "giant": "smirk"
+          },
+          "does": "the kid points at the giant's sword and then holds up his sling",
+          "has": [
+            {
+              "thing": "sling"
+            },
+            {
+              "thing": "sword"
+            }
+          ]
+        },
+        {
+          "on": "sling",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "teeth"
+          },
+          "does": "the kid lifts his chin and stares up at the giant",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "sling"
+      ]
+    },
+    {
+      "line": "And I did not come out here alone.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "giant",
+            "max",
+            "boss"
+          ],
+          "face": {
+            "me": "determined",
+            "giant": "neutral",
+            "max": "worried",
+            "boss": "worried"
+          },
+          "does": "the kid stands alone in the valley but looks back at his army on the hill"
+        },
+        {
+          "on": "alone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid smiles a little and turns back to the giant"
+        }
+      ],
+      "keys": [
+        "alone"
+      ]
+    },
+    {
+      "line": "The giant ran at me. I ran toward him.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "shout",
+            "me": "determined"
+          },
+          "does": "the giant charges across the valley while the kid runs straight at him",
+          "has": [
+            {
+              "thing": "sword"
+            }
+          ]
+        },
+        {
+          "on": "him",
+          "frame": "medium",
+          "who": [
+            "me",
+            "giant"
+          ],
+          "face": {
+            "me": "determined",
+            "giant": "shout"
+          },
+          "does": "the kid sprints forward and digs a stone out of his bag",
+          "has": [
+            {
+              "thing": "bag"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "toward"
+      ]
+    },
+    {
+      "line": "I put a stone in my sling and spun it once.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid loads a stone into his sling and starts to spin it",
+          "has": [
+            {
+              "thing": "sling"
+            },
+            {
+              "thing": "stone"
+            }
+          ]
+        },
+        {
+          "on": "spun",
+          "frame": "wide",
+          "who": [
+            "me",
+            "giant"
+          ],
+          "face": {
+            "me": "determined",
+            "giant": "shout"
+          },
+          "does": "the kid whirls the sling over his head while the giant closes in",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "spun"
+      ]
+    },
+    {
+      "line": "I let go.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "teeth"
+          },
+          "does": "the kid screams and lets the sling fly",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "go"
+      ]
+    },
+    {
+      "line": "The stone hit him right in the forehead.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "shock"
+          },
+          "does": "the giant's eyes go wide as the stone strikes his forehead"
+        },
+        {
+          "on": "forehead",
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "dead",
+            "me": "shock"
+          },
+          "does": "the giant's head snaps back and he starts to fall"
+        }
+      ],
+      "keys": [
+        "forehead"
+      ]
+    },
+    {
+      "line": "He stopped. He fell face down on the ground.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "dead",
+            "me": "shock"
+          },
+          "does": "the giant wobbles for one second and then crashes face down in the dirt"
+        },
+        {
+          "on": "ground",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid stands frozen with his sling still in his hand",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "ground"
+      ]
+    },
+    {
+      "line": "The whole valley went quiet.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "giant",
+            "max",
+            "boss",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "shock",
+            "giant": "dead",
+            "max": "shock",
+            "boss": "shock",
+            "troy": "shock",
+            "marcus": "shock"
+          },
+          "does": "the whole valley stands still around the fallen giant"
+        },
+        {
+          "on": "quiet",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "shock"
+          },
+          "does": "Max stares down the hill with his mouth open"
+        }
+      ],
+      "keys": [
+        "quiet"
+      ]
+    },
+    {
+      "line": "Then our army roared and ran down the hill.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "boss": "shout",
+            "max": "happy",
+            "troy": "shout",
+            "marcus": "happy"
+          },
+          "does": "the whole army lifts their shields and charges down the hill",
+          "has": [
+            {
+              "thing": "shield"
+            }
+          ]
+        },
+        {
+          "on": "hill",
+          "frame": "medium",
+          "who": [
+            "max",
+            "troy"
+          ],
+          "face": {
+            "max": "happy",
+            "troy": "shout"
+          },
+          "does": "Max and the soldiers sprint past the kid cheering"
+        }
+      ],
+      "keys": [
+        "hill"
+      ]
+    },
+    {
+      "line": "Max reached me first. He grabbed my shoulders and shook me.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "happy",
+            "me": "shock"
+          },
+          "does": "Max runs up and grabs the kid by both shoulders"
+        },
+        {
+          "on": "shook",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "laugh"
+          },
+          "does": "Max shakes the kid and laughs in his face"
+        }
+      ],
+      "keys": [
+        "shook"
+      ]
+    },
+    {
+      "line": "You did it. You actually did it.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "laugh",
+            "me": "smile"
+          },
+          "does": "Max throws his arms around the kid and laughs"
+        }
+      ],
+      "keys": [
+        "did"
+      ]
+    },
+    {
+      "line": "Soldiers ran past me after the giant's army.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "troy",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "boss": "shout",
+            "troy": "shout",
+            "marcus": "happy",
+            "me": "neutral"
+          },
+          "does": "soldiers run past the kid chasing the giant's fleeing army",
+          "has": [
+            {
+              "thing": "shield"
+            }
+          ]
+        },
+        {
+          "on": "army",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "happy"
+          },
+          "does": "the kid watches them go while Max keeps an arm around him"
+        }
+      ],
+      "keys": [
+        "army"
+      ]
+    },
+    {
+      "line": "I stood over the giant's sword. It was taller than me.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid walks up to the giant's huge sword stuck in the ground and looks up at it",
+          "has": [
+            {
+              "thing": "sword"
+            }
+          ]
+        },
+        {
+          "on": "taller",
+          "frame": "wide",
+          "who": [
+            "me",
+            "giant"
+          ],
+          "face": {
+            "me": "worried",
+            "giant": "dead"
+          },
+          "does": "the kid stands beside the giant's sword and it is taller than him",
+          "has": [
+            {
+              "thing": "sword"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "taller"
+      ]
+    },
+    {
+      "line": "I did not pick it up. I did not need it.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the kid touches the giant's sword, then pulls his hand back",
+          "has": [
+            {
+              "thing": "sword"
+            }
+          ]
+        },
+        {
+          "on": "need",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid smiles and turns away from the sword"
+        }
+      ],
+      "keys": [
+        "need"
+      ]
+    },
+    {
+      "line": "The giant had armor, a spear, and a shield.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "giant",
+            "me"
+          ],
+          "face": {
+            "giant": "dead",
+            "me": "neutral"
+          },
+          "does": "the kid looks down at the fallen giant's armor, spear, and shield",
+          "has": [
+            {
+              "thing": "shield"
+            },
+            {
+              "thing": "spear"
+            }
+          ]
+        },
+        {
+          "on": "shield",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid picks up the giant's heavy shield and drops it",
+          "has": [
+            {
+              "thing": "shield"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "shield"
+      ]
+    },
+    {
+      "line": "He had been a soldier his whole life.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "giant"
+          ],
+          "face": {
+            "giant": "dead"
+          },
+          "does": "the giant's helmet lies in the dust"
+        },
+        {
+          "on": "whole",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "neutral"
+          },
+          "does": "the kid looks at Max and then back at the fallen giant"
+        }
+      ],
+      "keys": [
+        "soldier"
+      ]
+    },
+    {
+      "line": "I had a sling and five stones. That was all.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid holds up his little sling and opens his bag with four stones left",
+          "has": [
+            {
+              "thing": "sling"
+            },
+            {
+              "thing": "bag"
+            },
+            {
+              "thing": "stone"
+            }
+          ]
+        },
+        {
+          "on": "all",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid shrugs and smiles at the camera",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "keys": [
+        "stones"
+      ]
+    },
+    {
+      "line": "Our captain lifted me onto his shoulders and called me a hero.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "me",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "boss": "happy",
+            "me": "shock",
+            "max": "happy",
+            "troy": "happy",
+            "marcus": "happy"
+          },
+          "does": "the captain lifts the kid up onto his shoulders while the soldiers cheer"
+        },
+        {
+          "on": "hero",
+          "frame": "medium",
+          "who": [
+            "boss",
+            "me"
+          ],
+          "face": {
+            "boss": "laugh",
+            "me": "happy"
+          },
+          "does": "the kid sits high on the captain's shoulders and laughs"
+        }
+      ],
+      "keys": [
+        "hero"
+      ]
+    },
+    {
+      "line": "That night, the camp had a fire and everyone wanted to hear my story.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "boss",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "smile",
+            "boss": "happy",
+            "troy": "happy",
+            "marcus": "happy"
+          },
+          "does": "the whole camp sits around a glowing campfire while the kid stands in the middle"
+        },
+        {
+          "on": "story",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "happy",
+            "max": "smile"
+          },
+          "does": "the kid acts out the stone throw while Max laughs"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "fire"
+      ]
+    },
+    {
+      "line": "They asked how I aimed. They asked how I was not scared.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "troy",
+            "me"
+          ],
+          "face": {
+            "troy": "happy",
+            "me": "smile"
+          },
+          "does": "a soldier leans in and asks the kid a question while the kid shrugs"
+        },
+        {
+          "on": "scared",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the kid's smile fades a little"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "scared"
+      ]
+    },
+    {
+      "line": "I told them the truth. My hands were shaking.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "boss",
+            "max"
+          ],
+          "face": {
+            "me": "nervous",
+            "boss": "neutral",
+            "max": "neutral"
+          },
+          "does": "the kid holds up both hands to show they were shaking"
+        },
+        {
+          "on": "shaking",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the kid looks down at his hands"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "shaking"
+      ]
+    },
+    {
+      "line": "I was scared when the giant ran at me.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "the kid remembers and his eyes go wide"
+        },
+        {
+          "on": "ran",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "scared",
+            "max": "neutral"
+          },
+          "does": "the kid hugs himself and shivers"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "scared"
+      ]
+    },
+    {
+      "line": "I was scared when the stone left my sling.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the kid stares ahead and breathes out slowly"
+        },
+        {
+          "on": "sling",
+          "frame": "medium",
+          "who": [
+            "me",
+            "troy"
+          ],
+          "face": {
+            "me": "nervous",
+            "troy": "neutral"
+          },
+          "does": "the kid lifts his hand like he is letting go of a sling",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "sling"
+      ]
+    },
+    {
+      "line": "I was scared when he stopped moving.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid looks down at the fire and says nothing for a moment"
+        },
+        {
+          "on": "moving",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "boss",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "sad",
+            "max": "neutral",
+            "boss": "neutral",
+            "troy": "neutral",
+            "marcus": "neutral"
+          },
+          "does": "the whole camp goes quiet around the fire"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "moving"
+      ]
+    },
+    {
+      "line": "Everyone laughed. The hero was scared.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "boss",
+            "troy",
+            "marcus",
+            "me"
+          ],
+          "face": {
+            "boss": "laugh",
+            "troy": "laugh",
+            "marcus": "laugh",
+            "me": "sad"
+          },
+          "does": "the soldiers burst out laughing and the kid looks down"
+        },
+        {
+          "on": "scared",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid forces a small smile"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "scared"
+      ]
+    },
+    {
+      "line": "Max put a hand on my shoulder. He did not laugh.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "sad"
+          },
+          "does": "Max puts a hand on the kid's shoulder and looks him in the eye"
+        },
+        {
+          "on": "laugh",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "smile"
+          },
+          "does": "Max shakes his head and gives a small smile"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "laugh"
+      ]
+    },
+    {
+      "line": "He asked me what I was thinking when I let go.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "neutral",
+            "me": "neutral"
+          },
+          "does": "Max leans in and asks the kid something quietly"
+        },
+        {
+          "on": "let",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid looks into the fire and thinks"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "thinking"
+      ]
+    },
+    {
+      "line": "I told him I was not thinking about the giant.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "neutral"
+          },
+          "does": "the kid shakes his head and points at the fire"
+        },
+        {
+          "on": "giant",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid looks up at his brother"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "giant"
+      ]
+    },
+    {
+      "line": "I was thinking about the sheep. About our dad. About going home.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "the kid looks up at the stars and smiles a little"
+        },
+        {
+          "on": "home",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smile"
+          },
+          "does": "Max nods and puts an arm around the kid"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "home"
+      ]
+    },
+    {
+      "line": "I was thinking I could not let that giant hurt my brothers.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "love"
+          },
+          "does": "the kid looks at Max and then at Troy across the fire"
+        },
+        {
+          "on": "brothers",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy",
+            "boss",
+            "marcus"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "smile",
+            "troy": "smile",
+            "boss": "smile",
+            "marcus": "smile"
+          },
+          "does": "the whole camp looks at the kid and the laughter stops"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "brothers"
+      ]
+    },
+    {
+      "line": "The next morning, the giant's army was gone.",
+      "place": "the valley",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "boss"
+          ],
+          "face": {
+            "me": "neutral",
+            "max": "happy",
+            "boss": "happy"
+          },
+          "does": "the kid and Max look across the empty valley in the morning light"
+        },
+        {
+          "on": "gone",
+          "frame": "medium",
+          "who": [
+            "max",
+            "boss"
+          ],
+          "face": {
+            "max": "happy",
+            "boss": "grin"
+          },
+          "does": "the captain points at the empty hills and grins"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "gone"
+      ]
+    },
+    {
+      "line": "Our soldiers were packing up and laughing.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "troy",
+            "marcus",
+            "boss",
+            "me"
+          ],
+          "face": {
+            "troy": "happy",
+            "marcus": "happy",
+            "boss": "smile",
+            "me": "neutral"
+          },
+          "does": "soldiers roll up tents and laugh while the kid watches"
+        },
+        {
+          "on": "laughing",
+          "frame": "medium",
+          "who": [
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "troy": "laugh",
+            "marcus": "happy"
+          },
+          "does": "Troy and Marcus trade jokes and slap each other on the back"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "laughing"
+      ]
+    },
+    {
+      "line": "Max asked if I wanted to stay and be a soldier.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "smile",
+            "me": "neutral"
+          },
+          "does": "Max puts a hand on the kid's shoulder and points at the army"
+        },
+        {
+          "on": "soldier",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "grin"
+          },
+          "does": "Max grins and raises his eyebrows"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "soldier"
+      ]
+    },
+    {
+      "line": "I said no. My sheep were waiting.",
+      "place": "the camp",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smile"
+          },
+          "does": "the kid shakes his head and laughs"
+        },
+        {
+          "on": "waiting",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid points back toward the hills and smiles"
+        }
+      ],
+      "time": "morning",
+      "keys": [
+        "waiting"
+      ]
+    },
+    {
+      "line": "I walked home with my sling in my pocket and five stones in my bag.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "the kid walks down the golden road alone with his bag over his shoulder",
+          "has": [
+            {
+              "thing": "bag"
+            }
+          ]
+        },
+        {
+          "on": "bag",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid swings his bag and keeps walking",
+          "has": [
+            {
+              "thing": "sling"
+            },
+            {
+              "thing": "bag"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "bag"
+      ]
+    },
+    {
+      "line": "Everyone in town had heard. Kids ran behind me asking how I did it.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "happy",
+            "troy": "happy",
+            "marcus": "happy"
+          },
+          "does": "two kids run down the road behind the kid waving their arms"
+        },
+        {
+          "on": "did",
+          "frame": "medium",
+          "who": [
+            "me",
+            "troy"
+          ],
+          "face": {
+            "me": "smile",
+            "troy": "grin"
+          },
+          "does": "the kid stops and turns around to answer them"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "heard"
+      ]
+    },
+    {
+      "line": "I told them the same thing I told Max.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max",
+            "troy"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "smile",
+            "troy": "neutral"
+          },
+          "does": "the kid stands on the road with Max and the town kids listening"
+        },
+        {
+          "on": "Max",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid smiles at his brother and then at the camera"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "same"
+      ]
+    },
+    {
+      "line": "You came with a sword. I came with a sling. And I did not come out here alone.",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "determined",
+            "max": "smile",
+            "troy": "smile",
+            "marcus": "smile"
+          },
+          "does": "the kid holds up his sling and stands with his brothers and the town kids"
+        },
+        {
+          "on": "alone",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "troy",
+            "marcus"
+          ],
+          "face": {
+            "me": "smile",
+            "max": "smile",
+            "troy": "happy",
+            "marcus": "happy"
+          },
+          "does": "the kid and the others look up at the bright sky together",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "sword",
+        "alone"
+      ]
+    },
+    {
+      "line": "Would you have walked out to face the giant?",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid stops on the road and looks straight at the camera",
+          "has": [
+            {
+              "thing": "sling"
+            }
+          ]
+        },
+        {
+          "on": "giant",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "the kid raises his eyebrows and waits with his sling on his shoulder"
+        }
+      ],
+      "time": "evening",
+      "keys": [
+        "giant"
+      ]
+    },
+    {
+      "line": "",
+      "place": "the road home",
+      "scene": "story",
+      "style": "town",
+      "time": "evening",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

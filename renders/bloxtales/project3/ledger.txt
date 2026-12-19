@@ -1,0 +1,195 @@
+line 1 at the valley: "Every soldier in our army was hiding from one man. One giant"
+  people: (no blocking)
+  things: shield down (giant)
+line 2 at the valley: "He was twice my size, covered in armor, and he came out ever"
+  people: (no blocking)
+  things: shield down (giant)
+line 3 at the valley: "Send one man to fight me. Winner takes the war."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant)
+line 4 at the valley: "For forty days he shouted the same thing. Nobody moved."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant)
+line 5 at the camp: "I was only a teenager. I came to camp to bring bread to my b"
+  people: (no blocking)
+  things: bag on the side (me); bread HELD by me
+line 6 at the camp: "My brother Max saw me and grabbed my arm. Go home. Now."
+  people: (no blocking)
+  things: bag HELD by max; bread HELD by me
+line 7 at the camp: "I heard the giant shout from the valley. Why is nobody going"
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by me
+line 8 at the camp: "Max laughed. Look at him. Look at us. He has armor."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by max
+line 9 at the camp: "Our captain called the whole army together. He held up a bag"
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by max; gold HELD by boss
+line 10 at the camp: "The man who beats him gets this gold. And his family never p"
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by max; gold HELD by boss
+line 11 at the camp: "Nobody raised a hand. Not one soldier."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by max; gold on the side (boss)
+line 12 at the camp: "I raised mine."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by boss; gold on the side (boss)
+line 13 at the camp: "Max pulled me back. You are a kid. You herd sheep."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by boss; gold on the side (boss); sling down (max)
+line 14 at the camp: "I told him I fight bears and lions that steal my sheep."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by boss; gold on the side (boss); sling down (max)
+line 15 at the camp: "If I can beat a lion, I can beat one loud giant."
+  people: (no blocking)
+  things: bag on the side (max); bread HELD by boss; gold on the side (boss); sling down (max)
+line 16 at the camp: "The captain looked at me and shook his head. You cannot even"
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling down (max); armor HELD by boss
+line 17 at the camp: "He put his own armor on me. I could barely walk."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling down (max); armor HELD by me
+line 18 at the camp: "It was too heavy. I took it off."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling down (max); armor HELD by me
+line 19 at the camp: "I did not take a sword. I took my sling."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me
+line 20 at the creek: "I picked five smooth stones from the creek and put them in m"
+  people: (no blocking)
+  things: bag HELD by me
+line 21 at the valley: "The whole army watched me walk down the hill. Nobody talked."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant)
+line 22 at the valley: "The giant saw me and laughed so loud the birds flew away."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant)
+line 23 at the valley: "He looked at my sling. Am I a dog, that you come at me with "
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling down (giant)
+line 24 at the valley: "Come closer, boy. I will feed you to the birds."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling down (giant)
+line 25 at the valley: "My hands were shaking. I made my voice loud anyway."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling down (giant)
+line 26 at the valley: "You come with a sword and a spear. I come with a sling."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling HELD by me; sword HELD by me
+line 27 at the valley: "And I did not come out here alone."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling HELD by me; sword HELD by me
+line 28 at the valley: "The giant ran at me. I ran toward him."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me
+line 29 at the valley: "I put a stone in my sling and spun it once."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 30 at the valley: "I let go."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 31 at the valley: "The stone hit him right in the forehead."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 32 at the valley: "He stopped. He fell face down on the ground."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 33 at the valley: "The whole valley went quiet."
+  people: (no blocking)
+  things: shield down (giant); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 34 at the valley: "Then our army roared and ran down the hill."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag HELD by me; stone down (me)
+line 35 at the valley: "Max reached me first. He grabbed my shoulders and shook me."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 36 at the valley: "You did it. You actually did it."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 37 at the valley: "Soldiers ran past me after the giant's army."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 38 at the valley: "I stood over the giant's sword. It was taller than me."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 39 at the valley: "I did not pick it up. I did not need it."
+  people: (no blocking)
+  things: shield on the side (boss); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 40 at the valley: "The giant had armor, a spear, and a shield."
+  people: (no blocking)
+  things: shield HELD by me; spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 41 at the valley: "He had been a soldier his whole life."
+  people: (no blocking)
+  things: shield HELD by me; spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 42 at the valley: "I had a sling and five stones. That was all."
+  people: (no blocking)
+  things: shield on the side (me); spear down (giant); sling HELD by me; sword HELD by me; bag on the side (me); stone down (me)
+line 43 at the valley: "Our captain lifted me onto his shoulders and called me a her"
+  people: (no blocking)
+  things: shield on the side (me); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 44 at the camp: "That night, the camp had a fire and everyone wanted to hear "
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me
+line 45 at the camp: "They asked how I aimed. They asked how I was not scared."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me; question down (troy)
+line 46 at the camp: "I told them the truth. My hands were shaking."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by boss; armor on the side (me); sword HELD by me; question down (troy)
+line 47 at the camp: "I was scared when the giant ran at me."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by boss; armor on the side (me); sword HELD by me; question down (troy)
+line 48 at the camp: "I was scared when the stone left my sling."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me; question down (troy)
+line 49 at the camp: "I was scared when he stopped moving."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me; question down (troy)
+line 50 at the camp: "Everyone laughed. The hero was scared."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling HELD by me; armor on the side (me); sword HELD by me; question down (troy)
+line 51 at the camp: "Max put a hand on my shoulder. He did not laugh."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy)
+line 52 at the camp: "He asked me what I was thinking when I let go."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy)
+line 53 at the camp: "I told him I was not thinking about the giant."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy)
+line 54 at the camp: "I was thinking about the sheep. About our dad. About going h"
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy); star HELD by me
+line 55 at the camp: "I was thinking I could not let that giant hurt my brothers."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy); star HELD by me
+line 56 at the valley: "The next morning, the giant's army was gone."
+  people: (no blocking)
+  things: shield on the side (me); spear down (giant); sling on the side (me); sword HELD by me; bag on the side (me); stone down (me)
+line 57 at the camp: "Our soldiers were packing up and laughing."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy); star HELD by me
+line 58 at the camp: "Max asked if I wanted to stay and be a soldier."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy); star HELD by me
+line 59 at the camp: "I said no. My sheep were waiting."
+  people: (no blocking)
+  things: bag on the side (max); bread on the side (boss); gold on the side (boss); sling on the side (me); armor on the side (me); sword HELD by me; question down (troy); star HELD by me
+line 60 at the road home: "I walked home with my sling in my pocket and five stones in "
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me
+line 61 at the road home: "Everyone in town had heard. Kids ran behind me asking how I "
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me
+line 62 at the road home: "I told them the same thing I told Max."
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me
+line 63 at the road home: "You came with a sword. I came with a sling. And I did not co"
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me
+line 64 at the road home: "Would you have walked out to face the giant?"
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me
+line 65 at the road home: ""
+  people: (no blocking)
+  things: bag HELD by me; sling HELD by me

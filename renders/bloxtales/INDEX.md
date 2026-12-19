@@ -81,3 +81,43 @@
 ## Not verified (Short 02)
 
 - Audio was not listened to (numeric level checks only). The Short was not watched in motion; only stills and the extracted preview frames were looked at. The 720 upscale was checked by frame extraction, not by phone playback. Nothing uploaded or scheduled.
+
+---
+
+# BloxTales — "The Giant 🪨" (Short 03, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, a fresh copy in `renders/bloxtales/project3/` (Suitcase `project/` and Paycheck `project2/` untouched). Butterbloxe packaging style only.
+- **Look:** title `The Giant 🪨` (two words + stone emoji). Hashtags-only description (`#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second: the giant roars into the camera ("Every soldier in our army was hiding from one man. One giant."). Cast: the shepherd kid narrator (`me`), his brother in the army (`max`), the scared captain (`boss`), the giant (`giant`, huge "gorilla dad" look), two soldiers (`troy`, `marcus`). Places: "the valley" (`world:forest`, sunny), "the camp" (`world:meadow`, sunny), "the creek" (`world:park`, sunny), "the road home" (`world:hills`, golden). Voice `en-US-AnaNeural` speed 1.65. Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (new, plain Roblox retelling of David and Goliath, never named on screen):** a whole army hides from one loud giant. A teenager comes to camp with bread for his brothers, hears the dare, and volunteers. The armor is too heavy, so he takes his sling and five stones. He walks down the hill, answers the giant, slings one stone, and the giant falls. The army cheers; that night around the fire he admits his hands were shaking. He goes home to his sheep. 64 spoken lines, 670 words, 126 shots, 6 people, 4 places.
+- **No religious word, name, or hint before the last seconds.** No biblical names (no David, Goliath, Israel) are said. The biggest line is line 63: "You came with a sword. I came with a sling. And I did not come out here alone." Comment question (line 64): "Would you have walked out to face the giant?"
+  - **Silent final beat (65, 162.16–166.96 s, 4.80 s):** plain dark slate card, ONE short plain line of small text, no label, no reference, no cross, NO voice reads it: "The battle is the Lord's, and he will give you into our hand."
+  - Reveal card: `project3/custom/reveal-card.js` (source copy `source-giant/reveal-card.js`); card beat added by `source-giant/make_card_beat.py`.
+
+## Files (Short 03)
+
+- `bloxtales-giant-short.mp4` — final Short: 1080x1920, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 47.67 MB, 2:46.93 (166.96 s).
+- `bloxtales-giant-thumbnail.png` — 1280x720 PNG, frame at 0.5 s (roaring giant), text "ONE GIANT. / ONE KID. / ONE SLING", footer "ROBLOX STORY · THE GIANT".
+- `bloxtales-giant-description.txt` — hashtag-only description.
+- `giant-preview-*.jpg` — stills from the final MP4 (0.5, 1.1, 2.9, 60, 120, 159.2, 163.5, 166.0 s).
+- `source-giant/` — `story.json` (65 beats), `build_story.py`, `make_card_beat.py`, `reveal-card.js`.
+- `project3/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`). `project3/out/video.mp4` is the 540p engine render (167.0 s), final file is the re-encode.
+- `make_thumbnail_generic.py`, `finish_short.sh` — shared thumbnail and final-encode helpers for Shorts 03–06. `checks-out/checks-giant.log`, `checks-out/bloxtales-giant-short-frames.md5`, `checks-out/bloxtales-giant-short-freezes.txt`.
+
+## Checks (final file, Short 03)
+
+- **Size:** 47.67 MB (49,981,445 bytes), under 50 MB.
+- **Container:** 2:46.93, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 5005 total, 5005 unique (framemd5); 166 full 30-frame blocks, min 30, max 30; last partial block 25/25.
+- **Black:** 0 segments.
+- **Freeze (n=0.003 d=0.1):** 8 brief events, all in the story (25.53, 25.73, 25.87, 25.97 s around line 9; 158.93, 159.10, 159.20, 159.33 s at the end of line 63); 0 events in the reveal card (162.16–166.96 s).
+- **Audio:** mean -17.8 dB, max -1.4 dB.
+- **Engine notes:** `project3/out/problems.txt` lists READ notes (sword/spear/shield/stone not always in picture), a few short CLIP notes (walking on the spot; figures passing props), and brief FRAME notes where the non-directed camera sits inside scenery for a few frames in lines 45, 49, 51, 53. Checked stills at lines 2, 5, 51 look fine; the flagged FRAME moments are short.
+
+## Encode notes (Short 03)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`); the runner restarted once at piece 36 and the render resumed from kept pieces. Final MP4 uses ffmpeg `minterpolate` (motion interpolation) from 15 to 30 fps, upscales 540x960 to 1080x1920 (lanczos, crf 24, maxrate 2200k, bufsize 4400k), and adds the same gentle triangle brightness breath for t >= 162.16 s on the card.
+- Audio: `mix.wav` (48 kHz stereo) with `afade=t=out:st=164.56:d=2.4`; no voice after 162.16 s. Voice: 64 spoken lines + 1 silent line, 166.96 s. `node plan-scene.mjs story --force` wrote `scenes/story.js` with 65 lines, 126 shots, 6 people, 4 places.
+
+## Not verified (Short 03)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
