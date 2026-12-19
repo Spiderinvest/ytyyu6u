@@ -1,0 +1,170 @@
+{
+ "title": "What If You Fished All Night and Caught Nothing?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 823,
+ "mood": "wonder",
+ "root": "D",
+ "music_gain": 0.46,
+ "caption_style": "word",
+ "voice": {
+  "gender": "male",
+  "name": "am_puck",
+  "rate": 1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "What if you fished all night and caught nothing?",
+    "Then one man told you to try again."
+   ],
+   "min_s": 4.2,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "dawn",
+   "scene": "dawn",
+   "lines": [
+    "The sun is coming up.",
+    "Two brothers pull in their nets for the last time.",
+    "Nothing. Not one fish."
+   ],
+   "word_y": "low",
+   "ambience": "sea",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "ask",
+   "scene": "ask",
+   "lines": [
+    "A teacher is standing on the shore.",
+    "He borrows their boat to speak to the crowd.",
+    "Then he says: push out a little deeper."
+   ],
+   "word_y": "high",
+   "ambience": "sea",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.4,
+     "gain": 0.28
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "scene": "doubt",
+   "lines": [
+    "We worked all night, one brother says.",
+    "But if you say so, we will let the nets down."
+   ],
+   "word_y": "low",
+   "ambience": "sea",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "catch",
+   "scene": "catch",
+   "lines": [
+    "The nets go tight. Then tighter.",
+    "Fish pour in until the nets begin to tear.",
+    "They wave at the other boat to come help."
+   ],
+   "word_y": "high",
+   "ambience": "sea",
+   "amb_gain": 0.24,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.46
+   },
+   "sfx": [
+    {
+     "name": "splash",
+     "at": 0.3,
+     "gain": 0.34
+    }
+   ]
+  },
+  {
+   "id": "sink",
+   "scene": "sink",
+   "lines": [
+    "Both boats are so full they start to sink.",
+    "The brothers cannot speak.",
+    "Then one of them drops to his knees."
+   ],
+   "word_y": "low",
+   "ambience": "sea",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "splash",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "scene": "call",
+   "lines": [
+    "The teacher says: do not be afraid.",
+    "From now on, you will catch people."
+   ],
+   "word_y": "high",
+   "ambience": "sea",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

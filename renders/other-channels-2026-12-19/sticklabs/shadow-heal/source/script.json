@@ -1,0 +1,169 @@
+{
+ "title": "What If a Shadow Could Heal You?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 811,
+ "mood": "wonder",
+ "root": "C",
+ "music_gain": 0.46,
+ "caption_style": "word",
+ "voice": {
+  "gender": "male",
+  "name": "am_puck",
+  "rate": 1
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "What if your shadow could heal someone?",
+    "That is what people said about one man."
+   ],
+   "min_s": 4.2,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "scene": "street",
+   "lines": [
+    "In an old city, sick people lay in rows on the street.",
+    "Some could not walk.",
+    "Some could not see."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "carry",
+   "scene": "carry",
+   "lines": [
+    "Then the crowd heard a teacher was coming.",
+    "So they carried the sick out on mats and waited."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "C",
+    "gain": 0.42
+   },
+   "sfx": [
+    {
+     "name": "footstep_grass",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "shadow",
+   "scene": "shadow",
+   "lines": [
+    "He walked past.",
+    "His shadow fell across the mats.",
+    "And the sick stood up."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "many",
+   "scene": "many",
+   "lines": [
+    "People came from the next towns.",
+    "They brought the blind, the lame, and the weak.",
+    "Every one of them was healed."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.28
+    }
+   ]
+  },
+  {
+   "id": "whisper",
+   "scene": "whisper",
+   "lines": [
+    "Nobody could explain it.",
+    "They only said it started with one man who believed."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "mystery",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "It sounds impossible.",
+    "But it was written down as something that really happened."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}
