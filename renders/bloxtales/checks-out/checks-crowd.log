@@ -1,0 +1,13 @@
+### bloxtales-crowd-short.mp4
+size 46.45 MB (48710855 bytes)
+  Duration: 00:02:41.68, start: 0.000000, bitrate: 2410 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2208 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)
+black segments: 0
+freeze count: 0
+total frames: 4841
+unique frames: 4841
+full 30-frame blocks: 161  min: 30  max: 30
+partial last block: 11 unique of 11 frames
+[Parsed_volumedetect_0 @ 0x7c63ac001e00] mean_volume: -17.9 dB
+[Parsed_volumedetect_0 @ 0x7c63ac001e00] max_volume: -1.5 dB

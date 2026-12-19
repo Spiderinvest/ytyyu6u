@@ -1,0 +1,195 @@
+line 1 at the square: "They had rocks in their hands. And they wanted to hurt her."
+  people: (no blocking)
+  things: rock down (boss)
+line 2 at the square: "I was twelve years old, standing in the town square with a r"
+  people: (no blocking)
+  things: rock HELD by me
+line 3 at the square: "The woman had been caught taking money from the shop till."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss)
+line 4 at the square: "She was on her knees in the dust, crying. My daughter is sic"
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss)
+line 5 at the square: "I needed medicine. I was going to pay it back."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 6 at the square: "The shop owner did not want to hear it. She stole from me!"
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 7 at the square: "Someone in the crowd shouted, Stone her!"
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 8 at the square: "Then everyone was shouting it. Including my friends."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 9 at the square: "The rule in our town was clear. If you stole, you paid with "
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 10 at the square: "The shop owner grabbed her arm and pushed her into the middl"
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 11 at the square: "She fell down and covered her head with both hands."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 12 at the square: "I looked at my rock. It was heavy and cold."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 13 at the square: "My friend Max held up his rock. Come on. Everyone's doing it"
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 14 at the square: "So I held up mine."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 15 at the square: "Then a man walked into the middle of the crowd."
+  people: (no blocking)
+  things: rock HELD by me; coin down (boss); medicine HELD by woman
+line 16 at the square: "He did not carry a rock. He did not shout."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 17 at the square: "He just knelt down in the dirt and started writing with his "
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 18 at the square: "The crowd went quiet. I could hear my own breathing."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 19 at the square: "The shop owner stepped closer. What are you writing?"
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 20 at the square: "The man did not look up. He kept writing."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 21 at the square: "I pushed to the front to see."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 22 at the square: "There were names in the dust. One name was the shop owner's."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 23 at the square: "The next name was Max's. Then one was mine."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 24 at the square: "I felt my face burn. How did he know?"
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 25 at the square: "Then the man stood up and looked at every one of us."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 26 at the square: "Whoever has never done wrong, let him throw the first stone."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 27 at the square: "Nobody moved. Nobody spoke."
+  people: (no blocking)
+  things: rock HELD by max; coin down (boss); medicine HELD by woman
+line 28 at the square: "The shop owner stared at his rock. His hand started to shake"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 29 at the square: "He bent down and set it on the ground."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 30 at the square: "Max dropped his rock next. He would not look at me."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 31 at the square: "Then I dropped mine. It landed louder than I expected."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 32 at the square: "The oldest man in town went first. He turned and walked away"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 33 at the square: "Then the next one left. Then another."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 34 at the square: "Rocks hit the dirt all around the square. Nobody threw a sin"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 35 at the square: "I did not leave. I stood behind a cart and watched."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 36 at the square: "The man knelt down and wrote in the dirt again."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 37 at the square: "Then he stood up and looked at the woman."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 38 at the square: "Where are they? he asked. Did anyone stay to judge you?"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 39 at the square: "She looked around the empty square. No one."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 40 at the square: "Then neither will I, he said. Go home. And do not do it agai"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman
+line 41 at the square: "She stared at him. You do not even know what I did."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine on the side (woman); bag HELD by woman
+line 42 at the square: "I know, he said. Go home to your daughter."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by man; bag HELD by woman
+line 43 at the square: "The woman got up slowly and picked up her bag with the medic"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman; bag on the side (woman)
+line 44 at the square: "She looked back once. The man was already writing in the dir"
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman; bag on the side (woman)
+line 45 at the square: "I ran home. I did not tell anyone what I saw."
+  people: (no blocking)
+  things: rock HELD by boss; coin down (boss); medicine HELD by woman; bag on the side (woman)
+line 46 at the street: "The next morning, I went back to the square."
+  people: (no blocking)
+  things: (none)
+line 47 at the street: "The man was gone. The dirt was full of footprints."
+  people: (no blocking)
+  things: (none)
+line 48 at the shop: "I went to the shop. The shop owner was standing at the count"
+  people: (no blocking)
+  things: (none)
+line 49 at the shop: "The woman was there too. She had come back."
+  people: (no blocking)
+  things: coin HELD by woman
+line 50 at the shop: "I will work here until I pay back every coin, she said."
+  people: (no blocking)
+  things: coin HELD by woman
+line 51 at the shop: "The shop owner looked at her for a long time."
+  people: (no blocking)
+  things: coin HELD by woman
+line 52 at the shop: "Then he put a loaf of bread in her bag. Start tomorrow."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 53 at the shop: "I asked him why he changed his mind."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 54 at the shop: "He said, Because I almost threw that rock."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 55 at the shop: "And because somebody wrote my name in the dirt."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 56 at the shop: "I never saw the man again. Nobody even knew his name."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 57 at the shop: "But I never forgot what he did."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 58 at the shop: "He did not tell us we were wrong. He made us see it ourselve"
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 59 at the shop: "He did not have a rock in his hand. He had something better."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 60 at the shop: "A second chance."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss
+line 61 at the shop: "I stopped picking up rocks after that. Even when everyone el"
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss; rock HELD by me
+line 62 at the shop: "Because I know what is written in the dirt when nobody is lo"
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss; rock HELD by me
+line 63 at the shop: "Then neither will I. Those were the best words I ever heard."
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss; rock HELD by me
+line 64 at the shop: "Would you have thrown the first stone?"
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss; rock HELD by me
+line 65 at the shop: ""
+  people: (no blocking)
+  things: coin HELD by woman; bread down (boss); bag HELD by boss; rock HELD by me

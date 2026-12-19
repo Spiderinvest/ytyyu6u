@@ -13,7 +13,7 @@ if [ "$MODE" = "draft" ]; then
 fi
 VF="$VF,eq=brightness='if(gte(t,$CARD),0.05+0.045*(4*abs(mod(t*1.4,1)-0.5)-1),0)':eval=frame,noise=alls=10:allf=t"
 "$FF" -hide_banner -loglevel error -y -i "$IN" -i "$AUD" \
-  -vf "$VF" -c:v libx264 -preset medium -crf 24 -maxrate 2200k -bufsize 4400k -pix_fmt yuv420p -profile:v high -r 30 \
+  -vf "$VF" -c:v libx264 -preset veryfast -crf 24 -maxrate 2200k -bufsize 4400k -pix_fmt yuv420p -profile:v high -r 30 \
   -af "aresample=48000,afade=t=out:st=$FADE:d=2.4" -c:a aac -b:a 192k -ar 48000 -ac 2 \
   -movflags +faststart "$OUT"
 echo "DONE $OUT"

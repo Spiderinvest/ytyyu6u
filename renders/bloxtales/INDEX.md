@@ -160,3 +160,42 @@
 ## Not verified (Short 04)
 
 - Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
+
+---
+
+# BloxTales — "The Crowd 🪨" (Short 05, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project5/` (Suitcase and earlier Shorts untouched). Butterbloxe packaging style only.
+- **Look:** title `The Crowd 🪨` (two words + stone emoji). Hashtags-only description (`#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second: two men storm through the market shouting, then the woman cowering ("They had rocks in their hands. And they wanted to hurt her."). Cast: the kid narrator in the crowd (`me`), the quiet stranger (`man`), the woman (`woman`), the shop owner (`boss`), the kid's friend Max (`max`), a man shouting in the crowd (`troy`), the oldest man in town (`marcus`). Places: "the square" (`world:plaza`, sunny), "the shop" (`city:store`), "the street" (`city:street`). Voice `en-US-AnaNeural` speed 1.7. Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (new, plain Roblox retelling of the woman caught in adultery, John 8, never named on screen):** a woman is caught taking money from the shop till for her sick daughter. The crowd drags her into the square with rocks. The kid narrator holds one too. A quiet stranger walks in, kneels, and writes names in the dirt: the shop owner's, Max's, the kid's. Then he stands and says, "Whoever has never done wrong, let him throw the first stone." Nobody throws. The oldest man leaves first; the shop owner drops his rock; Max and the kid drop theirs. The stranger tells the woman, "Then neither will I. Go home. And do not do it again." Next morning she comes back to pay and work; the shop owner gives her bread and a job. 64 spoken lines, 671 words, 126 shots, 7 people, 3 places.
+- **No religious word, name, or hint before the last seconds.** No "sin", "Jesus", "Lord", "God", "temple" or "Bible" in the voice. The biggest line is line 63: "Then neither will I. Those were the best words I ever heard." Comment question (line 64): "Would you have thrown the first stone?"
+  - **Silent final beat (65, 156.86–161.66 s, 4.80 s):** plain dark slate card, ONE short plain line of small text, no label, no reference, no cross, NO voice reads it: "Let him who is without sin among you be the first to throw a stone at her."
+  - Reveal card: `project5/custom/reveal-card.js` (source copy `source-crowd/reveal-card.js`); card beat added by `source-crowd/make_card_beat.py`.
+
+## Files (Short 05)
+
+- `bloxtales-crowd-short.mp4` — final Short: 1080x1920, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 46.45 MB, 2:41.68 (161.66 s).
+- `bloxtales-crowd-thumbnail.png` — 1280x720 PNG, frame at 0.5 s, text "THEY HAD ROCKS. / SHE HAD / NO CHANCE", footer "ROBLOX STORY · THE CROWD".
+- `bloxtales-crowd-description.txt` — hashtag-only description.
+- `crowd-preview-*.jpg` — stills from the final MP4 (0.5, 1.6, 12, 30, 55, 75, 100, 125, 140, 152, 158.5, 161.2 s).
+- `source-crowd/` — `story.json` (65 beats), `build_story.py`, `make_card_beat.py`, `reveal-card.js`.
+- `project5/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`). `project5/out/video.mp4` is the 540p engine render (161.7 s).
+
+## Checks (final file, Short 05)
+
+- **Size:** 46.45 MB (48,710,855 bytes), under 50 MB.
+- **Container:** 2:41.68, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 4841 total, 4841 unique (framemd5); 161 full 30-frame blocks, min 30, max 30; last partial block 11/11.
+- **Black:** 0 segments.
+- **Freeze (n=0.003 d=0.1):** 0 events (story and card). The final encode includes the card brightness breath for t >= 156.86 s and light temporal grain `noise=alls=10:allf=t`.
+- **Audio:** mean -17.9 dB, max -1.5 dB.
+- **Engine notes:** `project5/out/problems.txt` lists READ/CLIP/FRAME notes (rocks or props not always in picture, crowd figures bumped around props, a few short camera-in-scenery frames); none stopped the plain non-strict render.
+
+## Encode notes (Short 05)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`), done in about 30 minutes. Final MP4 uses `minterpolate` 15->30 fps, upscales to 1080x1920 (lanczos, crf 24, maxrate 2200k, bufsize 4400k, preset veryfast), card brightness breath for t >= 156.86 s, and `noise=alls=10:allf=t`. The first encode was cut by a runner restart; the second finished.
+- Audio: `mix.wav` with `afade=t=out:st=159.26:d=2.4`; no voice after 156.86 s. Voice: 64 spoken + 1 silent line, 161.66 s; `plan-scene.mjs story --force` wrote 65 lines, 126 shots, 7 people, 3 places.
+
+## Not verified (Short 05)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only extracted stills were looked at, so the 15->30 fps interpolation was not checked in motion. Nothing uploaded or scheduled.
