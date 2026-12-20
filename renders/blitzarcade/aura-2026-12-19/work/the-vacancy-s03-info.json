@@ -1,0 +1,11 @@
+{
+ "key": "the-vacancy-s03",
+ "frames": 720,
+ "duration": 24.0,
+ "lufs": -14.0,
+ "peak_dbfs": -1.1,
+ "main_bytes": 19460644,
+ "upload_bytes": 4860359,
+ "main_probe": "Duration: 00:00:24.00, start: 0.000000, bitrate: 6486 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 6268 kb/s, 30 fps, 30 tbr, 15360 tbn (default)\nStream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 209 kb/s (default)",
+ "upload_probe": "Duration: 00:00:24.00, start: 0.000000, bitrate: 1620 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1476 kb/s, 30 fps, 30 tbr, 15360 tbn (default)\nStream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)"
+}

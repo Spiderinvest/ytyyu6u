@@ -1,0 +1,60 @@
+=== rush-s01
+Duration: 00:00:25.60, start: 0.000000, bitrate: 11111 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 10893 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 209 kb/s (default)
+main bytes: 35557948  upload bytes: 10707878
+Duration: 00:00:25.60, start: 0.000000, bitrate: 3346 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 3202 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)
+black=0 freeze=21 freeze_durs=[0.1 0.1 0.133333 0.1 0.1 0.133333 0.1 0.166667 0.166667 0.133333 0.1 0.333333 0.2 0.3 0.133333 0.133333 0.133333 0.466667 0.3 0.3 ] frames=768 dup_hashes=0
+audio:  I: -14.1 LUFS; LRA: 3.6 LU; Peak: 0.3 dBFS;
+=== wrong-dimension-s02
+Duration: 00:00:24.00, start: 0.000000, bitrate: 6817 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 6598 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 209 kb/s (default)
+main bytes: 20453153  upload bytes: 5138993
+Duration: 00:00:24.00, start: 0.000000, bitrate: 1712 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1568 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)
+black=0 freeze=55 freeze_durs=[0.1 0.1 0.133333 0.133333 0.1 0.1 0.133333 0.133333 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.133333 0.166667 0.166667 0.133333 0.1 0.166667 0.1 0.166667 0.1 0.1 0.166667 0.1 0.133333 0.2 0.2 0.133333 0.166667 0.133333 0.333333 0.166667 0.3 0.133333 0.166667 0.333333 0.1 0.1 0.2 0.1 0.133333 0.133333 0.233333 0.133333 0.133333 0.3 0.133333 0.233333 0.233333 1.033333 ] frames=720 dup_hashes=0
+audio:  I: -14.2 LUFS; LRA: 2.9 LU; Peak: -0.0 dBFS;
+=== the-vacancy-s03
+Duration: 00:00:24.00, start: 0.000000, bitrate: 6486 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 6268 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 209 kb/s (default)
+main bytes: 19460644  upload bytes: 4860360
+Duration: 00:00:24.00, start: 0.000000, bitrate: 1620 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1476 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)
+black=0 freeze=80 freeze_durs=[0.1 0.133333 0.1 0.233333 0.266667 0.1 0.133333 0.1 0.2 0.2 0.1 0.133333 0.133333 0.133333 0.1 0.1 0.133333 0.1 0.1 0.166667 0.133333 0.1 0.1 0.133333 0.133333 0.133333 0.1 0.133333 0.1 0.166667 0.133333 0.133333 0.133333 0.166667 0.133333 0.133333 0.1 0.166667 0.166667 0.1 0.133333 0.1 0.133333 0.1 0.133333 0.133333 0.133333 0.133333 0.166667 0.133333 0.133333 0.133333 0.133333 0.1 0.133333 0.133333 0.133333 0.133333 0.133333 0.133333 0.133333 0.133333 0.133333 0.166667 0.133333 0.1 0.1 0.166667 0.2 0.133333 0.1 0.1 0.1 0.1 0.133333 1 0.366667 0.566667 1 ] frames=720 dup_hashes=0
+audio:  I: -14.0 LUFS; LRA: 2.8 LU; Peak: -0.3 dBFS;
+=== last-customer-s04
+Duration: 00:00:22.00, start: 0.000000, bitrate: 7413 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 7194 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 210 kb/s (default)
+main bytes: 20387811  upload bytes: 4955299
+Duration: 00:00:22.02, start: 0.000000, bitrate: 1800 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1658 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 134 kb/s (default)
+black=0 freeze=42 freeze_durs=[0.1 0.1 0.1 0.1 0.133333 0.1 0.1 0.133333 0.133333 0.1 0.133333 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.166667 0.133333 0.133333 0.133333 0.133333 0.1 0.133333 0.133333 0.133333 0.1 0.133333 0.1 0.133333 0.133333 0.133333 0.133333 0.1 0.333333 0.166667 0.533333 0.333333 0.566667 1.133333 ] frames=660 dup_hashes=0
+audio:  I: -14.0 LUFS; LRA: 2.4 LU; Peak: 1.2 dBFS;
+=== customer-chaos-s05
+Duration: 00:00:25.60, start: 0.000000, bitrate: 9161 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 8942 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 210 kb/s (default)
+main bytes: 29318249  upload bytes: 8698556
+Duration: 00:00:25.60, start: 0.000000, bitrate: 2718 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 2574 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)
+black=0 freeze=33 freeze_durs=[0.133333 0.1 0.1 0.1 0.1 0.133333 0.133333 0.133333 0.2 0.166667 0.2 0.166667 0.133333 0.233333 0.1 0.166667 0.1 0.133333 0.133333 0.666667 0.2 0.166667 0.1 0.133333 0.133333 0.2 0.1 0.133333 0.1 0.1 0.133333 0.133333 0.1 ] frames=768 dup_hashes=0
+audio:  I: -14.7 LUFS; LRA: 3.0 LU; Peak: 0.3 dBFS;
+=== scrap-king-s06
+Duration: 00:00:24.40, start: 0.000000, bitrate: 6708 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 6489 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 210 kb/s (default)
+main bytes: 20460785  upload bytes: 5177460
+Duration: 00:00:24.41, start: 0.000000, bitrate: 1697 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1553 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)
+black=0 freeze=70 freeze_durs=[0.1 0.133333 0.133333 0.233333 0.1 0.166667 0.133333 0.1 0.133333 0.166667 0.133333 0.166667 0.1 0.2 0.133333 0.1 0.2 0.1 0.133333 0.133333 0.1 0.133333 0.1 0.1 0.133333 0.133333 0.1 0.133333 0.2 0.166667 0.166667 0.133333 0.133333 0.1 0.133333 0.1 0.1 0.1 0.133333 0.1 0.133333 0.1 0.1 0.1 0.133333 0.1 0.1 0.1 0.133333 0.133333 0.133333 0.166667 0.166667 0.2 0.133333 0.3 0.166667 0.166667 0.466667 0.1 0.166667 0.3 0.133333 0.1 0.166667 0.133333 0.1 0.1 0.666667 ] frames=732 dup_hashes=0
+audio:  I: -14.3 LUFS; LRA: 3.4 LU; Peak: 0.3 dBFS;

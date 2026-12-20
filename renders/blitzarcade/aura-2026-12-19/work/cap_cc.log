@@ -1,0 +1,57 @@
+EV 0 CC_EVENT {"i":1,"limit":600.0,"t":0.0,"touch":false,"type":"shift_start","wall":533}
+PROMPT 0 "E — Operate checkout" score 0 z 10.60 x 0.00
+cap 0 / 930 score 0 z 10.60 prompt "E — Operate checkout"
+PROMPT 28 "E — Grab cart" score 0 z 10.60 x 3.67
+EV 28 CC_EVENT {"i":2,"t":1.12,"type":"cart_grabbed","wall":1633}
+ACT E 28 "E — Grab cart" -> score 0 cart false
+cap 30 / 930 score 0 z 10.60 prompt "E — Grab cart"
+PROMPT 35 "E — Drop cart" score 0 z 10.60 x 4.83
+PROMPT 42 "E — Park cart" score 0 z 10.60 x 5.65
+EV 47 CC_EVENT {"i":3,"t":1.77,"total":1,"type":"cart_returned","wall":2266}
+PROMPT 48 "" score 25 z 10.34 x 5.83
+cap 60 / 930 score 25 z 8.27 prompt "E — Grab cart"
+PROMPT 61 "E — Grab cart" score 25 z 8.27 x 5.83
+EV 61 CC_EVENT {"i":4,"t":2.28,"type":"cart_grabbed","wall":2800}
+ACT E 61 "E — Grab cart" -> score 25 cart false
+PROMPT 68 "E — Drop cart" score 25 z 7.36 x 5.83
+PROMPT 81 "E — Grab cart" score 25 z 6.84 x 5.83
+ACT E 81 "E — Grab cart" -> score 25 cart false
+cap 90 / 930 score 25 z 6.30 prompt "E — Grab cart"
+PROMPT 94 "" score 25 z 6.25 x 5.83
+PROMPT 115 "E — Clean spill" score 25 z 4.08 x 5.83
+EV 115 CC_EVENT {"i":5,"spill":2,"t":4.15,"total":1,"type":"cleaned","wall":4666}
+ACT E 115 "E — Clean spill" -> score 25 cart false
+cap 120 / 930 score 25 z 4.08 prompt "E — Clean spill"
+PROMPT 122 "E — Pick up" score 100 z 3.17 x 5.83
+EV 130 CC_EVENT {"i":6,"kind":"milk","t":4.65,"type":"picked","wall":5166}
+ACT E 130 "E — Pick up" -> score 100 cart false
+PROMPT 136 "" score 100 z 2.90 x 5.83
+cap 150 / 930 score 100 z 2.72 prompt ""
+cap 180 / 930 score 100 z -1.60 prompt ""
+cap 210 / 930 score 100 z -6.27 prompt ""
+EV 223 CC_EVENT {"amount":4.0,"health":96.0,"i":7,"reason":"RUNAWAY CART","t":7.75,"type":"player_hit","wall":8266}
+cap 240 / 930 score 100 z -11.25 prompt ""
+cap 270 / 930 score 100 z -12.65 prompt ""
+cap 300 / 930 score 100 z -12.65 prompt ""
+cap 330 / 930 score 100 z -12.65 prompt ""
+cap 360 / 930 score 100 z -12.65 prompt ""
+cap 390 / 930 score 100 z -12.65 prompt ""
+cap 420 / 930 score 100 z -12.65 prompt ""
+cap 450 / 930 score 100 z -12.65 prompt ""
+cap 480 / 930 score 100 z -12.65 prompt ""
+cap 510 / 930 score 100 z -12.65 prompt ""
+cap 540 / 930 score 100 z -12.65 prompt ""
+cap 570 / 930 score 100 z -12.65 prompt ""
+EV 590 CC_EVENT {"active":6,"damage":0.0,"health":96.0,"i":8,"level":1,"queues":0,"score":100,"t":20.0,"time_left":580.0,"type":"tick","wall":20500}
+cap 600 / 930 score 100 z -12.65 prompt ""
+cap 630 / 930 score 100 z -12.65 prompt ""
+cap 660 / 930 score 100 z -12.65 prompt ""
+cap 690 / 930 score 100 z -12.65 prompt ""
+cap 720 / 930 score 100 z -12.65 prompt ""
+cap 750 / 930 score 100 z -12.65 prompt ""
+cap 780 / 930 score 100 z -12.65 prompt ""
+cap 810 / 930 score 100 z -12.65 prompt ""
+cap 840 / 930 score 100 z -12.65 prompt ""
+cap 870 / 930 score 100 z -12.65 prompt ""
+cap 900 / 930 score 100 z -12.65 prompt ""
+DONE 930

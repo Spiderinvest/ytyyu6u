@@ -1,0 +1,11 @@
+throw skip 0 / 125 2.9s
+throw skip 100 / 125 47.8s
+throw cap 0 / 235 110.9s
+throw cap 30 / 235 322.1s
+throw cap 60 / 235 478.0s
+throw cap 90 / 235 589.3s
+throw cap 120 / 235 772.7s
+throw cap 150 / 235 981.7s
+throw cap 180 / 235 1122.0s
+throw cap 210 / 235 1329.6s
+throw DONE 235 frames from 125 in 1498.8 s

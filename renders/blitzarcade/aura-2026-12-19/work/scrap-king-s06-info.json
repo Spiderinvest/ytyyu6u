@@ -1,0 +1,11 @@
+{
+ "key": "scrap-king-s06",
+ "frames": 732,
+ "duration": 24.4,
+ "lufs": -14.2,
+ "peak_dbfs": -0.9,
+ "main_bytes": 20460785,
+ "upload_bytes": 5177460,
+ "main_probe": "Duration: 00:00:24.40, start: 0.000000, bitrate: 6708 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 6489 kb/s, 30 fps, 30 tbr, 15360 tbn (default)\nStream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 210 kb/s (default)",
+ "upload_probe": "Duration: 00:00:24.41, start: 0.000000, bitrate: 1697 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1553 kb/s, 30 fps, 30 tbr, 15360 tbn (default)\nStream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 135 kb/s (default)"
+}
