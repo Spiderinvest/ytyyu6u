@@ -2,7 +2,7 @@
 # Checks for the Lava Lab Short: size, container, black frames, freezes, unique frames per 30-frame block, audio.
 set -uo pipefail
 R="$(cd "$(dirname "$0")/../.." && pwd)"
-FF="$R/showcase/3d/node_modules/ffmpeg-static/ffmpeg"
+FF="$R/showcase/3d/node_modules/ffmpeg-static/ffmpeg"; [ -x "$FF" ] || FF="$R/renders/lavalab/project/node_modules/ffmpeg-static/ffmpeg"
 for NAME in lavalab-lava-vs-everything-short lavalab-lava-never-loses-short; do
 
 OUT="$R/renders/lavalab/$NAME.mp4"

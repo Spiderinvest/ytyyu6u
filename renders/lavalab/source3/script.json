@@ -1,0 +1,329 @@
+{
+  "title": "Fire Never Misses \ud83c\udf0b",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 83,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.5,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "ice",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.55,
+      "music": {
+        "mood": "tense",
+        "gain": 0.9
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.03,
+          "gain": 0.32
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.5,
+          "gain": 0.5
+        },
+        {
+          "name": "sizzle",
+          "at": 0.52,
+          "gain": 0.55
+        },
+        {
+          "name": "flare",
+          "at": 0.54,
+          "gain": 0.18
+        }
+      ],
+      "lines": [
+        "One: a block of ice.",
+        "It turned to steam in one second.",
+        "We dropped four things into lava heated seven times hotter."
+      ],
+      "min_s": 9.0
+    },
+    {
+      "id": "can",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 9.0,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.18,
+          "gain": 0.34
+        },
+        {
+          "name": "thud",
+          "at": 0.8,
+          "gain": 0.5
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.8,
+          "gain": 0.42
+        },
+        {
+          "name": "sizzle",
+          "at": 0.84,
+          "gain": 0.42
+        },
+        {
+          "name": "flare",
+          "at": 1.25,
+          "gain": 0.28
+        }
+      ],
+      "lines": [
+        "Two: a heavy steel tin.",
+        "It glowed, then folded like paper."
+      ],
+      "min_s": 6.5
+    },
+    {
+      "id": "apple",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 15.5,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.55,
+          "gain": 0.32
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.05,
+          "gain": 0.48
+        },
+        {
+          "name": "flare",
+          "at": 1.07,
+          "gain": 0.6
+        },
+        {
+          "name": "sizzle",
+          "at": 1.1,
+          "gain": 0.42
+        },
+        {
+          "name": "flare",
+          "at": 1.92,
+          "gain": 0.3
+        },
+        {
+          "name": "sizzle",
+          "at": 1.98,
+          "gain": 0.32
+        }
+      ],
+      "lines": [
+        "Three: a fresh red apple.",
+        "It caught fire before it even sank."
+      ],
+      "min_s": 7.0
+    },
+    {
+      "id": "toy",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 22.5,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.15,
+          "gain": 0.3
+        },
+        {
+          "name": "boing",
+          "at": 1.52,
+          "gain": 0.42
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.5,
+          "gain": 0.38
+        },
+        {
+          "name": "flare",
+          "at": 2.82,
+          "gain": 0.5
+        },
+        {
+          "name": "sizzle",
+          "at": 2.86,
+          "gain": 0.42
+        },
+        {
+          "name": "pop",
+          "at": 3.62,
+          "gain": 0.34
+        }
+      ],
+      "lines": [
+        "Four: a tiny toy with a face.",
+        "It bounced, it waved, then it went up in a puff."
+      ],
+      "min_s": 8.5
+    },
+    {
+      "id": "rim",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.42,
+      "music": {
+        "mood": "mystery",
+        "gain": 0.75
+      },
+      "params": {
+        "T0": 31.0,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "rumble",
+          "at": 0.6,
+          "gain": 0.32
+        },
+        {
+          "name": "riser",
+          "at": 1.2,
+          "gain": 0.26
+        }
+      ],
+      "lines": [
+        "Wait. Look at the rim.",
+        "The fire is coming down."
+      ],
+      "min_s": 5.0
+    },
+    {
+      "id": "wonder",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.38,
+      "music": {
+        "mood": "wonder",
+        "gain": 0.9
+      },
+      "params": {
+        "T0": 36.0,
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.2,
+          "gain": 0.36
+        },
+        {
+          "name": "sparkle",
+          "at": 2.0,
+          "gain": 0.32
+        },
+        {
+          "name": "flare",
+          "at": 1.2,
+          "gain": 0.24
+        },
+        {
+          "name": "flare",
+          "at": 2.0,
+          "gain": 0.22
+        }
+      ],
+      "lines": [
+        "It split apart, and stopped on every single one."
+      ],
+      "min_s": 5.6
+    },
+    {
+      "id": "verse",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.22,
+      "music": {
+        "mood": "wonder",
+        "gain": 0.58
+      },
+      "params": {
+        "T0": 41.6,
+        "verseT": 45.0,
+        "revealT": 35.8,
+        "verse": "They saw what seemed to be tongues of fire that separated and came to rest on each one of them.",
+        "ev": {
+          "ice": 0.5,
+          "can": 9.8,
+          "apple": 16.55,
+          "toy": 24.0
+        }
+      },
+      "sfx": [],
+      "lines": [],
+      "min_s": 14.4
+    }
+  ],
+  "scale": 4
+}

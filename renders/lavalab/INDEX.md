@@ -1,4 +1,36 @@
-# Lava Lab (@LavaLabShorts) — Shorts 01–02 (lava experiment Shorts)
+# Lava Lab (@LavaLabShorts) — Shorts 01–03 (lava experiment Shorts)
+
+## Short 03 — "Fire Never Misses 🌋" (lava experiment Short, 4K)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab3` in `project/src/videos/lavalab3/` (source copy `source3/`). Same real 3D crater take: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam, glow sparks, embers, flame tongues, point lights, impact flashes, bloom. Internal 540x960, composed at 4x to **2160x3840**, 30 fps. No captions burned in (`no_captions` on every shot, 0 captions in the timeline). Voice: Kokoro `am_fenrir`, rate 0. Music: generated score, moods tense → mystery → wonder. SFX: `whoosh`, `lava_splash`, `sizzle`, `flare`, `thud`, `boing`, `pop`, `rumble`, `riser`, `sparkle`.
+- **One continuous take, no cuts:** every shot is the same `crater` scene with global time `T = T0 + t`; the verse text is an in-scene camera-facing plane that fades in over the same take. Rendered as 8 chunks of 210 frames (`tools/render_chunks3.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one final encode with the mixed WAV (`libx264 -preset medium -crf 19 -maxrate 5.2M -bufsize 10.4M`, AAC 192k, faststart).
+- **Title:** `Fire Never Misses 🌋` (one emoji). **Description:** hashtags only — `#shorts #lava #experiment #satisfying #story`.
+- **NEW drop set, plain experiment language (0–31.0 s, no religious word, name, hint or church framing):**
+  - 0.0–9.0 s — hook in the first second: "One: a block of ice." A jittered ice block falls from 0.3 s and hits the lava at 0.50 s with a white flash, shrinks, and goes up in steam. "It turned to steam in one second." "We dropped four things into lava heated seven times hotter."
+  - 9.0–15.5 s — "Two: a heavy steel tin." A ribbed steel tin hits at 9.80 s, glows orange, folds flat and sinks. "It glowed, then folded like paper."
+  - 15.5–22.5 s — "Three: a fresh red apple." An apple with stem and leaf hits at 16.55 s, hops, chars, catches fire and sinks. "It caught fire before it even sank."
+  - 22.5–31.0 s — "Four: a tiny toy with a face." A small round toy with eyes, a smile and a star sticker on its belly hits at 24.00 s, bounces and wobbles, then catches fire and melts away. "It bounced, it waved, then it went up in a puff."
+- **Hidden story (31.0–56.0 s, told only by picture and plain narration, revealed at the end):** the camera pulls back and seven small clay figures are sitting around the rim, facing the lava. "Wait. Look at the rim." / "The fire is coming down." / "It split apart, and stopped on every single one." Seven tongues of fire lift off the lava (from 35.8 s), arc up, separate, come down and come to rest above each figure's head; each figure lifts its head and glows warm. Quiet wonder pad, no more narration.
+- **Ending (verse fades in 45.0–47.4 s, held quietly to 56.0 s over the same take, no cut, no heading):** small plain cream text, centred low: "They saw what seemed to be tongues of fire that separated and came to rest on each one of them." (Acts 2:3, words only: no reference, no label, no cross, not spoken, no gospel line, no comment question).
+
+### Short 03 files
+
+- `third/lavalab-fire-never-misses-short.mp4` — final Short: 2160x3840, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 36.52 MB (38,296,292 bytes), 56.00 s (1680 frames).
+- `third/lavalab-fire-never-misses-description.txt` — hashtag-only description.
+- `third/preview/` — 30 stills from the final MP4 (`preview-*.jpg`, 360x640), `end-crop.png` / `last-crop.png` (4K crops of the verse band), `end-small.png`, `sheet.png`.
+- `third/checks.sh` + `checks-out/checks3.log` — checks and log for Short 03. `third/render_chunks3.sh` — chunked render script.
+- `source3/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `build_audio.py` (same files as `project/src/videos/lavalab3/`). `project/tools/build_audio.py` gained an optional script `"scale"` override (Short 03 uses `"scale": 4`).
+- `project/out/lavalab3/` holds the raw chunk renders and `raw_video.mp4` (ignored).
+
+### Short 03 checks (final file)
+
+- **Size:** 36.52 MB (38,296,292 bytes), under 50 MB.
+- **Container:** 56.00 s, H.264 High yuv420p 2160x3840 30 fps (30 tbr), AAC LC 48 kHz stereo 209 kb/s, faststart.
+- **Frames:** 1680 total, 1680 unique (framemd5); 56 full 30-frame blocks, min 30, max 30, each block 30 unique frames.
+- **Black (d=0.01 pix_th=0.10):** 0 segments. **Freeze (n=0.003 d=0.1):** 0 events.
+- **Audio:** mean -17.2 dB, max -3.0 dB; ebur128 I -14.7 LUFS, LRA 10.9 LU, true peak -3.0 dBFS.
+- **Look fixes during the build:** transparent clearcoat ice material caused a full-frame teal cast in software WebGL at impact (switched to opaque MeshStandardMaterial); drop-shot cameras moved closer so the rim figures only appear in the ending; extra gentle handheld drift and slow push added during the verse so the last seconds never freeze.
+
 
 ## Short 01 — "Lava vs Everything 🌋"
 

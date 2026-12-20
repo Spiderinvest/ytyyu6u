@@ -1,0 +1,123 @@
+{
+ "slug": "lavalab3",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 4,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1680,
+ "seconds": 56.0,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "ice",
+   "scene": "crater",
+   "from": 0,
+   "to": 270,
+   "params": {
+    "T0": 0.0,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "can",
+   "scene": "crater",
+   "from": 270,
+   "to": 465,
+   "params": {
+    "T0": 9.0,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "apple",
+   "scene": "crater",
+   "from": 465,
+   "to": 675,
+   "params": {
+    "T0": 15.5,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "toy",
+   "scene": "crater",
+   "from": 675,
+   "to": 930,
+   "params": {
+    "T0": 22.5,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "rim",
+   "scene": "crater",
+   "from": 930,
+   "to": 1080,
+   "params": {
+    "T0": 31.0,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "wonder",
+   "scene": "crater",
+   "from": 1080,
+   "to": 1248,
+   "params": {
+    "T0": 36.0,
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  },
+  {
+   "id": "verse",
+   "scene": "crater",
+   "from": 1248,
+   "to": 1680,
+   "params": {
+    "T0": 41.6,
+    "verseT": 45.0,
+    "revealT": 35.8,
+    "verse": "They saw what seemed to be tongues of fire that separated and came to rest on each one of them.",
+    "ev": {
+     "ice": 0.5,
+     "can": 9.8,
+     "apple": 16.55,
+     "toy": 24.0
+    }
+   }
+  }
+ ],
+ "captions": []
+}
