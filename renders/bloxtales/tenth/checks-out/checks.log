@@ -1,0 +1,32 @@
+### /workspace/chats/1ff437d6e7d95057e0dcae11/renders/bloxtales/tenth/bloxtales-officer-short.mp4
+=== file size ===
+82.64 MB (86657132 bytes)
+=== container ===
+  Duration: 00:02:40.31, start: 0.000000, bitrate: 4324 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 4123 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 199 kb/s (default)
+=== upload-4k.mp4 size ===
+39.34 MB (41252807 bytes = 39.3 MiB)\n  Duration: 00:02:40.32, start: 0.000000, bitrate: 2058 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 1916 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 136 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze lines: 12
+--- freeze events ---
+freeze_start: 2.2 freeze_duration: 0.1 freeze_end: 2.3 
+freeze_start: 2.366667 freeze_duration: 0.1 freeze_end: 2.466667 
+freeze_start: 84.966667 freeze_duration: 0.1 freeze_end: 85.066667 
+freeze_start: 157.766667 freeze_duration: 0.1 freeze_end: 157.866667 
+--- longest freeze duration ---
+0.1
+=== unique frames ===
+total frames: 4803
+unique frames: 4803
+--- unique frames per 30-frame scene block ---
+full 30-frame blocks: 160  min: 30  max: 30
+partial last block: 3 unique of 3 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x77ad64001e00] mean_volume: -17.9 dB
+[Parsed_volumedetect_0 @ 0x77ad64001e00] max_volume: -1.4 dB
+exit=0

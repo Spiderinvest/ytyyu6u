@@ -1,0 +1,3 @@
+faces: me = dots-plain (pinned); officer = tired-plain (pinned); officer2 = tired-plain (pinned); mom = wonder-teeth (casual, sweet); dad = classic (casual, calm); cousin = squint-teeth (teen, silly); clerk = evil-plain (boss, sly); kid1 = squint-teeth (teen, cheerful); kid2 = side-plain (teen, cocky)
+wrote scenes/story.js from the plan (62 lines, 155 shots, 9 people, 3 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.

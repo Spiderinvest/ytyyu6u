@@ -1,0 +1,12 @@
+freeze_start: 2.2
+freeze_duration: 0.1
+freeze_end: 2.3
+freeze_start: 2.366667
+freeze_duration: 0.1
+freeze_end: 2.466667
+freeze_start: 84.966667
+freeze_duration: 0.1
+freeze_end: 85.066667
+freeze_start: 157.766667
+freeze_duration: 0.1
+freeze_end: 157.866667
