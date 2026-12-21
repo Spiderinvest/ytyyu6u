@@ -1,0 +1,186 @@
+line 1 at the vault: "A guard stared straight at me while I lifted a glowing token"
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me
+line 2 at the vault: "He did not blink. He did not shout. He did not see me."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by guard
+line 3 at the vault: "Let me explain."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by guard
+line 4 at the registry: "In this world, everyone turns into their game character on t"
+  people: me stand at [0,-3.2] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.6,-7.4] facing camera
+  things: (none)
+line 5 at the registry: "At sixteen hundred hours. In public. Run by the Registry."
+  people: me stand at [0,-3.2] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.6,-7.4] facing camera
+  things: clock HELD by me; clipboard HELD by officer
+line 6 at the registry: "A machine reads you, and the Roll gives you a class."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock HELD by me; clipboard HELD by officer; awakening machine down (officer)
+line 7 at the registry: "Legendary. Rare. Common. NPC. Or Glitch."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock HELD by me; clipboard HELD by officer; awakening machine down (officer)
+line 8 at the registry: "Legendary kids get a crowd. Rare kids get a crowd. Common ki"
+  people: me stand at [-2.4,-1.2] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [2,-3.6] facing camera; npc2 stand at [4.8,-3.2] facing camera; max stand at [7.4,-4] facing camera; officer stand at [3.6,-7.4] facing camera
+  things: clock HELD by me; clipboard on the side (officer); awakening machine down (officer)
+line 9 at the registry: "An Unrolled is a kid whose Awakening failed. Nobody talks ab"
+  people: me stand at [6.5,-2.4] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [-3.2,-4.2] facing camera; npc2 stand at [0,-4] facing camera; max stand at [3.4,-4.4] facing camera; officer stand at [3.6,-7.4] facing camera
+  things: clock HELD by me; clipboard on the side (officer); awakening machine down (officer)
+line 10 at the registry: "I was sixteen at four o'clock. I put my hand on the machine."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock HELD by me; clipboard on the side (officer); awakening machine down (officer)
+line 11 at the registry: "The machine made a sound like a dying computer."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock on the side (me); clipboard on the side (officer); awakening machine down (officer)
+line 12 at the registry: "Then it printed one word. NPC."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock on the side (me); clipboard on the side (officer); awakening machine HELD by me
+line 13 at the registry: "The officer read it out loud. Nobody. Then he shrugged."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock on the side (me); clipboard HELD by officer; awakening machine HELD by me
+line 14 at the registry: "The crowd went quiet for about one second."
+  people: me stand at [0,-3.2] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.6,-7.4] facing camera
+  things: clock on the side (me); clipboard HELD by officer; awakening machine HELD by me
+line 15 at the registry: "Then somebody clapped. For the kid behind me."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [2,-3.8] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock on the side (me); clipboard HELD by officer; awakening machine HELD by me
+line 16 at the registry: "NPC means nobody remembers your face."
+  people: me stand at [1.5,-4.1] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.7,-7.2] facing camera
+  things: clock on the side (me); clipboard HELD by officer; awakening machine HELD by me
+line 17 at the registry: "Not your name. Not your voice. Not even that you are standin"
+  people: me stand at [2.2,-6] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; npc1 stand at [5.8,-3.2] facing camera; npc2 stand at [9.2,-3] facing camera; max stand at [12.4,-3.8] facing camera; officer stand at [3.9,-6.8] facing camera
+  things: clock on the side (me); clipboard HELD by officer; awakening machine HELD by me
+line 18 at my classroom: "Monday morning, my teacher marked me absent while I sat in m"
+  people: teacher stand at [-1.9,-13.4] facing camera; me sit at [2.5,-1.6] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher
+line 19 at my classroom: "I answered every question. My paper came back with no name o"
+  people: teacher stand at [-1.9,-13.4] facing camera; me sit at [2.5,-1.6] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher; paper HELD by me
+line 20 at my kitchen: "At home, my mum set down four plates for three people."
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; max stand at [4.2,-0.5] facing camera
+  things: plates on the dining (mom)
+line 21 at my kitchen: "She counted us. She counted again. Then she sat down."
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; max stand at [4.2,-0.5] facing camera
+  things: plates on the dining (mom)
+line 22 at my classroom: "My best friend Max walked straight through the space where I"
+  people: teacher stand at [-1.9,-13.4] facing camera; me stand at [2.5,-1.6] facing camera; max stand at [-1.5,3] facing camera
+  things: clipboard HELD by teacher; paper HELD by me
+line 23 at my classroom: "I said his name. His eyes slid right past me."
+  people: teacher stand at [-1.9,-13.4] facing camera; me stand at [2.5,-1.6] facing camera; max stand at [-1.5,3] facing camera
+  things: clipboard HELD by teacher; paper HELD by me
+line 24 at my kitchen: "He asked my mum where I was. I was standing next to him."
+  people: mom stand at [2.6,-5.4] facing camera; dad sit at [-2.4,-7.1] facing camera; me stand at [6,-1.4] facing camera; max stand at [4.2,-0.5] facing camera
+  things: plates on the dining (mom); question down (max)
+line 25 at my classroom: "Nobody could hold my name for more than a second."
+  people: teacher stand at [-1.9,-13.4] facing camera; me sit at [2.5,-1.6] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher; paper HELD by me
+line 26 at my classroom: "I stood one inch from my teacher's face and waved. She fixed"
+  people: teacher stand at [-1.9,-13.4] facing camera; me stand at [-5.6,-11.8] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher; paper HELD by me
+line 27 at my classroom: "So I did what any invisible sixteen-year-old would do."
+  people: teacher stand at [-1.9,-13.4] facing camera; me sit at [2.5,-1.6] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher; paper HELD by me; bulb HELD by me
+line 28 at my classroom: "I asked myself what being invisible is actually good for."
+  people: teacher stand at [-1.9,-13.4] facing camera; me sit at [2.5,-1.6] facing camera; max stand at [9.5,1.5] facing camera
+  things: clipboard HELD by teacher; paper HELD by me; bulb HELD by me
+line 29 at the vault: "The answer was in a building I had already visited once. The"
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by guard; vault door on the -1,-22.8 (guard)
+line 30 at the vault: "It is where they keep the extra rolls. The re-roll tokens."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard)
+line 31 at the vault: "New class. New face. New life."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard)
+line 32 at the vault: "And nobody looks at me. Nobody stops me."
+  people: me stand at [-0.8,9] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard)
+line 33 at the vault: "So I walked in through the front door."
+  people: me stand at [-6,5] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard)
+line 34 at the vault: "The first guard looked at his clipboard. Not at me."
+  people: me stand at [4.4,7.4] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard
+line 35 at the vault: "The second guard stared straight at me. Then he scratched hi"
+  people: me stand at [-5.2,6.2] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,5] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard
+line 36 at the vault: "I opened the desk drawer."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard
+line 37 at the vault: "One token. Two tokens. Three."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 38 at the vault: "Nobody looked at me. Nobody even looked at the drawer."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 39 at the vault: "The vault is supposed to be the safest room in town."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 40 at the vault: "It is very safe. If you can see people."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 41 at the vault: "I took the tokens one by one."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 42 at the vault: "By Thursday I had eighteen. By Friday I had the whole tray."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 43 at the vault: "It was the easiest job in history."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 44 at the vault: "I almost felt bad. Then I remembered the fourth plate."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token HELD by me; vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 45 at the vault: "On Saturday morning, I filled my bag and walked out."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 46 at the vault: "Past the second guard. Past the first guard. Past the desk."
+  people: me stand at [4.8,8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me
+line 47 at the vault: "And then I passed the security mirror."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me; security mirror on the 8.4,1.6 (me)
+line 48 at the vault: "I stopped. Because the mirror did not show me."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me; security mirror on the 8.4,1.6 (me)
+line 49 at the vault: "It showed the whole vault behind me."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by npc1; security mirror on the 8.4,1.6 (me)
+line 50 at the vault: "The vault was full of other NPCs."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by npc1; security mirror on the 8.4,1.6 (me)
+line 51 at the vault: "All of them invisible. All of them filling bags."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by npc1; security mirror on the 8.4,1.6 (me)
+line 52 at the vault: "The girl who never got picked. The quiet kid from the back. "
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-2.6,4.6] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [6.2,4.2] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by max; security mirror on the 8.4,1.6 (me)
+line 53 at the vault: "Nobody was watching them. Nobody had to."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by max; security mirror on the 8.4,1.6 (me)
+line 54 at the vault: "And behind the desk, with a bag of his own, was the Registry"
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 55 at the vault: "The same officer who read my result and shrugged."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 56 at the vault: "He saw me in the mirror. He winked."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 57 at the vault: "Then he lifted his bag and gave me a nod."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 58 at the vault: "So that is the twist. We are all invisible. We are all takin"
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard HELD by guard; token bag HELD by me; security mirror on the 8.4,1.6 (me)
+line 59 at the vault: "The Registry never notices a thing."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard on the side (guard); token bag HELD by guard; security mirror on the 8.4,1.6 (me)
+line 60 at the vault: "Why would it? Half the staff is in here with a bag."
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard on the side (guard); token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 61 at the vault: "For the first time all week, someone saw me. He had a bigger"
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard on the side (guard); token bag HELD by officer; security mirror on the 8.4,1.6 (me)
+line 62 at the vault: ""
+  people: me stand at [5.6,2.8] facing camera; guard stand at [1,2] facing camera; guard2 stand at [-3.2,7.6] facing camera; officer stand at [3.8,2] facing camera; npc1 stand at [-2.2,2.6] facing camera; npc2 stand at [-0.4,0.8] facing camera; npc3 stand at [-4.6,4.8] facing camera; npc4 stand at [1.4,9.2] facing camera; npc5 stand at [-6.2,2.4] facing camera; max stand at [7.2,8.6] facing camera
+  things: vault desk on the 2.5,4.6 (guard); token on the side (me); vault door on the -1,-22.8 (guard); clipboard on the side (guard); token bag HELD by officer; security mirror on the 8.4,1.6 (me)

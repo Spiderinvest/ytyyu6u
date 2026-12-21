@@ -1,0 +1,38 @@
+### /workspace/chats/1ff437d6e7d95057e0dcae11/renders/bloxtales/ninth/bloxtales-nobody-short.mp4
+=== file size ===
+81.60 MB (85565382 bytes)
+=== container ===
+  Duration: 00:02:42.66, start: 0.000000, bitrate: 4208 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840 [SAR 1:1 DAR 9:16], 4005 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)
+=== upload-4k.mp4 size ===
+40.15 MB (42100139 bytes = 40.1 MiB)\n  Duration: 00:02:42.67, start: 0.000000, bitrate: 2070 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840 [SAR 1:1 DAR 9:16], 1931 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 132 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze lines: 30
+--- freeze events ---
+freeze_start: 8.2 freeze_duration: 0.233333 freeze_end: 8.433333 
+freeze_start: 9.066667 freeze_duration: 0.1 freeze_end: 9.166667 
+freeze_start: 21.866667 freeze_duration: 0.1 freeze_end: 21.966667 
+freeze_start: 39.833333 freeze_duration: 0.1 freeze_end: 39.933333 
+freeze_start: 61.066667 freeze_duration: 0.133333 freeze_end: 61.2 
+freeze_start: 87.6 freeze_duration: 0.1 freeze_end: 87.7 
+freeze_start: 87.7 freeze_duration: 0.1 freeze_end: 87.8 
+freeze_start: 159.033333 freeze_duration: 0.1 freeze_end: 159.133333 
+freeze_start: 159.666667 freeze_duration: 0.1 freeze_end: 159.766667 
+freeze_start: 161.1 freeze_duration: 0.1 freeze_end: 161.2 
+--- longest freeze duration ---
+0.233333
+=== unique frames ===
+total frames: 4877
+unique frames: 4877
+--- unique frames per 30-frame scene block ---
+full 30-frame blocks: 162  min: 30  max: 30
+partial last block: 17 unique of 17 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7df424001e00] mean_volume: -17.9 dB
+[Parsed_volumedetect_0 @ 0x7df424001e00] max_volume: -1.4 dB
+exit 0

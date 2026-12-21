@@ -1,0 +1,22 @@
+starting the drawing browser (graphics card: gl-egl)...
+starting the drawing browser (graphics card: vulkan)...
+starting the drawing browser (software)...
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checked: nothing the check depends on changed since the last clean check, so it is skipped
+carrying on from 154s (the earlier part is already drawn)        
+rendering 95%  (154s of 163s)   [page] STAB 154.07s shot 60:0:: JUMP: person me moved 2.23 studs in one frame
+[page] STAB 154.07s shot 60:0:: JUMP: person officer moved 2.00 studs in one frame
+rendering 95%  (155s of 163s)   rendering 96%  (156s of 163s, about 4 min left)   rendering 97%  (157s of 163s, about 3 min left)   rendering 97%  (158s of 163s, about 2 min left)   rendering 98%  (159s of 163s, about 2 min left)   rendering 98%  (160s of 163s, about 1 min left)   rendering 99%  (161s of 163s, about under a minute left)   rendering 100%  (162s of 163s, about under a minute left)   
+NOTES (3): the video was made; these moments may not read well (out/problems.txt). Fix the ones that matter in one pass, check each with: node render.mjs line <n>
+  line 61, 153.93-154.00 s: READ: me and officer stand inside each other; READ: the thing this line is about is not in the picture
+  line 61, 154.00-154.53 s: READ: the thing this line is about is not in the picture
+  line 61, 157.27-157.93 s: READ: the thing this line is about is not in the picture
+
+sfx: 151 sounds (out/sfx-plan.json)
+
+FLICKER: 3 blinking frame(s), at 14.67s, 54.2s, 123.6s (out/flicker.json). Look at those moments; it is an engine problem to report, not the story's.
+Done: out/video.mp4 (162.7s)            
+The video is here: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/bloxtales/project9/out/video.mp4

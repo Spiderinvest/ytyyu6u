@@ -1,0 +1,3 @@
+faces: me = dots-plain (pinned); officer = side-plain (boss, sly); guard = focused-teeth (tough, strict); guard2 = sleepy (tough, lazy); teacher = brow (casual, strict); mom = wonder-teeth (casual, sweet); dad = classic (casual, calm); max = squint-cute (teen, cheerful); npc1 = dots-cute (teen, sweet); npc2 = wide (kid, shy); npc3 = brow (teen, sly); npc4 = side-cute (teen, sly); npc5 = side-cute (teen, sneaky)
+wrote scenes/story.js from the plan (62 lines, 152 shots, 13 people, 4 places). Every beat now points at it.
+Next: node render.mjs stills (3 per line), then node render.mjs video. The engine decides the rest; change the story only in story.json.

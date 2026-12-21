@@ -1,0 +1,7688 @@
+{
+  "title": "The Nobody 👻",
+  "format": "vertical",
+  "genre": "comedy",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.8
+  },
+  "seed": 6939,
+  "device": "token",
+  "taste": {
+    "life": {
+      "people": 0
+    }
+  },
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "repeat": "same BloxTales recipe as the previous Shorts; the brief asks for the BloxTales world bible Awakening and the invisible NPC vault twist",
+  "make": {
+    "clipboard": [
+      {
+        "shape": "box",
+        "color": "#b98a52",
+        "w": 1.1,
+        "h": 1.5,
+        "d": 0.09,
+        "at": [
+          0,
+          0.95,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#f2efe4",
+        "w": 0.95,
+        "h": 1.2,
+        "d": 0.04,
+        "at": [
+          0,
+          0.9,
+          0.07
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#c9ced6",
+        "w": 0.42,
+        "h": 0.16,
+        "d": 0.14,
+        "at": [
+          0,
+          1.72,
+          0.03
+        ]
+      }
+    ],
+    "paper": [
+      {
+        "shape": "box",
+        "color": "#f7f3e8",
+        "w": 1.15,
+        "h": 1.45,
+        "d": 0.05,
+        "at": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#e2574c",
+        "w": 0.9,
+        "h": 0.09,
+        "d": 0.06,
+        "at": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#b9c0c9",
+        "w": 0.8,
+        "h": 0.05,
+        "d": 0.06,
+        "at": [
+          0,
+          1.05,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#b9c0c9",
+        "w": 0.8,
+        "h": 0.05,
+        "d": 0.06,
+        "at": [
+          0,
+          0.85,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#b9c0c9",
+        "w": 0.6,
+        "h": 0.05,
+        "d": 0.06,
+        "at": [
+          -0.1,
+          0.65,
+          0
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "role": "teen",
+      "face": "dots-plain",
+      "why": "the narrator: he rolls NPC, nobody remembers his face, so he takes re-roll tokens from the Registry vault",
+      "personality": "bored",
+      "look": {
+        "skin": "#f2c9a1",
+        "top": {
+          "kind": "hoodie",
+          "color": "#8a95a3"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2b3145"
+        },
+        "hair": {
+          "style": "messy",
+          "color": "#3a2a1e"
+        }
+      }
+    },
+    {
+      "name": "officer",
+      "preset": "businessman",
+      "role": "boss",
+      "why": "the Registry officer who reads out NPC, shrugs, and is later caught behind the vault desk with a bag of tokens",
+      "personality": "sly",
+      "look": {
+        "top": {
+          "kind": "suit",
+          "color": "#5a6478"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2a2f3c"
+        }
+      }
+    },
+    {
+      "name": "guard",
+      "preset": "cop",
+      "role": "tough",
+      "why": "the vault desk guard who stares straight at the narrator and sees nothing",
+      "personality": "strict"
+    },
+    {
+      "name": "guard2",
+      "preset": "businessman",
+      "role": "tough",
+      "why": "the second guard at the vault door who stares at the wall",
+      "personality": "lazy",
+      "look": {
+        "top": {
+          "kind": "uniform",
+          "color": "#22314f"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#1d2433"
+        },
+        "hair": {
+          "style": "buzz",
+          "color": "#2a211c"
+        },
+        "wear": [
+          [
+            "cap",
+            "#22314f"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "teacher",
+      "preset": "teacher",
+      "why": "the teacher who marks the narrator absent while he sits in his chair",
+      "personality": "strict"
+    },
+    {
+      "name": "mom",
+      "preset": "mom",
+      "why": "the narrator's mum who sets down four plates for three people",
+      "personality": "sweet"
+    },
+    {
+      "name": "dad",
+      "preset": "flannel dad",
+      "why": "the narrator's dad at the kitchen table",
+      "personality": "calm"
+    },
+    {
+      "name": "max",
+      "preset": "drip teen",
+      "role": "teen",
+      "why": "the narrator's best friend who walks right past him and turns out to be an NPC in the vault",
+      "personality": "cheerful"
+    },
+    {
+      "name": "npc1",
+      "preset": "cozy girl",
+      "role": "teen",
+      "why": "the girl from class who never gets picked and fills a bag in the vault",
+      "personality": "sweet"
+    },
+    {
+      "name": "npc2",
+      "preset": "gen alpha kid",
+      "role": "kid",
+      "why": "the quiet kid from the back who fills a bag in the vault",
+      "personality": "shy"
+    },
+    {
+      "name": "npc3",
+      "preset": "goth",
+      "role": "teen",
+      "why": "another invisible NPC filling a bag in the vault",
+      "personality": "sly"
+    },
+    {
+      "name": "npc4",
+      "preset": "skater",
+      "role": "teen",
+      "why": "another invisible NPC filling a bag in the vault",
+      "personality": "sly"
+    },
+    {
+      "name": "npc5",
+      "preset": "cozy boy",
+      "role": "teen",
+      "why": "another invisible NPC filling a bag in the vault",
+      "personality": "sneaky"
+    }
+  ],
+  "places": [
+    {
+      "name": "the vault",
+      "build": "building:library:library",
+      "seed": 6915,
+      "lines": [
+        "1-3",
+        "29-62"
+      ]
+    },
+    {
+      "name": "the registry",
+      "build": "building:town hall:council hall",
+      "seed": 6912,
+      "lines": [
+        "4-17"
+      ]
+    },
+    {
+      "name": "my classroom",
+      "build": "building:school:classroom",
+      "seed": 6913,
+      "lines": [
+        "18-19",
+        "22-23",
+        "25-28"
+      ]
+    },
+    {
+      "name": "my kitchen",
+      "build": "building:house:kitchen",
+      "seed": 6914,
+      "lines": [
+        "20-21",
+        "24"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "A guard stared straight at me while I lifted a glowing token out of his desk drawer.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "me": "neutral"
+          },
+          "does": "the guard behind the vault desk stares straight ahead while I stand in front of the open drawer",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ]
+        },
+        {
+          "on": "lifted",
+          "frame": "face",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "blank"
+          },
+          "does": "the guard stares straight ahead at me through dark glasses",
+          "subject": "guard",
+          "camera": "front"
+        },
+        {
+          "on": "out",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I hold a glowing gold token up beside my face with a smirk",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He did not blink. He did not shout. He did not see me.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "blank"
+          },
+          "does": "the guard stares straight at me through dark glasses without moving",
+          "subject": "guard",
+          "camera": "front"
+        },
+        {
+          "on": "shout",
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "me": "smirk"
+          },
+          "does": "I wave the glowing token right in front of the guard's face while he stays still",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "see",
+          "frame": "face",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "stare"
+          },
+          "does": "the guard's eyes look straight through me with a blank face",
+          "subject": "guard",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Let me explain.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "I look at the camera and get ready to explain with a straight face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "In this world, everyone turns into their game character on their sixteenth birthday.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad",
+            "npc1"
+          ],
+          "face": {
+            "me": "neutral",
+            "mom": "happy",
+            "dad": "smile",
+            "npc1": "happy"
+          },
+          "does": "my mum, my dad, a girl from my class and I stand in the registry hall in the morning"
+        },
+        {
+          "on": "turns",
+          "frame": "medium",
+          "who": [
+            "npc1",
+            "mom"
+          ],
+          "face": {
+            "npc1": "happy",
+            "mom": "happy"
+          },
+          "does": "a girl from my class and my mum smile at the glowing machine"
+        },
+        {
+          "on": "birthday",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I look at the camera in my grey hoodie on my birthday",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "me": {
+          "at": [
+            0,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.6,
+            -7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "At sixteen hundred hours. In public. Run by the Registry.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [],
+          "face": {},
+          "does": "the registry wall clock sweeps to four o'clock at the end of the day",
+          "has": [
+            {
+              "thing": "clock",
+              "at": "wall",
+              "from": "15:55",
+              "to": "16:00",
+              "spin": 0.8,
+              "size": 1.35
+            }
+          ],
+          "subject": "clock",
+          "camera": "front"
+        },
+        {
+          "on": "hours",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer",
+            "npc1",
+            "npc2"
+          ],
+          "face": {
+            "me": "nervous",
+            "officer": "neutral",
+            "npc1": "happy",
+            "npc2": "neutral"
+          },
+          "does": "the line of kids waits in the middle of the registry hall"
+        },
+        {
+          "on": "public",
+          "frame": "medium",
+          "who": [
+            "npc1",
+            "npc2",
+            "max"
+          ],
+          "face": {
+            "npc1": "happy",
+            "npc2": "neutral",
+            "max": "grin"
+          },
+          "does": "the crowd waits in the registry hall in front of the glowing machine"
+        },
+        {
+          "on": "Run",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "neutral"
+          },
+          "does": "the officer taps his clipboard beside the glowing awakening machine",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "me": {
+          "at": [
+            0,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.6,
+            -7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "A machine reads you, and the Roll gives you a class.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the awakening machine hums and glows on the stage",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "SCANNING"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "class",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "neutral"
+          },
+          "does": "the officer points at the machine with his clipboard",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Legendary. Rare. Common. NPC. Or Glitch.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the awakening machine screen flashes the word LEGENDARY in gold",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "LEGENDARY",
+              "color": "#ffd21f"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "Rare",
+          "frame": "face",
+          "who": [],
+          "face": {},
+          "does": "the machine screen flashes the word RARE in blue",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "RARE",
+              "color": "#4bb8ff"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "Common",
+          "frame": "face",
+          "who": [],
+          "face": {},
+          "does": "the machine screen flashes the word COMMON in green",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "COMMON",
+              "color": "#6be06b"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "Glitch",
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the machine screen glitches red and flashes the word GLITCH",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "GLITCH",
+              "color": "#ff4b3a"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Legendary kids get a crowd. Rare kids get a crowd. Common kids get a small crowd.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "npc1",
+            "npc2",
+            "max",
+            "officer"
+          ],
+          "face": {
+            "npc1": "happy",
+            "npc2": "happy",
+            "max": "grin",
+            "officer": "neutral"
+          },
+          "does": "kids in the hall cheer and clap around the awakening machine while the officer nods"
+        },
+        {
+          "on": "Rare",
+          "frame": "medium",
+          "who": [
+            "npc1",
+            "max"
+          ],
+          "face": {
+            "npc1": "happy",
+            "max": "grin"
+          },
+          "does": "two kids from my class clap for the machine in the registry hall"
+        },
+        {
+          "on": "Common",
+          "frame": "medium",
+          "who": [
+            "npc2",
+            "officer"
+          ],
+          "face": {
+            "npc2": "neutral",
+            "officer": "neutral"
+          },
+          "does": "one boy and the officer clap for the machine"
+        },
+        {
+          "on": "small",
+          "frame": "wide",
+          "who": [
+            "npc2",
+            "officer"
+          ],
+          "face": {
+            "npc2": "neutral",
+            "officer": "bored"
+          },
+          "does": "only the officer and one boy clap slowly at the machine"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            -2.4,
+            -1.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            2,
+            -3.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            4.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.4,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.6,
+            -7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "An Unrolled is a kid whose Awakening failed. Nobody talks about the Unrolled.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "npc2"
+          ],
+          "face": {
+            "npc2": "sad"
+          },
+          "does": "a sad kid in the registry hall looks at the floor",
+          "subject": "npc2",
+          "camera": "front"
+        },
+        {
+          "on": "Awakening",
+          "frame": "medium",
+          "who": [
+            "npc1",
+            "npc2"
+          ],
+          "face": {
+            "npc1": "blank",
+            "npc2": "sad"
+          },
+          "does": "a girl stands beside the sad boy and looks away"
+        },
+        {
+          "on": "Nobody",
+          "frame": "wide",
+          "who": [
+            "npc1",
+            "npc2",
+            "max"
+          ],
+          "face": {
+            "npc1": "blank",
+            "npc2": "sad",
+            "max": "blank"
+          },
+          "does": "the kids in the hall turn their backs on the sad boy and say nothing"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            6.5,
+            -2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -3.2,
+            -4.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            0,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            3.4,
+            -4.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.6,
+            -7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I was sixteen at four o'clock. I put my hand on the machine.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I stand in front of the awakening machine with a nervous face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "o'clock",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I look at the camera with a nervous face on my birthday",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "hand",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I press my palm on the glowing scanner pad of the awakening machine",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "SCANNING"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The machine made a sound like a dying computer.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the awakening machine rattles and its screen flickers",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "SCANNING"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "computer",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I pull my hand back and stare at the machine",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Then it printed one word. NPC.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the machine screen goes still and shows one grey word: NPC",
+          "has": [
+            {
+              "thing": "awakening machine",
+              "word": "NPC",
+              "color": "#e8e8ea"
+            }
+          ],
+          "subject": "awakening machine",
+          "camera": "front"
+        },
+        {
+          "on": "NPC",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stare at the machine with a blank face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The officer read it out loud. Nobody. Then he shrugged.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "neutral"
+          },
+          "does": "the officer reads from his clipboard and looks up at the machine",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "Nobody",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "neutral",
+            "me": "blank"
+          },
+          "does": "the officer reads the result out loud on his clipboard while I stand beside the machine",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "shrugged",
+          "frame": "face",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "bored"
+          },
+          "does": "the officer shrugs with a bored face",
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The crowd went quiet for about one second.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "npc1",
+            "npc2",
+            "max",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "sad",
+            "npc1": "blank",
+            "npc2": "blank",
+            "max": "blank",
+            "mom": "worried",
+            "dad": "worried",
+            "officer": "bored"
+          },
+          "does": "everyone in the registry hall stops and stares at me in complete silence"
+        },
+        {
+          "on": "second",
+          "frame": "medium",
+          "who": [
+            "npc1",
+            "npc2",
+            "max"
+          ],
+          "face": {
+            "npc1": "bored",
+            "npc2": "bored",
+            "max": "bored"
+          },
+          "does": "the kids in the hall blink and look away from me"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            0,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.6,
+            -7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Then somebody clapped. For the kid behind me.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "npc2",
+            "officer"
+          ],
+          "face": {
+            "npc2": "happy",
+            "officer": "smile"
+          },
+          "does": "one boy starts clapping and the officer joins in"
+        },
+        {
+          "on": "kid",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I turn around and watch the kid behind me take the applause",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            2,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "NPC means nobody remembers your face.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "I look straight at the camera and point at my own face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "face",
+          "frame": "face",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "confused"
+          },
+          "does": "the officer looks right at me and squints like he is trying to place me",
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            1.5,
+            -4.1
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.7,
+            -7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Not your name. Not your voice. Not even that you are standing there.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "confused",
+            "me": "blank"
+          },
+          "does": "the officer scratches his head and looks right past me while I stand beside him"
+        },
+        {
+          "on": "voice",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "confused",
+            "me": "blank"
+          },
+          "does": "the officer frowns and looks straight through me while I speak"
+        },
+        {
+          "on": "standing",
+          "frame": "wide",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "blank",
+            "officer": "confused"
+          },
+          "does": "I wave my hand right in front of the officer's face while he stares ahead",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            2.2,
+            -6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "mom": {
+          "at": [
+            -6.5,
+            -3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -9.8,
+            -4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            5.8,
+            -3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            9.2,
+            -3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            12.4,
+            -3.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.9,
+            -6.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Monday morning, my teacher marked me absent while I sat in my chair.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "teacher",
+            "me"
+          ],
+          "face": {
+            "teacher": "neutral",
+            "me": "neutral"
+          },
+          "does": "my teacher stands at her desk with the class register while I sit at my desk with my hand up",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "absent",
+          "frame": "medium",
+          "who": [
+            "teacher"
+          ],
+          "face": {
+            "teacher": "determined"
+          },
+          "does": "my teacher reads the register and marks me absent with her pen",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ],
+          "subject": "teacher",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I answered every question. My paper came back with no name on it.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I raise my hand high at my classroom desk",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "paper",
+          "frame": "medium",
+          "who": [
+            "teacher"
+          ],
+          "face": {
+            "teacher": "neutral"
+          },
+          "does": "my teacher sets my paper down with a blank face",
+          "subject": "teacher",
+          "camera": "front"
+        },
+        {
+          "on": "name",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look down at the blank name line on my paper",
+          "has": [
+            {
+              "thing": "paper",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "At home, my mum set down four plates for three people.",
+      "place": "my kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mom",
+            "dad",
+            "me"
+          ],
+          "face": {
+            "mom": "happy",
+            "dad": "smile",
+            "me": "neutral"
+          },
+          "does": "my dad and I sit at the kitchen table with four plates set out in front of us",
+          "has": [
+            {
+              "thing": "plates",
+              "at": "dining",
+              "hold": false
+            }
+          ],
+          "subject": "dad",
+          "camera": "front"
+        },
+        {
+          "on": "four",
+          "frame": "medium",
+          "who": [],
+          "face": {},
+          "does": "four plates sit on the kitchen table, one in front of an empty chair",
+          "has": [
+            {
+              "thing": "plates",
+              "at": "dining",
+              "hold": false
+            }
+          ],
+          "subject": "plates",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "mom": {
+          "at": [
+            3.1,
+            -3.5
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -2.4,
+            -7.1
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            -7.9,
+            -3.5
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            4.2,
+            -0.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "She counted us. She counted again. Then she sat down.",
+      "place": "my kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "confused"
+          },
+          "does": "my mum points at each chair and counts us silently with a confused face",
+          "subject": "mom",
+          "camera": "front"
+        },
+        {
+          "on": "again",
+          "frame": "face",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "confused"
+          },
+          "does": "my mum counts us again on her fingers with a confused face",
+          "subject": "mom",
+          "camera": "front"
+        },
+        {
+          "on": "then",
+          "frame": "medium",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "confused"
+          },
+          "does": "my mum gives up and sits down at the table",
+          "subject": "mom",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "mom": {
+          "at": [
+            3.1,
+            -3.5
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -2.4,
+            -7.1
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            -7.9,
+            -3.5
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            4.2,
+            -0.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "My best friend Max walked straight through the space where I stood.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "neutral",
+            "me": "neutral"
+          },
+          "does": "Max walks across the classroom right past me while I stand between the desks",
+          "move": {
+            "max": {
+              "to": [
+                -1.5,
+                3
+              ],
+              "speed": "walk",
+              "after": 0.15
+            }
+          }
+        },
+        {
+          "on": "space",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "blank"
+          },
+          "does": "Max walks right past the camera without looking at me",
+          "subject": "max",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.5,
+            -1.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I said his name. His eyes slid right past me.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I wave and call out to Max across the classroom",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "eyes",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "blank"
+          },
+          "does": "Max looks right through me and keeps walking",
+          "subject": "max",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            -1.5,
+            3
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He asked my mum where I was. I was standing next to him.",
+      "place": "my kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "max",
+            "mom",
+            "me"
+          ],
+          "face": {
+            "max": "confused",
+            "mom": "confused",
+            "me": "blank"
+          },
+          "does": "Max stands at the kitchen table asking my mum a question while I stand right beside him",
+          "subject": "max",
+          "camera": "front"
+        },
+        {
+          "on": "was",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "face": {
+            "max": "confused",
+            "me": "blank"
+          },
+          "does": "Max looks at my mum while I stand shoulder to shoulder with him"
+        },
+        {
+          "on": "him",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I stand right beside Max and he does not see me",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "mom": {
+          "at": [
+            2.6,
+            -5.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "dad": {
+          "at": [
+            -2.4,
+            -7.1
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            6,
+            -1.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            4.2,
+            -0.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Nobody could hold my name for more than a second.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "teacher"
+          ],
+          "face": {
+            "teacher": "confused"
+          },
+          "does": "my teacher opens the register and stops with a confused face",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "second",
+          "frame": "face",
+          "who": [
+            "teacher"
+          ],
+          "face": {
+            "teacher": "blank"
+          },
+          "does": "my teacher blinks, forgets, and turns the page",
+          "subject": "teacher",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I stood one inch from my teacher's face and waved. She fixed her hair.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "teacher"
+          ],
+          "face": {
+            "me": "blank",
+            "teacher": "neutral"
+          },
+          "does": "I stand right beside my teacher's desk and wave my hand in front of her face",
+          "subject": "teacher",
+          "camera": "front"
+        },
+        {
+          "on": "waved",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "I wave my hand right in front of my teacher's face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "hair",
+          "frame": "face",
+          "who": [
+            "teacher"
+          ],
+          "face": {
+            "teacher": "neutral"
+          },
+          "does": "my teacher smooths her hair and looks away",
+          "subject": "teacher",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            -5.6,
+            -11.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "So I did what any invisible sixteen-year-old would do.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I sit at my desk with a slow smirk on my face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "do",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "my eyes light up and a glowing light bulb pops on beside me",
+          "has": [
+            {
+              "thing": "bulb"
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I asked myself what being invisible is actually good for.",
+      "place": "my classroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "I tap my chin and look up at the ceiling",
+          "has": [
+            {
+              "thing": "bulb"
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "good",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I lean toward the camera with a sly smirk",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "teacher": {
+          "at": [
+            -1.9,
+            -13.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.5,
+            -1.6
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            9.5,
+            1.5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The answer was in a building I had already visited once. The Registry vault.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "guard2",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "guard2": "neutral",
+            "me": "neutral"
+          },
+          "does": "I walk into the bright Registry vault past two guards toward a huge round steel vault door",
+          "has": [
+            {
+              "thing": "vault door",
+              "at": [
+                -1,
+                -22.8
+              ],
+              "facing": "camera"
+            }
+          ]
+        },
+        {
+          "on": "visited",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "I look around the vault with a neutral face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "vault",
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "a huge round steel vault door sits at the back of the Registry vault with a sign above it",
+          "has": [
+            {
+              "thing": "vault door",
+              "at": [
+                -1,
+                -22.8
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "vault door",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "It is where they keep the extra rolls. The re-roll tokens.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the vault desk with its open drawer full of glowing gold tokens",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "vault desk",
+          "camera": "front"
+        },
+        {
+          "on": "rolls",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I hold a glowing re-roll token up in the vault and grin",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "tokens",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I smile at the glowing token in my hand",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "New class. New face. New life.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": "class",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I hold the glowing token beside my face with a big grin",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "life",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I smile wide and look up at the ceiling",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "And nobody looks at me. Nobody stops me.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "me": "neutral"
+          },
+          "does": "the guard at the desk stares straight ahead while I stand right in front of him"
+        },
+        {
+          "on": "stops",
+          "frame": "wide",
+          "who": [
+            "guard2",
+            "me"
+          ],
+          "face": {
+            "guard2": "neutral",
+            "me": "smirk"
+          },
+          "does": "the guard by the door stares at the wall while I walk past him",
+          "blocking": {
+            "me": {
+              "at": [
+                -0.8,
+                9
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "guard": {
+              "at": [
+                1,
+                2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "guard2": {
+              "at": [
+                -3.2,
+                7.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "officer": {
+              "at": [
+                3.8,
+                2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc1": {
+              "at": [
+                -2.2,
+                2.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc2": {
+              "at": [
+                -0.4,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc3": {
+              "at": [
+                -4.6,
+                4.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc4": {
+              "at": [
+                1.4,
+                9.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc5": {
+              "at": [
+                -6.2,
+                2.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "max": {
+              "at": [
+                7.2,
+                8.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.6,
+            7.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "So I walked in through the front door.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "guard2",
+            "me"
+          ],
+          "face": {
+            "guard2": "neutral",
+            "me": "neutral"
+          },
+          "does": "I walk in through the front door of the Registry vault right past the second guard"
+        },
+        {
+          "on": "door",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I look back over my shoulder with a smirk",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            -6,
+            5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The first guard looked at his clipboard. Not at me.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "neutral"
+          },
+          "does": "the first guard holds his clipboard and reads it carefully",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ],
+          "subject": "guard",
+          "camera": "front"
+        },
+        {
+          "on": "me",
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "neutral",
+            "me": "blank"
+          },
+          "does": "I stand right beside the guard while he keeps reading his clipboard",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.4,
+            7.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The second guard stared straight at me. Then he scratched his head and looked at the wall.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "guard2"
+          ],
+          "face": {
+            "guard2": "stare"
+          },
+          "does": "the second guard stares straight at me from the doorway",
+          "subject": "guard2",
+          "camera": "front"
+        },
+        {
+          "on": "straight",
+          "frame": "face",
+          "who": [
+            "guard2"
+          ],
+          "face": {
+            "guard2": "stare"
+          },
+          "does": "the second guard leans closer and stares straight at me through dark glasses",
+          "subject": "guard2",
+          "camera": "front"
+        },
+        {
+          "on": "Then",
+          "frame": "medium",
+          "who": [
+            "guard2"
+          ],
+          "face": {
+            "guard2": "confused"
+          },
+          "does": "the second guard scratches his head with a confused face",
+          "subject": "guard2",
+          "camera": "front"
+        },
+        {
+          "on": "wall",
+          "frame": "face",
+          "who": [
+            "guard2"
+          ],
+          "face": {
+            "guard2": "bored"
+          },
+          "does": "the second guard looks straight ahead and forgets me",
+          "subject": "guard2",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            -5.2,
+            6.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            5
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I opened the desk drawer.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the open vault desk drawer glows full of gold tokens",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "vault desk",
+          "camera": "front"
+        },
+        {
+          "on": "drawer",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I pull a glowing token out of the open drawer",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "One token. Two tokens. Three.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "I drop a glowing token into my bag",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "Three",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I hold my bag of three glowing tokens up with a happy face",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 3,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Nobody looked at me. Nobody even looked at the drawer.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "me": "smirk"
+          },
+          "does": "the guard at the desk stares straight ahead while I scoop tokens into my bag right beside him",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "drawer",
+          "frame": "medium",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "bored"
+          },
+          "does": "the guard does not move and does not look at the open drawer",
+          "subject": "guard",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The vault is supposed to be the safest room in town.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "guard2",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "guard2": "neutral",
+            "me": "smirk"
+          },
+          "does": "two guards stand zoned out in the middle of the vault while I fill my bag at the desk"
+        },
+        {
+          "on": "town",
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the big round vault door and the vault desk with two bored guards",
+          "has": [
+            {
+              "thing": "vault door",
+              "at": [
+                -1,
+                -22.8
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "vault door",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "It is very safe. If you can see people.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "blank"
+          },
+          "does": "the first guard stares straight ahead with a blank face",
+          "subject": "guard",
+          "camera": "front"
+        },
+        {
+          "on": "people",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I walk right in front of the guard with my bag and smile at the camera",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 3,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I took the tokens one by one.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I hold up a glowing token and show it to the camera",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I lift my open bag of shining tokens up to show it",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "By Thursday I had eighteen. By Friday I had the whole tray.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the vault desk drawer is full in the morning light",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "vault desk",
+          "camera": "front"
+        },
+        {
+          "on": "eighteen",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I count a handful of glowing tokens with a happy face",
+          "has": [
+            {
+              "thing": "token",
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "tray",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "my bag is stuffed full of glowing gold tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "token bag",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "It was the easiest job in history.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I lean on the desk with a relaxed smile",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "history",
+          "frame": "medium",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "bored"
+          },
+          "does": "the guard sits at the desk with a bored face",
+          "subject": "guard",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I almost felt bad. Then I remembered the fourth plate.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "I look at the camera with a pretend sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "plate",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smirk"
+          },
+          "does": "I shrug with a smirk and look at the camera",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "On Saturday morning, I filled my bag and walked out.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I hold my full bag of glowing tokens up with a happy face",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "walked",
+          "frame": "wide",
+          "who": [
+            "me",
+            "guard"
+          ],
+          "face": {
+            "me": "happy",
+            "guard": "blank"
+          },
+          "does": "I lift my full bag and walk toward the door with a big smile"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "me": {
+          "at": [
+            4.8,
+            8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Past the second guard. Past the first guard. Past the desk.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "guard2"
+          ],
+          "face": {
+            "me": "happy",
+            "guard2": "neutral"
+          },
+          "does": "I walk past the second guard with my bag while he stares at the wall"
+        },
+        {
+          "on": "guard",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I tiptoe past the second guard with my bag and a big smile",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front",
+          "blocking": {
+            "me": {
+              "at": [
+                4.8,
+                8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "guard": {
+              "at": [
+                1,
+                2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "guard2": {
+              "at": [
+                -3.2,
+                7.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "officer": {
+              "at": [
+                3.8,
+                2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc1": {
+              "at": [
+                -2.2,
+                2.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc2": {
+              "at": [
+                -0.4,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc3": {
+              "at": [
+                -4.6,
+                4.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc4": {
+              "at": [
+                1.4,
+                9.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "npc5": {
+              "at": [
+                -6.2,
+                2.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "max": {
+              "at": [
+                7.2,
+                8.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        },
+        {
+          "on": "first",
+          "frame": "medium",
+          "who": [
+            "me",
+            "guard"
+          ],
+          "face": {
+            "me": "smirk",
+            "guard": "blank"
+          },
+          "does": "I walk right past the first guard at the desk"
+        },
+        {
+          "on": "desk",
+          "frame": "wide",
+          "who": [
+            "me",
+            "guard"
+          ],
+          "face": {
+            "me": "happy",
+            "guard": "blank"
+          },
+          "does": "I walk past the desk with my full bag while the guard stays zoned out",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ]
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            -1.2,
+            9
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "And then I passed the security mirror.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the oval security mirror on its post shines in the vault",
+          "has": [
+            {
+              "thing": "security mirror",
+              "at": [
+                8.4,
+                1.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "security mirror",
+          "camera": "front"
+        },
+        {
+          "on": "security",
+          "frame": "medium",
+          "who": [
+            "me",
+            "guard2"
+          ],
+          "face": {
+            "me": "happy",
+            "guard2": "blank"
+          },
+          "does": "I walk right past the big oval security mirror with my bag"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I stopped. Because the mirror did not show me.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "face": {},
+          "does": "the security mirror shows only the empty vault behind me",
+          "has": [
+            {
+              "thing": "security mirror",
+              "at": [
+                8.4,
+                1.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "security mirror",
+          "camera": "front"
+        },
+        {
+          "on": "mirror",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "confused"
+          },
+          "does": "I stop and look into the mirror with a confused face",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "It showed the whole vault behind me.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "npc1",
+            "npc2",
+            "npc3",
+            "npc4",
+            "npc5",
+            "max",
+            "officer"
+          ],
+          "face": {
+            "me": "confused",
+            "npc1": "smile",
+            "npc2": "grin",
+            "npc3": "smirk",
+            "npc4": "smile",
+            "npc5": "grin",
+            "max": "happy",
+            "officer": "smirk"
+          },
+          "does": "in the wide vault behind me, other kids and the officer are all busy with bags of glowing tokens",
+          "has": [
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ]
+        },
+        {
+          "on": "behind",
+          "frame": "medium",
+          "who": [
+            "npc1"
+          ],
+          "face": {
+            "npc1": "smile"
+          },
+          "does": "a girl from my class holds up her bag of glowing tokens at the vault desk",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "npc1",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The vault was full of other NPCs.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "npc1",
+            "npc2",
+            "npc3",
+            "npc4",
+            "npc5",
+            "max"
+          ],
+          "face": {
+            "npc1": "smile",
+            "npc2": "grin",
+            "npc3": "smirk",
+            "npc4": "smile",
+            "npc5": "grin",
+            "max": "happy"
+          },
+          "does": "more invisible kids stand in the vault with bags of glowing tokens"
+        },
+        {
+          "on": "NPCs",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "I stare at the kids with bags with a shocked face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "All of them invisible. All of them filling bags.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "npc1"
+          ],
+          "face": {
+            "npc1": "smile"
+          },
+          "does": "the girl from my class holds a bag of glowing tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "npc1",
+          "camera": "front"
+        },
+        {
+          "on": "bags",
+          "frame": "medium",
+          "who": [
+            "npc3"
+          ],
+          "face": {
+            "npc3": "smirk"
+          },
+          "does": "the goth kid shakes a full bag of glowing tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "npc3",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The girl who never got picked. The quiet kid from the back. My best friend Max.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "npc1"
+          ],
+          "face": {
+            "npc1": "smile"
+          },
+          "does": "the girl from my class holds her bag of glowing tokens up beside her face",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "npc1",
+          "camera": "front"
+        },
+        {
+          "on": "picked",
+          "frame": "medium",
+          "who": [
+            "npc1"
+          ],
+          "face": {
+            "npc1": "smile"
+          },
+          "does": "the girl from my class grins and lifts her bag of tokens higher",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "npc1",
+          "camera": "front"
+        },
+        {
+          "on": "quiet",
+          "frame": "medium",
+          "who": [
+            "npc2"
+          ],
+          "face": {
+            "npc2": "grin"
+          },
+          "does": "the quiet kid from the back of the class holds his bag of glowing tokens up high",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 3,
+              "hold": true
+            }
+          ],
+          "subject": "npc2",
+          "camera": "front"
+        },
+        {
+          "on": "best",
+          "frame": "medium",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "happy"
+          },
+          "does": "my best friend Max grins and holds his big bag of tokens up high",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "max",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -2.6,
+            4.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            6.2,
+            4.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Nobody was watching them. Nobody had to.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "guard",
+            "guard2"
+          ],
+          "face": {
+            "guard": "blank",
+            "guard2": "bored"
+          },
+          "does": "the two guards stare blankly at the wall while the kids fill bags behind them"
+        },
+        {
+          "on": "had",
+          "frame": "wide",
+          "who": [
+            "guard",
+            "me"
+          ],
+          "face": {
+            "guard": "blank",
+            "me": "smirk"
+          },
+          "does": "the guard stares at the wall while I grin right beside him"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "And behind the desk, with a bag of his own, was the Registry officer.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the Registry officer stands behind the vault desk holding a bag of glowing tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            },
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "own",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer lifts his bag of glowing tokens behind the desk",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "officer",
+          "frame": "face",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer gives a little shrug with his bag in one hand",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "The same officer who read my result and shrugged.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "smirk",
+            "me": "shock"
+          },
+          "does": "the officer holds his bag in front of the vault desk and looks toward me",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            },
+            {
+              "thing": "vault desk",
+              "at": [
+                2.5,
+                4.6
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "shrugged",
+          "frame": "face",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer shrugs again with a knowing smirk",
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He saw me in the mirror. He winked.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "wink"
+          },
+          "does": "the officer looks at me and winks while holding his bag up",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "winked",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "I blink in surprise in front of the mirror with my bag in my hand",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Then he lifted his bag and gave me a nod.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer lifts his bag of glowing tokens beside his face",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        },
+        {
+          "on": "nod",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I nod back at him with a small smile",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "So that is the twist. We are all invisible. We are all taking tokens.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "npc1",
+            "npc2",
+            "npc3",
+            "npc4",
+            "npc5",
+            "max",
+            "officer"
+          ],
+          "face": {
+            "me": "smile",
+            "npc1": "smile",
+            "npc2": "grin",
+            "npc3": "smirk",
+            "npc4": "smile",
+            "npc5": "grin",
+            "max": "happy",
+            "officer": "smirk"
+          },
+          "does": "all the invisible kids and the officer stand in the vault holding bags of glowing tokens"
+        },
+        {
+          "on": "all",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I hold my bag of glowing tokens up and smile at the camera",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "tokens",
+          "frame": "wide",
+          "who": [
+            "npc1",
+            "npc2",
+            "npc3"
+          ],
+          "face": {
+            "npc1": "happy",
+            "npc2": "grin",
+            "npc3": "laugh"
+          },
+          "does": "the invisible kids hold their bags of glowing tokens up together"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      },
+      "holds": 3
+    },
+    {
+      "line": "The Registry never notices a thing.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "guard",
+            "officer"
+          ],
+          "face": {
+            "guard": "blank",
+            "officer": "smirk"
+          },
+          "does": "the guard stares straight ahead while the officer holds a bag of tokens right behind him",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "thing",
+          "frame": "face",
+          "who": [
+            "guard"
+          ],
+          "face": {
+            "guard": "bored"
+          },
+          "does": "the guard stays zoned out with a blank face",
+          "subject": "guard",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Why would it? Half the staff is in here with a bag.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "officer",
+            "npc2",
+            "npc3"
+          ],
+          "face": {
+            "officer": "smirk",
+            "npc2": "grin",
+            "npc3": "smirk"
+          },
+          "does": "the officer and two invisible kids hold their bags of tokens together"
+        },
+        {
+          "on": "bag",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer lifts his bag and smiles at the camera",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 4,
+              "hold": true
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "For the first time all week, someone saw me. He had a bigger bag than mine.",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I smile at the camera with my bag of tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "all",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "happy"
+          },
+          "does": "I grin at the camera and hold my bag of tokens up",
+          "has": [
+            {
+              "thing": "token bag",
+              "full": 5,
+              "hold": true
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "saw",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "smile",
+            "officer": "smirk"
+          },
+          "does": "the officer looks right at me and sees me in front of the security mirror"
+        },
+        {
+          "on": "had",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "smirk"
+          },
+          "does": "the officer holds up a huge bag stuffed with glowing tokens",
+          "has": [
+            {
+              "thing": "token bag",
+              "hold": true,
+              "full": 5,
+              "size": 1.4
+            }
+          ],
+          "subject": "officer",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "",
+      "place": "the vault",
+      "scene": "story",
+      "style": "town",
+      "time": "morning",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while I stand still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "blocking": {
+        "me": {
+          "at": [
+            5.6,
+            2.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard": {
+          "at": [
+            1,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "guard2": {
+          "at": [
+            -3.2,
+            7.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "officer": {
+          "at": [
+            3.8,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc1": {
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc2": {
+          "at": [
+            -0.4,
+            0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc3": {
+          "at": [
+            -4.6,
+            4.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc4": {
+          "at": [
+            1.4,
+            9.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "npc5": {
+          "at": [
+            -6.2,
+            2.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "max": {
+          "at": [
+            7.2,
+            8.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      },
+      "holds": 1
+    }
+  ]
+}

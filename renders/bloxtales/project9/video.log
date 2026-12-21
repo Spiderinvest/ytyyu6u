@@ -1,0 +1,369 @@
+starting the drawing browser (graphics card: gl-egl)...
+starting the drawing browser (graphics card: vulkan)...
+starting the drawing browser (software)...
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+checking every frame before drawing (nothing is drawn yet; usually under 2 minutes)...
+checking 12%MOVED: officer was inside a prop in line 13; moved to a clear spot (2103.0, 1.3)
+checking 25%MOVED: me was inside a prop in line 22; moved to a clear spot (3236.0, -18.5)
+MOVED: max was inside a prop in line 22; moved to a clear spot (3240.7, -18.6)
+checking 37%MOVED: me was inside a prop in line 23; moved to a clear spot (3236.0, -18.5)
+checking 49%checking 61%checking 74%checking 86%checking 98%checking 100%checked 2440 frames in 85 s: 248 frame(s) with notes (listed at the end)
+pace allowed (story.pace: quick plain story beats; the last shot is a quiet plain-text card):
+PLAN: line 5 shot 3 plans "max" in the picture ("the crowd waits in the registry hall in front of the glowing"), but max is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 1 plans "npc1" in the picture ("everyone in the registry hall stops and stares at me in comp"), but npc1 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 1 plans "npc2" in the picture ("everyone in the registry hall stops and stares at me in comp"), but npc2 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 1 plans "max" in the picture ("everyone in the registry hall stops and stares at me in comp"), but max is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 2 plans "npc1" in the picture ("the kids in the hall blink and look away from me"), but npc1 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 2 plans "npc2" in the picture ("the kids in the hall blink and look away from me"), but npc2 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 14 shot 2 plans "max" in the picture ("the kids in the hall blink and look away from me"), but max is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 18 shot 1 plans "me" in the picture ("my teacher stands at her desk with the class register while "), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 32 shot 1 plans "me" in the picture ("the guard at the desk stares straight ahead while I stand ri"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 32 shot 2 plans "guard2" in the picture ("the guard by the door stares at the wall while I walk past h"), but guard2 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 32 shot 2 plans "me" in the picture ("the guard by the door stares at the wall while I walk past h"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 34 shot 2 plans "me" in the picture ("I stand right beside the guard while he keeps reading his cl"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 47 shot 2 plans "guard2" in the picture ("I walk right past the big oval security mirror with my bag"), but guard2 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 49 shot 1 plans "npc4" in the picture ("in the wide vault behind me, other kids and the officer are "), but npc4 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 49 shot 1 plans "max" in the picture ("in the wide vault behind me, other kids and the officer are "), but max is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 50 shot 1 plans "npc3" in the picture ("more invisible kids stand in the vault with bags of glowing "), but npc3 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 50 shot 1 plans "npc4" in the picture ("more invisible kids stand in the vault with bags of glowing "), but npc4 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 53 shot 1 plans "guard2" in the picture ("the two guards stare blankly at the wall while the kids fill"), but guard2 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 53 shot 2 plans "me" in the picture ("the guard stares at the wall while I grin right beside him"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 58 shot 1 plans "max" in the picture ("all the invisible kids and the officer stand in the vault ho"), but max is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 60 shot 1 plans "npc3" in the picture ("the officer and two invisible kids hold their bags of tokens"), but npc3 is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+ESTIMATE (first guess): about 1.5 hours from now to finish this 163 s video on this computer (1.2 s a frame, no graphics card).
+brightness: 113 of 255 (the playbook's daylight is about 110+)
+rendering 0%  (0s of 163s)   rendering 1%  (1s of 163s)   rendering 1%  (2s of 163s, about 44 min left)   [page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 2.87s shot 0:2:: JUMP: the camera moved 2.40 studs in one frame (inside a shot: everyone on screen seems to jump)
+
+ESTIMATE: about 43 minutes from now to finish (measured on the first 3 s drawn: 0.9 frames a second).
+rendering 2%  (3s of 163s, about 49 min left)   rendering 2%  (4s of 163s, about 48 min left)   rendering 3%  (5s of 163s, about 48 min left)   rendering 4%  (6s of 163s, about 47 min left)   [page] STAB 6.40s shot 2:0:: JUMP: the camera moved 4.41 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 4%  (7s of 163s, about 48 min left)   rendering 5%  (8s of 163s, about 47 min left)   rendering 6%  (9s of 163s, about 46 min left)   [page] STAB 9.07s shot 3:1:: JUMP: the camera moved 1.05 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 6%  (10s of 163s, about 46 min left)   rendering 7%  (11s of 163s, about 45 min left)   rendering 7%  (12s of 163s, about 44 min left)   rendering 8%  (13s of 163s, about 43 min left)   rendering 9%  (14s of 163s, about 43 min left)   [page] STAB 14.67s shot 5:0:: JUMP: the camera moved 6.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 14.73s shot 5:0:: JUMP: the camera moved 6.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 9%  (15s of 163s, about 42 min left)   rendering 10%  (16s of 163s, about 40 min left)   [page] STAB 16.40s shot 6:0:: JUMP: the camera moved 1.33 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 16.87s shot 6:0:: JUMP: the camera moved 1.27 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 17.00s shot 6:0:: JUMP: the camera moved 1.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 10%  (17s of 163s, about 39 min left)   [page] STAB 17.13s shot 6:0:: JUMP: the camera moved 1.35 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 11%  (18s of 163s, about 38 min left)   [page] STAB 18.53s shot 6:2:: JUMP: the camera moved 1.25 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 18.67s shot 6:2:: JUMP: the camera moved 1.32 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 18.87s shot 6:2:: JUMP: the camera moved 1.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 12%  (19s of 163s, about 37 min left)   [page] STAB 19.20s shot 6:2:: JUMP: the camera moved 1.57 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 19.47s shot 6:2:: JUMP: the camera moved 1.85 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 12%  (20s of 163s, about 35 min left)   rendering 13%  (21s of 163s, about 36 min left)   [page] STAB 21.80s shot 7:0:: JUMP: the camera moved 1.18 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 14%  (22s of 163s, about 38 min left)   rendering 14%  (23s of 163s, about 37 min left)   [page] STAB 23.07s shot 7:1:: JUMP: the camera moved 1.20 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 23.47s shot 7:2:: JUMP: person max moved 1.52 studs in one frame
+rendering 15%  (24s of 163s, about 37 min left)   rendering 15%  (25s of 163s, about 38 min left)   rendering 16%  (26s of 163s, about 38 min left)   rendering 17%  (27s of 163s, about 38 min left)   rendering 17%  (28s of 163s, about 37 min left)   rendering 18%  (29s of 163s, about 37 min left)   rendering 18%  (30s of 163s, about 37 min left)   rendering 19%  (31s of 163s, about 35 min left)   [page] STAB 31.87s shot 10:0:: JUMP: the camera moved 1.17 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 31.93s shot 10:0:: JUMP: the camera moved 1.79 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 20%  (32s of 163s, about 34 min left)   rendering 20%  (33s of 163s, about 34 min left)   rendering 21%  (34s of 163s, about 34 min left)   rendering 22%  (35s of 163s, about 34 min left)   rendering 22%  (36s of 163s, about 34 min left)   rendering 23%  (37s of 163s, about 35 min left)   rendering 23%  (38s of 163s, about 34 min left)   rendering 24%  (39s of 163s, about 34 min left)   rendering 25%  (40s of 163s, about 35 min left)   rendering 25%  (41s of 163s, about 35 min left)   rendering 26%  (42s of 163s, about 34 min left)   rendering 26%  (43s of 163s, about 34 min left)   rendering 27%  (44s of 163s, about 34 min left)   rendering 28%  (45s of 163s, about 34 min left)   rendering 28%  (46s of 163s, about 33 min left)   rendering 29%  (47s of 163s, about 32 min left)   rendering 30%  (48s of 163s, about 31 min left)   rendering 30%  (49s of 163s, about 30 min left)   rendering 31%  (50s of 163s, about 30 min left)   rendering 31%  (51s of 163s, about 29 min left)   rendering 32%  (52s of 163s, about 30 min left)   rendering 33%  (53s of 163s, about 30 min left)   rendering 33%  (54s of 163s, about 30 min left)   [page] STAB 54.20s shot 19:0:: JUMP: the camera moved 16.56 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 54.27s shot 19:0:: JUMP: the camera moved 16.24 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 34%  (55s of 163s, about 31 min left)   rendering 34%  (56s of 163s, about 31 min left)   rendering 35%  (57s of 163s, about 31 min left)   rendering 36%  (58s of 163s, about 30 min left)   rendering 36%  (59s of 163s, about 30 min left)   rendering 37%  (60s of 163s, about 30 min left)   [page] STAB 60.13s shot 21:0:: JUMP: the camera moved 0.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 61.00s shot 21:0:: JUMP: person me moved 1.45 studs in one frame
+[page] STAB 61.00s shot 21:0:: JUMP: person me turned 127 degrees in one frame
+[page] STAB 61.00s shot 21:0:: JUMP: person max moved 1.57 studs in one frame
+rendering 38%  (61s of 163s, about 30 min left)   [page] STAB 61.07s shot 21:0:: JUMP: person me turned 127 degrees in one frame
+[page] STAB 61.13s shot 21:0:: JUMP: the camera moved 1.20 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 61.20s shot 21:0:: JUMP: the camera moved 2.81 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 38%  (62s of 163s, about 30 min left)   rendering 39%  (63s of 163s, about 30 min left)   rendering 39%  (64s of 163s, about 29 min left)   rendering 40%  (65s of 163s, about 29 min left)   [page] STAB 65.07s shot 23:0:: JUMP: person me moved 1.89 studs in one frame
+[page] STAB 65.07s shot 23:0:: JUMP: person max moved 2.13 studs in one frame
+rendering 41%  (66s of 163s, about 29 min left)   rendering 41%  (67s of 163s, about 27 min left)   rendering 42%  (68s of 163s, about 27 min left)   rendering 42%  (69s of 163s, about 26 min left)   rendering 43%  (70s of 163s, about 26 min left)   rendering 44%  (71s of 163s, about 26 min left)   rendering 44%  (72s of 163s, about 25 min left)   rendering 45%  (73s of 163s, about 26 min left)   rendering 45%  (74s of 163s, about 25 min left)   rendering 46%  (75s of 163s, about 25 min left)   rendering 47%  (76s of 163s, about 25 min left)   rendering 47%  (77s of 163s, about 24 min left)   rendering 48%  (78s of 163s, about 24 min left)   rendering 49%  (79s of 163s, about 24 min left)   rendering 49%  (80s of 163s, about 23 min left)   rendering 50%  (81s of 163s, about 23 min left)   rendering 50%  (82s of 163s, about 22 min left)   rendering 51%  (83s of 163s, about 22 min left)   rendering 52%  (84s of 163s, about 22 min left)   [page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 84.47s shot 30:0:: JUMP: the camera moved 2.26 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 52%  (85s of 163s, about 22 min left)   [page] STAB 85.53s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 85.60s shot 30:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 53%  (86s of 163s, about 22 min left)   rendering 53%  (87s of 163s, about 21 min left)   [page] STAB 87.60s shot 31:0:: JUMP: the camera moved 1.23 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 54%  (88s of 163s, about 21 min left)   rendering 55%  (89s of 163s, about 20 min left)   [page] STAB 89.73s shot 32:1:: JUMP: the camera moved 0.63 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 55%  (90s of 163s, about 20 min left)   rendering 56%  (91s of 163s, about 20 min left)   rendering 57%  (92s of 163s, about 20 min left)   rendering 57%  (93s of 163s, about 19 min left)   rendering 58%  (94s of 163s, about 19 min left)   rendering 58%  (95s of 163s, about 19 min left)   rendering 59%  (96s of 163s, about 19 min left)   rendering 60%  (97s of 163s, about 19 min left)   rendering 60%  (98s of 163s, about 18 min left)   [page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 98.27s shot 36:0:: JUMP: the camera moved 4.61 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 98.60s shot 36:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 61%  (99s of 163s, about 18 min left)   rendering 61%  (100s of 163s, about 18 min left)   [page] STAB 100.33s shot 37:0:: JUMP: the camera moved 7.08 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 62%  (101s of 163s, about 18 min left)   rendering 63%  (102s of 163s, about 18 min left)   rendering 63%  (103s of 163s, about 18 min left)   rendering 64%  (104s of 163s, about 17 min left)   [page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 104.53s shot 38:1:: JUMP: the camera moved 42.78 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 65%  (105s of 163s, about 17 min left)   rendering 65%  (106s of 163s, about 17 min left)   rendering 66%  (107s of 163s, about 17 min left)   rendering 66%  (108s of 163s, about 16 min left)   rendering 67%  (109s of 163s, about 16 min left)   [page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 109.93s shot 41:1:: JUMP: the camera moved 2.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 68%  (110s of 163s, about 16 min left)   rendering 68%  (111s of 163s, about 15 min left)   rendering 69%  (112s of 163s, about 15 min left)   rendering 69%  (113s of 163s, about 15 min left)   rendering 70%  (114s of 163s, about 15 min left)   rendering 71%  (115s of 163s, about 15 min left)   rendering 71%  (116s of 163s, about 15 min left)   [page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 116.13s shot 44:0:: JUMP: the camera moved 2.42 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 72%  (117s of 163s, about 15 min left)   rendering 73%  (118s of 163s, about 14 min left)   rendering 73%  (119s of 163s, about 14 min left)   rendering 74%  (120s of 163s, about 13 min left)   rendering 74%  (121s of 163s, about 13 min left)   rendering 75%  (122s of 163s, about 12 min left)   [page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 122.87s shot 47:0:: JUMP: the camera moved 51.81 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 123.00s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 76%  (123s of 163s, about 12 min left)   [page] STAB 123.60s shot 47:0:: JUMP: the camera moved 51.49 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 123.67s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 123.67s shot 47:0:: JUMP: the camera moved 51.44 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 123.80s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 123.80s shot 47:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 76%  (124s of 163s, about 11 min left)   rendering 77%  (125s of 163s, about 11 min left)   rendering 77%  (126s of 163s, about 11 min left)   rendering 78%  (127s of 163s, about 11 min left)   rendering 79%  (128s of 163s, about 11 min left)   rendering 79%  (129s of 163s, about 11 min left)   rendering 80%  (130s of 163s, about 10 min left)   rendering 81%  (131s of 163s, about 10 min left)   [page] STAB 131.67s shot 51:1:: JUMP: the camera moved 0.67 studs in one frame (inside a shot: everyone on screen seems to jump)
+[page] STAB 132.00s shot 51:1:: JUMP: the camera moved 0.61 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 81%  (132s of 163s, about 10 min left)   rendering 82%  (133s of 163s, about 10 min left)   rendering 82%  (134s of 163s, about 9 min left)   rendering 83%  (135s of 163s, about 9 min left)   rendering 84%  (136s of 163s, about 8 min left)   rendering 84%  (137s of 163s, about 8 min left)   [page] STAB 137.67s shot 53:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 85%  (138s of 163s, about 7 min left)   [page] STAB 138.47s shot 53:0:: JUMP: the camera moved 4.40 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 85%  (139s of 163s, about 7 min left)   rendering 86%  (140s of 163s, about 7 min left)   rendering 87%  (141s of 163s, about 6 min left)   [page] STAB 141.27s shot 54:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 141.47s shot 54:0:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 87%  (142s of 163s, about 6 min left)   rendering 88%  (143s of 163s, about 6 min left)   rendering 89%  (144s of 163s, about 6 min left)   rendering 89%  (145s of 163s, about 5 min left)   rendering 90%  (146s of 163s, about 5 min left)   rendering 90%  (147s of 163s, about 5 min left)   rendering 91%  (148s of 163s, about 5 min left)   rendering 92%  (149s of 163s, about 4 min left)   rendering 92%  (150s of 163s, about 4 min left)   rendering 93%  (151s of 163s, about 4 min left)   [page] STAB 151.13s shot 58:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 151.13s shot 58:1:: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+rendering 93%  (152s of 163s, about 3 min left)   rendering 94%  (153s of 163s, about 3 min left)   rendering 95%  (154s of 163s, about 3 min left)   [page] STAB 154.13s shot 60:0:: POP: wall/ceiling Mesh appeared mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 154.13s shot 60:0:: POP: wall/ceiling Mesh appeared mid-shot [cutaway (a wall between the lens and the subject)]
+[page] STAB 154.13s shot 60:0:: JUMP: the camera moved 9.59 studs in one frame (inside a shot: everyone on screen seems to jump)
+rendering 95%  (155s of 163s, about 2 min left)   rendering 96%  (156s of 163s, about 2 min left)   

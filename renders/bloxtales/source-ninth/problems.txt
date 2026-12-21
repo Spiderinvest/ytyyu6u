@@ -1,0 +1,87 @@
+BloxTales Short 09 "The Nobody" - render notes (engine draft, non-strict render)
+
+1. Engine STAB notes in video.log (65 unique; first frames of shots, printed once per frame by the engine, listed unique here):
+   2.87s shot 0:2: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   2.87s shot 0:2: JUMP: the camera moved 2.40 studs in one frame (inside a shot: everyone on screen seems to jump)
+   6.40s shot 2:0: JUMP: the camera moved 4.41 studs in one frame (inside a shot: everyone on screen seems to jump)
+   9.07s shot 3:1: JUMP: the camera moved 1.05 studs in one frame (inside a shot: everyone on screen seems to jump)
+   14.67s shot 5:0: JUMP: the camera moved 6.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+   14.73s shot 5:0: JUMP: the camera moved 6.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+   16.40s shot 6:0: JUMP: the camera moved 1.33 studs in one frame (inside a shot: everyone on screen seems to jump)
+   16.87s shot 6:0: JUMP: the camera moved 1.27 studs in one frame (inside a shot: everyone on screen seems to jump)
+   17.00s shot 6:0: JUMP: the camera moved 1.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+   17.13s shot 6:0: JUMP: the camera moved 1.35 studs in one frame (inside a shot: everyone on screen seems to jump)
+   18.53s shot 6:2: JUMP: the camera moved 1.25 studs in one frame (inside a shot: everyone on screen seems to jump)
+   18.67s shot 6:2: JUMP: the camera moved 1.32 studs in one frame (inside a shot: everyone on screen seems to jump)
+   18.87s shot 6:2: JUMP: the camera moved 1.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+   19.20s shot 6:2: JUMP: the camera moved 1.57 studs in one frame (inside a shot: everyone on screen seems to jump)
+   19.47s shot 6:2: JUMP: the camera moved 1.85 studs in one frame (inside a shot: everyone on screen seems to jump)
+   21.80s shot 7:0: JUMP: the camera moved 1.18 studs in one frame (inside a shot: everyone on screen seems to jump)
+   23.07s shot 7:1: JUMP: the camera moved 1.20 studs in one frame (inside a shot: everyone on screen seems to jump)
+   23.47s shot 7:2: JUMP: person max moved 1.52 studs in one frame
+   31.87s shot 10:0: JUMP: the camera moved 1.17 studs in one frame (inside a shot: everyone on screen seems to jump)
+   31.93s shot 10:0: JUMP: the camera moved 1.79 studs in one frame (inside a shot: everyone on screen seems to jump)
+   54.20s shot 19:0: JUMP: the camera moved 16.56 studs in one frame (inside a shot: everyone on screen seems to jump)
+   54.27s shot 19:0: JUMP: the camera moved 16.24 studs in one frame (inside a shot: everyone on screen seems to jump)
+   60.13s shot 21:0: JUMP: the camera moved 0.66 studs in one frame (inside a shot: everyone on screen seems to jump)
+   61.00s shot 21:0: JUMP: person me moved 1.45 studs in one frame
+   61.00s shot 21:0: JUMP: person me turned 127 degrees in one frame
+   61.00s shot 21:0: JUMP: person max moved 1.57 studs in one frame
+   61.07s shot 21:0: JUMP: person me turned 127 degrees in one frame
+   61.13s shot 21:0: JUMP: the camera moved 1.20 studs in one frame (inside a shot: everyone on screen seems to jump)
+   61.20s shot 21:0: JUMP: the camera moved 2.81 studs in one frame (inside a shot: everyone on screen seems to jump)
+   65.07s shot 23:0: JUMP: person me moved 1.89 studs in one frame
+   65.07s shot 23:0: JUMP: person max moved 2.13 studs in one frame
+   84.47s shot 30:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   84.47s shot 30:0: JUMP: the camera moved 2.26 studs in one frame (inside a shot: everyone on screen seems to jump)
+   85.53s shot 30:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   85.60s shot 30:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   87.60s shot 31:0: JUMP: the camera moved 1.23 studs in one frame (inside a shot: everyone on screen seems to jump)
+   89.73s shot 32:1: JUMP: the camera moved 0.63 studs in one frame (inside a shot: everyone on screen seems to jump)
+   98.27s shot 36:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   98.27s shot 36:0: JUMP: the camera moved 4.61 studs in one frame (inside a shot: everyone on screen seems to jump)
+   98.60s shot 36:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   100.33s shot 37:0: JUMP: the camera moved 7.08 studs in one frame (inside a shot: everyone on screen seems to jump)
+   104.53s shot 38:1: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   104.53s shot 38:1: JUMP: the camera moved 42.78 studs in one frame (inside a shot: everyone on screen seems to jump)
+   109.93s shot 41:1: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   109.93s shot 41:1: JUMP: the camera moved 2.34 studs in one frame (inside a shot: everyone on screen seems to jump)
+   116.13s shot 44:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   116.13s shot 44:0: JUMP: the camera moved 2.42 studs in one frame (inside a shot: everyone on screen seems to jump)
+   122.87s shot 47:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   122.87s shot 47:0: JUMP: the camera moved 51.81 studs in one frame (inside a shot: everyone on screen seems to jump)
+   123.00s shot 47:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   123.60s shot 47:0: JUMP: the camera moved 51.49 studs in one frame (inside a shot: everyone on screen seems to jump)
+   123.67s shot 47:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   123.67s shot 47:0: JUMP: the camera moved 51.44 studs in one frame (inside a shot: everyone on screen seems to jump)
+   123.80s shot 47:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   131.67s shot 51:1: JUMP: the camera moved 0.67 studs in one frame (inside a shot: everyone on screen seems to jump)
+   132.00s shot 51:1: JUMP: the camera moved 0.61 studs in one frame (inside a shot: everyone on screen seems to jump)
+   137.67s shot 53:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   138.47s shot 53:0: JUMP: the camera moved 4.40 studs in one frame (inside a shot: everyone on screen seems to jump)
+   141.27s shot 54:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   141.47s shot 54:0: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   151.13s shot 58:1: POP: wall/ceiling Mesh vanished mid-shot [cutaway (a wall between the lens and the subject)]
+   154.07s shot 60:0: JUMP: person me moved 2.23 studs in one frame
+   154.07s shot 60:0: JUMP: person officer moved 2.00 studs in one frame
+   154.13s shot 60:0: POP: wall/ceiling Mesh appeared mid-shot [cutaway (a wall between the lens and the subject)]
+   154.13s shot 60:0: JUMP: the camera moved 9.59 studs in one frame (inside a shot: everyone on screen seems to jump)
+
+2. Engine notes at the end of the render (video2.log):
+   line 61, 153.93-154.00 s: READ: me and officer stand inside each other; READ: the thing this line is about is not in the picture
+   line 61, 154.00-154.53 s: READ: the thing this line is about is not in the picture
+   line 61, 157.27-157.93 s: READ: the thing this line is about is not in the picture
+   FLICKER: 3 blinking frames at 14.67 s, 54.2 s, 123.6 s (out/flicker.json). Patched in the draft before the 4K encode:
+   each of the 3 bad draft frames (220, 813, 1854 at 15 fps) was replaced by a 50/50 blend of its good neighbours (out/video_engine_orig.mp4 is the unpatched engine render).
+
+3. MOVED notes (people inside props moved to a clear spot by the engine):
+   officer was inside a prop in line 13; moved to a clear spot (2103.0, 1.3)
+   me was inside a prop in line 22; moved to a clear spot (3236.0, -18.5)
+   max was inside a prop in line 22; moved to a clear spot (3240.7, -18.6)
+   me was inside a prop in line 23; moved to a clear spot (3236.0, -18.5)
+
+4. Stills review (node render.mjs stills): issues seen and fixed in source-ninth/build_story.py before the render.
+   Remaining stills-only notes after the last full stills pass: beat07-1/beat07-3/beat11-1 flat-colour flag on machine shots (frames looked at: they are normal),
+   beat29-1 and beat49-1 READ (group wide shots: vault door/whole-vault content is shown in the next shot), beat38-1 READ-ish (directed wide aimed at me, picture looked good),
+   beat52-3/beat52-4/beat56-2 (fixed later by moving npc2/max and frame changes; verified with custom-time stills).
+5. plan-scene: 62 lines, 152 shots, 13 people, 4 places, 625 words; no PLAN notes at the final plan.
