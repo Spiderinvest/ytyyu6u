@@ -1,4 +1,32 @@
-# Lava Lab (@LavaLabShorts) — Shorts 01–03 (lava experiment Shorts)
+# Lava Lab (@LavaLabShorts) — Shorts 01–04 (lava experiment Shorts)
+
+## Short 04 — "100 Ice Cubes vs Lava 🌋" (pure lava experiment Short, 4K)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab4` in `project/src/videos/lavalab4/` (source copy `source4/`). Same real 3D crater take as Short 03: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam, glow sparks, embers, point lights, impact flashes, bloom. Internal 540x960, composed at 4x to **2160x3840**, 30 fps. No captions, no text, no title card, no voice (0 captions in the timeline; `tools/build_audio.py` now skips narration cleanly when a script has no lines). Music: generated score, moods tense → dread → wonder. SFX: `tick`, `sizzle`, `lava_splash`, `whoosh`, `rumble`, `thud`, `flare`, `pop` and `lavaroar` ambience.
+- **One continuous low, close take, no cuts:** 5 shots (`cubes1` 0–14, `cubes2` 14–23, `cubes3` 23–30, `bearing` 30–40.5, `melon` 40.5–56.0 s), all the same `crater` scene with global time `T = T0 + t`. Rendered as 8 chunks of 210 frames (`tools/render_chunks4.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one final encode with the mixed WAV (`libx264 -preset medium -crf 19 -maxrate 5.2M -bufsize 10.4M`, AAC 192k, faststart).
+- **Title:** `100 Ice Cubes vs Lava 🌋` (one emoji). **Description:** `Drops go in. Lava does the rest. Which drop would you throw in next? #lava #experiment #shortvideo`. Not made for kids, no custom thumbnail. No story, no moral, no hidden twist, no verse or quote.
+- **New drop set (nothing repeated from Shorts 01–03):**
+  - 0–28 s — a tipped wooden crate pours **100 small ice cubes** into the pool one by one (one every 0.27 s, first hit at 0.74 s). Each cube drops, lands with a white flash, bobs on the lava, shrinks and melts into steam with a few cold sparks.
+  - 29.7–39.4 s — a **big steel bearing** (grooved steel ball, radius 0.95) rolls in from the right rim, drops onto the lava at 32.0 s, rolls to the middle leaving an ember trail, then sits glowing and sinks at 35.5–39.2 s.
+  - 40.9–45.9 s — a **whole watermelon** drops from above, hits at 41.6 s, splits open left/right at 42.7 s showing red seeded flesh, catches fire, and sinks with a steam column.
+  - 46–56 s — quiet lava aftermath: slow pull-back, drifting embers, smoke column, flowing plates. No text.
+
+### Short 04 files
+
+- `fourth/lavalab-100-ice-cubes-short.mp4` — final Short: 2160x3840, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 36.60 MB (38,376,067 bytes), 56.00 s (1680 frames).
+- `fourth/lavalab-100-ice-cubes-description.txt` — description text.
+- `fourth/preview/` — 18 stills from the final MP4 (`preview-*.jpg`, 300x533), `sheet.jpg`, `last-frame.jpg`.
+- `fourth/checks.sh` + `checks-out/checks4.log` — checks and log for Short 04. `project/tools/render_chunks4.sh` — chunked render script.
+- `source4/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `build_audio.py` (same files as `project/src/videos/lavalab4/`). `project/out/lavalab4/` holds the raw chunk renders and `raw_video.mp4` (ignored).
+
+### Short 04 checks (final file)
+
+- **Size:** 36.60 MB (38,376,067 bytes), under 50 MB.
+- **Container:** 56.00 s, H.264 High yuv420p 2160x3840 30 fps (30 tbr), AAC LC 48 kHz stereo 211 kb/s, faststart.
+- **Frames:** 1680 total, 1680 unique (framemd5); 56 full 30-frame blocks, min 30, max 30, each block 30 unique frames.
+- **Black (d=0.01 pix_th=0.10):** 0 segments. **Freeze (n=0.003 d=0.1):** 0 events.
+- **Audio:** mean -16.9 dB, max -5.4 dB; ebur128 I -15.8 LUFS, LRA 2.9 LU, true peak -5.3 dBFS.
+
 
 ## Short 03 — "Fire Never Misses 🌋" (lava experiment Short, 4K)
 

@@ -1,0 +1,25 @@
+##### lavalab-100-ice-cubes-short #####
+=== file size ===
+36.60 MB (38376067 bytes)
+=== container ===
+  Duration: 00:00:56.00, start: 0.000000, bitrate: 5482 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 2160x3840 [SAR 1:1 DAR 9:16], 5262 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 211 kb/s (default)
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== unique frames ===
+total frames: 1680
+unique frames: 1680
+--- unique frames per 30-frame block ---
+full 30-frame blocks: 56  min: 30  max: 30
+partial last block: 0 unique of 0 frames
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7a3fb8001e00] mean_volume: -16.9 dB
+[Parsed_volumedetect_0 @ 0x7a3fb8001e00] max_volume: -5.4 dB
+=== loudness (ebur128) ===
+    I:         -15.8 LUFS
+    LRA:         2.9 LU
+    Peak:       -5.3 dBFS
+DONE_CHECKS

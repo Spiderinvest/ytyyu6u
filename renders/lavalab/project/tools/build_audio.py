@@ -90,7 +90,7 @@ def build(slug):
         for p in phrases:
             if len(p) > MAX_PHRASE_CHARS:
                 print(f"WARNING: too long for three caption lines, split it: {p}")
-    takes = voice.synth(phrases, vo.get("gender", "male"), vo.get("rate", -1), vo.get("pitch", 0), Path.cwd() / ".cache" / "takes", vo.get("name"))
+    takes = voice.synth(phrases, vo.get("gender", "male"), vo.get("rate", -1), vo.get("pitch", 0), Path.cwd() / ".cache" / "takes", vo.get("name")) if phrases else []
 
     shots, captions, placed, cues, k, t = [], [], [], [], 0, 0.0
     for s in sc["shots"]:
@@ -193,19 +193,21 @@ def build(slug):
     v = vtrack * .95
 
     # The narrator always wins: while they speak, everything else is held well below them.
-    vr = short_rms(v)
-    held = ndimage.maximum_filter1d(vr, int(.25 * SR))
-    threshold = .2 * np.percentile(vr[vr > 1e-4], 95)
-    speaking = held > threshold
-    br = short_rms((bed[:, 0] + bed[:, 1]) / 2)
-    g = np.minimum(1, np.where(speaking, held * 10 ** (-VOICE_MARGIN_DB / 20), 1e9) / (br + 1e-9))
-    g = ndimage.minimum_filter1d(g, int(.06 * SR))
-    b, a = signal.butter(1, 25 / (SR / 2))
-    bed = bed * np.clip(signal.filtfilt(b, a, g), 0, 1)[:, None]
-
-    active = vr > threshold
-    bed_mono = (bed[:, 0] + bed[:, 1]) / 2
-    levels = {"voice_over_everything_db": round(float(20 * np.log10(np.sqrt((v[active] ** 2).mean()) / (np.sqrt((bed_mono[active] ** 2).mean()) + 1e-9))), 1)}
+    if phrases:
+        vr = short_rms(v)
+        held = ndimage.maximum_filter1d(vr, int(.25 * SR))
+        threshold = .2 * np.percentile(vr[vr > 1e-4], 95)
+        speaking = held > threshold
+        br = short_rms((bed[:, 0] + bed[:, 1]) / 2)
+        g = np.minimum(1, np.where(speaking, held * 10 ** (-VOICE_MARGIN_DB / 20), 1e9) / (br + 1e-9))
+        g = ndimage.minimum_filter1d(g, int(.06 * SR))
+        b, a = signal.butter(1, 25 / (SR / 2))
+        bed = bed * np.clip(signal.filtfilt(b, a, g), 0, 1)[:, None]
+        active = vr > threshold
+        bed_mono = (bed[:, 0] + bed[:, 1]) / 2
+        levels = {"voice_over_everything_db": round(float(20 * np.log10(np.sqrt((v[active] ** 2).mean()) / (np.sqrt((bed_mono[active] ** 2).mean()) + 1e-9))), 1)} if active.any() else {"voice_over_everything_db": 0.0}
+    else:
+        levels = {"voice_over_everything_db": 0.0}
 
     mix = bed + v[:, None]
     head = int(.02 * SR)

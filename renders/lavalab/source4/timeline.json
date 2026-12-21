@@ -1,0 +1,90 @@
+{
+ "slug": "lavalab4",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 4,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1680,
+ "seconds": 56.0,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "cubes1",
+   "scene": "crater",
+   "from": 0,
+   "to": 420,
+   "params": {
+    "T0": 0.0,
+    "ev": {
+     "cubes": 0.739,
+     "bearing": 32.0,
+     "bearingRest": 34.6,
+     "melon": 41.6
+    }
+   }
+  },
+  {
+   "id": "cubes2",
+   "scene": "crater",
+   "from": 420,
+   "to": 690,
+   "params": {
+    "T0": 14.0,
+    "ev": {
+     "cubes": 0.739,
+     "bearing": 32.0,
+     "bearingRest": 34.6,
+     "melon": 41.6
+    }
+   }
+  },
+  {
+   "id": "cubes3",
+   "scene": "crater",
+   "from": 690,
+   "to": 900,
+   "params": {
+    "T0": 23.0,
+    "ev": {
+     "cubes": 0.739,
+     "bearing": 32.0,
+     "bearingRest": 34.6,
+     "melon": 41.6
+    }
+   }
+  },
+  {
+   "id": "bearing",
+   "scene": "crater",
+   "from": 900,
+   "to": 1215,
+   "params": {
+    "T0": 30.0,
+    "ev": {
+     "cubes": 0.739,
+     "bearing": 32.0,
+     "bearingRest": 34.6,
+     "melon": 41.6
+    }
+   }
+  },
+  {
+   "id": "melon",
+   "scene": "crater",
+   "from": 1215,
+   "to": 1680,
+   "params": {
+    "T0": 40.5,
+    "ev": {
+     "cubes": 0.739,
+     "bearing": 32.0,
+     "bearingRest": 34.6,
+     "melon": 41.6
+    }
+   }
+  }
+ ],
+ "captions": []
+}

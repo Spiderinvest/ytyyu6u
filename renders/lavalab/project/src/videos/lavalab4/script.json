@@ -1,0 +1,1023 @@
+{
+  "title": "100 Ice Cubes vs Lava 🌋",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 84,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.55,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "cubes1",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "tense",
+        "gain": 0.85
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "cubes": 0.739,
+          "bearing": 32.0,
+          "bearingRest": 34.6,
+          "melon": 41.6
+        }
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.739,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.739,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 0.779,
+          "gain": 0.13,
+          "pan": 0.13
+        },
+        {
+          "name": "tick",
+          "at": 1.013,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 1.286,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "tick",
+          "at": 1.559,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 1.833,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "sizzle",
+          "at": 1.873,
+          "gain": 0.13,
+          "pan": 0.28
+        },
+        {
+          "name": "tick",
+          "at": 2.106,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 2.379,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "tick",
+          "at": 2.652,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 2.926,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "sizzle",
+          "at": 2.966,
+          "gain": 0.13,
+          "pan": 0.24
+        },
+        {
+          "name": "tick",
+          "at": 3.199,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 3.472,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 3.472,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "tick",
+          "at": 3.746,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 4.019,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 4.059,
+          "gain": 0.13,
+          "pan": 0.2
+        },
+        {
+          "name": "tick",
+          "at": 4.292,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 4.566,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "tick",
+          "at": 4.839,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 5.112,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "sizzle",
+          "at": 5.152,
+          "gain": 0.13,
+          "pan": 0.17
+        },
+        {
+          "name": "tick",
+          "at": 5.385,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 5.659,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "tick",
+          "at": 5.932,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 6.205,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 6.205,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 6.245,
+          "gain": 0.13,
+          "pan": 0.13
+        },
+        {
+          "name": "tick",
+          "at": 6.479,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 6.752,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "tick",
+          "at": 7.025,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 7.299,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "sizzle",
+          "at": 7.339,
+          "gain": 0.13,
+          "pan": 0.28
+        },
+        {
+          "name": "tick",
+          "at": 7.572,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 7.845,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "tick",
+          "at": 8.118,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 8.392,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "sizzle",
+          "at": 8.432,
+          "gain": 0.13,
+          "pan": 0.24
+        },
+        {
+          "name": "tick",
+          "at": 8.665,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 8.938,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 8.938,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "tick",
+          "at": 9.212,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 9.485,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 9.525,
+          "gain": 0.13,
+          "pan": 0.2
+        },
+        {
+          "name": "tick",
+          "at": 9.758,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 10.032,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "tick",
+          "at": 10.305,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 10.578,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "sizzle",
+          "at": 10.618,
+          "gain": 0.13,
+          "pan": 0.17
+        },
+        {
+          "name": "tick",
+          "at": 10.851,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 11.125,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "tick",
+          "at": 11.398,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 11.671,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 11.671,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 11.711,
+          "gain": 0.13,
+          "pan": 0.13
+        },
+        {
+          "name": "tick",
+          "at": 11.945,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 12.218,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "tick",
+          "at": 12.491,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 12.765,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "sizzle",
+          "at": 12.805,
+          "gain": 0.13,
+          "pan": 0.28
+        },
+        {
+          "name": "tick",
+          "at": 13.038,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 13.311,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "tick",
+          "at": 13.584,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 13.858,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "sizzle",
+          "at": 13.898,
+          "gain": 0.13,
+          "pan": 0.24
+        }
+      ],
+      "lines": [],
+      "min_s": 14.0
+    },
+    {
+      "id": "cubes2",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 14.0,
+        "ev": {
+          "cubes": 0.739,
+          "bearing": 32.0,
+          "bearingRest": 34.6,
+          "melon": 41.6
+        }
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.131,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 0.404,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.404,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "tick",
+          "at": 0.678,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 0.951,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 0.991,
+          "gain": 0.13,
+          "pan": 0.2
+        },
+        {
+          "name": "tick",
+          "at": 1.224,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 1.498,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "tick",
+          "at": 1.771,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 2.044,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "sizzle",
+          "at": 2.084,
+          "gain": 0.13,
+          "pan": 0.17
+        },
+        {
+          "name": "tick",
+          "at": 2.317,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 2.591,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "tick",
+          "at": 2.864,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 3.137,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 3.137,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 3.177,
+          "gain": 0.13,
+          "pan": 0.13
+        },
+        {
+          "name": "tick",
+          "at": 3.411,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 3.684,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "tick",
+          "at": 3.957,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 4.231,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "sizzle",
+          "at": 4.271,
+          "gain": 0.13,
+          "pan": 0.28
+        },
+        {
+          "name": "tick",
+          "at": 4.504,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 4.777,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "tick",
+          "at": 5.05,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 5.324,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "sizzle",
+          "at": 5.364,
+          "gain": 0.13,
+          "pan": 0.24
+        },
+        {
+          "name": "tick",
+          "at": 5.597,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 5.87,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 5.87,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "tick",
+          "at": 6.144,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 6.417,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 6.457,
+          "gain": 0.13,
+          "pan": 0.2
+        },
+        {
+          "name": "tick",
+          "at": 6.69,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 6.964,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "tick",
+          "at": 7.237,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 7.51,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "sizzle",
+          "at": 7.55,
+          "gain": 0.13,
+          "pan": 0.17
+        },
+        {
+          "name": "tick",
+          "at": 7.783,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 8.057,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "tick",
+          "at": 8.33,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 8.603,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 8.603,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 8.643,
+          "gain": 0.13,
+          "pan": 0.13
+        },
+        {
+          "name": "tick",
+          "at": 8.877,
+          "gain": 0.1,
+          "pan": 0.26
+        }
+      ],
+      "lines": [],
+      "min_s": 9.0
+    },
+    {
+      "id": "cubes3",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "params": {
+        "T0": 23.0,
+        "ev": {
+          "cubes": 0.739,
+          "bearing": 32.0,
+          "bearingRest": 34.6,
+          "melon": 41.6
+        }
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.15,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "tick",
+          "at": 0.423,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 0.697,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "sizzle",
+          "at": 0.737,
+          "gain": 0.13,
+          "pan": 0.28
+        },
+        {
+          "name": "tick",
+          "at": 0.97,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 1.243,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "tick",
+          "at": 1.516,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 1.79,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "sizzle",
+          "at": 1.83,
+          "gain": 0.13,
+          "pan": 0.24
+        },
+        {
+          "name": "tick",
+          "at": 2.063,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "tick",
+          "at": 2.336,
+          "gain": 0.1,
+          "pan": -0.13
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.336,
+          "gain": 0.16,
+          "pan": 0.08
+        },
+        {
+          "name": "tick",
+          "at": 2.61,
+          "gain": 0.1,
+          "pan": 0.26
+        },
+        {
+          "name": "tick",
+          "at": 2.883,
+          "gain": 0.1,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 2.923,
+          "gain": 0.13,
+          "pan": 0.2
+        },
+        {
+          "name": "tick",
+          "at": 3.156,
+          "gain": 0.1,
+          "pan": 0.15
+        },
+        {
+          "name": "tick",
+          "at": 3.43,
+          "gain": 0.1,
+          "pan": -0.28
+        },
+        {
+          "name": "tick",
+          "at": 3.703,
+          "gain": 0.1,
+          "pan": 0.22
+        },
+        {
+          "name": "tick",
+          "at": 3.976,
+          "gain": 0.1,
+          "pan": -0.17
+        },
+        {
+          "name": "sizzle",
+          "at": 4.016,
+          "gain": 0.13,
+          "pan": 0.17
+        },
+        {
+          "name": "tick",
+          "at": 4.249,
+          "gain": 0.1,
+          "pan": 0.3
+        },
+        {
+          "name": "tick",
+          "at": 4.523,
+          "gain": 0.1,
+          "pan": -0.24
+        },
+        {
+          "name": "tick",
+          "at": 4.796,
+          "gain": 0.1,
+          "pan": 0.19
+        },
+        {
+          "name": "whoosh",
+          "at": 6.72,
+          "gain": 0.3,
+          "pan": 0.3
+        },
+        {
+          "name": "rumble",
+          "at": 6.95,
+          "gain": 0.28
+        }
+      ],
+      "lines": [],
+      "min_s": 7.0
+    },
+    {
+      "id": "bearing",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "dread",
+        "gain": 0.9
+      },
+      "params": {
+        "T0": 30.0,
+        "ev": {
+          "cubes": 0.739,
+          "bearing": 32.0,
+          "bearingRest": 34.6,
+          "melon": 41.6
+        }
+      },
+      "sfx": [
+        {
+          "name": "thud",
+          "at": 2.0,
+          "gain": 0.45
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.0,
+          "gain": 0.4,
+          "pan": -0.2
+        },
+        {
+          "name": "sizzle",
+          "at": 2.06,
+          "gain": 0.4,
+          "pan": -0.15
+        },
+        {
+          "name": "flare",
+          "at": 4.6,
+          "gain": 0.28
+        },
+        {
+          "name": "rumble",
+          "at": 6.0,
+          "gain": 0.22
+        }
+      ],
+      "lines": [],
+      "min_s": 10.5
+    },
+    {
+      "id": "melon",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.42,
+      "music": {
+        "mood": "wonder",
+        "gain": 0.75
+      },
+      "params": {
+        "T0": 40.5,
+        "ev": {
+          "cubes": 0.739,
+          "bearing": 32.0,
+          "bearingRest": 34.6,
+          "melon": 41.6
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.66,
+          "gain": 0.34
+        },
+        {
+          "name": "thud",
+          "at": 1.1,
+          "gain": 0.5
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.1,
+          "gain": 0.5
+        },
+        {
+          "name": "flare",
+          "at": 1.14,
+          "gain": 0.6
+        },
+        {
+          "name": "sizzle",
+          "at": 1.2,
+          "gain": 0.42
+        },
+        {
+          "name": "pop",
+          "at": 2.25,
+          "gain": 0.34
+        },
+        {
+          "name": "flare",
+          "at": 2.4,
+          "gain": 0.32
+        },
+        {
+          "name": "sizzle",
+          "at": 2.45,
+          "gain": 0.3
+        },
+        {
+          "name": "rumble",
+          "at": 5.6,
+          "gain": 0.25
+        }
+      ],
+      "lines": [],
+      "min_s": 15.5
+    }
+  ],
+  "scale": 4
+}
