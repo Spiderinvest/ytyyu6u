@@ -50,9 +50,10 @@ const script = JSON.parse(fs.readFileSync(path.join(CHDIR, STORY), 'utf8').repla
 const SUFFIX = STORY === 'story.json' ? '' : '-' + STORY.replace(/^story\.?|\.json$/g, '').replace(/[^a-z0-9]+/gi, '');
 const FPS = Number(script.fps ?? 30);
 const RES = Number(opt('--res', 0)) || 0;
-const Wpx = RES === 720 ? 720 : RES === 540 ? 540 : 1080;
+const Wpx = [540, 720, 1080, 1440, 2160].includes(RES) ? RES : (RES ? Math.round(RES) : 1080);
 const Hpx = Math.round((Wpx * 16) / 9);
-if (script.size && !RES) console.log(`note: script.size ${script.size.join('x')} ignored; the engine draws 1080x1920 (--res 720 for a quick look)`);
+const ULTRA = Wpx > 1080;
+if (script.size && !RES) console.log(`note: script.size ${script.size.join('x')} ignored; the engine draws 1080x1920 (--res 720 for a quick look, --res 2160 for 4K)`);
 
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.ttf': 'font/ttf', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.jpg': 'image/jpeg', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
@@ -111,14 +112,19 @@ page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resourc
 page.on('pageerror', (e) => console.error('[page]', e.message));
 await page.setViewport({ width: Wpx, height: Hpx, deviceScaleFactor: 1 });
 const PAGE = script.view === '3d' ? 'player3d.html' : 'player.html';
-const url = `http://127.0.0.1:${port}/engines/flat/${PAGE}?channel=${encodeURIComponent(CH)}&story=${encodeURIComponent(STORY)}&scale=${(Wpx / 1080).toFixed(4)}`;
+const url = `http://127.0.0.1:${port}/engines/flat/${PAGE}?channel=${encodeURIComponent(CH)}&story=${encodeURIComponent(STORY)}&scale=${(Wpx / 1080).toFixed(4)}&gl=${opt('--gl', '1')}`;
 await page.goto(url, { waitUntil: 'load', timeout: 120000 });
 await page.waitForFunction(() => window.READY || window.FAILED, { timeout: 120000 });
 const failed = await page.evaluate(() => window.FAILED);
 if (failed) { console.error(failed); await browser.close(); server.close(); process.exit(1); }
 const DUR = await page.evaluate(() => window.DUR);
 const BEATS = await page.evaluate(() => window.BEATS);
-const frame = async (t) => { await page.evaluate((v) => window.frame(v), t); return page.screenshot({ type: 'jpeg', quality: 95, clip: { x: 0, y: 0, width: Wpx, height: Hpx } }); };
+const HAS_GRAB = await page.evaluate(() => typeof window.grab === 'function');
+const frame = async (t) => {
+  if (HAS_GRAB) { const b64 = await page.evaluate((v, q) => window.grab(v, q), t, 0.85); return Buffer.from(b64, 'base64'); }
+  await page.evaluate((v) => window.frame(v), t);
+  return page.screenshot({ type: 'jpeg', quality: 95, clip: { x: 0, y: 0, width: Wpx, height: Hpx } });
+};
 const close = async () => { try { await browser.close(); } catch {} server.close(); };
 
 // ---------------------------------------------------------------- stills
@@ -154,7 +160,9 @@ if (cmd === 'stills') {
 // ---------------------------------------------------------------- video
 if (cmd !== 'video') { await close(); process.exit(0); }
 const until = Math.min(DUR, Number(opt('--until', DUR)));
+const from = Math.max(0, Number(opt('--from', 0)) || 0);
 const silent = flag('--silent');
+const CRF = Number(opt('--crf', ULTRA ? 19 : 17));
 const outDir = path.join(CHDIR, 'out' + SUFFIX); fs.mkdirSync(outDir, { recursive: true });
 const outFile = opt('--out') ? path.resolve(opt('--out')) : path.join(outDir, 'video.mp4');
 const picFile = outFile.replace(/\.mp4$/, '.picture.mp4');
@@ -174,28 +182,29 @@ if (!silent && fs.existsSync(voice)) {
   if (r.status) { console.error('mix failed:', (r.stderr || '').slice(0, 300)); base = null; }
 }
 // 2. picture
-const N = Math.round(until * FPS);
+const nStart = Math.round(from * FPS), nEnd = Math.round(until * FPS), N = nEnd - nStart;
 const t0 = Date.now();
 // the encode is part of the look: lanczos downscale, bt709 tags so a phone shows the same colour
 // it was graded in, a higher quality target and a tune for flat graphics, still keyframe-aligned at 2 s
 const ff = spawn(FF, ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(FPS), '-i', '-',
-  '-vf', 'scale=in_range=pc:out_range=tv:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-preset', 'medium', '-tune', 'animation',
-  '-profile:v', 'high', '-level', '4.2', '-g', String(Math.round(FPS * 2)), '-x264-params', 'aq-mode=3',
+  '-vf', 'scale=in_range=pc:out_range=tv:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', String(CRF), '-preset', 'medium', '-tune', 'animation',
+  '-profile:v', 'high', '-level', ULTRA ? '5.1' : '4.2', '-g', String(Math.round(FPS * 2)), '-x264-params', 'aq-mode=3',
   '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
   '-movflags', '+faststart', picFile], { stdio: ['pipe', 'inherit', 'inherit'] });
-for (let n = 0; n < N; n++) {
+for (let n = nStart; n < nEnd; n++) {
   const buf = await frame(n / FPS);
   if (!ff.stdin.write(buf)) await once(ff.stdin, 'drain');
-  if (n % 60 === 0) process.stdout.write(`\rframe ${n}/${N} (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+  if ((n - nStart) % 30 === 0) process.stdout.write(`\rframe ${n - nStart}/${N} (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
 }
 ff.stdin.end(); await once(ff, 'close');
 process.stdout.write('\n');
 if (base) {
   // loudnorm upsamples the mix, so the AAC has to be pulled back to 48 kHz by hand or the file ships 96 kHz mono
-  const r = spawnSync(FF, ['-v', 'error', '-y', '-i', picFile, '-i', base, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-ac', '1', '-b:a', '160k', '-shortest', '-movflags', '+faststart', outFile], { encoding: 'utf8' });
+  const r = spawnSync(FF, ['-v', 'error', '-y', '-i', picFile, '-i', base, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', '-shortest', '-movflags', '+faststart', outFile], { encoding: 'utf8' });
   if (r.status) { console.error('mux failed:', (r.stderr || '').slice(0, 300)); fs.renameSync(picFile, outFile); }
   else fs.rmSync(picFile, { force: true });
 } else fs.renameSync(picFile, outFile);
 const mb = (fs.statSync(outFile).size / 1e6).toFixed(1);
-console.log(`${outFile}  ${until.toFixed(1)}s ${Wpx}x${Hpx} ${FPS}fps ${mb} MB  drawn in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
+console.log(`${outFile}  ${(until - from).toFixed(1)}s ${Wpx}x${Hpx} ${FPS}fps ${mb} MB  drawn in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
+if (HAS_GRAB) console.log('grab ms', JSON.stringify(await page.evaluate(() => window.PROF)));
 await close();

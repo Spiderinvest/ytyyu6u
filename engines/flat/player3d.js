@@ -12,18 +12,29 @@ import { txt, measureT, fitSize, clamp, smooth } from './draw2d.js';
 import stick3d from './skins3d/stick3d.js';
 import arena3d from './skins3d/arena3d.js';
 import diorama3d from './skins3d/diorama3d.js';
+import parliament3d from './skins3d/parliament3d.js';
 
 const W = 1080, H = 1920;
+// physical pixels per logical pixel: 1 for 1080p, 2 for 4K (2160x3840). The scene and the overlay
+// stay authored in 1080x1920, so a channel skin draws one set of coordinates at any output size.
+const QS = new URLSearchParams(location.search);
+const DPR = Math.max(0.25, Math.round(Number(QS.get('scale') || 1) * 1000) / 1000);
+// the 3D scene may be drawn at a lower internal resolution than the 4K overlay (software GL is costly)
+const GLR = Math.max(0.25, Math.round(DPR * (Number(QS.get('gl') || 1) || 1) * 1000) / 1000);
 const LY = { top: 120, artTop: 262, artBot: 1462, capTop: 1502, capBot: 1772, foot: 1846 };
 const norm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']/g, '');
-const SKINS = { stick3d, arena3d, diorama3d };
+const SKINS = { stick3d, arena3d, diorama3d, parliament3d };
 
 const gl = document.getElementById('gl');
 const ui = document.getElementById('ui');
+gl.width = Math.round(W * GLR); gl.height = Math.round(H * GLR);
+ui.width = Math.round(W * DPR); ui.height = Math.round(H * DPR);
+document.getElementById('wrap').style.transform = `scale(${DPR})`;
 const uctx = ui.getContext('2d');
-const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserveDrawingBuffer: true, alpha: false });
+// MSAA is cheap at 1080p and very costly at 4K in software GL; 4K pixels hide the stair-steps anyway
+const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: GLR < 1.5, preserveDrawingBuffer: true, alpha: false });
 renderer.setPixelRatio(1);
-renderer.setSize(W, H, false);
+renderer.setSize(Math.round(W * GLR), Math.round(H * GLR), false);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 // the house look, 3D side: a filmic highlight rolloff instead of clipped whites (same in every set)
 renderer.toneMapping = THREE.NeutralToneMapping ?? THREE.ACESFilmicToneMapping;
@@ -114,7 +125,7 @@ function shotArg(a, t) {
 }
 
 function drawOverlay(c) {
-  uctx.setTransform(1, 0, 0, 1, 0, 0);
+  uctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   uctx.clearRect(0, 0, W, H);
   skin.overlay?.(uctx, c);
   drawCaptions(uctx, c);
@@ -154,8 +165,6 @@ async function boot() {
   const q = new URLSearchParams(location.search);
   const dir = q.get('channel') ?? 'channels/sticklabs';
   const story = q.get('story') ?? 'story.json';
-  const scale = Number(q.get('scale') ?? 1);
-  if (scale !== 1) document.getElementById('wrap').style.transform = `scale(${scale})`;
   let script, timing = null;
   try {
     script = await (await fetch(`../../${dir}/${story}`)).json();
@@ -176,5 +185,16 @@ async function boot() {
 }
 
 window.frame = (t) => { draw(t); return true; };
+// fast path for video runs: composite the GL canvas and the overlay in-page and hand back JPEG bytes,
+// which avoids a slow 4K browser-compositor screenshot for every frame
+let grabCv = null, grabCtx = null;
+window.grab = (t, q = 0.95) => {
+  const t0 = performance.now(); draw(t); const t1 = performance.now();
+  if (!grabCv) { grabCv = document.createElement('canvas'); grabCv.width = ui.width; grabCv.height = ui.height; grabCtx = grabCv.getContext('2d', { alpha: false }); }
+  grabCtx.drawImage(gl, 0, 0, grabCv.width, grabCv.height); const t2 = performance.now(); grabCtx.drawImage(ui, 0, 0);
+  const out = grabCv.toDataURL('image/jpeg', q).slice(23);
+  window.PROF = { draw: Math.round(t1 - t0), comp: Math.round(t2 - t1), enc: Math.round(performance.now() - t2) };
+  return out;
+};
 window.info = () => ({ dur: S?.dur, shotsBuilt, skin: skin?.name });
 boot();

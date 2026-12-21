@@ -1,0 +1,113 @@
+{
+  "view": "3d",
+  "skin": "parliament3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "SHORT 03",
+  "edition": "THE DAILY RECORD",
+  "title": "Did old money burn down Parliament?",
+  "mood": "paper",
+  "fps": 30,
+  "captions": false,
+  "captionWords": 5,
+  "tail": 2.2,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural",
+    "speed": 0.9
+  },
+  "beats": [
+    {
+      "line": "In 1834, old money burned down Parliament.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "fireStone",
+          "beat": "16 OCTOBER 1834"
+        }
+      ],
+      "pause": 0.15
+    },
+    {
+      "line": "The money was wood. Two cartloads of tally sticks were left over from a system that ended in 1826.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "tallySticks",
+          "beat": "2 cartloads",
+          "light": true
+        }
+      ],
+      "pause": 0.15
+    },
+    {
+      "line": "Workmen were told to get rid of them. They used the furnaces under the House of Lords. Too many sticks. Too much heat.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "furnace",
+          "beat": "furnaces / under the Lords"
+        }
+      ],
+      "pause": 0.35
+    },
+    {
+      "line": "That evening, the floor above the furnaces caught fire.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "floorFire",
+          "beat": "the floor"
+        }
+      ],
+      "pause": 0.35
+    },
+    {
+      "line": "Both Houses burned. The Commons lost almost every record, except its journals.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "burningPalace",
+          "beat": "both Houses"
+        },
+        {
+          "on": "Commons",
+          "art": "records",
+          "beat": "records lost"
+        }
+      ],
+      "pause": 0.5
+    },
+    {
+      "line": "Westminster Hall survived: stone walls, a change in the wind, and firemen who would not stop.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "westminsterHall",
+          "beat": "Westminster Hall: saved"
+        }
+      ],
+      "pause": 2.4
+    },
+    {
+      "line": "The sticks were obsolete. It was not an accident of war. It was housekeeping.",
+      "shots": [
+        {
+          "on": 0,
+          "art": "housekeeping",
+          "beat": "housekeeping",
+          "fade": true,
+          "beatAt": 41.0,
+          "beatFade": true,
+          "comment": "Should old records be burned, stored, or given away?",
+          "light": true
+        }
+      ]
+    }
+  ],
+  "look": {
+    "grain": 0.03,
+    "vignette": 0.1,
+    "grade": 0.06
+  }
+}
