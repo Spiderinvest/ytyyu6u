@@ -1,0 +1,373 @@
+== genres (6)
+  comedy: one rule or trait taken literally + its ironic reversal, sayable in 3 s
+  horror: a threat felt before it is seen; the reveal flips it; a last sting says it is not over
+  heartfelt: a bond, a loss or a fear, a return; the emotion carried by one object between them
+  action: an underdog, a stake, one big play that goes a way nobody expected
+  adventure: a strange world with one rule; the hero bends it; it bends back
+  heist: a plan with one rule; the rule nearly fails; the twist steals the steal
+
+== builds (4)
+  world:<kind>   kinds: city, downtown, oldtown, market, suburb, meadow, plaza, forest, hills, beach, sports, park, campus, space
+  building:<type>:<room>   types: house, apartment, school, university, high school, cinema, office, tower, hospital, police station, fire station, town hall, church, mall, store, cafe, diner, gym, museum, club, party hall, library, gallery
+  city:<building type>   (the outside of that building on a town street)
+  rooms: see "rooms"
+
+== rooms (29)
+  museum
+  gallery
+  club
+  party
+  nave
+  shop
+  ward
+  surgery
+  clinic
+  cell
+  garage
+  meeting
+  lobby
+  reception
+  lecture
+  cinema
+  gym
+  hall
+  entrance
+  living
+  bedroom
+  kitchen
+  classroom
+  hallway
+  cafeteria
+  bathroom
+  office
+  diner
+  library
+
+== faces (54)
+  angry
+  blank
+  bored
+  buck
+  cat
+  confused
+  cool
+  crazy
+  cry
+  cute
+  dead
+  determined
+  dizzy
+  epic
+  fang
+  fangs
+  freezing
+  frown
+  glasses
+  grin
+  happy
+  hungry
+  lash
+  laugh
+  love
+  mad
+  nervous
+  neutral
+  oh
+  peek
+  sad
+  scared
+  scream
+  sharp
+  shine
+  shock
+  shout
+  shy
+  sideeye
+  sleep
+  smile
+  smirk
+  spiral
+  squint
+  star
+  stare
+  sweat
+  talk
+  tear
+  teeth
+  tongue
+  wink
+  worried
+  xd
+
+== roles (12)
+  kid
+  teen
+  parent
+  elder
+  worker
+  boss
+  tough
+  cute
+  costume
+  adventurer
+  star
+  casual
+
+== personalities (24)
+  kind
+  sweet
+  cheerful
+  silly
+  calm
+  smart
+  nerdy
+  sly
+  sneaky
+  scheming
+  grumpy
+  strict
+  stern
+  shy
+  nervous
+  cocky
+  smug
+  lazy
+  sleepy
+  bored
+  tough
+  mean
+  villain
+  brave
+
+== styles (9)
+  normal: 
+  swagger: the bully, the cool kid: leans back, rolls the shoulders, takes his time
+  sassy: the know-it-all sister, the diva: hips roll, a hand on the hip
+  bouncy: the hyper kid, the baby: springs on every step, arms everywhere
+  shy: the nervous one, the new kid: small steps, eyes down, hands together
+  proper: the teacher, the principal, the butler: upright, hands behind the back
+  old: grandma, grandpa: hunched, short slow steps
+  tough: the silent giant, the gorilla dad, the coach: heavy steps, arms out from the body
+  sneaky: the prankster, the spy: crouched, tiptoe, looks around
+
+== gestures (38)
+  bro_hook, tada, arms_up, shock, hands_on_head, head_grab_point, arms_crossed, point_accuse, rant_fist, hands_on_hips, stomp_arms, hands_behind_head, slump, shrug, facepalm, think, adore_chin, hug_self, cute_lean, selfie, wave, eat_at_face, hold_up, give, shove, throw_windup, throw_release, reach_down, lean_back_pull, cast, kneel, type, clutch, peek, salute, cane_stand, write_lap, rest
+
+== loops (9)
+  shake
+  sway
+  scribble
+  reel
+  jitter
+  wave
+  nod
+  laugh
+  scoop
+
+== sequences (6)
+  jump
+  slap
+  knocked_back
+  turn_around
+  look_back
+  sneak
+
+== sounds (29)
+  whoosh
+  swish
+  swoosh_up
+  riser
+  boom
+  thud
+  hit
+  pop
+  click
+  tick
+  ding
+  sparkle
+  correct
+  wrong
+  bubble
+  beep
+  alarm
+  static
+  typing
+  paper
+  camera
+  cash
+  phone_ring
+  door
+  footstep
+  splash
+  crowd_cheer
+  heartbeat
+  engine
+
+== beds (8)
+  room
+  office
+  city
+  nature
+  night
+  ocean
+  rain
+  space
+
+== moods (8)
+  tense
+  mystery
+  curious
+  upbeat
+  playful
+  warm
+  epic
+  sad
+
+== sfx (12)
+  whoosh
+  whoosh2
+  swoosh
+  click
+  tick
+  pop
+  ting
+  camera
+  snap
+  break
+  hit
+  drop
+
+== hairs (28)
+  698784175  hair
+  2283903158  Short-girls-hair
+  3780589016  Blonde-Parted-Hair
+  4112263885  Hair
+  12401269941  Messy-Hair
+  4829021752  Brown-Floof-Hair
+  10981596225  Hair
+  9602709944  Hair
+  14054714460  hair
+  6580281577  Black-hair
+  5435023554  Brown-Hair
+  4599157519  girl-hair
+  101279964924486  Black-hair
+  8273742858  Long-black-hair
+  12340233084  Blonde-hair-girl
+  12254154663  messy-brown-hair
+  12342594369  Blonde-Boy-Hair
+  15828334167  White-Spiky-Hair
+  10644617308  Black-Skater-Boy-Hair
+  11268431947  Messy-Black-hair
+  15394571184  White-and-black-hair-UGC-APP
+  17266891295  brown-hot-hair
+  16081537394  black-hair-messy
+  115860934341949  Black-Spiky-Hair
+  16878193624  Brown-Messy-Hair
+  8169113830  Blonde-Hair
+  15896152563  Alt-Brown-Hair
+  14855174896  fluffy-white-and-black-long-hair
+
+== outfits (102)
+  2m4pqtf8fr  Red pants and jacket  [casual red jacket kid teen]
+  2r29tq2tx7  Airline pilot  [pilot uniform job airport]
+  3k8c783f25  Bengal tiger  [animal costume tiger onesie]
+  3s5wnz2npk  Roman bro  [roman toga history costume]  (bald: gets a Roblox hair)
+  3xnp5p8svd  Purple Graffiti Black Shirt  [casual street teen graffiti purple black]  (bald: gets a Roblox hair)
+  3zvv8kxmzn  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  47q2frgfc4  Red And Purple Scribble Design  [casual kid red purple]  (bald: gets a Roblox hair)
+  4p5hkj3tjp  Floral sundress  [dress summer girl mom floral]
+  4pxn8nvh93  Office secretary outfit  [office secretary job woman work]  (bald: gets a Roblox hair)
+  4rs8bwtfk6  Bro soldier 67  [soldier army military]
+  52tqcnzzr2  Ballet dancer  [ballet dancer girl tutu]
+  5f3276g7xc  Blue Shirt With Pink Bow  [casual girl sister cute blue pink]  (bald: gets a Roblox hair)
+  5jd3rdxgvt  Cyber techwear  [cyber future techwear cool teen]
+  64ck4nzhcz  Dalmatian  [animal costume dog onesie]
+  65xqfxfhvf  Y2K pop star  [pop star singer celebrity diva]
+  66m6nfkkk5  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  6836r5p5j8  Camel trench  [trench coat detective grandpa old smart]
+  6jp7f2mhjx  T-rex onesie  [animal costume dinosaur onesie kid]
+  6trw8pkwvc  Cardigan and mom jeans  [mom teacher cardigan grown-up woman]
+  76gq34qh84  EVA spacesuit  [astronaut space suit]
+  7vw97ptnfd  Fisherman raincoat  [fisherman raincoat sea boat]
+  844ksb22zs  Sherpa denim jacket  [dad denim jacket casual grown-up]
+  8s79hgdzwt  White Three Piece Suit  [rich suit white boss wedding groom]  (bald: gets a Roblox hair)
+  8sbvxs8fn8  School uniform  [school uniform student kid]
+  8vhcscvh2k  Cool shirt striped blues and short ripped shorts  [casual summer teen boy shorts]  (bald: gets a Roblox hair)
+  8x3txg5p56  Christmas sweater  [christmas sweater holiday winter dad]
+  98m6tvmvxp  Orange And Navy Ninja Outfit  [ninja costume sneaky]  (bald: gets a Roblox hair)
+  9c98pk8wj5  Emperor penguin  [animal costume penguin onesie]
+  9fnbpnh4hg  Football kit  [football soccer sport player athlete]
+  9tnr4xndfg  Highland cow  [animal costume cow onesie farm]
+  b45wz9f4tv  Forest ranger  [ranger park forest uniform job]
+  bk6hbfjth5  Chef whites  [chef cook kitchen restaurant job]
+  bs99drrh68  Maloma style  [casual stylish teen]
+  bv725964kw  Cat Costume for Roblox  [animal costume cat]
+  bv7j3snjrj  Plains zebra  [animal costume zebra onesie]
+  bw73bbt4n5  Red fox  [animal costume fox onesie]
+  c87cf4dwxx  Bear Bob  [animal costume bear]  (bald: gets a Roblox hair)
+  c9mtvvzpmw  Blue Striped Casual Outfit  [casual kid boy brother blue striped]  (bald: gets a Roblox hair)
+  cfh658vg3d  Cat Face Hoodie Outfit  [cat hoodie cute casual]  (bald: gets a Roblox hair)
+  crrhhj7jtz  Tennis club  [tennis sport rich preppy]
+  crzrtk5j59  Goth corset  [goth dark emo]
+  dbm34dx33r  Silk kimono  [kimono japan traditional]
+  dcv9p8sz3p  Daddy Pigeon  [animal costume pigeon bird]  (bald: gets a Roblox hair)
+  fb9h38ngfr  casual (unnamed outfit)  [casual plain]
+  fjt4x3g3xh  Snow leopard  [animal costume leopard onesie]
+  fs47bkm8kj  Red Snowflake Sweater Outfit  [winter sweater christmas red]  (bald: gets a Roblox hair)
+  fx88mpvt28  Varsity jacket  [varsity jacket jock bully teen school]
+  g8zbjdp7fd  Garage mechanic  [mechanic garage worker job overalls]
+  gc5z4d2xtr  Yellow Splatter Graphic Tee  [casual kid yellow tee]  (bald: gets a Roblox hair)
+  gk3gpgdc4h  Steampunk  [steampunk inventor costume]
+  grkk9npqgz  Medical scrubs  [doctor nurse hospital scrubs job]
+  gx5644md55  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  h2czd8m8jz  Mountain hiker  [hiker outdoor mountain camping]
+  h3vd79nvnv  Orange And Navy Ninja Jumpsuit  [ninja jumpsuit costume]  (bald: gets a Roblox hair)
+  hbcpc2mqd8  Colorful summer swimwear top and short swimwear shorts and slippers  [beach swimwear summer pool]  (bald: gets a Roblox hair)
+  hdxnhp6sgd  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  j3r7hxc7x7  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  jg84cdb259  Plain Pink Basic Tee  [casual plain pink tee girl]  (bald: gets a Roblox hair)
+  jn2jfxzdzj  Scuba diver  [scuba diver sea ocean]
+  jrjf229ggb  Viking warrior  [viking warrior history costume]
+  k7tp6w7r5z  Leather bomber  [leather bomber jacket cool tough]
+  kx89xp9gtb  Pinstripe suit  [suit boss business rich mafia]
+  kzdh2q39ds  Crocodile  [animal costume crocodile onesie]
+  mbb74frbm5  Wedding dress  [wedding dress bride]
+  mc4ds5ngfs  Biker leather  [biker leather tough cool]
+  mkb74v6bbw  Black tuxedo  [tuxedo formal rich groom spy]
+  nv7mdpm8nv  Puffer streetwear  [puffer jacket street teen winter]
+  p7vkh823v8  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  pp82tjpzgs  Samurai armour  [samurai armour japan warrior history]
+  ppd4d43bs7  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  pvnhcpmwpf  Western cowboy  [cowboy western sheriff]
+  pwkd5j2hf3  Beach day  [beach summer swim]
+  q7hs73g2rw  Sushi  [food costume sushi funny]  (bald: gets a Roblox hair)
+  q9mn2wx3vw  Military bro  [military army soldier]
+  qctg2v8qmk  casual (unnamed outfit)  [casual plain]
+  qd84s3gh36  Flannel pajamas  [pajamas sleep bedtime night]
+  qjvjp5q37q  Athleisure set  [sporty gym fitness athleisure]
+  qp6gknhgtv  Giant panda  [animal costume panda onesie]
+  qr28k9bxzd  Firefighter  [firefighter fire job hero]
+  r78b3bm4sf  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  rbct78dq7j  Purple Gi With Red Sash  [karate martial arts gi sport]  (bald: gets a Roblox hair)
+  rm87ztm565  Barn owl  [animal costume owl bird]
+  rx2325hwvf  Black Suit Blue Shirt Outfit,  [suit office boss dad business]  (bald: gets a Roblox hair)
+  s8nt6rr2h4  90s windbreaker  [windbreaker retro 90s casual]
+  scv5hhg6hm  Knight  [knight armour medieval history]
+  sgds3xw4gw  Robo Soldier  [robot soldier future armour]  (bald: gets a Roblox hair)
+  spq6mdz5tj  Shark onesie  [animal costume shark onesie]
+  tchkdtjh52  Cat Hoodie With Tail  [cat hoodie cute casual]  (bald: gets a Roblox hair)
+  tdnjf6p34s  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  ttftk7rj8j  Cat girl in Roblox  [cat girl cute costume]  (bald: gets a Roblox hair)
+  txz9vh9rsr  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  v475hfc7cx  Plain Blue Basic Outfit  [casual plain blue basic]  (bald: gets a Roblox hair)
+  vjq539zsj8  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  vz6gbmgq5t  Navy Maroon Striped Kit  [sport kit striped player]  (bald: gets a Roblox hair)
+  wjx88c224b  casual (unnamed outfit)  [casual plain]
+  x4m7bp4k92  Multicolor Scribble Doodle Outfit  [casual kid colourful doodle]  (bald: gets a Roblox hair)
+  xdbz9xpxkp  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  xg47fq5h7b  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  xv2sj2qfbn  Flannel & jeans  [flannel jeans dad casual grown-up]
+  z7zbcrjkz9  casual (unnamed outfit)  [casual plain]  (bald: gets a Roblox hair)
+  zc2x7gxwjs  Outfit with keyboard pattern  [nerd gamer keyboard casual]  (bald: gets a Roblox hair)
+  zxbr6zf2dq  Grey Tunic With Red Straps  [tunic medieval adventurer costume]
+

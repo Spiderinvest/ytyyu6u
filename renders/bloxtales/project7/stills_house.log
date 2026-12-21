@@ -1,0 +1,71 @@
+WAIT: another render is running on this computer (pid 19175: stills in /workspace/chats/1ff437d6e7d95057e0dcae11/renders/bloxtales/project7). Two at once can freeze it, so this one waits and starts by itself when that one ends. Do not start more renders meanwhile.
+starting the drawing browser (graphics card: gl-egl)...
+starting the drawing browser (graphics card: vulkan)...
+starting the drawing browser (software)...
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+PLAN: five "medium" shots in a row around line 7: vary the framing (a wide when we arrive somewhere, a close-up on the shock, an insert of the thing)
+PLAN: 47 of 65 lines happen in "my house": move more of the story to the other place(s)
+stills/t001.00.jpg
+ISSUE at t004.50.jpg: READ: the thing this line is about is not in the picture
+stills/t004.50.jpg
+stills/t053.00.jpg
+ISSUE at t055.50.jpg: READ: the thing this line is about is not in the picture
+stills/t055.50.jpg
+stills/t058.50.jpg
+stills/t061.50.jpg
+stills/t064.50.jpg
+stills/t067.00.jpg
+ISSUE at t070.00.jpg: FRAME: dad is talking but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+ISSUE at t070.00.jpg: READ: the thing this line is about is not in the picture
+stills/t070.00.jpg
+stills/t072.50.jpg
+stills/t074.50.jpg
+ISSUE at t077.00.jpg: READ: something blocks me's face from the camera
+stills/t077.00.jpg
+stills/t082.00.jpg
+stills/t086.50.jpg
+ISSUE at t090.00.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+stills/t090.00.jpg
+stills/t094.00.jpg
+ISSUE at t096.50.jpg: READ: the clipboard this line is about is not in the picture
+stills/t096.50.jpg
+stills/t099.50.jpg
+ISSUE at t102.00.jpg: READ: the clipboard this line is about is not in the picture
+stills/t102.00.jpg
+ISSUE at t109.00.jpg: READ: the thing this line is about is not in the picture
+stills/t109.00.jpg
+stills/t113.50.jpg
+stills/t118.00.jpg
+stills/t121.50.jpg
+stills/t123.50.jpg
+ISSUE at t125.50.jpg: READ: something blocks me's face from the camera
+stills/t125.50.jpg
+ISSUE at t127.00.jpg: READ: the clipboard this line is about is not in the picture
+stills/t127.00.jpg
+stills/t129.50.jpg
+stills/t131.50.jpg
+stills/t133.50.jpg
+stills/t135.00.jpg
+ISSUE at t137.00.jpg: READ: the thing this line is about is not in the picture
+stills/t137.00.jpg
+ISSUE at t139.50.jpg: READ: dad blocks officer's face from the camera
+stills/t139.50.jpg
+ISSUE at t142.50.jpg: FRAME: mom is talking but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+ISSUE at t142.50.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+stills/t142.50.jpg
+ISSUE at t145.00.jpg: FRAME: dad is talking but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+stills/t145.00.jpg
+stills/t149.00.jpg
+stills/t152.00.jpg
+stills/t154.50.jpg
+ISSUE at t158.00.jpg: FRAME: me is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+ISSUE at t158.00.jpg: READ: something blocks me's face from the camera
+stills/t158.00.jpg
+stills/t160.50.jpg
+ISSUE at t162.50.jpg: READ: something blocks me's face from the camera
+stills/t162.50.jpg
+ISSUE at t165.00.jpg: READ: something blocks me's face from the camera
+stills/t165.00.jpg
+stills/sheet.jpg  (all stills on one picture)

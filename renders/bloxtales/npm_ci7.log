@@ -1,0 +1,14 @@
+
+added 76 packages, and audited 77 packages in 14s
+
+19 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   ffmpeg-static@5.3.0 (install: node install.js)
+npm warn install-scripts   msedge-tts@2.1.1 (preinstall: npx only-allow pnpm)
+npm warn install-scripts   puppeteer@25.19.0 (postinstall: node install.mjs)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+DONE_NPM7

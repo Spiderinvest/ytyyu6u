@@ -1,0 +1,195 @@
+line 1 at my house: "On our sixteenth birthday, everyone turns into their game ch"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro
+line 2 at my house: "We are twins. Same face, same birthday, same everything."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro
+line 3 at my house: "At least that is what I thought until nine in the morning."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me)
+line 4 at the registry: "The rules are simple. On your sixteenth birthday, you roll y"
+  people: (no blocking)
+  things: clipboard HELD by officer
+line 5 at the registry: "One roll. One character. You keep it for life."
+  people: (no blocking)
+  things: clipboard HELD by officer
+line 6 at the registry: "The line was long. Every kid in town had a birthday today."
+  people: (no blocking)
+  things: clipboard HELD by officer
+line 7 at the registry: "My brother went first. He always goes first."
+  people: (no blocking)
+  things: clipboard HELD by officer
+line 8 at the registry: "He put his hand on the machine and the whole room shook."
+  people: (no blocking)
+  things: clipboard on the side (officer)
+line 9 at the registry: "The screen turned gold and the officer dropped his clipboard"
+  people: (no blocking)
+  things: clipboard on the side (officer)
+line 10 at the registry: "My brother rolled a Legendary."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me
+line 11 at the registry: "He turned into the Star. Golden hair, golden boots, a golden"
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro)
+line 12 at the registry: "Mom cried. Dad took forty pictures."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad
+line 13 at the registry: "My brother stood there shining. He winked at the whole line."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad
+line 14 at the registry: "Then the officer looked at me. You are up, kid."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad
+line 15 at the registry: "I put my hand on the machine. It made a sound like an old co"
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad
+line 16 at the registry: "Then the screen went dark. Then it showed one word. Loading."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad; loading bar HELD by me
+line 17 at the registry: "The officer looked at the screen. Then he looked at my mom."
+  people: (no blocking)
+  things: clipboard on the side (officer); gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad; loading bar HELD by me
+line 18 at the registry: "That is not a character, he said. That is a loading screen."
+  people: (no blocking)
+  things: clipboard HELD by officer; gold star HELD by bro; star HELD by me; crown down (bro); phone HELD by dad; loading bar HELD by me
+line 19 at my house: "So I went home. On the bus. Still loading."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me)
+line 20 at my house: "One percent. The bar moved one percent on the bus."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me)
+line 21 at the stage: "My brother went on stage that same night. The whole town cha"
+  people: (no blocking)
+  things: gold star HELD by bro; crown down (bro); star HELD by bro
+line 22 at the stage: "He signed his first autograph before dinner."
+  people: (no blocking)
+  things: gold star HELD by bro; crown down (bro); star HELD by bro; trophy HELD by bro
+line 23 at my house: "Back home, I stood in the living room. Still loading."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me)
+line 24 at my house: "Mom said, It is just nerves. A big character takes time."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me)
+line 25 at my house: "Dad said, Maybe he is loading a giant robot."
+  people: (no blocking)
+  things: loading bar HELD by dad; gold star HELD by bro; clock down (me)
+line 26 at my house: "My brother came home at midnight with a crown and a contract"
+  people: (no blocking)
+  things: loading bar HELD by dad; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 27 at my house: "Day three. Twelve percent."
+  people: (no blocking)
+  things: loading bar HELD by dad; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 28 at my house: "Day seven. Fifteen percent. I named the spinning circle Dave"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 29 at my house: "Dave and I watched a lot of TV."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 30 at my house: "The neighbors came to look at me. Like a statue. With a bar."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 31 at my house: "Max asked, Is he okay?"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me
+line 32 at my house: "Mom said, He is loading. Then she gave Max cake."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom
+line 33 at my house: "The Registry officer came to our house. He brought a clipboa"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom
+line 34 at my house: "The system has never seen this, he said. It says you are loa"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 35 at my house: "Your brother got one star. You are downloading the whole sky"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 36 at my house: "I asked how long. He looked at his clipboard for a long time"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 37 at my house: "He said, It is at forty percent. You started at one."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 38 at my house: "Everyone stopped laughing after that."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 39 at the stage: "My brother was on TV three times that week."
+  people: (no blocking)
+  things: gold star HELD by max; crown down (bro); star HELD by bro; trophy HELD by bro
+line 40 at my house: "He came home every night and stood next to me."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 41 at my house: "The bar climbed. Sixty. Seventy. Eighty."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 42 at my house: "By week three, I was at ninety-nine percent."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 43 at my house: "It stayed there for three whole days."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 44 at my house: "The officer slept on our sofa. He brought his own blanket."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 45 at my house: "My brother started getting nervous too."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown HELD by bro; trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 46 at my house: "He said, What if you turn into a teapot?"
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 47 at my house: "Mom said, We will love the teapot."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 48 at my house: "Dad said, A teapot would be useful."
+  people: (no blocking)
+  things: loading bar HELD by me; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 49 at my house: "The whole family sat around me on the last morning."
+  people: (no blocking)
+  things: loading bar HELD by dad; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by officer
+line 50 at my house: "The officer held my hand. He was shaking more than I was."
+  people: (no blocking)
+  things: loading bar HELD by officer; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard on the side (officer)
+line 51 at my house: "Then the bar made a little beep."
+  people: (no blocking)
+  things: loading bar HELD by officer; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard on the side (officer)
+line 52 at my house: "One hundred percent. Loading complete."
+  people: (no blocking)
+  things: loading bar HELD by officer; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard on the side (officer)
+line 53 at my house: "And then the room went gold."
+  people: (no blocking)
+  things: loading bar HELD by officer; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard on the side (officer)
+line 54 at my house: "I turned into a Mythic. The only one in the whole game."
+  people: (no blocking)
+  things: loading bar HELD by officer; gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard on the side (officer); star HELD by me
+line 55 at my house: "The officer dropped his clipboard again."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by officer; star HELD by me
+line 56 at my house: "My brother dropped his trophy."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake HELD by mom; clipboard HELD by me; star HELD by me
+line 57 at my house: "Mom said, We love you, giant golden son."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 58 at my house: "Dad said, I always believed in the teapot."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 59 at my house: "My brother asked, Do you have a spare Legendary?"
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 60 at my house: "He waited one second for his. I waited a month for mine."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by bro; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 61 at my house: "And the long load was the rarest roll in the game."
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by me; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 62 at my house: "Every character in the game is strong. Mine just took longer"
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by me; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 63 at my house: "So if your screen is stuck loading, hang on. You might be do"
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by me; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 64 at my house: "Would you have waited a month for a Mythic?"
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by me; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me
+line 65 at my house: ""
+  people: (no blocking)
+  things: loading bar on the side (officer); gold star HELD by me; clock down (me); crown on the side (bro); trophy HELD by me; cake on the side (mom); clipboard on the side (me); star HELD by me

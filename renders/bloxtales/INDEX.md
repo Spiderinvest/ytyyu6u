@@ -1,3 +1,43 @@
+# BloxTales — "Loading… ⏳" (Short 07, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project7/` (earlier Shorts untouched). Real 3D models, engine captions, engine voice and audio mix. Butterbloxe packaging style only. Only Roblox 3D, no 2D cutouts.
+- **Look:** title `Loading… ⏳` (one word + hourglass emoji). Hashtags-only description (`#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second: the nervous narrator in a blue hoodie ("On our sixteenth birthday, everyone turns into their game character. My twin got a Legendary. I got a loading screen."). Cast: the narrator `me` (kid, blue hoodie), his twin `bro` (kid, red hoodie), `mom`, `dad` (flannel dad), the awkward Registry officer `officer` (grey suit, clipboard), the neighbor kid `max`. Places: "my house" (`building:house:living`), "the registry" (`building:town hall:council hall`), "the stage" (`world:plaza`, sunny). Voice `en-US-AnaNeural` speed 1.8 (the engine `voice.mjs make` needs `--speed 1.8`; it does not read `story.voice.speed`). Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (new, plain moral Roblox story from the BloxTales world bible):** on their 16th birthday twins roll their game characters. `bro` rolls a Legendary, turns golden and becomes the town star (stage, autographs, TV, 40 pictures). `me` rolls a loading screen at 1% and stands in the living room loading for weeks (3, 6, 9, 12, 15, 23, 40, 60, 80, 99%). The family keeps loving him ("We will love the teapot."), the Registry officer moves in with a clipboard and his own blanket. At 99% for three days the bar beeps, goes gold and `me` turns into a **Mythic**, the only one in the whole game. One twist: the long load was the rarest roll. 64 spoken lines, 630 words, 158 shots, 6 people, 3 places. A custom 3D prop `custom/loading-bar.js` floats over the narrator and fills to each line's `pct`, turning gold at 100.
+- **No religious word, name, or hint before the last seconds.** No "Bible", no story name, no spoken verse, no gospel speech. Comment question (line 64): "Would you have waited a month for a Mythic?"
+  - **Silent final beat (65, 161.65–166.45 s, 4.80 s):** plain dark slate card, ONE short plain line of small text, no label, no reference, no cross, NO voice reads it: "But those who wait on the Lord shall renew their strength." (No reference on screen, same as Short 06.)
+  - Reveal card: `project7/custom/reveal-card.js` (source copy `source-loading/reveal-card.js`); card beat added by `source-loading/make_card_beat.py` (now part of `source-loading/build_story.py`).
+
+## Files (Short 07)
+
+- `seventh/bloxtales-loading-short.mp4` — final Short: 2160x3840 (4K vertical), 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 79.63 MB, 2:46.46 (166.46 s).
+- `seventh/bloxtales-loading-description.txt` — hashtag-only description.
+- `seventh/preview-*.jpg` — 14 frames from the final MP4 (1.0, 4.5, 20, 30, 60, 80, 100, 120, 135, 140, 150, 157, 162.5, 165.5 s), 540 wide.
+- `source-loading/` — `story.json` (65 beats), `build_story.py`, `make_card_beat.py`, `loading-bar.js`, `reveal-card.js`, `problems.txt`.
+- `project7/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`); `project7/out/video.mp4` is the 540p draft engine render (166.4 s).
+- `seventh/checks.sh`, `seventh/checks-out/checks.log` — checks and their log. `finish_short_4k.sh` — final 4K encode script.
+
+## Checks (final file, Short 07)
+
+- **Size:** 79.63 MB (83,500,290 bytes); video 3815 kb/s, total 4012 kb/s.
+- **Container:** 2:46.46, H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 4985 total, 4985 unique (framemd5); 166 full 30-frame blocks, min 30, max 30; last partial block 5/5. No holds in the engine plan.
+- **Black:** 0 segments.
+- **Freeze (n=0.003 d=0.1):** 51 brief events, all in the story (12.3–45.9 s and a few later); only one lasts 0.15 s or more: 117.27–118.03 s (0.77 s, the officer asleep on the sofa); 0 events in the reveal card (161.65–166.45 s). No scene is held. The final encode has the card brightness breath for t >= 161.65 s and light temporal grain `noise=alls=8:allf=t`.
+- **Audio:** mean -17.7 dB, max -1.4 dB. Engine flicker check: no blinking frames.
+- **Engine notes:** `source-loading/problems.txt` (68 lines) lists READ/CLIP/FRAME notes of the non-strict render (loading bar or clipboard not in picture for a few frames, brief "nobody in this shot" moments at 22.3 and 26.5 s, a few faces out of shot); none stopped the plain non-strict render. Stills-only red debug banners were checked and are NOT in the final video.
+
+## Encode notes (Short 07)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`), about 33 minutes. Final MP4 uses `minterpolate` 15->30 fps, upscales 540x960 to 2160x3840 (lanczos, crf 25, maxrate 4500k, bufsize 9000k, preset veryfast), card brightness breath for t >= 161.65 s, `noise=alls=8:allf=t`, audio `afade=t=out:st=164.05:d=2.4`. The first 4K encode was cut by a runner restart; the second finished (about 12.5 minutes). 4K is an upscale of the 540p draft render, so the 3D picture is soft.
+- Voice: 64 spoken + 1 silent line, 161.7 s voice (233 words a minute), 166.45 s with the card. `node plan-scene.mjs story --force` wrote 65 lines, 158 shots, 6 people, 3 places, no refusals.
+- Stills review fixes before the render: the roll machine prop was removed (it always sat off-camera), the registry moved from `town hall:office` (empty wide shots) to `town hall:council hall`, the house day/night lighting was fixed after the first "night" beat (the golden ending was rendering in the dark), the hook shot was reframed on the narrator's face, and the "officer came to our house" line was reshot as the family reacting (the officer rendered out of frame in the house).
+
+## Not verified (Short 07)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only stills and 14 extracted preview frames of the final MP4 were looked at, so the 15->30 fps interpolation was not checked in motion. The title, description and "not made for kids" are upload settings and were not uploaded or scheduled.
+
+---
+
 # BloxTales — "The Suitcase 🧳" (Butterbloxe-style test Short)
 
 - **Engine:** roblox-shorts v4.2 (`engines/roblox-shorts-v4.2/roblox-shorts/template/`, copied to `renders/bloxtales/project/`). Real 3D models, engine captions, engine voice and audio mix. Nothing borrowed from Butterbloxe; only the packaging style was copied.

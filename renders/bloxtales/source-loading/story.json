@@ -1,0 +1,3701 @@
+{
+  "title": "Loading… ⏳",
+  "format": "vertical",
+  "genre": "comedy",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.7
+  },
+  "seed": 9757,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "make": {
+    "null": [
+      {
+        "shape": "box",
+        "color": "#2b3550",
+        "w": 2.6,
+        "h": 2.4,
+        "d": 1.6,
+        "at": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#1f2740",
+        "w": 0.5,
+        "h": 2.6,
+        "d": 1.7,
+        "at": [
+          -1.4,
+          1.3,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#1f2740",
+        "w": 0.5,
+        "h": 2.6,
+        "d": 1.7,
+        "at": [
+          1.4,
+          1.3,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#141a2b",
+        "w": 2.1,
+        "h": 1.25,
+        "d": 0.12,
+        "at": [
+          0,
+          1.8,
+          0.83
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#3ad1ff",
+        "w": 1.85,
+        "h": 1,
+        "d": 0.1,
+        "at": [
+          0,
+          1.8,
+          0.88
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#444d63",
+        "w": 1.9,
+        "h": 0.36,
+        "d": 0.95,
+        "at": [
+          0,
+          0.56,
+          1
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#ff4b3a",
+        "size": 0.34,
+        "at": [
+          -0.55,
+          0.82,
+          1.05
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#ffd21f",
+        "size": 0.34,
+        "at": [
+          0,
+          0.82,
+          1.05
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#39c6ff",
+        "size": 0.34,
+        "at": [
+          0.55,
+          0.82,
+          1.05
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#ffd21f",
+        "w": 1.9,
+        "h": 0.5,
+        "d": 0.55,
+        "at": [
+          0,
+          2.95,
+          0.25
+        ]
+      },
+      {
+        "shape": "cone",
+        "color": "#ffd21f",
+        "size": 0.5,
+        "at": [
+          -0.6,
+          3.4,
+          0.25
+        ]
+      },
+      {
+        "shape": "cone",
+        "color": "#ffd21f",
+        "size": 0.5,
+        "at": [
+          0,
+          3.5,
+          0.25
+        ]
+      },
+      {
+        "shape": "cone",
+        "color": "#ffd21f",
+        "size": 0.5,
+        "at": [
+          0.6,
+          3.4,
+          0.25
+        ]
+      }
+    ],
+    "clipboard": [
+      {
+        "shape": "box",
+        "color": "#b98a52",
+        "w": 1.1,
+        "h": 1.5,
+        "d": 0.09,
+        "at": [
+          0,
+          0.95,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#f2efe4",
+        "w": 0.95,
+        "h": 1.2,
+        "d": 0.04,
+        "at": [
+          0,
+          0.9,
+          0.07
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#c9ced6",
+        "w": 0.42,
+        "h": 0.16,
+        "d": 0.14,
+        "at": [
+          0,
+          1.72,
+          0.03
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "role": "teen",
+      "why": "the narrator: the twin who rolls a loading screen on his sixteenth birthday and stands in the living room loading for weeks",
+      "personality": "nervous",
+      "look": {
+        "skin": "#f2c9a1",
+        "top": {
+          "kind": "hoodie",
+          "color": "#3f7fd0"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2b3145"
+        },
+        "hair": {
+          "style": "messy",
+          "color": "#3a2a1e"
+        }
+      }
+    },
+    {
+      "name": "bro",
+      "preset": "kid",
+      "role": "teen",
+      "why": "the narrator's twin brother who rolls a Legendary and becomes the town's golden star",
+      "personality": "cheerful",
+      "look": {
+        "skin": "#f2c9a1",
+        "top": {
+          "kind": "hoodie",
+          "color": "#d94a3a"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#31384a"
+        },
+        "hair": {
+          "style": "messy",
+          "color": "#3a2a1e"
+        }
+      }
+    },
+    {
+      "name": "mom",
+      "preset": "mom",
+      "why": "the twins' proud mother who cries at the Legendary and keeps loving her loading son",
+      "personality": "sweet"
+    },
+    {
+      "name": "dad",
+      "preset": "flannel dad",
+      "why": "the twins' calm dad who takes forty pictures and believes in his loading son",
+      "personality": "calm"
+    },
+    {
+      "name": "officer",
+      "preset": "businessman",
+      "role": "boss",
+      "why": "the awkward Registry officer who runs the roll machine and has never seen a loading screen before",
+      "personality": "nervous",
+      "look": {
+        "top": {
+          "kind": "suit",
+          "color": "#5a6478"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#2a2f3c"
+        }
+      }
+    },
+    {
+      "name": "max",
+      "preset": "drip teen",
+      "why": "the neighbor kid who stares at the loading twin, gets cake, and later cheers the golden star",
+      "personality": "sly"
+    }
+  ],
+  "places": [
+    {
+      "name": "my house",
+      "build": "building:house:living",
+      "seed": 4701,
+      "lines": [
+        "1-3",
+        "19-20",
+        "23-38",
+        "40-65"
+      ]
+    },
+    {
+      "name": "the registry",
+      "build": "building:town hall:council hall",
+      "seed": 4702,
+      "lines": [
+        "4-18"
+      ]
+    },
+    {
+      "name": "the stage",
+      "build": "world:plaza",
+      "theme": "sunny",
+      "seed": 4703,
+      "lines": [
+        "21-22",
+        "39"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "On our sixteenth birthday, everyone turns into their game character. My twin got a Legendary. I got a loading screen.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the nervous twin in the blue hoodie looks at the camera on the morning of his sixteenth birthday"
+        },
+        {
+          "on": "birthday",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "into",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "got",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "grin",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the whole family cheers for the grinning twin in red while the twin in blue stares at a floating loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 1,
+              "hold": "lift",
+              "size": 2.4
+            },
+            {
+              "thing": "gold star",
+              "owner": "bro"
+            }
+          ]
+        },
+        {
+          "on": "loading",
+          "frame": "low",
+          "who": [
+            "bro"
+          ],
+          "does": "Bro recoils, shocked"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "We are twins. Same face, same birthday, same everything.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "face": {
+            "me": "neutral",
+            "bro": "happy"
+          },
+          "does": "the twins stand side by side in the living room, identical except for their hoodies",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 1,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "face",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "everything",
+          "frame": "medium",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "grin"
+          },
+          "does": "the twins face the camera together, one winking and one not moving"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "At least that is what I thought until nine in the morning.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "worried",
+            "mom": "happy"
+          },
+          "does": "the twin in the blue hoodie looks at the wall clock while his mother pulls on her coat"
+        },
+        {
+          "on": "morning",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "nervous",
+            "bro": "happy",
+            "mom": "happy",
+            "dad": "smile"
+          },
+          "does": "the whole family heads to the front door together on the birthday morning"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "The rules are simple. On your sixteenth birthday, you roll your character.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "nervous",
+            "bro": "happy",
+            "mom": "happy",
+            "dad": "smile",
+            "officer": "neutral"
+          },
+          "does": "the family walks into the registry hall where the officer waits beside a big glowing roll machine"
+        },
+        {
+          "on": "your",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "roll",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "neutral"
+          },
+          "does": "the Registry officer in a grey suit taps the roll machine with his clipboard",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "One roll. One character. You keep it for life.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "neutral",
+            "me": "nervous"
+          },
+          "does": "the officer holds up one finger and then points at the roll machine while the kid watches"
+        },
+        {
+          "on": "character",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "life",
+          "frame": "wide",
+          "who": [
+            "officer",
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "officer": "smile",
+            "me": "nervous",
+            "bro": "happy",
+            "mom": "happy",
+            "dad": "smile"
+          },
+          "does": "the whole family stands in line in front of the glowing roll machine"
+        }
+      ]
+    },
+    {
+      "line": "The line was long. Every kid in town had a birthday today.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max",
+            "officer"
+          ],
+          "face": {
+            "me": "bored",
+            "max": "neutral",
+            "officer": "neutral"
+          },
+          "does": "the kid in blue waits in line with Max from next door while the officer works the roll machine"
+        },
+        {
+          "on": "every",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "does": "Max recoils, shocked"
+        },
+        {
+          "on": "today",
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "bored",
+            "max": "neutral"
+          },
+          "does": "the kid in blue sighs in line next to Max from next door"
+        }
+      ]
+    },
+    {
+      "line": "My brother went first. He always goes first.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "face": {
+            "bro": "happy",
+            "officer": "neutral"
+          },
+          "does": "the twin in the red hoodie steps up to the roll machine and puts his hand on it"
+        },
+        {
+          "on": "always",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "bro"
+          ],
+          "does": "Officer recoils, shocked"
+        }
+      ]
+    },
+    {
+      "line": "He put his hand on the machine and the whole room shook.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "face": {
+            "bro": "happy",
+            "officer": "shock"
+          },
+          "does": "the red hoodie twin presses his hand on the roll machine and it lights up"
+        },
+        {
+          "on": "shook",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "shock",
+            "bro": "happy",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "the whole family wobbles on their feet as the roll machine flashes bright gold"
+        }
+      ]
+    },
+    {
+      "line": "The screen turned gold and the officer dropped his clipboard.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "bro"
+          ],
+          "face": {
+            "officer": "shock",
+            "bro": "happy"
+          },
+          "does": "the officer stares at the golden roll screen with his mouth open"
+        },
+        {
+          "on": "officer",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "does": "Bro recoils, shocked"
+        }
+      ]
+    },
+    {
+      "line": "My brother rolled a Legendary.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "face": {
+            "bro": "grin",
+            "officer": "shock"
+          },
+          "does": "the red hoodie twin glows gold from head to toe beside the roll machine",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "Legendary",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "shock",
+            "bro": "grin",
+            "mom": "happy",
+            "dad": "happy",
+            "officer": "shock"
+          },
+          "does": "the twin shines gold with a big star spinning over his head while the whole family stares"
+        }
+      ]
+    },
+    {
+      "line": "He turned into the Star. Golden hair, golden boots, a golden star over his head.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "mom"
+          ],
+          "face": {
+            "bro": "cool",
+            "mom": "happy"
+          },
+          "does": "the twin poses like a pop star with a gold star over his head while his mother claps",
+          "has": [
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "star",
+          "frame": "low",
+          "who": [
+            "bro"
+          ],
+          "does": "Bro points, sure of it"
+        },
+        {
+          "on": "hair",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "bro"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "head",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "cool",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the golden twin stands in the middle of the registry hall with his family around him",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "Mom cried. Dad took forty pictures.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "tear"
+          },
+          "does": "the mother wipes a happy tear and hugs the golden twin"
+        },
+        {
+          "on": "pictures",
+          "frame": "medium",
+          "who": [
+            "dad",
+            "bro"
+          ],
+          "face": {
+            "dad": "happy",
+            "bro": "grin"
+          },
+          "does": "the father holds up his phone and takes photo after photo of the golden twin",
+          "has": [
+            {
+              "thing": "phone"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "My brother stood there shining. He winked at the whole line.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "max",
+            "officer"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "wink",
+            "max": "shock",
+            "officer": "neutral"
+          },
+          "does": "the golden twin winks at the line of kids and they all stare at him",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "line",
+          "frame": "medium",
+          "who": [
+            "max",
+            "bro"
+          ],
+          "face": {
+            "max": "happy",
+            "bro": "cool"
+          },
+          "does": "Max claps for the golden twin while the twin shines"
+        }
+      ]
+    },
+    {
+      "line": "Then the officer looked at me. You are up, kid.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "neutral",
+            "me": "nervous"
+          },
+          "does": "the officer points at the kid in blue and calls him forward"
+        },
+        {
+          "on": "kid",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "the kid in blue swallows hard and steps toward the roll machine"
+        }
+      ]
+    },
+    {
+      "line": "I put my hand on the machine. It made a sound like an old computer.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "nervous",
+            "officer": "neutral"
+          },
+          "does": "the kid in blue lays his hand on the roll machine and it flickers"
+        },
+        {
+          "on": "made",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "does": "Officer recoils, shocked"
+        },
+        {
+          "on": "computer",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "worried",
+            "bro": "confused",
+            "mom": "confused",
+            "dad": "confused",
+            "officer": "confused"
+          },
+          "does": "the roll machine rattles and squeaks while the whole family watches"
+        }
+      ]
+    },
+    {
+      "line": "Then the screen went dark. Then it showed one word. Loading.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "confused",
+            "officer": "confused"
+          },
+          "does": "the kid in blue looks at the dark roll screen and a loading bar appears in the air beside him",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 3,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "showed",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "does": "Officer recoils, shocked"
+        },
+        {
+          "on": "Loading",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "confused",
+            "mom": "confused",
+            "dad": "confused",
+            "officer": "sweat"
+          },
+          "does": "the whole family stares at the tiny loading bar floating by the kid in blue",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 3,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "The officer looked at the screen. Then he looked at my mom.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "sweat"
+          },
+          "does": "the officer leans in and squints at the roll screen"
+        },
+        {
+          "on": "mom",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "mom"
+          ],
+          "face": {
+            "officer": "nervous",
+            "mom": "confused"
+          },
+          "does": "the officer turns to the mother with a nervous face"
+        }
+      ]
+    },
+    {
+      "line": "That is not a character, he said. That is a loading screen.",
+      "place": "the registry",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "sweat",
+            "me": "sad"
+          },
+          "does": "the officer scratches his head with the clipboard while the kid in blue stands still",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "loading bar",
+              "pct": 5,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "said",
+          "frame": "low",
+          "who": [
+            "officer"
+          ],
+          "does": "Officer argues, arms waving"
+        },
+        {
+          "on": "screen",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "sad",
+            "bro": "confused",
+            "mom": "worried",
+            "dad": "worried",
+            "officer": "nervous"
+          },
+          "does": "everyone stares at the small loading bar floating next to the kid",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 5,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "So I went home. On the bus. Still loading.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "mom": "worried",
+            "dad": "smile"
+          },
+          "does": "the kid in blue walks into the living room and stands in the middle of it, a loading bar floating over his head",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 6,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "the",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "loading",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "the kid in blue stands completely still in the living room while the little ring spins",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 6,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "One percent. The bar moved one percent on the bus.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "blank",
+            "mom": "worried"
+          },
+          "does": "the mother leans in and squints at the loading bar over her still son",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 6,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "bus",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "the kid in blue blinks slowly with a bored face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 6,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "My brother went on stage that same night. The whole town chanted his name.",
+      "place": "the stage",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bro",
+            "max",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "bro": "cool",
+            "max": "happy",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the golden twin stands on a stage in the plaza while a crowd cheers and waves",
+          "has": [
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "night",
+          "frame": "medium",
+          "who": [
+            "max",
+            "bro"
+          ],
+          "does": "Max recoils, shocked"
+        },
+        {
+          "on": "name",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "max"
+          ],
+          "face": {
+            "bro": "grin",
+            "max": "laugh"
+          },
+          "does": "the golden twin waves to the cheering crowd with a big star over his head",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He signed his first autograph before dinner.",
+      "place": "the stage",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "max"
+          ],
+          "face": {
+            "bro": "cool",
+            "max": "happy"
+          },
+          "does": "the golden twin signs Max's shirt with a flourish",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "dinner",
+          "frame": "wide",
+          "who": [
+            "bro",
+            "max",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "bro": "smile",
+            "max": "happy",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the crowd lifts their hands while the golden twin bows on stage",
+          "has": [
+            {
+              "thing": "trophy"
+            }
+          ]
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Back home, I stood in the living room. Still loading.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "mom": "worried",
+            "dad": "smile"
+          },
+          "does": "the kid in blue stands in the middle of the living room again with his loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "loading",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "the kid in blue stares straight ahead with a blank face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Mom said, It is just nerves. A big character takes time.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "face": {
+            "mom": "happy",
+            "me": "neutral"
+          },
+          "does": "the mother pats her still son on the shoulder and smiles",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "nerves",
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "time",
+          "frame": "face",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "happy"
+          },
+          "does": "the mother nods at the loading bar with a hopeful smile",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Dad said, Maybe he is loading a giant robot.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "neutral",
+            "dad": "happy"
+          },
+          "does": "the father in the flannel shirt gives a thumbs up beside his still son",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "robot",
+          "frame": "face",
+          "who": [
+            "dad"
+          ],
+          "face": {
+            "dad": "grin"
+          },
+          "does": "the father grins and flexes one arm",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "My brother came home at midnight with a crown and a contract.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "cool",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the golden twin walks in the front door wearing a crown and holding a trophy while the family claps",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "contract",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "grin",
+            "me": "blank"
+          },
+          "does": "the golden twin shows off his crown next to his still brother",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "loading bar",
+              "pct": 9,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Day three. Twelve percent.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "the kid in blue stands in the living room while the loading bar has crept forward",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 12,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "percent",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "the kid in blue looks up at his loading bar with a bored face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 12,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Day seven. Fifteen percent. I named the spinning circle Dave.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the kid in blue points up at the spinning ring on his loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 15,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "percent",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "Dave",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the kid in blue gives a little smile and waves at the spinning ring",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 15,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Dave and I watched a lot of TV.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "the kid in blue stands in the living room facing the camera with his loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 16,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "TV",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "blank"
+          },
+          "does": "the kid in blue stares with heavy bored eyes",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 16,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The neighbors came to look at me. Like a statue. With a bar.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "max"
+          ],
+          "face": {
+            "me": "blank",
+            "max": "confused"
+          },
+          "does": "Max from next door walks up to the still kid in blue and looks him up and down",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 18,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "like",
+          "frame": "medium",
+          "who": [
+            "max",
+            "me"
+          ],
+          "does": "Max recoils, shocked"
+        },
+        {
+          "on": "bar",
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "mom"
+          ],
+          "face": {
+            "me": "blank",
+            "max": "confused",
+            "mom": "sweat"
+          },
+          "does": "Max walks a full circle around the frozen kid while the mother watches",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 18,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Max asked, Is he okay?",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "max",
+            "mom"
+          ],
+          "face": {
+            "max": "confused",
+            "mom": "worried"
+          },
+          "does": "Max points at the still kid and asks the mother"
+        },
+        {
+          "on": "okay",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "confused"
+          },
+          "does": "Max leans toward the still kid with a confused face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 18,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Mom said, He is loading. Then she gave Max cake.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom",
+            "max"
+          ],
+          "face": {
+            "mom": "happy",
+            "max": "neutral"
+          },
+          "does": "the mother holds out a plate with cake to Max while the still kid stands beside them",
+          "has": [
+            {
+              "thing": "cake"
+            },
+            {
+              "thing": "loading bar",
+              "pct": 18,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "loading",
+          "frame": "low",
+          "who": [
+            "mom"
+          ],
+          "does": "Mom holds it up high"
+        },
+        {
+          "on": "cake",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "happy"
+          },
+          "does": "Max takes a big bite of cake and smiles",
+          "has": [
+            {
+              "thing": "cake"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The Registry officer came to our house. He brought a clipboard and bad news.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "blank",
+            "mom": "worried"
+          },
+          "does": "the kid in blue sits still on the sofa while his mother turns toward the front door with a worried face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 23,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "house",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "news",
+          "frame": "medium",
+          "who": [
+            "me",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "dad": "worried"
+          },
+          "does": "the twins' father stands beside the still kid and listens with a worried face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 23,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The system has never seen this, he said. It says you are loading everything.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "nervous",
+            "me": "blank"
+          },
+          "does": "the officer reads from his clipboard and points at the loading bar",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "loading bar",
+              "pct": 27,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "said",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "everything",
+          "frame": "wide",
+          "who": [
+            "officer",
+            "me",
+            "mom",
+            "dad",
+            "bro"
+          ],
+          "face": {
+            "officer": "sweat",
+            "me": "blank",
+            "mom": "shock",
+            "dad": "shock",
+            "bro": "confused"
+          },
+          "does": "the whole family stares at the officer while the loading bar spins",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 27,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Your brother got one star. You are downloading the whole sky.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "bro"
+          ],
+          "face": {
+            "officer": "nervous",
+            "bro": "neutral"
+          },
+          "does": "the officer points at the golden twin with his clipboard and then up at the loading bar",
+          "has": [
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "loading bar",
+              "pct": 29,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "you",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "sky",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "worried",
+            "mom": "worried",
+            "dad": "worried",
+            "officer": "nervous"
+          },
+          "does": "everyone looks up at the loading bar over the still kid",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 29,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "I asked how long. He looked at his clipboard for a long time.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "worried",
+            "officer": "nervous"
+          },
+          "does": "the kid in blue turns his eyes to the officer while his body stays frozen",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 31,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "looked",
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "does": "Officer recoils, shocked"
+        },
+        {
+          "on": "for",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me argues, arms waving"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "He said, It is at forty percent. You started at one.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "nervous",
+            "me": "neutral"
+          },
+          "does": "the officer taps the clipboard and points up at the loading bar",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "loading bar",
+              "pct": 40,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "percent",
+          "frame": "low",
+          "who": [
+            "officer"
+          ],
+          "does": "Officer argues, arms waving"
+        },
+        {
+          "on": "one",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "smile",
+            "mom": "happy",
+            "dad": "happy",
+            "officer": "smile"
+          },
+          "does": "the family looks up at the loading bar, now almost half full",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 40,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Everyone stopped laughing after that.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "max",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "blank",
+            "max": "neutral",
+            "mom": "worried",
+            "dad": "smile"
+          },
+          "does": "Max stands quietly beside the still kid with his arms at his sides",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 42,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "laughing",
+          "frame": "face",
+          "who": [
+            "max"
+          ],
+          "face": {
+            "max": "sad"
+          },
+          "does": "Max looks at the still kid with a sorry face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 42,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "My brother was on TV three times that week.",
+      "place": "the stage",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bro",
+            "max",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "bro": "cool",
+            "max": "happy",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the golden twin poses on the stage in the plaza while a crowd cheers and takes pictures",
+          "has": [
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "week",
+          "frame": "medium",
+          "who": [
+            "bro"
+          ],
+          "face": {
+            "bro": "grin"
+          },
+          "does": "the golden twin winks and holds up his trophy",
+          "has": [
+            {
+              "thing": "trophy"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "He came home every night and stood next to me.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "face": {
+            "me": "blank",
+            "bro": "smile"
+          },
+          "does": "the golden twin walks in and stands right beside his still brother in the living room",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 55,
+              "hold": "lift",
+              "size": 2.4
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "me",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "smile",
+            "me": "neutral"
+          },
+          "does": "the golden twin puts an arm around the frozen kid's shoulders",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 55,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "The bar climbed. Sixty. Seventy. Eighty.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "neutral",
+            "mom": "happy"
+          },
+          "does": "the mother watches the loading bar fill up past halfway",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 60,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "sixty",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "Eighty",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "neutral",
+            "bro": "happy",
+            "mom": "shock",
+            "dad": "shock"
+          },
+          "does": "the whole family watches the loading bar fill toward eighty",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 80,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "By week three, I was at ninety-nine percent.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "neutral",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "the family and the officer all lean in around the still kid",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "percent",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid in blue has one drop of sweat while the loading bar sits almost full",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "It stayed there for three whole days.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "sweat",
+            "mom": "worried",
+            "dad": "worried"
+          },
+          "does": "the mother and father sit near the still kid and watch the full loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "days",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "bored"
+          },
+          "does": "the kid in blue blinks slowly under the nearly full loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "The officer slept on our sofa. He brought his own blanket.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "bored",
+            "me": "blank"
+          },
+          "does": "the officer slumps on the sofa beside the still kid with his clipboard on his chest",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "sofa",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "blanket",
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "sad"
+          },
+          "does": "the officer pulls a blanket up to his chin and yawns"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "My brother started getting nervous too.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "worried",
+            "me": "blank"
+          },
+          "does": "the golden twin looks at the ninety-nine percent bar with a worried face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "nervous",
+          "frame": "face",
+          "who": [
+            "bro"
+          ],
+          "face": {
+            "bro": "nervous"
+          },
+          "does": "the golden twin bites his lip and stares at the bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "He said, What if you turn into a teapot?",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "worried",
+            "me": "neutral"
+          },
+          "does": "the golden twin holds his hands up like a teapot next to his still brother",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "teapot",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "confused"
+          },
+          "does": "the kid in blue raises one eyebrow at his brother",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Mom said, We will love the teapot.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "face": {
+            "mom": "love",
+            "me": "neutral"
+          },
+          "does": "the mother puts a hand on her still son's shoulder and smiles warmly",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "teapot",
+          "frame": "face",
+          "who": [
+            "mom"
+          ],
+          "face": {
+            "mom": "happy"
+          },
+          "does": "the mother nods with a loving face",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Dad said, A teapot would be useful.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "grin",
+            "me": "neutral"
+          },
+          "does": "the father gives a big thumbs up beside his still son",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "useful",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sideeye"
+          },
+          "does": "the kid in blue gives his dad a side eye",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The whole family sat around me on the last morning.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "sweat",
+            "bro": "worried",
+            "mom": "worried",
+            "dad": "smile",
+            "officer": "nervous"
+          },
+          "does": "the whole family and the officer sit around the still kid in a circle on the floor",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            },
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "morning",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sweat"
+          },
+          "does": "the kid in blue looks straight ahead with a drop of sweat",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The officer held my hand. He was shaking more than I was.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer",
+            "me"
+          ],
+          "face": {
+            "officer": "nervous",
+            "me": "neutral"
+          },
+          "does": "the officer kneels beside the still kid and holds his hand",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "hand",
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "was",
+          "frame": "face",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "sweat"
+          },
+          "does": "the officer wipes sweat from his forehead with his free hand",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Then the bar made a little beep.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "shock",
+            "bro": "shock",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "everyone in the living room freezes and looks up at the loading bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "beep",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "the kid in blue widens his eyes at the bar",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 99,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "One hundred percent. Loading complete.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "officer"
+          ],
+          "face": {
+            "me": "shock",
+            "officer": "shock"
+          },
+          "does": "the loading bar turns bright gold over the kid's head",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "complete",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "shock",
+            "bro": "shock",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "a golden light starts to glow all around the kid in blue",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "And then the room went gold.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "shine",
+            "bro": "shock",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "the kid in blue shines bright gold in the middle of the living room while everyone shields their eyes",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "gold",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the kid in blue grins as golden light wraps around him",
+          "has": [
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "I turned into a Mythic. The only one in the whole game.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cool"
+          },
+          "does": "the kid in blue stands tall in golden armor with a crown and a big star over his head",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        },
+        {
+          "on": "game",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "cool",
+            "bro": "shock",
+            "mom": "shock",
+            "dad": "shock",
+            "officer": "shock"
+          },
+          "does": "everyone stares at the golden Mythic kid standing in the living room",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "loading bar",
+              "pct": 100,
+              "hold": "lift",
+              "size": 2.4
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "The officer dropped his clipboard again.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "officer"
+          ],
+          "face": {
+            "officer": "shock"
+          },
+          "does": "the officer's jaw drops and his clipboard falls out of his hands",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "again",
+          "frame": "wide",
+          "who": [
+            "officer",
+            "me",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "officer": "shock",
+            "me": "cool",
+            "mom": "shock",
+            "dad": "shock"
+          },
+          "does": "the officer stumbles backward with his hands on his head",
+          "has": [
+            {
+              "thing": "clipboard",
+              "hold": true
+            },
+            {
+              "thing": "crown"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "My brother dropped his trophy.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "officer"
+          ],
+          "face": {
+            "bro": "shock"
+          },
+          "does": "the golden twin stares with his mouth wide open"
+        },
+        {
+          "on": "trophy",
+          "frame": "wide",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "shock",
+            "me": "smirk"
+          },
+          "does": "the golden twin drops his trophy on the floor next to his glowing brother",
+          "has": [
+            {
+              "thing": "trophy"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Mom said, We love you, giant golden son.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "face": {
+            "mom": "happy",
+            "me": "smile"
+          },
+          "does": "the mother hugs the golden Mythic kid tightly",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "son",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "face": {
+            "mom": "happy",
+            "me": "smile"
+          },
+          "does": "the mother hugs the golden kid while the family gathers around them",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Dad said, I always believed in the teapot.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "me"
+          ],
+          "face": {
+            "dad": "grin",
+            "me": "smile"
+          },
+          "does": "the father pats the golden kid on the shoulder with a big grin"
+        },
+        {
+          "on": "teapot",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sideeye"
+          },
+          "does": "the golden kid rolls his eyes with a smile",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "My brother asked, Do you have a spare Legendary?",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "face": {
+            "bro": "nervous",
+            "me": "smirk"
+          },
+          "does": "the golden twin smiles nervously at his Mythic brother",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "Legendary",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "smirk",
+            "bro": "nervous",
+            "mom": "happy",
+            "dad": "happy",
+            "officer": "happy"
+          },
+          "does": "the Mythic kid stands in the middle of the living room with his shy twin beside him",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            },
+            {
+              "thing": "trophy"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "He waited one second for his. I waited a month for mine.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "face": {
+            "me": "neutral",
+            "bro": "sad"
+          },
+          "does": "the two twins stand side by side, one golden Mythic and one small Legendary",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "his",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "mine",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the Mythic kid nods at his brother with a warm smile",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "And the long load was the rarest roll in the game.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad",
+            "officer"
+          ],
+          "face": {
+            "me": "cool",
+            "bro": "happy",
+            "mom": "happy",
+            "dad": "happy",
+            "officer": "happy"
+          },
+          "does": "the whole family cheers around the golden Mythic kid in the living room",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        },
+        {
+          "on": "roll",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "grin"
+          },
+          "does": "the Mythic kid grins and holds up his gold star",
+          "has": [
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Every character in the game is strong. Mine just took longer to arrive.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "the Mythic kid stands proud in his crown and speaks to the camera",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "strong",
+          "frame": "medium",
+          "who": [
+            "bro",
+            "me"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "arrive",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "cool",
+            "bro": "smile",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the family stands around the Mythic kid and claps",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "So if your screen is stuck loading, hang on. You might be downloading something huge.",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "the Mythic kid points at the camera with a sure face",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "hang",
+          "frame": "two",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "does": "Bro recoils, shocked"
+        },
+        {
+          "on": "huge",
+          "frame": "wide",
+          "who": [
+            "me",
+            "bro",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "smile",
+            "bro": "happy",
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "does": "the family hugs the Mythic kid and his twin brother together",
+          "has": [
+            {
+              "thing": "crown"
+            },
+            {
+              "thing": "gold star"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "Would you have waited a month for a Mythic?",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "bro"
+          ],
+          "face": {
+            "me": "smirk",
+            "bro": "happy"
+          },
+          "does": "the Mythic kid leans toward the camera with a smirk while his twin laughs beside him",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        },
+        {
+          "on": "Mythic",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "wink"
+          },
+          "does": "the Mythic kid winks at the camera",
+          "has": [
+            {
+              "thing": "crown"
+            }
+          ]
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "line": "",
+      "place": "my house",
+      "scene": "story",
+      "style": "town",
+      "time": "morning",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the kid stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+starting the drawing browser (graphics card: gl-egl)...
+starting the drawing browser (graphics card: vulkan)...
+starting the drawing browser (software)...
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+PLAN: five "medium" shots in a row around line 7: vary the framing (a wide when we arrive somewhere, a close-up on the shock, an insert of the thing)
+PLAN: 47 of 65 lines happen in "my house": move more of the story to the other place(s)
+stills/t001.00.jpg
+ISSUE at t004.50.jpg: READ: the thing this line is about is not in the picture
+stills/t004.50.jpg
+ISSUE at t070.00.jpg: FRAME: dad is talking but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+ISSUE at t070.00.jpg: READ: the thing this line is about is not in the picture
+stills/t070.00.jpg
+ISSUE at t089.50.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+stills/t089.50.jpg
+ISSUE at t090.50.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+stills/t090.50.jpg
+ISSUE at t096.00.jpg: READ: the clipboard this line is about is not in the picture
+stills/t096.00.jpg
+ISSUE at t137.00.jpg: READ: the thing this line is about is not in the picture
+stills/t137.00.jpg
+stills/t142.50.jpg
+stills/t144.00.jpg
+stills/t165.00.jpg
+stills/sheet.jpg  (all stills on one picture)
