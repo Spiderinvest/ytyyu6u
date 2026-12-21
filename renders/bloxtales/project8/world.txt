@@ -1,0 +1,158 @@
+== our living room  (room: living, 37 x 47 studs)
+back wall (z -23.5)
+.....LLP.BBBBBBAAAAAA.JJ.
+.....LL..BBBBBBAAAAAA.JO.
+...............AAAAAA..D.
+.......................D.
+CC....................NN.
+CC....................NN.
+CC.......................
+.......................I.
+.......................I.
+KK.......................
+KK.......................
+......................EE.
+H.....................EE.
+......................EE.
+.........................
+............+............
+G........................
+MM.......................
+MM.......................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+camera side (z 23.5)   x -18.5 .. 18.5   + = [0, 0]
+A sofa
+B tv
+C cabinet
+D lamp
+E armchair
+F bookshelf
+G trash
+H trash#2
+I plant
+J plant#2
+K plant#3
+L plant#4
+M plant#5
+N plant#6
+O lamp#2
+P trash#3
+  sofa at [8.4,-20.6] 8.6x4.6, faces camera, sit on it: sofa:1 [6.1,-20.6], sofa:2 [8.4,-20.6], sofa:3 [10.7,-20.6]
+  tv at [-0.8,-21.8] 8.4x2.1, faces camera: tv:front [-0.8,-19], tv:back [-0.8,-19]
+  cabinet at [-17.1,-15.2] 1.7x5, faces right: cabinet:front [-14.4,-15.2], cabinet:left [-17.1,-10.9], cabinet:right [-17.1,-19.5], cabinet:back [-14.4,-15.2]
+  lamp at [16.9,-18.9] 2x2, faces left: lamp:front [14.1,-18.9], lamp:back [14.1,-18.9]
+  armchair at [16,-4.7] 3.7x4.2, faces left, sit on it: armchair:1 [16,-4.7]
+  bookshelf at [17.4,0.2] 1.1x4.2, faces left: bookshelf:front [15,0.2], bookshelf:left [15,0.2], bookshelf:right [15,0.2], bookshelf:back [15,0.2]
+  trash at [-17.2,0.9] 1.5x1.7, faces right: trash:front [-14.6,0.9], trash:right [-17.2,-1.8], trash:back [-14.6,0.9]
+  trash#2 at [-17.3,-5.2] 1.2x1.2, faces right: trash#2:front [-14.9,-5.2], trash#2:left [-14.9,-5.2], trash#2:right [-14.9,-5.2], trash#2:back [-14.9,-5.2]
+  plant at [16.6,-12.2] 2.6x3, faces left: plant:front [13.5,-12.2], plant:right [16.6,-8.9], plant:back [13.5,-12.2]
+  plant#2 at [15.4,-21.5] 3x2.9, faces camera: 
+  plant#3 at [-16.5,-8.8] 2.9x3, faces right: plant#3:front [-13.2,-8.8], plant#3:right [-16.5,-12.1], plant#3:back [-13.2,-8.8]
+  plant#4 at [-10,-21.5] 3x2.9, faces camera: plant#4:front [-10,-18.2], plant#4:left [-13.3,-21.5], plant#4:back [-10,-18.2]
+  plant#5 at [-16.6,3.8] 2.6x3, faces right: plant#5:front [-13.5,3.8], plant#5:left [-16.6,7.1], plant#5:back [-13.5,3.8]
+  plant#6 at [16.5,-16] 2.9x3, faces left: plant#6:front [13.2,-16], plant#6:back [13.2,-16]
+  lamp#2 at [16.7,-21.5] 2.4x2.4, faces left: 
+  trash#3 at [-7.2,-22.2] 1.7x1.5, faces camera: trash#3:front [-7.2,-19.6], trash#3:back [-7.2,-19.6]
+
+== our kitchen  (room: kitchen, 32 x 26 studs)
+back wall (z -9.1)
+.BB.CC...AAA.KKKEEE...
+.BB.CC...AAA.KKKEEE...
+FF..CC...AAA.KKKEEE...
+FF....................
+....................I.
+DD....................
+DD........+.........G.
+DD.......MM...........
+.........MM........HH.
+LL.......MM........HH.
+LL.......MM...........
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+camera side (z 16.9)   x -15 .. 17   + = [0, 0]
+A stove
+B sink
+C counter
+D fridge
+E counter#2
+F cabinet
+G trash
+H cabinet#2
+I trash#2
+J trash#3
+K counter#3
+L cabinet#3
+M dining
+  stove at [1.1,-6.8] 3.8x3.4, faces camera: stove:front [1.1,-3.3], stove:left [-2.6,-6.8], stove:back [1.1,-3.3]
+  sink at [-11.5,-7.7] 3.5x1.7, faces camera: 
+  counter at [-7.2,-6.9] 3.6x3.2, faces camera: counter:front [-7.2,-3.5], counter:right [-3.6,-6.9], counter:back [-7.2,-3.5]
+  fridge at [-12.9,0.5] 2.9x3.7, faces right: fridge:front [-9.7,0.5], fridge:back [-9.7,0.5]
+  counter#2 at [11.1,-6.9] 3.7x3.2, faces camera: counter#2:front [11.1,-3.5], counter#2:back [11.1,-3.5]
+  cabinet at [-13.1,-4.5] 2.6x4.2, faces right: cabinet:front [-10,-4.5], cabinet:right [-10,-4.5], cabinet:back [-10,-4.5]
+  trash at [15.7,0.7] 1.4x1.7, faces left: trash:front [13.2,0.7], trash:back [13.2,0.7]
+  cabinet#2 at [15.1,4.7] 2.6x2.7, faces left: cabinet#2:front [12,4.7], cabinet#2:right [15.1,7.9], cabinet#2:back [12,4.7]
+  trash#2 at [15.7,-2.7] 1.4x1.6, faces left: trash#2:front [13.2,-2.7], trash#2:back [13.2,-2.7]
+  trash#3 at [15.8,-6.2] 1.1x1.2, faces left: 
+  counter#3 at [6.9,-6.8] 3.5x3.4, faces camera: counter#3:front [6.9,-3.3], counter#3:back [6.9,-3.3]
+  cabinet#3 at [-13.4,5.8] 1.9x2.1, faces right: cabinet#3:front [-10.7,5.8], cabinet#3:left [-13.4,8.6], cabinet#3:back [-10.7,5.8]
+  dining at [-0.4,4.5] 3.5x5.3, faces camera, sit at its sides (a chair is brought): dining:a [-0.4,8.8], dining:b [-0.4,0.1], dining:c [3.1,4.5], dining:d [-3.8,4.5]
+
+== our bedroom  (room: bedroom, 37 x 28 studs)
+back wall (z -14)
+GGIIIHH...JJ.CCCCF..AAA..
+GGIIIHH...JJ.CCCCF..AAA..
+GG..................AAAD.
+GG..................AAAD.
+....................AAA..
+.........................
+EE.......................
+EE.....................B.
+EE.....................B.
+EE..........+..........B.
+.......................B.
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+camera side (z 14)   x -18.5 .. 18.5   + = [0, 0]
+A bed
+B cabinet
+C desk
+D lamp
+E desk#2
+F cabinet#2
+G cabinet#3
+H lamp#2
+I cabinet#4
+J plant
+  bed at [13.4,-9.6] 4x7.5, faces camera, sit on it: bed:1 [12.3,-9.6], bed:2 [13.4,-9.6], bed:3 [14.5,-9.6]
+  cabinet at [16.7,-0.4] 2.5x5, faces left: cabinet:front [13.6,-0.4], cabinet:left [16.7,-4.7], cabinet:right [16.7,3.9], cabinet:back [13.6,-0.4]
+  desk at [3.4,-11.9] 5.9x2.9, faces camera, sit at its sides (a chair is brought): desk:a [3.4,-8.8], desk:b [3.4,-15.1], desk:c [8,-11.9], desk:d [-1.3,-11.9]
+  lamp at [16.7,-9.4] 2.4x2.4, faces left: lamp:left [16.7,-12.4], lamp:right [16.7,-6.4]
+  desk#2 at [-16.4,-1.7] 2.9x5.8, faces right, sit at its sides (a chair is brought): desk#2:a [-16.4,2.9], desk#2:b [-16.4,-6.3], desk#2:c [-13.3,-1.7], desk#2:d [-19.6,-1.7]
+  cabinet#2 at [8.1,-12.5] 2.1x1.9, faces camera: cabinet#2:front [8.1,-9.7], cabinet#2:back [8.1,-9.7]
+  cabinet#3 at [-16.7,-10.9] 2.5x5, faces right: cabinet#3:left [-16.7,-6.6]
+  lamp#2 at [-9.4,-12.2] 2.4x2.4, faces camera: lamp#2:front [-9.4,-9.2], lamp#2:right [-6.4,-12.2], lamp#2:back [-9.4,-9.2]
+  cabinet#4 at [-13.5,-12.1] 4.2x2.5, faces camera: cabinet#4:front [-13.5,-9.1], cabinet#4:left [-13.5,-9.1], cabinet#4:back [-13.5,-9.1]
+  plant at [-2.4,-12] 3x2.9, faces camera: plant:front [-2.4,-8.7], plant:left [-5.7,-12], plant:back [-2.4,-8.7]

@@ -1,0 +1,17 @@
+places: allowed (repeat: same BloxTales house recipe as the previous Short; the brief asks for the front-door suitcase hook at night): opens in the same place as "Loading… ⏳" (building:house:living): open somewhere else, or in another theme
+soundtrack: own music, none bed, -15.0 LUFS -> out/mix.wav
+pace allowed (story.pace: quick plain story beats; the last shot is a quiet plain-text card):
+PLAN: line 22 shot 1 plans "leo" in the picture ("I make breakfast for our two kids in the kitchen while my hu"), but leo is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 34 shot 1 plans "ella" in the picture ("my husband packs lunch boxes at the kitchen counter in the m"), but ella is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 34 shot 1 plans "leo" in the picture ("my husband packs lunch boxes at the kitchen counter in the m"), but leo is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 35 shot 1 plans "leo" in the picture ("my husband leans down and kisses our daughter and son goodby"), but leo is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 40 shot 1 plans "me" in the picture ("the clock on the living room wall reads eleven fifty at nigh"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 40 shot 2 plans "me" in the picture ("the clock on the living room wall at night"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 52 shot 3 plans "me" in the picture ("my husband looks down at the packed suitcase by the door whi"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 53 shot 1 plans "husband" in the picture ("the clock on the living room wall at night"), but husband is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+brightness: 85 of 255 (the playbook's daylight is about 110+)
+flicker check: no blinking frames
+still beat13-1.jpg: FRAME: me is talking but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+still beat31-1.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+still beat60-2.jpg: READ: the thing this line is about is not in the picture
+still beat61-2.jpg: READ: the thing this line is about is not in the picture

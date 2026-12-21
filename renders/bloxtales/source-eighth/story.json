@@ -1,0 +1,2682 @@
+{
+  "title": "The Confession 🤫",
+  "format": "vertical",
+  "genre": "heartfelt",
+  "fps": 30,
+  "captions": true,
+  "captionWords": 2,
+  "captionCase": "lower",
+  "captionPunct": false,
+  "captionActive": false,
+  "captionKeyColor": "#E8452C",
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "sound": {
+    "bed": "none",
+    "music": -14
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-AnaNeural",
+    "speed": 1.8
+  },
+  "seed": 5828,
+  "pace": "quick plain story beats; the last shot is a quiet plain-text card",
+  "repeat": "same BloxTales house recipe as the previous Short; the brief asks for the front-door suitcase hook at night",
+  "cast": [
+    {
+      "name": "me",
+      "preset": "mom",
+      "why": "the narrator and wife who confesses a ten-year-old affair and waits by the door on Thursday night",
+      "personality": "kind",
+      "look": {
+        "skin": "#e8b48c",
+        "top": {
+          "kind": "zip",
+          "color": "#c96f5a",
+          "inner": "#f4ead8"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#3a4a63"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#3a2a1e"
+        }
+      }
+    },
+    {
+      "name": "husband",
+      "preset": "flannel dad",
+      "why": "the wife's husband who listens, says he needs time, and will decide by Friday",
+      "personality": "calm"
+    },
+    {
+      "name": "ella",
+      "preset": "kid",
+      "role": "kid",
+      "why": "the couple's daughter who asks why Daddy is so quiet",
+      "personality": "sweet",
+      "look": {
+        "skin": "#e8b48c",
+        "top": {
+          "kind": "tee",
+          "color": "#f2a6c0"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#4a6a9a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#5a3a24"
+        }
+      }
+    },
+    {
+      "name": "leo",
+      "preset": "kid",
+      "role": "kid",
+      "why": "the couple's son who draws a picture of the four of them",
+      "personality": "cheerful",
+      "look": {
+        "skin": "#e8b48c",
+        "top": {
+          "kind": "tee",
+          "color": "#6fc7e8"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#3a4a63"
+        },
+        "hair": {
+          "style": "messy",
+          "color": "#3a2a1e"
+        }
+      }
+    }
+  ],
+  "places": [
+    {
+      "name": "our living room",
+      "build": "building:house:living",
+      "seed": 5801,
+      "lines": [
+        "1-2",
+        "27-29",
+        "36-63"
+      ]
+    },
+    {
+      "name": "our kitchen",
+      "build": "building:house:kitchen",
+      "seed": 5802,
+      "lines": [
+        "3-26",
+        "34-35"
+      ]
+    },
+    {
+      "name": "our bedroom",
+      "build": "building:house:bedroom",
+      "seed": 5803,
+      "lines": [
+        "30-33"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "A packed suitcase stands by our front door, and my husband's hand is on the handle.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "me"
+          ],
+          "face": {
+            "husband": "sad",
+            "me": "worried"
+          },
+          "does": "my husband stands beside a packed suitcase by our front door at night with his hand on the handle while I watch from across the living room",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            },
+            {
+              "thing": "front door",
+              "at": [
+                6.5,
+                -2
+              ],
+              "facing": "camera"
+            }
+          ]
+        },
+        {
+          "on": "handle",
+          "frame": "wide",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks down at his hand on the handle and grips it tight",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        }
+      ],
+      "time": "night",
+      "blocking": {
+        "me": {
+          "at": [
+            2.4,
+            3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "husband": {
+          "at": [
+            9.6,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "leo": {
+          "at": [
+            6,
+            4.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "It is Thursday night. Tomorrow is Friday. He said he would decide by Friday.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I stand in the living room at night and look toward my husband by the door",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "decide",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks down without answering",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Let me go back to Sunday night, when I told him the truth.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad",
+            "husband": "neutral"
+          },
+          "does": "my husband and I sit across from each other at the kitchen table at night while I look at the camera"
+        },
+        {
+          "on": "truth",
+          "frame": "wide",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad",
+            "husband": "neutral"
+          },
+          "does": "I fold my hands on the kitchen table and begin to speak"
+        }
+      ],
+      "time": "night",
+      "blocking": {
+        "me": {
+          "at": "dining:d",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "husband": {
+          "at": "dining:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Ten years ago, I had an affair.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look straight at the camera with a sad face at the kitchen table",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "affair",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "shock"
+          },
+          "does": "my husband goes very still across the kitchen table with wide eyes",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "It happened one time. One time only.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I hold up one finger at the kitchen table and keep my voice low",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "only",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I look down with teary eyes at the kitchen table",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I ended it myself. Nobody found out. Nobody made me stop.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I sit up straight at the kitchen table and speak clearly",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "stop",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I press my lips together and look at the camera",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I have been faithful ever since. Every single day since.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I speak quietly across the kitchen table with my hands in my lap",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "day",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I lift my chin and look straight at the camera",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "We have two kids. A good marriage. A real one.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I smile softly at the kitchen table at night",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "real",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "a tear runs down my cheek at the kitchen table",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I did not tell him because I was caught. I was not caught.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I shake my head slowly at the kitchen table",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "caught",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I look straight into the camera with a firm face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "After the kids went to bed, I sat him down at the kitchen table.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I sit across from him at the kitchen table at night",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "table",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I fold my hands on the table and look across at him",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He put his coffee down. He looked at me.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "neutral"
+          },
+          "does": "my husband sets his coffee cup down on the table",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "worried"
+          },
+          "does": "my husband looks at me with a worried face",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I said, I need to tell you something.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "nervous"
+          },
+          "does": "I look at my husband with a nervous face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "something",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "worried"
+          },
+          "does": "my husband leans forward a little in his chair",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I told him about the affair. One time. Ten years ago.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I speak slowly across the kitchen table while my husband listens without moving",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "ago",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "shock"
+          },
+          "does": "my husband stares at me with a shocked face from his chair",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He listened to every word. He did not shout. He did not cry.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "stare"
+          },
+          "does": "my husband sits still and listens with his hands together on the table",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "cry",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband swallows hard and looks down at the table",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He just sat there with his hands flat on the table.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband sits at the kitchen table with his hands flat on the tabletop",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "table",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I watch him from my chair with a worried face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Then he asked one question. Was it a mistake?",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks up from the kitchen table and asks me one question",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "mistake",
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "shock"
+          },
+          "does": "I stare back at him from across the table with a shocked face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I said yes. The worst mistake of my life.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "I speak across the kitchen table with tears in my eyes",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "life",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband closes his eyes and lowers his head at the table",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I said I was sorry. I said it again.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I lean across the kitchen table with a sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "again",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks at me with tired sad eyes",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He nodded slowly. He did not look at me.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband nods very slowly at the kitchen table and looks away",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "me",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "blank"
+          },
+          "does": "my husband stares into the corner of the kitchen with a blank face",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Then he said, I need time. I will decide by Friday.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband sits back in his chair at the kitchen table and speaks quietly",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "Friday",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "scared"
+          },
+          "does": "I look up at him from the kitchen table with a scared face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "No shouting. No slammed doors. Just a quiet house and a long week.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I sit at the kitchen table in a quiet house at night",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "week",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I sit alone at the kitchen table with a tired stare",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Monday morning, I made the kids breakfast. He made his own coffee.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "ella",
+            "leo"
+          ],
+          "face": {
+            "husband": "blank",
+            "ella": "neutral",
+            "leo": "neutral"
+          },
+          "does": "I make breakfast for our two kids in the kitchen while my husband makes his own coffee at the counter"
+        },
+        {
+          "on": "coffee",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "blank"
+          },
+          "does": "my husband holds his coffee cup by the counter and does not look at me",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "me": {
+          "at": "stove:front",
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "husband": {
+          "at": "counter#2:front",
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "ella": {
+          "at": "dining:b",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "leo": {
+          "at": "dining:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Our daughter asked why Daddy was so quiet.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ella"
+          ],
+          "face": {
+            "ella": "confused"
+          },
+          "does": "our daughter looks up from the kitchen table with a confused face",
+          "subject": "ella",
+          "camera": "front"
+        },
+        {
+          "on": "quiet",
+          "frame": "face",
+          "who": [
+            "ella"
+          ],
+          "face": {
+            "ella": "confused"
+          },
+          "does": "our daughter tilts her head with a confused face",
+          "subject": "ella",
+          "camera": "front"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "I told her he was just tired. She nodded and ate her toast.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I set a plate of toast in front of our daughter at the kitchen table",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "toast",
+          "frame": "face",
+          "who": [
+            "ella"
+          ],
+          "face": {
+            "ella": "neutral"
+          },
+          "does": "our daughter nods and picks up her toast",
+          "subject": "ella",
+          "camera": "front"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "Our son drew a picture of the four of us and put it on the fridge.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "leo"
+          ],
+          "face": {
+            "leo": "happy"
+          },
+          "does": "our son holds up a drawing of four stick people",
+          "subject": "leo",
+          "camera": "front"
+        },
+        {
+          "on": "fridge",
+          "frame": "wide",
+          "who": [
+            "leo",
+            "me"
+          ],
+          "face": {
+            "leo": "happy",
+            "me": "sad"
+          },
+          "does": "our son sticks his drawing on the kitchen fridge while I watch with a sad smile",
+          "subject": "leo",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "leo": {
+          "at": "fridge:front",
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            -6.4,
+            2.6
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "I looked at that picture for a long time.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand in the kitchen and look at the drawing of our family",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "time",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I touch the corner of the drawing with a tear in my eye",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "me": {
+          "at": [
+            -8,
+            2.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "On Monday night, he slept on the sofa.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband sits awake on the sofa in the dark living room",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "sofa",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand by the living room doorway holding a blanket",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night",
+      "blocking": {
+        "husband": {
+          "at": "sofa:2",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            2.6,
+            -14
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "On Wednesday, he laughed at our son's joke. Then he stopped himself.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "leo"
+          ],
+          "face": {
+            "husband": "laugh",
+            "leo": "grin"
+          },
+          "does": "my husband laughs at our son in the living room while our son grins up at him",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "stopped",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband smiles, then his face falls and he looks down at the floor",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "husband": {
+          "at": [
+            9.9,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "leo": {
+          "at": [
+            8.1,
+            3.4
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Every truth has a price. Ours is standing by the door.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand in the living room and look toward the front door with a sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "door",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look across the living room toward the door and sigh",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "day",
+      "blocking": {
+        "me": {
+          "at": [
+            2.4,
+            3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "On Wednesday night, I touched his hand on the bed.",
+      "place": "our bedroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "worried",
+            "husband": "sad"
+          },
+          "does": "my husband and I sit apart on our bed in the dark bedroom at night",
+          "subject": "me",
+          "camera": "wide"
+        },
+        {
+          "on": "bed",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I reach over toward my husband on the bed",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night",
+      "blocking": {
+        "me": {
+          "at": "bed:1",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "husband": {
+          "at": "bed:3",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He pulled it back. Not hard. Just away.",
+      "place": "our bedroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband pulls his hand back to his side on the bed",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "away",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "I close my eyes and a tear runs down my cheek",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He is a good man. He has always been a good man.",
+      "place": "our bedroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look ahead in the dark bedroom",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "And I am the one who hurt him.",
+      "place": "our bedroom",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "I cry quietly in the dark bedroom",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "him",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband sits on his side of the bed and looks away",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Thursday morning, he got up early and made the kids lunch.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "me",
+            "ella",
+            "leo"
+          ],
+          "face": {
+            "husband": "blank",
+            "me": "worried",
+            "ella": "neutral",
+            "leo": "neutral"
+          },
+          "does": "my husband packs lunch boxes at the kitchen counter in the morning while I watch and the kids sit at the table"
+        },
+        {
+          "on": "lunch",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband packs a lunch box and closes it on the counter",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "morning",
+      "blocking": {
+        "husband": {
+          "at": "counter:front",
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "me": {
+          "at": [
+            -3.2,
+            -0.8
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "ella": {
+          "at": "dining:b",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "leo": {
+          "at": "dining:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He still kissed them goodbye. He did not look at me.",
+      "place": "our kitchen",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "ella",
+            "leo"
+          ],
+          "face": {
+            "husband": "smile",
+            "ella": "happy",
+            "leo": "happy"
+          },
+          "does": "my husband leans down and kisses our daughter and son goodbye"
+        },
+        {
+          "on": "me",
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I watch him with a sad face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "morning"
+    },
+    {
+      "line": "Thursday night, the kids are asleep.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "worried",
+            "husband": "sad"
+          },
+          "does": "the living room is dark and quiet at night while I stand near the sofa and my husband stands by the front door",
+          "has": [
+            {
+              "thing": "front door",
+              "at": [
+                6.5,
+                -2
+              ],
+              "facing": "camera"
+            }
+          ]
+        },
+        {
+          "on": "asleep",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I look toward the dark hallway with a worried face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night",
+      "blocking": {
+        "me": {
+          "at": [
+            2.4,
+            3.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "husband": {
+          "at": [
+            9.6,
+            2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        },
+        "leo": {
+          "at": [
+            6,
+            4.2
+          ],
+          "pose": "stand",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "He carried a suitcase down the stairs. He packed it himself.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband",
+            "me"
+          ],
+          "face": {
+            "husband": "sad",
+            "me": "worried"
+          },
+          "does": "my husband sets a packed suitcase down on the floor by the front door at night while I watch",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        },
+        {
+          "on": "himself",
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand still and watch him with a sad face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Now it stands by our front door. Packed. Full. Real.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband",
+            "me"
+          ],
+          "face": {
+            "husband": "sad",
+            "me": "worried"
+          },
+          "does": "the packed suitcase stands on the floor by the front door at night",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        },
+        {
+          "on": "real",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I look toward my husband by the door with a worried face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "His hand is on the handle. He has not picked it up yet.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband rests his hand on the handle of the packed suitcase by the front door",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "picked",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I watch his hand with worried eyes",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "The clock on the wall says eleven fifty.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the clock on the living room wall reads eleven fifty at night",
+          "has": [
+            {
+              "thing": "clock",
+              "at": "wall",
+              "from": "11:48",
+              "to": "11:50",
+              "spin": 0.5,
+              "size": 1.35
+            }
+          ],
+          "subject": "clock",
+          "camera": "front"
+        },
+        {
+          "on": "fifty",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "the clock on the living room wall at night",
+          "has": [
+            {
+              "thing": "clock",
+              "at": "wall",
+              "from": "11:48",
+              "to": "11:50",
+              "spin": 0.5,
+              "size": 1.35
+            }
+          ],
+          "subject": "clock",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Friday is ten minutes away.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I look away from the wall toward my husband with a worried face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "away",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks down without moving",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He has not said yes. He has not said no.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand in the living room with my arms crossed and look at him",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "no",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "blank"
+          },
+          "does": "my husband keeps a still blank face and says nothing",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Our two kids are asleep down the hall. They do not know.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look toward the dark hallway where our kids are asleep",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "know",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I cover my mouth with my hand and hold back tears",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "In the morning, they will ask where Daddy is going.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "I cry quietly in the living room and look down at the floor",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "going",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks down the hallway toward the kids' rooms with a heavy face",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Maybe he stays. Maybe he goes. I do not get to choose.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look from my husband to the door and back with a sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "choose",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I let my shoulders drop and look down",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I broke something that took years to build.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look around our living room with a sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "build",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I close my eyes and a tear runs down my cheek",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "One mistake. One night. Ten years ago.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look straight at the camera with a sad face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "ago",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stay quiet in the dark living room and look down",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "And one honest sentence, ten years late.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I hold my hands together in front of me and speak quietly",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "late",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I look at the camera with wet eyes",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I told myself the truth would fix it.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I look at the camera with a worried face in the dark living room",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "fix",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I look toward my husband by the door with a sad face",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "But truth does not promise a happy ending.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I shake my head slowly and look down",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "ending",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "tear"
+          },
+          "does": "I wipe a tear from my cheek",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Maybe it just ends the hiding.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I look up at the camera with a firm tired face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "hiding",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I let out a slow breath and stand up straight",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He looks at me. He looks at the door. He looks at the suitcase.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband looks at me from the front door",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "door",
+          "frame": "medium",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband turns his head toward the door",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "suitcase",
+          "frame": "medium",
+          "who": [
+            "husband",
+            "me"
+          ],
+          "face": {
+            "husband": "sad",
+            "me": "worried"
+          },
+          "does": "my husband looks down at the packed suitcase by the door while I watch",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Then he looks at the clock.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "the clock on the living room wall at night",
+          "has": [
+            {
+              "thing": "clock",
+              "at": "wall",
+              "from": "11:48",
+              "to": "11:50",
+              "spin": 0.5,
+              "size": 1.35
+            }
+          ],
+          "subject": "clock",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I have been faithful for ten years. I ended it myself, one time.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I look at the camera with an honest face in the living room",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I hold up one finger and then lower my hand",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I have two kids and a good marriage. And a suitcase by the door.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I speak to the camera with my hands open by my sides",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "suitcase",
+          "frame": "medium",
+          "who": [
+            "me",
+            "husband"
+          ],
+          "face": {
+            "me": "sad",
+            "husband": "sad"
+          },
+          "does": "my husband stands by the door and the packed suitcase sits at his feet while I speak",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Was honesty a mistake? I still do not know.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I look at the camera with a worried face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "know",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I shrug slowly and look down at the floor",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "What I know is this. I am done hiding.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I stand in the living room and speak clearly to the camera",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "hiding",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I look straight into the camera and nod once",
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "He does not shout. He does not cry. He just thinks.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "husband",
+            "me"
+          ],
+          "face": {
+            "husband": "blank"
+          },
+          "does": "my husband stands by the door with a still face and stares at the floor",
+          "subject": "husband",
+          "camera": "front"
+        },
+        {
+          "on": "thinks",
+          "frame": "face",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband presses his lips together and looks away",
+          "subject": "husband",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I have never been so quiet in my own house.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand in the quiet living room and look around",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "house",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "sad"
+          },
+          "does": "I stand alone in the dark living room with the front door behind me",
+          "subject": "me",
+          "camera": "wide"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Every second, that handle gets closer to the door.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "worried"
+          },
+          "does": "I watch my husband by the front door",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "handle",
+          "frame": "wide",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband shifts his grip on the handle of the suitcase by the door",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "I thought honesty would free us.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "cry"
+          },
+          "does": "I look at the camera with tears running down my face",
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "free",
+          "frame": "wide",
+          "who": [
+            "husband"
+          ],
+          "face": {
+            "husband": "sad"
+          },
+          "does": "my husband stands at the front door with the suitcase, not moving",
+          "has": [
+            {
+              "thing": "suitcase",
+              "at": [
+                7.9,
+                2.2
+              ],
+              "facing": "camera"
+            }
+          ],
+          "subject": "suitcase",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "Subscribe for part two.",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "smile"
+          },
+          "does": "I look at the camera and give a small hopeful smile in the living room",
+          "has": [
+            {
+              "thing": "subscribe cta"
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        },
+        {
+          "on": "two",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "determined"
+          },
+          "does": "I wipe my tears and look straight at the camera",
+          "has": [
+            {
+              "thing": "subscribe cta"
+            }
+          ],
+          "subject": "me",
+          "camera": "front"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "line": "",
+      "place": "our living room",
+      "scene": "story",
+      "style": "town",
+      "time": "night",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": {
+            "me": "neutral"
+          },
+          "does": "the plain text card fills the screen while the wife stands still",
+          "has": [
+            {
+              "thing": "reveal card"
+            }
+          ]
+        }
+      ],
+      "holds": 1
+    }
+  ]
+}

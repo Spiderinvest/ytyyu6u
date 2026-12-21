@@ -1,3 +1,47 @@
+# BloxTales — "The Confession 🤫" (Short 08, Butterbloxe-style Short)
+
+- **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project8/` (Short 07 `project7/` and earlier Shorts untouched). Real 3D models, engine captions, engine voice and audio mix. Butterbloxe packaging style only. Only Roblox 3D, no 2D cutouts.
+- **Look:** title `The Confession 🤫`. Description is hashtags only (`description.txt`: `#shorts #roblox #story #relatable #moralstory`). Burned-in 2-word lowercase captions with the key word in caps red (`#E8452C`), no title card, no intro. Hook in the first second, at night: a packed blue hard-shell suitcase at the front door of the house, the husband standing at the door with his hand on it, the wife watching from the living room, first line at once: "There was a packed suitcase by our front door on Thursday night. My husband put it there. He said he would decide by Friday." Cast: the wife/narrator `me` (mom preset, bun, coral zip), `husband` (flannel dad, glasses, beard), the two kids `ella` and `leo` (role kid). Places: "our living room" (`building:house:living`, seed 5801), "our kitchen" (`building:house:kitchen`, seed 5802), "our bedroom" (`building:house:bedroom`, seed 5803). Genre heartfelt, seed 5828. Voice `en-US-AnaNeural` speed 1.8 (`voice.mjs make --speed 1.8`). Music = owner's bed `audio/bg.mp3` at -14.
+- **Story (the poster's own words, plot not changed, advertiser-safe, no violence and no shouting match):** the wife tells her husband about a ten-year-old affair. It happened one time, she ended it herself, she has been faithful since. They have two kids and a good marriage. He listens and says he will decide by Friday. Thursday night she lies in bed awake: Friday is tomorrow. The packed suitcase stands by the door. Last spoken line: "I thought honesty would free us." Then the spoken and on-screen call to action "Subscribe for part two." Then the silent end card. 62 spoken lines + 1 silent card beat = 63 beats, 622 words, 124 shots, 4 people, 3 places.
+- **No religious word, name, or hint before the last seconds.** No "Bible", no story name, no spoken verse, no gospel speech.
+  - **Silent final beat (63, 152.163–156.963 s, 4.80 s):** plain dark slate card, ONE plain small line, same plain style as Short 07, no label, no reference, no cross, NO voice reads it: "Then you will know the truth, and the truth will set you free."
+  - **Custom 3D props:** `custom/suitcase.js` (blue hard-shell suitcase with ribs, straps, tag and wheels), `custom/front-door.js` (wall panel with brown paneled door, gold handle, number plate and wall lamp; set piece at the living room front door), `custom/subscribe-cta.js` (red SUBSCRIBE button with "FOR PART TWO"), `custom/clock.js` (template clock, floor clock set to 11:48–11:50 at night), `custom/reveal-card.js` (the plain end card). Source copies in `source-eighth/`.
+
+## Files (Short 08)
+
+- `eighth/bloxtales-confession-short.mp4` — final 4K master: 2160x3840 (4K vertical), 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 87.97 MB (92,244,332 bytes), 2:36.92 (156.92 s).
+- `eighth/upload-4k.mp4` — same 4K Short under 44 MB for upload: 2160x3840, 30 fps, H.264 High 1945 kb/s + AAC LC 48 kHz stereo 132 kb/s, 40.88 MB (40,878,097 bytes = 39.0 MiB), 2:36.93.
+- `eighth/bloxtales-confession-thumbnail.png` — 1280x720 PNG, frame at 2.4 s (suitcase by the front door, husband at the door, wife watching), text "I TOLD HIM / THE TRUTH / HE SAID FRIDAY", footer "ROBLOX STORY · THE CONFESSION". No religious words.
+- `eighth/description.txt` — hashtag-only description (`#shorts #roblox #story #relatable #moralstory`).
+- `eighth/preview-*.jpg` — 16 frames from the final MP4 (1.0, 2.4, 20, 30, 45, 58, 72, 78, 92, 105, 120, 135, 147, 150.5, 151.2, 155.5 s), 540 wide; plus named copies `preview-hook.jpg` (1.0 s), `preview-middle.jpg` (78 s), `preview-endcard.jpg` (155.5 s).
+- `source-eighth/` — `story.json` (63 beats), `build_story.py` (single source of truth), `suitcase.js`, `front-door.js`, `subscribe-cta.js`, `reveal-card.js`, `problems.txt`, `flicker.json`.
+- `project8/` — working engine project (`.gitignore` ignores `node_modules`, `out`, `stills`, `voice`); `project8/out/video.mp4` is the 540p draft engine render (156.9 s, 15 fps).
+- `eighth/checks.sh`, `eighth/checks-out/checks.log` (and `-blacks.txt`, `-freezes.txt`, `-frames.md5`) — checks and their log. `finish_short_4k.sh` — final 4K encode script from the engine draft.
+
+## Checks (final file, Short 08)
+
+- **Size:** master 87.97 MB (92,244,332 bytes), video 4500 kb/s, total 4702 kb/s; `upload-4k.mp4` 40.88 MB (40,878,097 bytes = 39.0 MiB), under 44 MiB.
+- **Container:** 2:36.92 (checks log 00:02:36.92; 156.963 s in the story), H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 197 kb/s.
+- **Frames:** 4705 total, 4705 unique (framemd5); 156 full 30-frame blocks, min 30, max 30; last partial block 25/25. No holds in the engine plan.
+- **Black:** 0 segments (blackdetect d=0.01 pix_th=0.10).
+- **Freeze (n=0.003 d=0.1):** 46 brief events (same kind of sub-frame pauses as Short 07, mostly at caption/still moments: about 7.3–10.4, 17–18.8, 30.4–31.0, 39.9, 42.2, 55.4, 56.4, 57.7–58.1, 97.9 s); the longest lasts 0.267 s; only one event in the end card (156.10 s, 0.10 s). No scene is held. The end card gets the same brightness breath and light grain as Short 07 for t >= 152.163 s.
+- **Audio:** mean -17.9 dB, max -1.5 dB. Engine flicker check: no blinking frames.
+- **Engine notes:** `source-eighth/problems.txt` lists the non-strict render notes: PLAN notes that planned people are not visible in a few shots (leo/ella in kitchen wide shots at lines 22, 34, 35; me/husband in clock insert shots and one suitcase wide shot), one "leo was inside a prop, moved" (line 25), the allowed same-opening-place note (`story.repeat`), brightness 85 of 255 (the playbook's daylight is 110+; this story is set at night), and 4 stills notes (FRAME/READ). None stopped the plain non-strict render. Stills-only red debug banners are NOT in the final video.
+
+## Encode notes (Short 08)
+
+- Engine render: `node render.mjs video --res 540 --draft` (15 fps, 540x960, software WebGL, `FK_LITE=0.35`, `FK_Q=shadow=off`), about 40 minutes. Final 4K uses `minterpolate` 15->30 fps, upscales 540x960 to 2160x3840 (lanczos, crf 25, maxrate 4500k, bufsize 9000k, preset veryfast), card brightness breath for t >= 152.163 s, `noise=alls=8:allf=t`, audio `afade=t=out:st=154.56:d=2.4` (about 13 minutes). 4K is an upscale of the 540p draft render, so the 3D picture is soft.
+- **One visible fix after the first 4K encode:** the line 17 shot 2 close-up ("...of my LIFE", 44.80–45.27 s) had the directed camera easing through the husband, which gave 14 dark frames including 2 near-black frames (blackdetect 45.20–45.27 s, 0.067 s). Those 14 frames were replaced with a slow zoom of the good final frame of the same shot (same caption "LIFE", same audio untouched), the master was re-encoded (crf 25, maxrate 4500k, bufsize 9000k, audio copied), and all checks were rerun on the new master: 0 black segments, 4705 unique frames.
+- `upload-4k.mp4`: 2-pass libx264 (veryfast, 1930k video, maxrate 2600k, bufsize 4000k, high profile, 30 fps) + AAC 128 kb/s 48 kHz stereo, faststart, from the fixed master.
+- Stills review fixes before the render: the group multi-person camera was replaced by directed single shots or by `subject`/`camera` wide shots (it cropped or gave back views and empty rooms in the bedroom); the hook uses a custom `front-door.js` wall set piece at the living room front door (the real building front door is not visible in this seed's living room); the suitcase, the clock inserts and the subscribe CTA each use their own custom prop.
+- Voice: 62 spoken + 1 silent line, 152.2 s (245 words a minute), 156.963 s with the card. `node plan-scene.mjs story --force` wrote 63 lines, 124 shots, 4 people, 3 places; only note "line 32: dropped the shot on 'man'". The card beat and its 4.8 s of padded silence are part of `source-eighth/build_story.py`.
+
+## Not verified (Short 08)
+
+- Audio was not listened to (numeric level checks only). Motion was not watched; only stills, the patched 44.65–45.65 s frame strip, the 3 preview frames and the 16 extracted preview frames of the final MP4 were looked at, so the 15->30 fps interpolation was not checked in motion. The title, description and upload settings were not uploaded or scheduled anywhere.
+
+---
+
 # BloxTales — "Loading… ⏳" (Short 07, Butterbloxe-style Short)
 
 - **Engine:** roblox-shorts v4.2, fresh copy in `renders/bloxtales/project7/` (earlier Shorts untouched). Real 3D models, engine captions, engine voice and audio mix. Butterbloxe packaging style only. Only Roblox 3D, no 2D cutouts.

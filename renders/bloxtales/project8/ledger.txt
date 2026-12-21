@@ -1,0 +1,189 @@
+line 1 at our living room: "A packed suitcase stands by our front door, and my husband's"
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 2 at our living room: "It is Thursday night. Tomorrow is Friday. He said he would d"
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 3 at our kitchen: "Let me go back to Sunday night, when I told him the truth."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 4 at our kitchen: "Ten years ago, I had an affair."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 5 at our kitchen: "It happened one time. One time only."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 6 at our kitchen: "I ended it myself. Nobody found out. Nobody made me stop."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 7 at our kitchen: "I have been faithful ever since. Every single day since."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 8 at our kitchen: "We have two kids. A good marriage. A real one."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 9 at our kitchen: "I did not tell him because I was caught. I was not caught."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 10 at our kitchen: "After the kids went to bed, I sat him down at the kitchen ta"
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 11 at our kitchen: "He put his coffee down. He looked at me."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 12 at our kitchen: "I said, I need to tell you something."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 13 at our kitchen: "I told him about the affair. One time. Ten years ago."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 14 at our kitchen: "He listened to every word. He did not shout. He did not cry."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 15 at our kitchen: "He just sat there with his hands flat on the table."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: (none)
+line 16 at our kitchen: "Then he asked one question. Was it a mistake?"
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 17 at our kitchen: "I said yes. The worst mistake of my life."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 18 at our kitchen: "I said I was sorry. I said it again."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 19 at our kitchen: "He nodded slowly. He did not look at me."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 20 at our kitchen: "Then he said, I need time. I will decide by Friday."
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 21 at our kitchen: "No shouting. No slammed doors. Just a quiet house and a long"
+  people: me sit at "dining:d" facing camera; husband sit at "dining:c" facing camera
+  things: question down (husband)
+line 22 at our kitchen: "Monday morning, I made the kids breakfast. He made his own c"
+  people: me stand at "stove:front" facing camera; husband stand at "counter#2:front" facing camera; ella sit at "dining:b" facing camera; leo sit at "dining:c" facing camera
+  things: question down (husband)
+line 23 at our kitchen: "Our daughter asked why Daddy was so quiet."
+  people: me stand at "stove:front" facing camera; husband stand at "counter#2:front" facing camera; ella sit at "dining:b" facing camera; leo sit at "dining:c" facing camera
+  things: question down (husband)
+line 24 at our kitchen: "I told her he was just tired. She nodded and ate her toast."
+  people: me stand at "stove:front" facing camera; husband stand at "counter#2:front" facing camera; ella sit at "dining:b" facing camera; leo sit at "dining:c" facing camera
+  things: question down (husband)
+line 25 at our kitchen: "Our son drew a picture of the four of us and put it on the f"
+  people: me stand at [-6.4,2.6] facing camera; husband stand at "counter#2:front" facing camera; ella sit at "dining:b" facing camera; leo stand at "fridge:front" facing camera
+  things: question down (husband)
+line 26 at our kitchen: "I looked at that picture for a long time."
+  people: me stand at [-8,2.2] facing camera; husband stand at "counter#2:front" facing camera; ella sit at "dining:b" facing camera; leo stand at "fridge:front" facing camera
+  things: question down (husband)
+line 27 at our living room: "On Monday night, he slept on the sofa."
+  people: me stand at [2.6,-14] facing camera; husband sit at "sofa:2" facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 28 at our living room: "On Wednesday, he laughed at our son's joke. Then he stopped "
+  people: me stand at [2.6,-14] facing camera; husband stand at [9.9,2] facing camera; leo stand at [8.1,3.4] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 29 at our living room: "Every truth has a price. Ours is standing by the door."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.9,2] facing camera; leo stand at [8.1,3.4] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 30 at our bedroom: "On Wednesday night, I touched his hand on the bed."
+  people: me sit at "bed:1" facing camera; husband sit at "bed:3" facing camera
+  things: (none)
+line 31 at our bedroom: "He pulled it back. Not hard. Just away."
+  people: me sit at "bed:1" facing camera; husband sit at "bed:3" facing camera
+  things: (none)
+line 32 at our bedroom: "He is a good man. He has always been a good man."
+  people: me sit at "bed:1" facing camera; husband sit at "bed:3" facing camera
+  things: (none)
+line 33 at our bedroom: "And I am the one who hurt him."
+  people: me sit at "bed:1" facing camera; husband sit at "bed:3" facing camera
+  things: (none)
+line 34 at our kitchen: "Thursday morning, he got up early and made the kids lunch."
+  people: me stand at [-3.2,-0.8] facing camera; husband stand at "counter:front" facing camera; ella sit at "dining:b" facing camera; leo sit at "dining:c" facing camera
+  things: question down (husband)
+line 35 at our kitchen: "He still kissed them goodbye. He did not look at me."
+  people: me stand at [-3.2,-0.8] facing camera; husband stand at "counter:front" facing camera; ella sit at "dining:b" facing camera; leo sit at "dining:c" facing camera
+  things: question down (husband)
+line 36 at our living room: "Thursday night, the kids are asleep."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 37 at our living room: "He carried a suitcase down the stairs. He packed it himself."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 38 at our living room: "Now it stands by our front door. Packed. Full. Real."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 39 at our living room: "His hand is on the handle. He has not picked it up yet."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband)
+line 40 at our living room: "The clock on the wall says eleven fifty."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 41 at our living room: "Friday is ten minutes away."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 42 at our living room: "He has not said yes. He has not said no."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 43 at our living room: "Our two kids are asleep down the hall. They do not know."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 44 at our living room: "In the morning, they will ask where Daddy is going."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 45 at our living room: "Maybe he stays. Maybe he goes. I do not get to choose."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 46 at our living room: "I broke something that took years to build."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 47 at our living room: "One mistake. One night. Ten years ago."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 48 at our living room: "And one honest sentence, ten years late."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 49 at our living room: "I told myself the truth would fix it."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 50 at our living room: "But truth does not promise a happy ending."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 51 at our living room: "Maybe it just ends the hiding."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 52 at our living room: "He looks at me. He looks at the door. He looks at the suitca"
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 53 at our living room: "Then he looks at the clock."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 54 at our living room: "I have been faithful for ten years. I ended it myself, one t"
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 55 at our living room: "I have two kids and a good marriage. And a suitcase by the d"
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 56 at our living room: "Was honesty a mistake? I still do not know."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 57 at our living room: "What I know is this. I am done hiding."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 58 at our living room: "He does not shout. He does not cry. He just thinks."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 59 at our living room: "I have never been so quiet in my own house."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 60 at our living room: "Every second, that handle gets closer to the door."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 61 at our living room: "I thought honesty would free us."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 62 at our living room: "Subscribe for part two."
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
+line 63 at our living room: ""
+  people: me stand at [2.4,3.2] facing camera; husband stand at [9.6,2] facing camera; leo stand at [6,4.2] facing camera
+  things: suitcase on the 7.9,2.2 (husband); front door on the 6.5,-2 (husband); clock on the wall (me)
