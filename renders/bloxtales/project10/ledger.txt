@@ -1,0 +1,186 @@
+line 1 at the registry: "My sixteenth birthday ended with a grown man crying on the R"
+  people: me stand at [3.8,-3.8] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [0.4,-3.4] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom
+line 2 at my kitchen: "Let me explain. It started that morning."
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; cousin stand at [4.2,-0.5] facing camera
+  things: (none)
+line 3 at my kitchen: "In this world, everyone turns into their game character on t"
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; cousin stand at [4.2,-0.5] facing camera
+  things: (none)
+line 4 at my kitchen: "At sixteen hundred hours. In public. Run by the Registry."
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; cousin stand at [4.2,-0.5] facing camera
+  things: clock HELD by mom; snack bag HELD by cousin
+line 5 at my kitchen: "The whole family came to watch."
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; cousin stand at [4.2,-0.5] facing camera
+  things: clock HELD by mom; snack bag HELD by cousin
+line 6 at my kitchen: "My mum brought a big smile. My dad brought his phone. My cou"
+  people: mom sit at [3.1,-3.5] facing camera; dad sit at [-2.4,-7.1] facing camera; me sit at [-7.9,-3.5] facing camera; cousin stand at [4.2,-0.5] facing camera
+  things: clock HELD by dad; snack bag HELD by cousin; phone HELD by dad
+line 7 at the registry: "The Registry hall was full. Everyone was waiting for their A"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me)
+line 8 at the registry: "The officer running the machine had done ten thousand Awaken"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 9 at the registry: "He never changed his face once."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 10 at the registry: "The machine reads you, and the Roll gives you a class."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 11 at the registry: "Legendary. Rare. Common. NPC. Or Glitch."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 12 at the registry: "Everyone in the hall was hoping for Legendary. Especially my"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by mom; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 13 at the registry: "My turn. I put my hand on the scanner."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 14 at the registry: "The machine made a sound like a hundred angry modems."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 15 at the registry: "Then the screen went gold, and one word came out."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (me); clipboard HELD by officer
+line 16 at the registry: "Legendary. My whole family screamed."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer
+line 17 at the registry: "A golden hero appeared in the arch, and the whole hall went "
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer
+line 18 at the registry: "My mum was already filming. My dad was already crying."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer
+line 19 at the registry: "Then the officer stopped."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer
+line 20 at the registry: "He took his glasses off."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2
+line 21 at the registry: "He stared at the golden hero like he had seen a ghost."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2
+line 22 at the registry: "He looked at the golden hero. Then at me. Then back at the h"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2
+line 23 at the registry: "He asked my full name. I told him."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2
+line 24 at the registry: "He wrote my name on his clipboard. His hand shook."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2
+line 25 at the registry: "Then he asked for my grandfather's name."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 26 at the registry: "I told him. The whole hall went quiet."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag on the side (kid1); phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 27 at the registry: "One cousin kept eating her snack. The room could have caught"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 28 at the registry: "Then the officer cried."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 29 at the registry: "Not a little. He sat down on the floor and cried like a baby"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 30 at the registry: "My mum offered him a tissue. My dad offered him a chair."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by kid1; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 31 at the registry: "My cousin offered him a crisp."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 32 at the records room: "He pulled a card out of his pocket. It was old and cracked."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2
+line 33 at the records room: "It had a picture of my golden character on it."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2
+line 34 at the records room: "The officer held the card up beside the golden hero. They ma"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2; legendary hero on the -3.4,-6.2 (officer2)
+line 35 at the records room: "And a date. Forty years ago."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2; legendary hero on the -3.4,-6.2 (officer2)
+line 36 at the records room: "Because forty years ago, that character was his."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2; legendary hero on the -3.4,-6.2 (officer2)
+line 37 at the records room: "He rolled Legendary too. He was the pride of the whole town."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2; legendary hero on the -3.4,-6.2 (officer2)
+line 38 at the records room: "Then a man with dark glasses offered him a re-roll."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card HELD by officer2; legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk
+line 39 at the records room: "A re-roll is illegal. It gives you a new class. For a price."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk
+line 40 at the records room: "The man in dark glasses had a special offer. One re-roll, an"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk
+line 41 at the records room: "He took the deal. One re-roll, for his Legendary."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk
+line 42 at the records room: "The re-roll took his Legendary. It gave him a Common."
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk; awakening arch on the -3.6,-8.3 (officer2)
+line 43 at the records room: "The machine kept the Legendary safe. And it has been waiting"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk; awakening arch on the -3.6,-8.3 (officer2)
+line 44 at the records room: "So the machine tried again. Same family. New kid. Every sing"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk; awakening arch on the -3.6,-8.3 (officer2)
+line 45 at the records room: "Waiting for one kid in the same family line who would keep i"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk; awakening arch on the -3.6,-8.3 (officer2)
+line 46 at the records room: "Because every other kid in my family sold it for a re-roll t"
+  people: officer2 stand at [2.6,0.2] facing camera; clerk stand at [0.4,1] facing camera; me stand at [-1.6,0.6] facing camera; mom stand at [-6,2.4] facing camera; dad stand at [-8.2,3] facing camera; cousin stand at [-4.2,3.2] facing camera
+  things: old card on the side (officer2); legendary hero on the -3.4,-6.2 (officer2); black token HELD by clerk; awakening arch on the -3.6,-8.3 (officer2); snack bag HELD by cousin
+line 47 at the registry: "That was forty years of waiting. In one hall. In front of ev"
+  people: me stand at [3.8,-3.8] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [0.4,-3.4] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 48 at the registry: "Ten thousand Awakenings. He had never seen his hero come bac"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 49 at the registry: "He asked if I had ten thousand more Awakenings in me."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 50 at the registry: "I told him I would try."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 51 at the registry: "He wiped his nose on his sleeve. My mum kept filming."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 52 at the registry: "He cried harder. My cousin finished her snack."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone on the side (mom); awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 53 at the registry: "My mum filmed the whole thing in portrait mode."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 54 at the registry: "Then the officer stood up and wiped his eyes."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 55 at the registry: "He put his glasses back on and looked at the whole hall."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 56 at the registry: "He said that character is the only Legendary the machine eve"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 57 at the registry: "Then he told me to keep it safe."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 58 at the registry: "The whole hall went quiet. Then the man in dark glasses booe"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 59 at the registry: "He smiled. It looked like it hurt."
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 60 at the registry: "The hall clapped. My cousin asked if she could trade it for "
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard HELD by officer; officer glasses HELD by officer2; question down (officer2)
+line 61 at the registry: "He waited forty years to hand me his Legendary. My cousin as"
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard on the side (officer); officer glasses HELD by officer2; question down (officer2)
+line 62 at the registry: ""
+  people: me stand at [0.4,-3.6] facing camera; officer stand at [3.8,-3.8] facing camera; officer2 stand at [3.8,-3.8] facing camera; mom stand at [-6.5,-3.4] facing camera; dad stand at [-9.8,-4] facing camera; cousin stand at [-3.4,-2.8] facing camera; kid1 stand at [8.8,-3.2] facing camera; kid2 stand at [11.2,-3] facing camera; clerk stand at [5.8,-5.8] facing camera
+  things: legendary hero on the 0.4,-6 (officer2); snack bag HELD by cousin; phone HELD by mom; awakening arch on the 0.4,-5.9 (mom); clipboard on the side (officer); officer glasses HELD by officer2; question down (officer2)

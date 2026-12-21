@@ -1,0 +1,148 @@
+== the registry  (room: meeting, 65 x 40 studs)
+back wall (z -20)
+P.......KAAAAAAA.HHEEE.......FFN.......MMM..
+.................HHEEE.......FF........MMM..
+...................EEE.......FF...........C.
+D.........................................C.
+I.........................................C.
+..........................................B.
+................UUUUUUUUUUU.................
+LL..............UUUUUUUUUUU...............G.
+LL..............UUUUUUUUUUU...............G.
+..........................................G.
+............................................
+............................................
+..........................................S.
+RR...................+....................J.
+RR..........................................
+T.........................................O.
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+camera side (z 20)   x -32.5 .. 32.5   + = [0, 0]
+A whiteboard
+B watercooler
+C cabinet
+D watercooler#2
+E plant
+F plant#2
+G cabinet#2
+H plant#3
+I watercooler#3
+J watercooler#4
+K watercooler#5
+L cabinet#3
+M cabinet#4
+N watercooler#6
+O watercooler#7
+P watercooler#8
+Q watercooler#9
+R plant#4
+S watercooler#10
+T watercooler#11
+U meetingtable
+  whiteboard at [-13.4,-19.1] 10.4x0.5, faces camera: whiteboard:front [-13.4,-17.4], whiteboard:left [-13.4,-17.4], whiteboard:right [-13.4,-17.4], whiteboard:back [-13.4,-17.4]
+  watercooler at [31.2,-11.3] 1.4x1.4, faces left: watercooler:front [28.7,-11.3], watercooler:back [28.7,-11.3]
+  cabinet at [30.9,-15] 2x4, faces left: cabinet:front [28.1,-15], cabinet:left [28.1,-15], cabinet:back [28.1,-15]
+  watercooler#2 at [-31.2,-15.1] 1.4x1.4, faces right: watercooler#2:front [-28.7,-15.1], watercooler#2:back [-28.7,-15.1]
+  plant at [-1.6,-17.8] 3.4x3.3, faces camera: plant:front [-1.6,-15.3], plant:right [0.9,-17.8], plant:back [-1.6,-15.3]
+  plant#2 at [12.1,-17.8] 3.4x3.3, faces camera: plant#2:front [12.1,-15.3], plant#2:left [9.6,-17.8], plant#2:back [12.1,-15.3]
+  cabinet#2 at [30.9,-6.9] 2x4, faces left: cabinet#2:front [28.1,-6.9], cabinet#2:back [28.1,-6.9]
+  plant#3 at [-5.6,-17.9] 3.1x3, faces camera: plant#3:front [-5.6,-15.4], plant#3:left [-8.1,-17.9], plant#3:back [-5.6,-15.4]
+  watercooler#3 at [-31.2,-13.2] 1.4x1.4, faces right: watercooler#3:front [-28.7,-13.2], watercooler#3:left [-31.2,-10.7], watercooler#3:back [-28.7,-13.2]
+  watercooler#4 at [31.2,0.1] 1.4x1.4, faces left: watercooler#4:front [28.7,0.1], watercooler#4:back [28.7,0.1]
+  watercooler#5 at [-20,-18.7] 1.4x1.4, faces camera: watercooler#5:front [-20,-16.2], watercooler#5:left [-22.5,-18.7], watercooler#5:right [-17.5,-18.7], watercooler#5:back [-20,-16.2]
+  cabinet#3 at [-30.9,-8] 2x4, faces right: cabinet#3:front [-28.1,-8], cabinet#3:right [-30.9,-11.8], cabinet#3:back [-28.1,-8]
+  cabinet#4 at [28.4,-18.4] 4x2, faces camera: cabinet#4:front [28.4,-15.6], cabinet#4:left [24.6,-18.4], cabinet#4:right [28.4,-15.6], cabinet#4:back [28.4,-15.6]
+  watercooler#6 at [15,-18.7] 1.4x1.4, faces camera: watercooler#6:front [15,-16.2], watercooler#6:right [17.5,-18.7], watercooler#6:back [15,-16.2]
+  watercooler#7 at [31.2,3.3] 1.4x1.4, faces left: watercooler#7:front [28.7,3.3], watercooler#7:right [31.2,5.8], watercooler#7:back [28.7,3.3]
+  watercooler#8 at [-31.2,-18.6] 1.4x1.4, faces right: watercooler#8:front [-28.7,-18.6], watercooler#8:right [-28.7,-18.6], watercooler#8:back [-28.7,-18.6]
+  watercooler#9 at [-31.2,-3.5] 1.4x1.4, faces right: watercooler#9:front [-28.7,-3.5], watercooler#9:back [-28.7,-3.5]
+  plant#4 at [-30.6,0.8] 2.6x2.6, faces right: plant#4:front [-28.1,0.8], plant#4:right [-30.6,-1.7], plant#4:back [-28.1,0.8]
+  watercooler#10 at [31.2,-1.9] 1.4x1.4, faces left: watercooler#10:front [28.7,-1.9], watercooler#10:back [28.7,-1.9]
+  watercooler#11 at [-31.2,3.7] 1.4x1.4, faces right: watercooler#11:front [-28.7,3.7], watercooler#11:left [-31.2,6.2], watercooler#11:back [-28.7,3.7]
+  meetingtable at [0,-8.7] 16x4.4, faces camera: meetingtable:front [0,-4.7], meetingtable:left [-9.8,-8.7], meetingtable:right [9.8,-8.7], meetingtable:back [0,-12.7]
+
+== my kitchen  (room: kitchen, 33 x 29 studs)
+back wall (z -14.5)
+...EEEEEJ..CCCCCFFF...
+...EEEEE...CCCCCFFF..K
+DDDEEEEE...CCCCC......
+DDD.................BB
+DDD.................BB
+GG....................
+GG....................
+GG..................AA
+....................AA
+...........+........AA
+H.....................
+.....................I
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+camera side (z 14.5)   x -16.5 .. 16.5   + = [0, 0]
+A stove
+B sink
+C counter
+D fridge
+E counter#2
+F cabinet
+G cabinet#2
+H trash
+I trash#2
+J trash#3
+K trash#4
+L trash#5
+  stove at [14.4,-1.4] 3.1x3.8, faces left: stove:front [11.1,-1.4], stove:left [14.4,-4.9], stove:back [11.1,-1.4]
+  sink at [14.6,-8.4] 2.6x3, faces left: sink:front [11.5,-8.4], sink:right [14.6,-5.1], sink:back [11.5,-8.4]
+  counter at [3.7,-12.3] 8.2x3.2, faces camera: counter:front [3.7,-9], counter:back [3.7,-9]
+  fridge at [-14.3,-9.2] 3.2x3.2, faces right: fridge:front [-11.1,-9.2], fridge:right [-14.4,-12.6], fridge:back [-11.1,-9.2]
+  counter#2 at [-8.5,-12.3] 8.2x3.2, faces camera: counter#2:front [-8.5,-9], counter#2:left [-14.3,-12.3], counter#2:back [-8.5,-9]
+  cabinet at [10,-12.9] 4x2, faces camera: cabinet:front [10,-10.1], cabinet:right [13.8,-12.9], cabinet:back [10,-10.1]
+  cabinet#2 at [-14.9,-4.3] 2x4, faces right: cabinet#2:front [-12.1,-4.3], cabinet#2:back [-12.1,-4.3]
+  trash at [-15.2,1.8] 1.4x1.4, faces right: trash:front [-12.7,1.8], trash:left [-15.2,4.3], trash:back [-12.7,1.8]
+  trash#2 at [15.2,2.4] 1.4x1.4, faces left: trash#2:front [12.7,2.4], trash#2:right [15.2,4.9], trash#2:back [12.7,2.4]
+  trash#3 at [-3.2,-13.2] 1.4x1.4, faces camera: trash#3:front [-3.2,-10.7], trash#3:back [-3.2,-10.7]
+  trash#4 at [15.2,-12.9] 1.4x1.4, faces left: trash#4:front [12.7,-12.9], trash#4:left [12.7,-12.9], trash#4:back [12.7,-12.9]
+  trash#5 at [-15.2,-1] 1.4x1.4, faces right: trash#5:front [-12.7,-1], trash#5:back [-12.7,-1]
+
+== the records room  (room: office, 21.6 x 17 studs)
+back wall (z -9.4)
+.C..........F..
+............EE.
+D.....AAAA..EE.
+......AAAA..EE.
+......AAAA..BB.
+............BB.
+......+........
+...............
+...............
+...............
+...............
+...............
+camera side (z 7.6)   x -10.3 .. 11.3   + = [0, 0]
+A officedesk
+B vending
+C trash
+D trash#2
+E vending#2
+F trash#3
+  officedesk at [2,-4.4] 6x5, faces back wall, sit at its sides (a chair is brought): officedesk:a [2,-0.2], officedesk:b [2,-6.6], officedesk:c [6.7,-3.4], officedesk:d [-2.7,-3.4]
+  vending at [9.4,-1.9] 2.6x3.4, faces left: vending:front [6.3,-1.9], vending:right [9.4,1.6], vending:back [6.3,-1.9]
+  trash at [-7.4,-8.1] 1.4x1.4, faces camera: trash:front [-7.4,-5.6], trash:left [-7.4,-5.6], trash:right [-4.9,-8.1], trash:back [-7.4,-5.6]
+  trash#2 at [-9,-5.8] 1.4x1.4, faces right: trash#2:front [-6.5,-5.8], trash#2:left [-9,-3.3], trash#2:right [-6.5,-5.8], trash#2:back [-6.5,-5.8]
+  vending#2 at [9.4,-5.8] 2.6x3.4, faces left: vending#2:front [6.3,-5.8], vending#2:left [6.3,-5.8], vending#2:back [6.3,-5.8]
+  trash#3 at [9.1,-8.1] 1.4x1.4, faces camera: trash#3:left [6.6,-8.1]

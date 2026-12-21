@@ -1,0 +1,191 @@
+starting the drawing browser (graphics card: gl-egl)...
+starting the drawing browser (graphics card: vulkan)...
+starting the drawing browser (software)...
+drawing with: software (no usable graphics card found)
+  (if this computer has a graphics card, NVIDIA, AMD or Intel Arc, its graphics mode did not start: the lines above say why. Updating the card's driver usually fixes it.)
+no graphics card: drawing the 3D picture at 60 % size to save time (captions stay sharp; --full for full size, much slower)
+stills/beat01-1.jpg
+ISSUE at beat01-2.jpg: READ: the thing this line is about is not in the picture
+stills/beat01-2.jpg
+stills/beat01-3.jpg
+stills/beat02-1.jpg
+stills/beat02-2.jpg
+stills/beat03-1.jpg
+stills/beat03-2.jpg
+stills/beat03-3.jpg
+stills/beat04-1.jpg
+stills/beat04-2.jpg
+stills/beat04-3.jpg
+stills/beat05-1.jpg
+stills/beat05-2.jpg
+stills/beat06-1.jpg
+stills/beat06-2.jpg
+stills/beat06-3.jpg
+stills/beat06-4.jpg
+ISSUE at beat07-1.jpg: me: armL in officer
+stills/beat07-1.jpg
+ISSUE at beat07-2.jpg: me: armL in officer
+stills/beat07-2.jpg
+ISSUE at beat07-3.jpg: me: armL in officer
+stills/beat07-3.jpg
+stills/beat08-1.jpg
+stills/beat08-2.jpg
+stills/beat09-1.jpg
+stills/beat09-2.jpg
+stills/beat10-1.jpg
+stills/beat10-2.jpg
+stills/beat11-1.jpg
+stills/beat11-2.jpg
+stills/beat11-3.jpg
+stills/beat11-4.jpg
+stills/beat12-1.jpg
+stills/beat12-2.jpg
+ISSUE at beat12-3.jpg: READ: something blocks mom's face from the camera
+stills/beat12-3.jpg
+stills/beat13-1.jpg
+stills/beat13-2.jpg
+stills/beat14-1.jpg
+stills/beat14-2.jpg
+stills/beat15-1.jpg
+stills/beat15-2.jpg
+stills/beat15-3.jpg
+stills/beat16-1.jpg
+stills/beat16-2.jpg
+stills/beat17-1.jpg
+stills/beat17-2.jpg
+stills/beat18-1.jpg
+stills/beat18-2.jpg
+stills/beat18-3.jpg
+stills/beat19.jpg
+stills/beat20-1.jpg
+ISSUE at beat20-2.jpg: READ: the thing this line is about is not in the picture
+stills/beat20-2.jpg
+stills/beat21-1.jpg
+stills/beat21-2.jpg
+stills/beat21-3.jpg
+stills/beat22-1.jpg
+stills/beat22-2.jpg
+stills/beat22-3.jpg
+stills/beat23-1.jpg
+stills/beat23-2.jpg
+stills/beat23-3.jpg
+ISSUE at beat24-1.jpg: READ: the clipboard this line is about is not shown at all
+stills/beat24-1.jpg
+ISSUE at beat24-2.jpg: READ: the clipboard this line is about is not shown at all
+stills/beat24-2.jpg
+stills/beat25-1.jpg
+stills/beat25-2.jpg
+stills/beat26-1.jpg
+stills/beat26-2.jpg
+ISSUE at beat27-1.jpg: READ: the thing this line is about is not shown at all
+stills/beat27-1.jpg
+ISSUE at beat27-2.jpg: READ: the thing this line is about is not shown at all
+stills/beat27-2.jpg
+stills/beat27-3.jpg
+stills/beat28.jpg
+stills/beat29-1.jpg
+stills/beat29-2.jpg
+stills/beat29-3.jpg
+stills/beat30-1.jpg
+stills/beat30-2.jpg
+stills/beat30-3.jpg
+stills/beat31-1.jpg
+stills/beat31-2.jpg
+stills/beat32-1.jpg
+ISSUE at beat32-2.jpg: READ: something blocks officer2's face from the camera
+stills/beat32-2.jpg
+stills/beat32-3.jpg
+stills/beat33-1.jpg
+stills/beat33-2.jpg
+stills/beat34-1.jpg
+stills/beat34-2.jpg
+stills/beat34-3.jpg
+MOVED: dad was inside a prop in line 35; moved to a clear spot (865.6, -15.3)
+stills/beat35-1.jpg
+stills/beat35-2.jpg
+ISSUE at beat36-1.jpg: CLIP: officer2 stands inside the world (the bench-desk-module-23c16f at x 880.1, z -22.1): in story.json, use another place or frame for this shot
+stills/beat36-1.jpg
+stills/beat36-2.jpg
+ISSUE at beat37-1.jpg: READ: the thing this line is about is not in the picture
+stills/beat37-1.jpg
+stills/beat37-2.jpg
+stills/beat37-3.jpg
+stills/beat38-1.jpg
+ISSUE at beat38-2.jpg: READ: something blocks officer2's face from the camera
+stills/beat38-2.jpg
+stills/beat39-1.jpg
+ISSUE at beat39-2.jpg: READ: the thing this line is about is not in the picture
+stills/beat39-2.jpg
+ISSUE at beat39-3.jpg: READ: something blocks officer2's face from the camera
+stills/beat39-3.jpg
+ISSUE at beat40-1.jpg: READ: the thing this line is about is not in the picture
+stills/beat40-1.jpg
+stills/beat40-2.jpg
+stills/beat40-3.jpg
+stills/beat41-1.jpg
+stills/beat41-2.jpg
+stills/beat41-3.jpg
+stills/beat42-1.jpg
+stills/beat42-2.jpg
+stills/beat42-3.jpg
+stills/beat43-1.jpg
+stills/beat43-2.jpg
+stills/beat43-3.jpg
+stills/beat44-1.jpg
+ISSUE at beat44-2.jpg: READ: the thing this line is about is not in the picture
+ISSUE at beat44-2.jpg: READ: the thing this line is about is not in the picture
+stills/beat44-2.jpg
+stills/beat44-3.jpg
+stills/beat44-4.jpg
+stills/beat45-1.jpg
+stills/beat45-2.jpg
+MOVED: mom was inside a prop in line 46; moved to a clear spot (869.3, -16.2)
+ISSUE at beat46-1.jpg: FRAME: mom is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who
+ISSUE at beat46-1.jpg: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+ISSUE at beat46-1.jpg: mom: armL in cousin
+stills/beat46-1.jpg
+stills/beat46-2.jpg
+stills/beat46-3.jpg
+stills/beat47-1.jpg
+stills/beat47-2.jpg
+ISSUE at beat47-3.jpg: me: armR in officer2
+stills/beat47-3.jpg
+stills/beat48-1.jpg
+stills/beat48-2.jpg
+stills/beat48-3.jpg
+stills/beat49-1.jpg
+stills/beat49-2.jpg
+stills/beat50.jpg
+stills/beat51-1.jpg
+stills/beat51-2.jpg
+stills/beat51-3.jpg
+stills/beat52-1.jpg
+stills/beat52-2.jpg
+stills/beat53-1.jpg
+stills/beat53-2.jpg
+stills/beat54-1.jpg
+stills/beat54-2.jpg
+stills/beat55-1.jpg
+stills/beat55-2.jpg
+stills/beat56-1.jpg
+stills/beat56-2.jpg
+stills/beat57-1.jpg
+stills/beat57-2.jpg
+MOVED: clerk was inside a prop in line 58; moved to a clear spot (905.6, 3.3)
+stills/beat58-1.jpg
+ISSUE at beat58-2.jpg: READ: clerk and kid1 stand inside each other
+stills/beat58-2.jpg
+stills/beat58-3.jpg
+stills/beat59-1.jpg
+stills/beat59-2.jpg
+stills/beat60-1.jpg
+stills/beat60-2.jpg
+stills/beat60-3.jpg
+stills/beat61-1.jpg
+stills/beat61-2.jpg
+stills/beat61-3.jpg
+stills/beat61-4.jpg
+stills/beat62.jpg
+stills/sheet.jpg  (all stills on one picture)
+stills/board.html  (each still above its line and its planned picture: the sound-off review)
+exit=0

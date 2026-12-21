@@ -1,0 +1,44 @@
+line 1, 0.07-0.13 s: officer2: torso in cousin; officer2: head in cousin; officer2: armR in cousin; officer2: legL in cousin; officer2: legR in cousin
+line 1, 0.13-0.20 s: officer2: torso in cousin; officer2: armR in cousin; officer2: legR in cousin
+line 1, 1.67-2.47 s: READ: the thing this line is about is not in the picture
+line 7, 17.67-20.73 s: me: armL in officer
+line 12, 33.20-34.20 s: READ: something blocks mom's face from the camera
+line 20, 50.40-50.93 s: READ: the thing this line is about is not in the picture
+line 24, 58.80-61.27 s: READ: the clipboard this line is about is not shown at all
+line 27, 65.27-67.67 s: READ: the thing this line is about is not shown at all
+line 30, 74.93-75.00 s: READ: something blocks officer2's face from the camera
+line 31, 75.07-75.13 s: READ: the thing this line is about is not in the picture
+line 32, 76.73-76.87 s: CLIP: officer2 stands inside the world (the bench-desk-module-23c16f at x 880.1, z -22.1): in story.json, use another place or frame for this shot
+line 32, 77.00-77.33 s: READ: the thing this line is about is not in the picture
+line 32, 77.33-78.13 s: READ: something blocks officer2's face from the camera
+line 33, 79.93-80.27 s: FRAME: me is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+line 34, 81.53-81.60 s: READ: the thing this line is about is not in the picture
+line 36, 86.20-86.53 s: CLIP: officer2 stands inside the world (the bench-desk-module-23c16f at x 880.1, z -22.1): in story.json, use another place or frame for this shot
+line 36, 86.73-87.67 s: READ: something blocks officer2's face from the camera
+line 37, 88.27-88.47 s: READ: something blocks officer2's face from the camera
+line 37, 88.47-89.00 s: READ: the thing this line is about is not in the picture
+line 38, 91.13-92.13 s: READ: the thing this line is about is not in the picture
+line 38, 92.13-93.13 s: READ: something blocks officer2's face from the camera
+line 39, 94.53-94.60 s: FRAME: clerk stands right in front of the camera (only their body shows): move them or the camera
+line 39, 94.80-96.07 s: READ: the thing this line is about is not in the picture
+line 39, 96.07-96.73 s: READ: something blocks officer2's face from the camera
+line 40, 97.60-98.13 s: READ: the thing this line is about is not in the picture
+line 41, 100.93-101.27 s: FRAME: officer2 is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; READ: the thing this line is about is not in the picture; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+line 44, 109.60-109.67 s: READ: the thing this line is about is not in the picture; READ: the thing this line is about is not in the picture
+line 44, 109.67-109.73 s: READ: something blocks officer2's face from the camera; READ: the thing this line is about is not in the picture
+line 44, 109.73-110.53 s: READ: the thing this line is about is not in the picture; READ: the thing this line is about is not in the picture
+line 45, 113.93-114.07 s: READ: something blocks officer2's face from the camera
+line 46, 115.67-115.73 s: FRAME: mom is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing); mom: armL in cousin
+line 46, 115.73-115.87 s: FRAME: mom is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing)
+line 46, 115.87-115.93 s: FRAME: mom is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing); mom: armL in cousin
+line 46, 115.93-116.00 s: FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing); mom: armL in cousin
+line 46, 116.00-116.13 s: mom: armL in cousin
+line 46, 116.13-116.60 s: FRAME: mom is the one this shot is aimed at but their face is out of the shot: in story.json, give this shot a medium or top frame, or another who; FRAME: nobody is in this shot: in story.json, put someone in this shot's who (or make it an insert of a thing); mom: armL in cousin
+line 46, 118.07-118.20 s: READ: the thing this line is about is not in the picture
+line 47, 118.20-118.33 s: officer2: torso in cousin; officer2: head in cousin; officer2: armR in cousin; officer2: legL in cousin; officer2: legR in cousin
+line 47, 118.33-118.40 s: officer2: torso in cousin; officer2: armR in cousin; officer2: legR in cousin
+line 47, 121.20-121.87 s: me: armR in officer2
+line 48, 121.87-123.27 s: READ: the thing this line is about is not in the picture
+line 52, 131.20-131.47 s: READ: something blocks officer2's face from the camera
+line 52, 133.20-133.53 s: READ: the thing this line is about is not in the picture
+line 56, 140.20-140.40 s: READ: the clipboard this line is about is not in the picture

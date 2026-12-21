@@ -1,0 +1,1176 @@
+{
+ "the registry": {
+  "kind": "room: meeting",
+  "marks": [
+   "center",
+   "[x, z]"
+  ],
+  "pieces": [
+   {
+    "id": "whiteboard",
+    "at": [
+     -13.4,
+     -19.1
+    ],
+    "size": [
+     10.4,
+     0.5
+    ],
+    "faces": "camera",
+    "marks": {
+     "whiteboard:front": [
+      -13.4,
+      -17.4
+     ],
+     "whiteboard:left": [
+      -13.4,
+      -17.4
+     ],
+     "whiteboard:right": [
+      -13.4,
+      -17.4
+     ],
+     "whiteboard:back": [
+      -13.4,
+      -17.4
+     ]
+    }
+   },
+   {
+    "id": "watercooler",
+    "at": [
+     31.2,
+     -11.3
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "watercooler:front": [
+      28.7,
+      -11.3
+     ],
+     "watercooler:back": [
+      28.7,
+      -11.3
+     ]
+    }
+   },
+   {
+    "id": "cabinet",
+    "at": [
+     30.9,
+     -15
+    ],
+    "size": [
+     2,
+     4
+    ],
+    "faces": "left",
+    "marks": {
+     "cabinet:front": [
+      28.1,
+      -15
+     ],
+     "cabinet:left": [
+      28.1,
+      -15
+     ],
+     "cabinet:back": [
+      28.1,
+      -15
+     ]
+    }
+   },
+   {
+    "id": "watercooler#2",
+    "at": [
+     -31.2,
+     -15.1
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "watercooler#2:front": [
+      -28.7,
+      -15.1
+     ],
+     "watercooler#2:back": [
+      -28.7,
+      -15.1
+     ]
+    }
+   },
+   {
+    "id": "plant",
+    "at": [
+     -1.6,
+     -17.8
+    ],
+    "size": [
+     3.4,
+     3.3
+    ],
+    "faces": "camera",
+    "marks": {
+     "plant:front": [
+      -1.6,
+      -15.3
+     ],
+     "plant:right": [
+      0.9,
+      -17.8
+     ],
+     "plant:back": [
+      -1.6,
+      -15.3
+     ]
+    }
+   },
+   {
+    "id": "plant#2",
+    "at": [
+     12.1,
+     -17.8
+    ],
+    "size": [
+     3.4,
+     3.3
+    ],
+    "faces": "camera",
+    "marks": {
+     "plant#2:front": [
+      12.1,
+      -15.3
+     ],
+     "plant#2:left": [
+      9.6,
+      -17.8
+     ],
+     "plant#2:back": [
+      12.1,
+      -15.3
+     ]
+    }
+   },
+   {
+    "id": "cabinet#2",
+    "at": [
+     30.9,
+     -6.9
+    ],
+    "size": [
+     2,
+     4
+    ],
+    "faces": "left",
+    "marks": {
+     "cabinet#2:front": [
+      28.1,
+      -6.9
+     ],
+     "cabinet#2:back": [
+      28.1,
+      -6.9
+     ]
+    }
+   },
+   {
+    "id": "plant#3",
+    "at": [
+     -5.6,
+     -17.9
+    ],
+    "size": [
+     3.1,
+     3
+    ],
+    "faces": "camera",
+    "marks": {
+     "plant#3:front": [
+      -5.6,
+      -15.4
+     ],
+     "plant#3:left": [
+      -8.1,
+      -17.9
+     ],
+     "plant#3:back": [
+      -5.6,
+      -15.4
+     ]
+    }
+   },
+   {
+    "id": "watercooler#3",
+    "at": [
+     -31.2,
+     -13.2
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "watercooler#3:front": [
+      -28.7,
+      -13.2
+     ],
+     "watercooler#3:left": [
+      -31.2,
+      -10.7
+     ],
+     "watercooler#3:back": [
+      -28.7,
+      -13.2
+     ]
+    }
+   },
+   {
+    "id": "watercooler#4",
+    "at": [
+     31.2,
+     0.1
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "watercooler#4:front": [
+      28.7,
+      0.1
+     ],
+     "watercooler#4:back": [
+      28.7,
+      0.1
+     ]
+    }
+   },
+   {
+    "id": "watercooler#5",
+    "at": [
+     -20,
+     -18.7
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "watercooler#5:front": [
+      -20,
+      -16.2
+     ],
+     "watercooler#5:left": [
+      -22.5,
+      -18.7
+     ],
+     "watercooler#5:right": [
+      -17.5,
+      -18.7
+     ],
+     "watercooler#5:back": [
+      -20,
+      -16.2
+     ]
+    }
+   },
+   {
+    "id": "cabinet#3",
+    "at": [
+     -30.9,
+     -8
+    ],
+    "size": [
+     2,
+     4
+    ],
+    "faces": "right",
+    "marks": {
+     "cabinet#3:front": [
+      -28.1,
+      -8
+     ],
+     "cabinet#3:right": [
+      -30.9,
+      -11.8
+     ],
+     "cabinet#3:back": [
+      -28.1,
+      -8
+     ]
+    }
+   },
+   {
+    "id": "cabinet#4",
+    "at": [
+     28.4,
+     -18.4
+    ],
+    "size": [
+     4,
+     2
+    ],
+    "faces": "camera",
+    "marks": {
+     "cabinet#4:front": [
+      28.4,
+      -15.6
+     ],
+     "cabinet#4:left": [
+      24.6,
+      -18.4
+     ],
+     "cabinet#4:right": [
+      28.4,
+      -15.6
+     ],
+     "cabinet#4:back": [
+      28.4,
+      -15.6
+     ]
+    }
+   },
+   {
+    "id": "watercooler#6",
+    "at": [
+     15,
+     -18.7
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "watercooler#6:front": [
+      15,
+      -16.2
+     ],
+     "watercooler#6:right": [
+      17.5,
+      -18.7
+     ],
+     "watercooler#6:back": [
+      15,
+      -16.2
+     ]
+    }
+   },
+   {
+    "id": "watercooler#7",
+    "at": [
+     31.2,
+     3.3
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "watercooler#7:front": [
+      28.7,
+      3.3
+     ],
+     "watercooler#7:right": [
+      31.2,
+      5.8
+     ],
+     "watercooler#7:back": [
+      28.7,
+      3.3
+     ]
+    }
+   },
+   {
+    "id": "watercooler#8",
+    "at": [
+     -31.2,
+     -18.6
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "watercooler#8:front": [
+      -28.7,
+      -18.6
+     ],
+     "watercooler#8:right": [
+      -28.7,
+      -18.6
+     ],
+     "watercooler#8:back": [
+      -28.7,
+      -18.6
+     ]
+    }
+   },
+   {
+    "id": "watercooler#9",
+    "at": [
+     -31.2,
+     -3.5
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "watercooler#9:front": [
+      -28.7,
+      -3.5
+     ],
+     "watercooler#9:back": [
+      -28.7,
+      -3.5
+     ]
+    }
+   },
+   {
+    "id": "plant#4",
+    "at": [
+     -30.6,
+     0.8
+    ],
+    "size": [
+     2.6,
+     2.6
+    ],
+    "faces": "right",
+    "marks": {
+     "plant#4:front": [
+      -28.1,
+      0.8
+     ],
+     "plant#4:right": [
+      -30.6,
+      -1.7
+     ],
+     "plant#4:back": [
+      -28.1,
+      0.8
+     ]
+    }
+   },
+   {
+    "id": "watercooler#10",
+    "at": [
+     31.2,
+     -1.9
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "watercooler#10:front": [
+      28.7,
+      -1.9
+     ],
+     "watercooler#10:back": [
+      28.7,
+      -1.9
+     ]
+    }
+   },
+   {
+    "id": "watercooler#11",
+    "at": [
+     -31.2,
+     3.7
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "watercooler#11:front": [
+      -28.7,
+      3.7
+     ],
+     "watercooler#11:left": [
+      -31.2,
+      6.2
+     ],
+     "watercooler#11:back": [
+      -28.7,
+      3.7
+     ]
+    }
+   },
+   {
+    "id": "meetingtable",
+    "at": [
+     0,
+     -8.7
+    ],
+    "size": [
+     16,
+     4.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "meetingtable:front": [
+      0,
+      -4.7
+     ],
+     "meetingtable:left": [
+      -9.8,
+      -8.7
+     ],
+     "meetingtable:right": [
+      9.8,
+      -8.7
+     ],
+     "meetingtable:back": [
+      0,
+      -12.7
+     ]
+    }
+   }
+  ],
+  "bounds": {
+   "x": [
+    -32.5,
+    32.5
+   ],
+   "z": [
+    -20,
+    20
+   ]
+  },
+  "size": [
+   65,
+   40
+  ],
+  "map": [
+   "back wall (z -20)",
+   "P.......KAAAAAAA.HHEEE.......FFN.......MMM..",
+   ".................HHEEE.......FF........MMM..",
+   "...................EEE.......FF...........C.",
+   "D.........................................C.",
+   "I.........................................C.",
+   "..........................................B.",
+   "................UUUUUUUUUUU.................",
+   "LL..............UUUUUUUUUUU...............G.",
+   "LL..............UUUUUUUUUUU...............G.",
+   "..........................................G.",
+   "............................................",
+   "............................................",
+   "..........................................S.",
+   "RR...................+....................J.",
+   "RR..........................................",
+   "T.........................................O.",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "............................................",
+   "camera side (z 20)   x -32.5 .. 32.5   + = [0, 0]",
+   "A whiteboard",
+   "B watercooler",
+   "C cabinet",
+   "D watercooler#2",
+   "E plant",
+   "F plant#2",
+   "G cabinet#2",
+   "H plant#3",
+   "I watercooler#3",
+   "J watercooler#4",
+   "K watercooler#5",
+   "L cabinet#3",
+   "M cabinet#4",
+   "N watercooler#6",
+   "O watercooler#7",
+   "P watercooler#8",
+   "Q watercooler#9",
+   "R plant#4",
+   "S watercooler#10",
+   "T watercooler#11",
+   "U meetingtable"
+  ]
+ },
+ "my kitchen": {
+  "kind": "room: kitchen",
+  "marks": [
+   "center",
+   "[x, z]"
+  ],
+  "pieces": [
+   {
+    "id": "stove",
+    "at": [
+     14.4,
+     -1.4
+    ],
+    "size": [
+     3.1,
+     3.8
+    ],
+    "faces": "left",
+    "marks": {
+     "stove:front": [
+      11.1,
+      -1.4
+     ],
+     "stove:left": [
+      14.4,
+      -4.9
+     ],
+     "stove:back": [
+      11.1,
+      -1.4
+     ]
+    }
+   },
+   {
+    "id": "sink",
+    "at": [
+     14.6,
+     -8.4
+    ],
+    "size": [
+     2.6,
+     3
+    ],
+    "faces": "left",
+    "marks": {
+     "sink:front": [
+      11.5,
+      -8.4
+     ],
+     "sink:right": [
+      14.6,
+      -5.1
+     ],
+     "sink:back": [
+      11.5,
+      -8.4
+     ]
+    }
+   },
+   {
+    "id": "counter",
+    "at": [
+     3.7,
+     -12.3
+    ],
+    "size": [
+     8.2,
+     3.2
+    ],
+    "faces": "camera",
+    "marks": {
+     "counter:front": [
+      3.7,
+      -9
+     ],
+     "counter:back": [
+      3.7,
+      -9
+     ]
+    }
+   },
+   {
+    "id": "fridge",
+    "at": [
+     -14.3,
+     -9.2
+    ],
+    "size": [
+     3.2,
+     3.2
+    ],
+    "faces": "right",
+    "marks": {
+     "fridge:front": [
+      -11.1,
+      -9.2
+     ],
+     "fridge:right": [
+      -14.4,
+      -12.6
+     ],
+     "fridge:back": [
+      -11.1,
+      -9.2
+     ]
+    }
+   },
+   {
+    "id": "counter#2",
+    "at": [
+     -8.5,
+     -12.3
+    ],
+    "size": [
+     8.2,
+     3.2
+    ],
+    "faces": "camera",
+    "marks": {
+     "counter#2:front": [
+      -8.5,
+      -9
+     ],
+     "counter#2:left": [
+      -14.3,
+      -12.3
+     ],
+     "counter#2:back": [
+      -8.5,
+      -9
+     ]
+    }
+   },
+   {
+    "id": "cabinet",
+    "at": [
+     10,
+     -12.9
+    ],
+    "size": [
+     4,
+     2
+    ],
+    "faces": "camera",
+    "marks": {
+     "cabinet:front": [
+      10,
+      -10.1
+     ],
+     "cabinet:right": [
+      13.8,
+      -12.9
+     ],
+     "cabinet:back": [
+      10,
+      -10.1
+     ]
+    }
+   },
+   {
+    "id": "cabinet#2",
+    "at": [
+     -14.9,
+     -4.3
+    ],
+    "size": [
+     2,
+     4
+    ],
+    "faces": "right",
+    "marks": {
+     "cabinet#2:front": [
+      -12.1,
+      -4.3
+     ],
+     "cabinet#2:back": [
+      -12.1,
+      -4.3
+     ]
+    }
+   },
+   {
+    "id": "trash",
+    "at": [
+     -15.2,
+     1.8
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "trash:front": [
+      -12.7,
+      1.8
+     ],
+     "trash:left": [
+      -15.2,
+      4.3
+     ],
+     "trash:back": [
+      -12.7,
+      1.8
+     ]
+    }
+   },
+   {
+    "id": "trash#2",
+    "at": [
+     15.2,
+     2.4
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "trash#2:front": [
+      12.7,
+      2.4
+     ],
+     "trash#2:right": [
+      15.2,
+      4.9
+     ],
+     "trash#2:back": [
+      12.7,
+      2.4
+     ]
+    }
+   },
+   {
+    "id": "trash#3",
+    "at": [
+     -3.2,
+     -13.2
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "trash#3:front": [
+      -3.2,
+      -10.7
+     ],
+     "trash#3:back": [
+      -3.2,
+      -10.7
+     ]
+    }
+   },
+   {
+    "id": "trash#4",
+    "at": [
+     15.2,
+     -12.9
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "left",
+    "marks": {
+     "trash#4:front": [
+      12.7,
+      -12.9
+     ],
+     "trash#4:left": [
+      12.7,
+      -12.9
+     ],
+     "trash#4:back": [
+      12.7,
+      -12.9
+     ]
+    }
+   },
+   {
+    "id": "trash#5",
+    "at": [
+     -15.2,
+     -1
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "trash#5:front": [
+      -12.7,
+      -1
+     ],
+     "trash#5:back": [
+      -12.7,
+      -1
+     ]
+    }
+   }
+  ],
+  "bounds": {
+   "x": [
+    -16.5,
+    16.5
+   ],
+   "z": [
+    -14.5,
+    14.5
+   ]
+  },
+  "size": [
+   33,
+   29
+  ],
+  "map": [
+   "back wall (z -14.5)",
+   "...EEEEEJ..CCCCCFFF...",
+   "...EEEEE...CCCCCFFF..K",
+   "DDDEEEEE...CCCCC......",
+   "DDD.................BB",
+   "DDD.................BB",
+   "GG....................",
+   "GG....................",
+   "GG..................AA",
+   "....................AA",
+   "...........+........AA",
+   "H.....................",
+   ".....................I",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "camera side (z 14.5)   x -16.5 .. 16.5   + = [0, 0]",
+   "A stove",
+   "B sink",
+   "C counter",
+   "D fridge",
+   "E counter#2",
+   "F cabinet",
+   "G cabinet#2",
+   "H trash",
+   "I trash#2",
+   "J trash#3",
+   "K trash#4",
+   "L trash#5"
+  ]
+ },
+ "the records room": {
+  "kind": "room: office",
+  "marks": [
+   "center",
+   "[x, z]"
+  ],
+  "pieces": [
+   {
+    "id": "officedesk",
+    "at": [
+     2,
+     -4.4
+    ],
+    "size": [
+     6,
+     5
+    ],
+    "faces": "back wall",
+    "sit": "at its sides (a chair is brought)",
+    "marks": {
+     "officedesk:a": [
+      2,
+      -0.2
+     ],
+     "officedesk:b": [
+      2,
+      -6.6
+     ],
+     "officedesk:c": [
+      6.7,
+      -3.4
+     ],
+     "officedesk:d": [
+      -2.7,
+      -3.4
+     ]
+    }
+   },
+   {
+    "id": "vending",
+    "at": [
+     9.4,
+     -1.9
+    ],
+    "size": [
+     2.6,
+     3.4
+    ],
+    "faces": "left",
+    "marks": {
+     "vending:front": [
+      6.3,
+      -1.9
+     ],
+     "vending:right": [
+      9.4,
+      1.6
+     ],
+     "vending:back": [
+      6.3,
+      -1.9
+     ]
+    }
+   },
+   {
+    "id": "trash",
+    "at": [
+     -7.4,
+     -8.1
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "trash:front": [
+      -7.4,
+      -5.6
+     ],
+     "trash:left": [
+      -7.4,
+      -5.6
+     ],
+     "trash:right": [
+      -4.9,
+      -8.1
+     ],
+     "trash:back": [
+      -7.4,
+      -5.6
+     ]
+    }
+   },
+   {
+    "id": "trash#2",
+    "at": [
+     -9,
+     -5.8
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "right",
+    "marks": {
+     "trash#2:front": [
+      -6.5,
+      -5.8
+     ],
+     "trash#2:left": [
+      -9,
+      -3.3
+     ],
+     "trash#2:right": [
+      -6.5,
+      -5.8
+     ],
+     "trash#2:back": [
+      -6.5,
+      -5.8
+     ]
+    }
+   },
+   {
+    "id": "vending#2",
+    "at": [
+     9.4,
+     -5.8
+    ],
+    "size": [
+     2.6,
+     3.4
+    ],
+    "faces": "left",
+    "marks": {
+     "vending#2:front": [
+      6.3,
+      -5.8
+     ],
+     "vending#2:left": [
+      6.3,
+      -5.8
+     ],
+     "vending#2:back": [
+      6.3,
+      -5.8
+     ]
+    }
+   },
+   {
+    "id": "trash#3",
+    "at": [
+     9.1,
+     -8.1
+    ],
+    "size": [
+     1.4,
+     1.4
+    ],
+    "faces": "camera",
+    "marks": {
+     "trash#3:left": [
+      6.6,
+      -8.1
+     ]
+    }
+   }
+  ],
+  "bounds": {
+   "x": [
+    -10.3,
+    11.3
+   ],
+   "z": [
+    -9.4,
+    7.6
+   ]
+  },
+  "size": [
+   21.6,
+   17
+  ],
+  "map": [
+   "back wall (z -9.4)",
+   ".C..........F..",
+   "............EE.",
+   "D.....AAAA..EE.",
+   "......AAAA..EE.",
+   "......AAAA..BB.",
+   "............BB.",
+   "......+........",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "camera side (z 7.6)   x -10.3 .. 11.3   + = [0, 0]",
+   "A officedesk",
+   "B vending",
+   "C trash",
+   "D trash#2",
+   "E vending#2",
+   "F trash#3"
+  ]
+ }
+}
