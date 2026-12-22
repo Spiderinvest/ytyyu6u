@@ -1,0 +1,11 @@
+project/node_modules
+project/.venv
+project/models
+project/out
+project/.cache
+project/public/audio
+assets/
+/render*.log
+/encode*.log
+/testseg.log
+__pycache__/

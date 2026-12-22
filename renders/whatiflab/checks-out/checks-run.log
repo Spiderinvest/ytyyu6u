@@ -1,0 +1,59 @@
+##### short-01-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/whatiflab/short01/whatiflab-short-01-moon.mp4
+=== file size ===
+76.58 MB (80298569 bytes)
+=== container ===
+  Duration: 00:00:45.00, start: 0.000000, bitrate: 14275 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 2160x3840 [SAR 1:1 DAR 9:16], 14070 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+fps: 30 fps   Duration: 00:00:45.00
+frame count: 1350  PASS (wanted 1350)
+unique frames: 1350 of 1350  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 45  min: 30  max: 30
+partial last block: 0 unique of 0 frames
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7ba420001e00] mean_volume: -17.1 dB
+[Parsed_volumedetect_0 @ 0x7ba420001e00] max_volume: -4.1 dB
+=== loudness (ebur128) ===
+    I:         -14.2 LUFS
+    LRA:         2.5 LU
+    Peak:       -4.0 dBFS
+
+##### short-01-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/whatiflab/short01/whatiflab-short-01-moon-1080.mp4
+=== file size ===
+17.29 MB (18127168 bytes)
+=== container ===
+  Duration: 00:00:45.00, start: 0.000000, bitrate: 3222 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 3051 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 161 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+fps: 30 fps   Duration: 00:00:45.00
+frame count: 1350  PASS (wanted 1350)
+unique frames: 1350 of 1350  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 45  min: 30  max: 30
+partial last block: 0 unique of 0 frames
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+[Parsed_volumedetect_0 @ 0x7ff9f4001e00] mean_volume: -17.2 dB
+[Parsed_volumedetect_0 @ 0x7ff9f4001e00] max_volume: -4.3 dB
+=== loudness (ebur128) ===
+    I:         -14.2 LUFS
+    LRA:         2.5 LU
+    Peak:       -4.2 dBFS
+
+=== web copy size limit (under 40 MB) ===
+web copy: 17.29 MB  PASS (under 40 MB)
+CHECKS_DONE
