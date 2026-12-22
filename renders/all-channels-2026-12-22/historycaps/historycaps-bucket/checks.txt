@@ -1,0 +1,60 @@
+##### short-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/historycaps/historycaps-bucket/historycaps-bucket-short.mp4
+=== file size ===
+61145670 bytes (58.31 MB)
+=== container ===
+Duration: 00:00:33.57, start: 0.000000, bitrate: 14572 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 14301 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 262 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+DUR: Duration: 00:00:33.57
+=== unique frames ===
+frames: 1007
+unique frames: 1007 of 1007  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 33  partial last block: 17
+partial unique: 17
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -17.1 dB
+max_volume: -5.8 dB
+=== loudness (ebur128) ===
+I:         -14.3 LUFS
+LRA:         3.0 LU
+
+##### short-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/historycaps/historycaps-bucket/historycaps-bucket-short-1080.mp4
+=== file size ===
+22297325 bytes (21.26 MB)
+=== container ===
+Duration: 00:00:33.57, start: 0.000000, bitrate: 5314 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5103 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 202 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+DUR: Duration: 00:00:33.57
+=== unique frames ===
+frames: 1007
+unique frames: 1007 of 1007  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 33  partial last block: 17
+partial unique: 17
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 2
+freeze_start: 17.566667
+freeze_start: 33.433333
+=== audio level ===
+mean_volume: -17.1 dB
+max_volume: -5.6 dB
+=== loudness (ebur128) ===
+I:         -14.3 LUFS
+LRA:         3.0 LU
+
+=== web copy size limit (under 40 MB) ===
+web copy: 21.26 MB  PASS (under 40 MB)

@@ -1,0 +1,2 @@
+frame=  222 fps=0.0 q=-0.0 size=N/A time=00:00:07.40 bitrate=N/A speed=14.7x    frame=  442 fps=441 q=-0.0 size=N/A time=00:00:14.73 bitrate=N/A speed=14.7x    [freezedetect @ 0x7cc538002240] lavfi.freezedetect.freeze_start: 17.566667
+frame=  659 fps=439 q=-0.0 size=N/A time=00:00:21.96 bitrate=N/A speed=14.6x    frame=  876 fps=438 q=-0.0 size=N/A time=00:00:29.20 bitrate=N/A speed=14.6x    [freezedetect @ 0x7cc538002240] lavfi.freezedetect.freeze_start: 33.433333

@@ -1,0 +1,539 @@
+{
+ "slug": "sticklabs-selflock",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 698,
+ "seconds": 23.27,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 124,
+   "params": {}
+  },
+  {
+   "id": "room",
+   "scene": "room",
+   "from": 124,
+   "to": 256,
+   "params": {}
+  },
+  {
+   "id": "clue",
+   "scene": "clue",
+   "from": 256,
+   "to": 376,
+   "params": {}
+  },
+  {
+   "id": "test",
+   "scene": "test",
+   "from": 376,
+   "to": 554,
+   "params": {}
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "from": 554,
+   "to": 698,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 6,
+   "to": 9,
+   "text": "I",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 9,
+   "to": 19,
+   "text": "looked",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 19,
+   "to": 27,
+   "text": "into",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 27,
+   "to": 32,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 32,
+   "to": 37,
+   "text": "door",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 37,
+   "to": 41,
+   "text": "that",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 41,
+   "to": 52,
+   "text": "locked",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 52,
+   "to": 76,
+   "text": "itself.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 79,
+   "to": 83,
+   "text": "From",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 83,
+   "to": 89,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 89,
+   "to": 115,
+   "text": "inside.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 130,
+   "to": 137,
+   "text": "No",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 137,
+   "to": 146,
+   "text": "one",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 146,
+   "to": 149,
+   "text": "was",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 149,
+   "to": 163,
+   "text": "hiding",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 163,
+   "to": 166,
+   "text": "in",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 164,
+   "to": 171,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 171,
+   "to": 188,
+   "text": "room.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 192,
+   "to": 197,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 197,
+   "to": 206,
+   "text": "key",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 206,
+   "to": 212,
+   "text": "sat",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 212,
+   "to": 218,
+   "text": "on",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 218,
+   "to": 222,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 222,
+   "to": 241,
+   "text": "desk.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 262,
+   "to": 271,
+   "text": "One",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 271,
+   "to": 284,
+   "text": "window",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 284,
+   "to": 290,
+   "text": "was",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 290,
+   "to": 309,
+   "text": "open.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 313,
+   "to": 317,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 317,
+   "to": 332,
+   "text": "curtain",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 332,
+   "to": 337,
+   "text": "was",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 337,
+   "to": 358,
+   "text": "moving.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 382,
+   "to": 385,
+   "text": "So",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 384,
+   "to": 391,
+   "text": "I",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 391,
+   "to": 400,
+   "text": "tested",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 400,
+   "to": 410,
+   "text": "it.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 410,
+   "to": 413,
+   "text": "I",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 412,
+   "to": 427,
+   "text": "opened",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 427,
+   "to": 430,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 428,
+   "to": 439,
+   "text": "window",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 439,
+   "to": 459,
+   "text": "wide.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 463,
+   "to": 466,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 466,
+   "to": 475,
+   "text": "wind",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 475,
+   "to": 482,
+   "text": "pushed",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 482,
+   "to": 491,
+   "text": "the",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 491,
+   "to": 497,
+   "text": "door.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 497,
+   "to": 506,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 506,
+   "to": 515,
+   "text": "loose",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 515,
+   "to": 520,
+   "text": "bolt",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 520,
+   "to": 526,
+   "text": "slid",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 526,
+   "to": 546,
+   "text": "home.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 560,
+   "to": 564,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 564,
+   "to": 572,
+   "text": "door",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 572,
+   "to": 576,
+   "text": "did",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 576,
+   "to": 584,
+   "text": "not",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 584,
+   "to": 593,
+   "text": "lock",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 593,
+   "to": 618,
+   "text": "itself.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 622,
+   "to": 626,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 626,
+   "to": 637,
+   "text": "wind",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 637,
+   "to": 648,
+   "text": "locked",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  },
+  {
+   "from": 648,
+   "to": 663,
+   "text": "it.",
+   "kind": "word",
+   "hi": false,
+   "y": "high"
+  }
+ ]
+}

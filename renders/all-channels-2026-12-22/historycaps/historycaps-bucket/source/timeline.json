@@ -1,0 +1,130 @@
+{
+ "slug": "historycaps-bucket",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1007,
+ "seconds": 33.57,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 158,
+   "params": {}
+  },
+  {
+   "id": "steal",
+   "scene": "steal",
+   "from": 158,
+   "to": 383,
+   "params": {}
+  },
+  {
+   "id": "war",
+   "scene": "war",
+   "from": 383,
+   "to": 527,
+   "params": {}
+  },
+  {
+   "id": "cost",
+   "scene": "cost",
+   "from": 527,
+   "to": 677,
+   "params": {}
+  },
+  {
+   "id": "bucket",
+   "scene": "bucket",
+   "from": 677,
+   "to": 839,
+   "params": {}
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "from": 839,
+   "to": 1007,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 86,
+   "text": "I looked into a war that started over a bucket.",
+   "kind": "phrase"
+  },
+  {
+   "from": 86,
+   "to": 153,
+   "text": "One oak bucket. Two towns.",
+   "kind": "phrase"
+  },
+  {
+   "from": 163,
+   "to": 310,
+   "text": "In 1325, soldiers from Modena crept into Bologna.",
+   "kind": "phrase"
+  },
+  {
+   "from": 310,
+   "to": 378,
+   "text": "They took a bucket from a public well.",
+   "kind": "phrase"
+  },
+  {
+   "from": 388,
+   "to": 448,
+   "text": "Bologna declared war.",
+   "kind": "phrase"
+  },
+  {
+   "from": 448,
+   "to": 518,
+   "text": "The two armies met at Zappolino.",
+   "kind": "phrase"
+  },
+  {
+   "from": 532,
+   "to": 582,
+   "text": "Modena won the battle.",
+   "kind": "phrase"
+  },
+  {
+   "from": 582,
+   "to": 649,
+   "text": "About two thousand people died.",
+   "kind": "phrase"
+  },
+  {
+   "from": 682,
+   "to": 757,
+   "text": "The bucket went back to Modena with them.",
+   "kind": "phrase"
+  },
+  {
+   "from": 757,
+   "to": 832,
+   "text": "It still hangs in a tower there today.",
+   "kind": "phrase"
+  },
+  {
+   "from": 844,
+   "to": 934,
+   "text": "So a bucket started a war, and it is still on show.",
+   "kind": "phrase"
+  },
+  {
+   "from": 934,
+   "to": 1002,
+   "text": "Two thousand lives for one bucket.",
+   "kind": "phrase"
+  }
+ ]
+}

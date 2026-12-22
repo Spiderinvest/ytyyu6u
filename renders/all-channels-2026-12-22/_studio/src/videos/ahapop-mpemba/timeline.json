@@ -1,0 +1,111 @@
+{
+ "slug": "ahapop-mpemba",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 1088,
+ "seconds": 36.27,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 226,
+   "params": {}
+  },
+  {
+   "id": "test",
+   "scene": "freezer",
+   "from": 226,
+   "to": 449,
+   "params": {}
+  },
+  {
+   "id": "frost",
+   "scene": "frost",
+   "from": 449,
+   "to": 651,
+   "params": {}
+  },
+  {
+   "id": "why",
+   "scene": "steam",
+   "from": 651,
+   "to": 866,
+   "params": {}
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "from": 866,
+   "to": 1088,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 145,
+   "text": "I froze hot water and cold water side by side.",
+   "kind": "phrase"
+  },
+  {
+   "from": 145,
+   "to": 222,
+   "text": "The hot one turned to ice first.",
+   "kind": "phrase"
+  },
+  {
+   "from": 231,
+   "to": 332,
+   "text": "Same freezer. Same tray. Same amount.",
+   "kind": "phrase"
+  },
+  {
+   "from": 332,
+   "to": 444,
+   "text": "Hot at 90 degrees. Cold at 20.",
+   "kind": "phrase"
+  },
+  {
+   "from": 454,
+   "to": 530,
+   "text": "I checked them every ten minutes.",
+   "kind": "phrase"
+  },
+  {
+   "from": 530,
+   "to": 647,
+   "text": "After two hours, the hot one was solid ice.",
+   "kind": "phrase"
+  },
+  {
+   "from": 656,
+   "to": 763,
+   "text": "Here is why. Hot water gives off steam.",
+   "kind": "phrase"
+  },
+  {
+   "from": 763,
+   "to": 861,
+   "text": "Less water is left, so it freezes sooner.",
+   "kind": "phrase"
+  },
+  {
+   "from": 871,
+   "to": 987,
+   "text": "So I found it. Hot water can freeze first.",
+   "kind": "phrase"
+  },
+  {
+   "from": 987,
+   "to": 1083,
+   "text": "Scientists call it the Mpemba effect.",
+   "kind": "phrase"
+  }
+ ]
+}

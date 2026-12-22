@@ -1,0 +1,62 @@
+{
+ "title": "Hot Water Froze First, and I Tested It",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 2031,
+ "mood": "mystery",
+ "root": "D",
+ "music_gain": 0.5,
+ "caption_style": "phrase",
+ "voice": {"gender": "female", "name": "af_nicole", "rate": 2},
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": ["I froze hot water and cold water side by side.", "The hot one turned to ice first."],
+   "min_s": 4.4,
+   "ambience": "room",
+   "amb_gain": 0.16,
+   "sfx": [{"name": "whoosh", "at": 0.12, "gain": 0.3}, {"name": "pop", "on": "first", "gain": 0.45}]
+  },
+  {
+   "id": "test",
+   "scene": "freezer",
+   "lines": ["Same freezer. Same tray. Same amount.", "Hot at 90 degrees. Cold at 20."],
+   "min_s": 4.8,
+   "ambience": "machine",
+   "amb_gain": 0.15,
+   "music": {"mood": "uneasy", "root": "D", "gain": 0.45},
+   "sfx": [{"name": "tick", "at": 0.3, "gain": 0.4}, {"name": "tick", "on": "90", "gain": 0.4}, {"name": "tick", "on": "20", "gain": 0.4}]
+  },
+  {
+   "id": "frost",
+   "scene": "frost",
+   "lines": ["I checked them every ten minutes.", "After two hours, the hot one was solid ice."],
+   "min_s": 4.8,
+   "ambience": "room",
+   "amb_gain": 0.12,
+   "music": {"mood": "tense", "root": "D", "gain": 0.42},
+   "sfx": [{"name": "glass", "on": "checked", "gain": 0.5}, {"name": "sparkle", "on": "solid", "gain": 0.5}]
+  },
+  {
+   "id": "why",
+   "scene": "steam",
+   "lines": ["Here is why. Hot water gives off steam.", "Less water is left, so it freezes sooner."],
+   "min_s": 5.0,
+   "ambience": "room",
+   "amb_gain": 0.12,
+   "music": {"mood": "wonder", "root": "F", "gain": 0.45},
+   "sfx": [{"name": "whoosh", "at": 0.2, "gain": 0.25}, {"name": "blip", "on": "sooner", "gain": 0.35}]
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "lines": ["So I found it. Hot water can freeze first.", "Scientists call it the Mpemba effect."],
+   "min_s": 5.2,
+   "ambience": "room",
+   "amb_gain": 0.1,
+   "music": {"mood": "wonder", "root": "D", "gain": 0.48},
+   "sfx": [{"name": "sparkle", "on": "Mpemba", "gain": 0.55}, {"name": "pop", "on": "effect", "gain": 0.45}]
+  }
+ ]
+}

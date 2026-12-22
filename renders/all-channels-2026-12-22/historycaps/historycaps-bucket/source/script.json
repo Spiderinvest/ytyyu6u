@@ -1,0 +1,72 @@
+{
+ "title": "The War That Started Over a Bucket",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 2053,
+ "mood": "mystery",
+ "root": "C",
+ "music_gain": 0.5,
+ "caption_style": "phrase",
+ "voice": {"gender": "male", "name": "am_onyx", "rate": 0},
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": ["I looked into a war that started over a bucket.", "One oak bucket. Two towns."],
+   "min_s": 5.0,
+   "ambience": "wind",
+   "amb_gain": 0.16,
+   "sfx": [{"name": "whoosh", "at": 0.15, "gain": 0.32}, {"name": "tick", "at": 0.35, "gain": 0.35}]
+  },
+  {
+   "id": "steal",
+   "scene": "steal",
+   "lines": ["In 1325, soldiers from Modena crept into Bologna.", "They took a bucket from a public well."],
+   "min_s": 5.6,
+   "ambience": "crickets",
+   "amb_gain": 0.16,
+   "music": {"mood": "uneasy", "root": "C", "gain": 0.42},
+   "sfx": [{"name": "footstep_hard", "at": 0.3, "gain": 0.35}, {"name": "glass", "on": "bucket", "gain": 0.45}]
+  },
+  {
+   "id": "war",
+   "scene": "war",
+   "lines": ["Bologna declared war.", "The two armies met at Zappolino."],
+   "min_s": 4.8,
+   "ambience": "wind",
+   "amb_gain": 0.18,
+   "music": {"mood": "tense", "root": "C", "gain": 0.44},
+   "sfx": [{"name": "riser", "on": "war", "gain": 0.4}, {"name": "impact", "on": "Zappolino", "gain": 0.45}]
+  },
+  {
+   "id": "cost",
+   "scene": "cost",
+   "lines": ["Modena won the battle.", "About two thousand people died."],
+   "min_s": 5.0,
+   "ambience": "wind",
+   "amb_gain": 0.16,
+   "music": {"mood": "dread", "root": "C", "gain": 0.42},
+   "sfx": [{"name": "thud", "on": "died", "gain": 0.45}, {"name": "heartbeat", "at": 0.4, "gain": 0.4}]
+  },
+  {
+   "id": "bucket",
+   "scene": "bucket",
+   "lines": ["The bucket went back to Modena with them.", "It still hangs in a tower there today."],
+   "min_s": 5.4,
+   "ambience": "wind",
+   "amb_gain": 0.14,
+   "music": {"mood": "wonder", "root": "F", "gain": 0.46},
+   "sfx": [{"name": "whoosh", "at": 0.25, "gain": 0.3}, {"name": "sparkle", "on": "today", "gain": 0.45}]
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "lines": ["So a bucket started a war, and it is still on show.", "Two thousand lives for one bucket."],
+   "min_s": 5.6,
+   "ambience": "room",
+   "amb_gain": 0.1,
+   "music": {"mood": "wonder", "root": "C", "gain": 0.46},
+   "sfx": [{"name": "sparkle", "on": "show", "gain": 0.45}, {"name": "pop", "on": "bucket", "gain": 0.4}]
+  }
+ ]
+}
