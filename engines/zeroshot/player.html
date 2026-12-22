@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>zero shot player</title>
+<style>
+  @font-face { font-family: Anton;   src: url(../flat/fonts/Anton-Regular.ttf); }
+  @font-face { font-family: Archivo; src: url(../flat/fonts/ArchivoBlack-Regular.ttf); }
+  @font-face { font-family: Bebas;   src: url(../flat/fonts/BebasNeue-Regular.ttf); }
+  @font-face { font-family: Oswald;  src: url(../flat/fonts/Oswald.ttf); }
+  @font-face { font-family: Inter;   src: url(../flat/fonts/Inter.ttf); }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #wrap { position: relative; width: 1920px; height: 1080px; transform-origin: top left; }
+  canvas { position: absolute; top: 0; left: 0; display: block; width: 1920px; height: 1080px; }
+  #ui { pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="gl" width="960" height="540"></canvas>
+  <canvas id="ui" width="1920" height="1080"></canvas>
+</div>
+<script type="importmap">
+{ "imports": { "three": "../flat/node_modules/three/build/three.module.js" } }
+</script>
+<script type="module" src="player.js"></script>
+</body>
+</html>

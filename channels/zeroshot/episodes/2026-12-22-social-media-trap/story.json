@@ -1,0 +1,872 @@
+{
+ "view": "zs",
+ "skin": "zeroshot",
+ "channel": "ZERO SHOT",
+ "title": "The Social Media Trap: How Kids Can Find Adult Content",
+ "run": "INVESTIGATION 001",
+ "fps": 24,
+ "size": [
+  3840,
+  2160
+ ],
+ "captions": "karaoke",
+ "captionWords": 6,
+ "tail": 3.6,
+ "pause": 0.34,
+ "mood": "zeroshot",
+ "bedLevel": 0.14,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "chapters": [
+  {
+   "n": "01",
+   "title": "THE VIDEO THAT LOOKED HARMLESS"
+  },
+  {
+   "n": "02",
+   "title": "WHAT ARE WE INVESTIGATING?"
+  },
+  {
+   "n": "03",
+   "title": "THE EVIDENCE"
+  },
+  {
+   "n": "04",
+   "title": "HOW THE FUNNEL WORKS"
+  },
+  {
+   "n": "05",
+   "title": "THE ALGORITHM QUESTION"
+  },
+  {
+   "n": "06",
+   "title": "WHO IS RESPONSIBLE?"
+  },
+  {
+   "n": "07",
+   "title": "GUILTY OR NOT GUILTY?"
+  },
+  {
+   "n": "08",
+   "title": "THE PARENTAL WARNING"
+  },
+  {
+   "n": "09",
+   "title": "THE FINAL VERDICT"
+  }
+ ],
+ "source": {
+  "name": "Revealing Reality — The OnlyFans Funnel on Social Media",
+  "url": "https://think.revealingreality.co.uk/onlyfansfunnel",
+  "beats": [
+   26,
+   27
+  ]
+ },
+ "endcard": {
+  "kicker": "INVESTIGATION 001",
+  "title": "THE SOCIAL MEDIA TRAP",
+  "sub": "We are just getting started."
+ },
+ "beats": [
+  {
+   "chapter": 0,
+   "line": "A kid named Timmy, 12, on the couch, scrolling social media.",
+   "art": "couch",
+   "mode": "wide"
+  },
+  {
+   "chapter": 0,
+   "line": "Funny videos, gaming clips.",
+   "art": "phoneFeed",
+   "mode": "scroll",
+   "pause": 0.45
+  },
+  {
+   "chapter": 0,
+   "line": "A video comes up: a woman dancing in front of a Lamborghini.",
+   "art": "phoneVideo",
+   "mode": "default"
+  },
+  {
+   "chapter": 0,
+   "line": "Smiling, showing off her lifestyle.",
+   "art": "phoneVideo",
+   "mode": "like"
+  },
+  {
+   "chapter": 0,
+   "line": "Timmy likes it, follows her, sees a link in her bio.",
+   "art": "phoneProfile",
+   "mode": "follow"
+  },
+  {
+   "chapter": 0,
+   "line": "He clicks.",
+   "art": "phoneProfile",
+   "mode": "tap",
+   "pause": 0.5
+  },
+  {
+   "chapter": 0,
+   "line": "Another website.",
+   "art": "phoneHub",
+   "mode": "load"
+  },
+  {
+   "chapter": 0,
+   "line": "Buttons, pages, something advertised as exclusive content.",
+   "art": "phoneHub",
+   "mode": "scroll"
+  },
+  {
+   "chapter": 0,
+   "line": "He clicks again.",
+   "art": "phoneHub",
+   "mode": "tap",
+   "pause": 0.5
+  },
+  {
+   "chapter": 0,
+   "line": "Now he is somewhere never meant for children.",
+   "art": "couch",
+   "mode": "close",
+   "screen": "gate",
+   "pause": 0.6
+  },
+  {
+   "chapter": 0,
+   "line": "Question: how did a child watching an ordinary video end up at the entrance of an adult-content website?",
+   "art": "desk",
+   "mode": "question"
+  },
+  {
+   "chapter": 0,
+   "line": "Who is responsible?",
+   "art": "party",
+   "idx": "wide",
+   "pause": 0.4
+  },
+  {
+   "chapter": 0,
+   "line": "Today we investigate the social media trap.",
+   "art": "desk",
+   "mode": "title",
+   "pause": 2
+  },
+  {
+   "chapter": 1,
+   "line": "This is not about attacking women who create adult content.",
+   "art": "scopeCards",
+   "mode": 0
+  },
+  {
+   "chapter": 1,
+   "line": "Not about calling every subscription page illegal.",
+   "art": "scopeCards",
+   "mode": 1
+  },
+  {
+   "chapter": 1,
+   "line": "Not about judging people's jobs.",
+   "art": "scopeCards",
+   "mode": 2
+  },
+  {
+   "chapter": 1,
+   "line": "We are looking at one specific concern: mainstream social media used to move audiences from harmless-looking lifestyle content toward adult subscription platforms.",
+   "art": "scopePath",
+   "mode": "path"
+  },
+  {
+   "chapter": 1,
+   "line": "When the audience includes children, that is a safeguarding question.",
+   "art": "scopePath",
+   "mode": "child"
+  },
+  {
+   "chapter": 1,
+   "line": "Are the platforms doing enough?",
+   "art": "scopeQ",
+   "mode": "q0"
+  },
+  {
+   "chapter": 1,
+   "line": "Are the creators doing enough?",
+   "art": "scopeQ",
+   "mode": "q1"
+  },
+  {
+   "chapter": 1,
+   "line": "Are the websites receiving that traffic doing enough?",
+   "art": "scopeQ",
+   "mode": "q2"
+  },
+  {
+   "chapter": 1,
+   "line": "Is the system designed so a child can cross too easily from ordinary entertainment into adult material?",
+   "art": "scopeGate",
+   "mode": "gap",
+   "pause": 0.5
+  },
+  {
+   "chapter": 1,
+   "line": "We answer with evidence, not assumptions.",
+   "art": "desk",
+   "mode": "evidence",
+   "pause": 2
+  },
+  {
+   "chapter": 2,
+   "line": "Is this really happening?",
+   "art": "evidenceDesk",
+   "mode": "wide"
+  },
+  {
+   "chapter": 2,
+   "line": "Researchers looked at this exact concern.",
+   "art": "evidenceDesk",
+   "mode": "lens"
+  },
+  {
+   "chapter": 2,
+   "line": "Revealing Reality examined pathways linking mainstream social media with adult subscription platforms.",
+   "art": "evidenceDesk",
+   "mode": "report"
+  },
+  {
+   "chapter": 2,
+   "line": "Their research documented creators using mainstream accounts to promote other profiles, link-in-bio services, and adult destinations.",
+   "art": "evidenceDesk",
+   "mode": "report2",
+   "pause": 0.5
+  },
+  {
+   "chapter": 2,
+   "line": "In some examples the path went TikTok to Instagram to a link hub to a subscription platform.",
+   "art": "chain",
+   "mode": "default"
+  },
+  {
+   "chapter": 2,
+   "line": "They also looked at what happened when an account registered as a 14-year-old interacted with this content: more videos in similar categories were recommended.",
+   "art": "age14",
+   "mode": "default"
+  },
+  {
+   "chapter": 2,
+   "line": "A child does not have to search for adult material to meet content that promotes it.",
+   "art": "feedWall",
+   "mode": "child"
+  },
+  {
+   "chapter": 2,
+   "line": "It can come through recommendations.",
+   "art": "feedWall",
+   "mode": "rec",
+   "pause": 0.4
+  },
+  {
+   "chapter": 2,
+   "line": "This raises questions about how platforms spot and handle promotional content, and how well they keep young users from being sent to adult places.",
+   "art": "desk",
+   "mode": "policy"
+  },
+  {
+   "chapter": 2,
+   "line": "The story is bigger than one creator.",
+   "art": "desk",
+   "mode": "bigger"
+  },
+  {
+   "chapter": 2,
+   "line": "It is about the design of the online space itself.",
+   "art": "desk",
+   "mode": "design",
+   "pause": 2
+  },
+  {
+   "chapter": 3,
+   "line": "Stage 1, attraction: videos made to get attention.",
+   "art": "funnel",
+   "stage": 1,
+   "mode": "intro"
+  },
+  {
+   "chapter": 3,
+   "line": "Dancing, fashion, fitness, luxury cars, travel, lifestyle.",
+   "art": "funnel",
+   "stage": 1,
+   "mode": "tiles"
+  },
+  {
+   "chapter": 3,
+   "line": "Stage 2, following: likes, follows, more content from that creator.",
+   "art": "funnel",
+   "stage": 2,
+   "mode": "intro"
+  },
+  {
+   "chapter": 3,
+   "line": "Stage 3, redirection: a link in the profile to another account, a website, or a link hub.",
+   "art": "funnel",
+   "stage": 3,
+   "mode": "intro"
+  },
+  {
+   "chapter": 3,
+   "line": "Stage 4, monetization: exclusive material, subscriptions, paid services.",
+   "art": "funnel",
+   "stage": 4,
+   "mode": "intro"
+  },
+  {
+   "chapter": 3,
+   "line": "For an adult viewer this can be normal marketing.",
+   "art": "funnel",
+   "stage": 4,
+   "mode": "adult"
+  },
+  {
+   "chapter": 3,
+   "line": "For a child it can be a path to material they are too young to see.",
+   "art": "funnel",
+   "stage": 4,
+   "mode": "child"
+  },
+  {
+   "chapter": 3,
+   "line": "The first video and the last page may have completely different audiences.",
+   "art": "funnel",
+   "stage": 4,
+   "mode": "split"
+  },
+  {
+   "chapter": 3,
+   "line": "A child may see ordinary entertainment and never understand where the link goes.",
+   "art": "funnel",
+   "stage": 4,
+   "mode": "link",
+   "pause": 0.4
+  },
+  {
+   "chapter": 3,
+   "line": "That does not prove intent to target children.",
+   "art": "scale",
+   "mode": "empty"
+  },
+  {
+   "chapter": 3,
+   "line": "It does prove the path deserves a close look.",
+   "art": "scale",
+   "mode": "look",
+   "pause": 2
+  },
+  {
+   "chapter": 4,
+   "line": "Platforms use recommendation systems to pick what appears in a feed.",
+   "art": "feedWall",
+   "mode": "pick"
+  },
+  {
+   "chapter": 4,
+   "line": "Signals include viewing, interests and interactions.",
+   "art": "algo",
+   "mode": "signals"
+  },
+  {
+   "chapter": 4,
+   "line": "More of one kind of content can mean more of the same.",
+   "art": "feedWall",
+   "mode": "spread"
+  },
+  {
+   "chapter": 4,
+   "line": "What happens when a young user interacts with videos tied to adult promotion?",
+   "art": "feedWall",
+   "mode": "promo"
+  },
+  {
+   "chapter": 4,
+   "line": "Does the system keep showing similar posts?",
+   "art": "feedWall",
+   "mode": "more"
+  },
+  {
+   "chapter": 4,
+   "line": "More creators?",
+   "art": "feedWall",
+   "mode": "creators"
+  },
+  {
+   "chapter": 4,
+   "line": "More links like that?",
+   "art": "feedWall",
+   "mode": "links"
+  },
+  {
+   "chapter": 4,
+   "line": "Can the child reach an adult site without ever searching for one?",
+   "art": "algo",
+   "mode": "search"
+  },
+  {
+   "chapter": 4,
+   "line": "These questions need testing, records and independent research.",
+   "art": "desk",
+   "mode": "records"
+  },
+  {
+   "chapter": 4,
+   "line": "They are exactly what platforms with millions of young users should be ready to answer.",
+   "art": "desk",
+   "mode": "millions"
+  },
+  {
+   "chapter": 4,
+   "line": "A feed does not only show what people ask for.",
+   "art": "feedWall",
+   "mode": "ask"
+  },
+  {
+   "chapter": 4,
+   "line": "It can bring things they never meant to find.",
+   "art": "feedWall",
+   "mode": "find",
+   "pause": 2
+  },
+  {
+   "chapter": 5,
+   "line": "The creator: responsible for knowing the audience reached and following platform rules.",
+   "art": "party",
+   "idx": 0,
+   "mode": "base"
+  },
+  {
+   "chapter": 5,
+   "line": "Knowingly aiming inappropriate promo at children is serious.",
+   "art": "party",
+   "idx": 0,
+   "mode": "promo"
+  },
+  {
+   "chapter": 5,
+   "line": "Intent matters.",
+   "art": "party",
+   "idx": 0,
+   "mode": "intent",
+   "pause": 0.45
+  },
+  {
+   "chapter": 5,
+   "line": "A dance video with an adult subscription link is not automatic guilt.",
+   "art": "scale",
+   "mode": "dance"
+  },
+  {
+   "chapter": 5,
+   "line": "Evidence of conduct is needed.",
+   "art": "scale",
+   "mode": "needed",
+   "pause": 0.4
+  },
+  {
+   "chapter": 5,
+   "line": "The platform: rules exist on sexual content, age limits and advertising adult services.",
+   "art": "party",
+   "idx": 1,
+   "mode": "base"
+  },
+  {
+   "chapter": 5,
+   "line": "Rules only work when enforced.",
+   "art": "party",
+   "idx": 1,
+   "mode": "enforce"
+  },
+  {
+   "chapter": 5,
+   "line": "If promo reaches young users again and again, that is a question about moderation, feeds and age checks.",
+   "art": "party",
+   "idx": 1,
+   "mode": "checks"
+  },
+  {
+   "chapter": 5,
+   "line": "The link-in-bio service: makes it easy to join several accounts and sites on one page.",
+   "art": "party",
+   "idx": 2,
+   "mode": "base"
+  },
+  {
+   "chapter": 5,
+   "line": "It has its own rules.",
+   "art": "party",
+   "idx": 2,
+   "mode": "rules"
+  },
+  {
+   "chapter": 5,
+   "line": "Are those rules strong enough when children are in the audience?",
+   "art": "party",
+   "idx": 2,
+   "mode": "children"
+  },
+  {
+   "chapter": 5,
+   "line": "The adult destination: must keep proper age limits and follow the law.",
+   "art": "party",
+   "idx": 3,
+   "mode": "base"
+  },
+  {
+   "chapter": 5,
+   "line": "The parent: has a real role in online safety.",
+   "art": "party",
+   "idx": 4,
+   "mode": "base"
+  },
+  {
+   "chapter": 5,
+   "line": "No parent can watch every video, feed, account and link.",
+   "art": "party",
+   "idx": 4,
+   "mode": "many"
+  },
+  {
+   "chapter": 5,
+   "line": "Safety needs good design, working guardrails and accountability across the whole system.",
+   "art": "party",
+   "idx": "all",
+   "mode": "system",
+   "pause": 2
+  },
+  {
+   "chapter": 6,
+   "line": "Is a creator guilty or not guilty?",
+   "art": "scale",
+   "mode": "question"
+  },
+  {
+   "chapter": 6,
+   "line": "Be careful.",
+   "art": "scale",
+   "mode": "careful",
+   "pause": 0.5
+  },
+  {
+   "chapter": 6,
+   "line": "An adult subscription account does not prove child exploitation.",
+   "art": "scale",
+   "mode": "item1"
+  },
+  {
+   "chapter": 6,
+   "line": "A suggestive video does not prove criminal intent.",
+   "art": "scale",
+   "mode": "item2"
+  },
+  {
+   "chapter": 6,
+   "line": "A link a child could click does not prove a crime.",
+   "art": "scale",
+   "mode": "item3"
+  },
+  {
+   "chapter": 6,
+   "line": "If evidence shows someone knowingly aims inappropriate material at minors, asks children for sexual content, or breaks child-protection law, that is very different.",
+   "art": "scale",
+   "mode": "heavy"
+  },
+  {
+   "chapter": 6,
+   "line": "We would need the real posts, the real links, who the content was for, what the creator knew about the audience, and whether a specific law or policy was broken.",
+   "art": "scale",
+   "mode": "need"
+  },
+  {
+   "chapter": 6,
+   "line": "The verdict must rest on evidence.",
+   "art": "scale",
+   "mode": "rest"
+  },
+  {
+   "chapter": 6,
+   "line": "Not assumptions.",
+   "art": "scale",
+   "mode": "drop1",
+   "pause": 0.4
+  },
+  {
+   "chapter": 6,
+   "line": "Not internet anger.",
+   "art": "scale",
+   "mode": "drop2",
+   "pause": 0.4
+  },
+  {
+   "chapter": 6,
+   "line": "Not personal approval of anyone's life.",
+   "art": "scale",
+   "mode": "drop3",
+   "pause": 0.4
+  },
+  {
+   "chapter": 6,
+   "line": "An investigation shows what happened.",
+   "art": "desk",
+   "mode": "show"
+  },
+  {
+   "chapter": 6,
+   "line": "It does not invent a result.",
+   "art": "scale",
+   "mode": "settle",
+   "pause": 2
+  },
+  {
+   "chapter": 7,
+   "line": "Parents: your child may be watching a normal video.",
+   "art": "parentHome",
+   "mode": "watch"
+  },
+  {
+   "chapter": 7,
+   "line": "Someone dancing.",
+   "art": "phoneVideo",
+   "mode": "clean"
+  },
+  {
+   "chapter": 7,
+   "line": "Someone showing off a car.",
+   "art": "phoneVideo",
+   "mode": "car"
+  },
+  {
+   "chapter": 7,
+   "line": "A creator they find funny or interesting.",
+   "art": "phoneProfile",
+   "mode": "clean"
+  },
+  {
+   "chapter": 7,
+   "line": "Somewhere in that profile there may be a link.",
+   "art": "phoneProfile",
+   "mode": "pulse"
+  },
+  {
+   "chapter": 7,
+   "line": "To another account.",
+   "art": "phoneHub",
+   "mode": "branch1"
+  },
+  {
+   "chapter": 7,
+   "line": "To exclusive content.",
+   "art": "phoneHub",
+   "mode": "branch2"
+  },
+  {
+   "chapter": 7,
+   "line": "To a place they should never go.",
+   "art": "phoneGate",
+   "mode": "default"
+  },
+  {
+   "chapter": 7,
+   "line": "Not every creator targets children.",
+   "art": "parentHome",
+   "mode": "normal"
+  },
+  {
+   "chapter": 7,
+   "line": "Parents should understand how these paths work.",
+   "art": "parentHome",
+   "mode": "path"
+  },
+  {
+   "chapter": 7,
+   "line": "Talk to your children about clicking unknown links and about age-restricted sites.",
+   "art": "parentHome",
+   "mode": "talk"
+  },
+  {
+   "chapter": 7,
+   "line": "Make sure they know they can come to you if they see something upsetting, without fear of punishment for curiosity.",
+   "art": "parentHome",
+   "mode": "reassure"
+  },
+  {
+   "chapter": 7,
+   "line": "Check parental controls and privacy settings.",
+   "art": "parentHome",
+   "mode": "controls"
+  },
+  {
+   "chapter": 7,
+   "line": "A child can meet bad content without looking for it.",
+   "art": "feedWall",
+   "mode": "drift"
+  },
+  {
+   "chapter": 7,
+   "line": "The aim is to help children use the internet safely, without making them afraid of it.",
+   "art": "parentHome",
+   "mode": "safe",
+   "pause": 2
+  },
+  {
+   "chapter": 8,
+   "line": "What did we establish?",
+   "art": "finalDesk",
+   "mode": "establish"
+  },
+  {
+   "chapter": 8,
+   "line": "Mainstream social media can hold promo paths toward adult subscription platforms.",
+   "art": "finalDesk",
+   "mode": "paths"
+  },
+  {
+   "chapter": 8,
+   "line": "Researchers have documented these paths.",
+   "art": "finalDesk",
+   "mode": "docs"
+  },
+  {
+   "chapter": 8,
+   "line": "Young users can meet sexualized content, and feeds can show them more of the same.",
+   "art": "feedWall",
+   "mode": "spread"
+  },
+  {
+   "chapter": 8,
+   "line": "This raises fair questions for creators, platforms, link services and adult sites.",
+   "art": "party",
+   "idx": "all",
+   "mode": "fair"
+  },
+  {
+   "chapter": 8,
+   "line": "Also true: not every creator is guilty.",
+   "art": "scale",
+   "mode": "level"
+  },
+  {
+   "chapter": 8,
+   "line": "Not every suggestive video is illegal.",
+   "art": "scale",
+   "mode": "level"
+  },
+  {
+   "chapter": 8,
+   "line": "Not every link proves bad intent.",
+   "art": "scale",
+   "mode": "level"
+  },
+  {
+   "chapter": 8,
+   "line": "The real question is whether the people running these systems do enough to protect children, and whether the evidence shows a specific person crossed a legal or ethical line.",
+   "art": "scale",
+   "mode": "big"
+  },
+  {
+   "chapter": 8,
+   "line": "These creators are all over social media.",
+   "art": "feedWall",
+   "mode": "creators"
+  },
+  {
+   "chapter": 8,
+   "line": "Your kid could be watching one right now.",
+   "art": "couch",
+   "mode": "wide2"
+  },
+  {
+   "chapter": 8,
+   "line": "A woman dancing.",
+   "art": "phoneVideo",
+   "mode": "default"
+  },
+  {
+   "chapter": 8,
+   "line": "A Lamborghini.",
+   "art": "phoneVideo",
+   "mode": "car"
+  },
+  {
+   "chapter": 8,
+   "line": "An exciting lifestyle.",
+   "art": "phoneVideo",
+   "mode": "lifestyle"
+  },
+  {
+   "chapter": 8,
+   "line": "And a click.",
+   "art": "phoneProfile",
+   "mode": "tap",
+   "pause": 0.5
+  },
+  {
+   "chapter": 8,
+   "line": "Then another click.",
+   "art": "phoneHub",
+   "mode": "tap",
+   "pause": 0.5
+  },
+  {
+   "chapter": 8,
+   "line": "Then a place they were never meant to be.",
+   "art": "phoneGate",
+   "mode": "final",
+   "pause": 0.5
+  },
+  {
+   "chapter": 8,
+   "line": "So check what your children watch.",
+   "art": "parentHome",
+   "mode": "check"
+  },
+  {
+   "chapter": 8,
+   "line": "Learn how these paths work.",
+   "art": "finalDesk",
+   "mode": "paths"
+  },
+  {
+   "chapter": 8,
+   "line": "Demand better safeguards from the platforms.",
+   "art": "party",
+   "idx": 1,
+   "mode": "safeguards"
+  },
+  {
+   "chapter": 8,
+   "line": "The internet should be a place where children explore, learn and have fun.",
+   "art": "brightRoom",
+   "mode": "normal"
+  },
+  {
+   "chapter": 8,
+   "line": "Not a place where ordinary fun leads them to adult material.",
+   "art": "brightRoom",
+   "mode": "guard",
+   "pause": 0.5
+  },
+  {
+   "chapter": 8,
+   "line": "This is Investigation 001.",
+   "art": "endRoom",
+   "mode": "start"
+  },
+  {
+   "chapter": 8,
+   "line": "We are just getting started.",
+   "art": "endRoom",
+   "mode": "end",
+   "pause": 0.8
+  }
+ ]
+}

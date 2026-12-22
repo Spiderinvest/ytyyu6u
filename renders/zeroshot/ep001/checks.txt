@@ -1,0 +1,42 @@
+ZERO SHOT — INVESTIGATION 001 — "THE SOCIAL MEDIA TRAP: HOW KIDS CAN FIND ADULT CONTENT"
+Checks run on 2026-12-22 against the finished file. Tools: ffmpeg (ffmpeg-static build shipped with the repo), node, python.
+
+FILES
+- renders/zeroshot/ep001/zeroshot-ep001-social-media-trap-4k.mp4
+- renders/zeroshot/ep001/thumb-1280x720.png   (1280x720 PNG)
+- renders/zeroshot/ep001/description.md       (title, description and pinned comment copied from the script's YouTube upload package)
+- renders/zeroshot/ep001/checks.txt           (this file)
+
+PICTURE
+- Size: 3,521,886,444 bytes (3521.9 MB)
+- Length: 15:36.000 (936.000 s), 124 spoken beats, 9 chapters, end card held to the last frame
+- Resolution: 3840x2160 (16:9), 24 fps, H.264 High profile level 5.1, yuv420p, BT.709, ~29.9 Mb/s, faststart
+- Frame count: 22,464 frames (936.000 s x 24 fps = 22,464) — exact match
+- Black frames: blackdetect d=0.8 s, pix_th=0.03, pic_th=0.90 -> 0 segments (the dark navy look never drops to black)
+- Freeze frames: freezedetect noise=-60 dB, d=2.0 s -> 0 events (every beat has camera drift and animated characters/phone screens)
+
+SOUND
+- Stream: AAC LC stereo, 48,000 Hz, 190 kb/s
+- Level: mean -19.4 dB, max -4.3 dB (narration live loudness target -16 LUFS; quiet synthesised dark drone bed sits 14 dB under the voice)
+- Voice: Microsoft Edge TTS en-US-ChristopherNeural, one take per script sentence, each take re-timed with atempo 0.78 (pitch kept) and placed by voice/timing.json; chapter gaps 2.9 s, other gaps 0.72 s
+- Sync at three sample points (finished audio vs narration master, speech-band RMS envelope correlation, 0.01 s steps, +/-0.30 s search):
+  * beat 11 "Question: how did a child..."  expected 60.29 s -> best lag +0.00 s
+  * beat 62 "The creator..."               expected 498.46 s -> best lag +0.00 s
+  * beat 118 "Parents should understand..." expected 892.64 s -> best lag +0.00 s
+  * (extra) beat 123 "This is Investigation 001." expected 923.52 s -> best lag +0.00 s
+  Picture and sound are both generated from the same timing.json, and frames pulled from the finished file at 2.5 / 9 / 30 / 300 / 520 / 700 / 766 / 932.5 / 934.6 s show the beat and caption that the audio is speaking at those times.
+
+STILLS FROM THE FINISHED FILE, VIEWED
+- Hook: 2.5 s (Timmy on the couch, "A kid named Timmy, 12, on"), 9.0 s (living room / lamp, "the couch, scrolling social media."), 30.0 s (phone in hand, profile page with "Link in bio", "Timmy likes it, follows her, sees")
+- Middle: 300.0 s (funnel "STAGE 2 · FOLLOWING", "Stage 2, following: likes, follows, more"), 520.0 s (platform and creator set, "Rules only work when enforced."), 700.0 s (phone showing dancing video with orange sports car, "Someone dancing.")
+- Verdict: 766.0 s (feed wall of categories, "A child can meet bad content")
+- Source card: 175.1 s ("SOURCE / Revealing Reality — The OnlyFans Funnel on Social Media / https://think.revealingreality.co.uk/onlyfansfunnel", exact script wording, over the neutral report cover)
+- End: 932.5 s (desk with funnel and scale silhouettes, "We are just getting started."), 934.6 s (end card: ZERO SHOT / INVESTIGATION 001 / THE SOCIAL MEDIA TRAP / We are just getting started.)
+- Contact sheets of all 124 beats were also reviewed during production (ap/zs/all, ap/zs/fix1..fix6, not committed).
+
+NOTES AND LIMITS
+- Real report screenshot: NOT shown. The page https://think.revealingreality.co.uk/onlyfansfunnel answers HTTP 200 (442 KB), but headless Chrome crashes or detaches the page when it loads or screenshots it, with JavaScript on or off. The film shows the exact on-screen source card from the script plus a neutral report cover drawn in the engine. No quotes, screenshots or claims were invented.
+- Audio was not listened to by ear. Only technical checks were run (stream present, level, length, envelope sync). The drone bed and the TTS voice were checked numerically, not by a human listener.
+- Thumbnail (1280x720): 3D phone with a social feed and a "Link in bio" row, a cyan external-link symbol, a red warning triangle, big text "WHERE DOES THAT LINK LEAD?", nothing sexual. Built by ap/zs/thumb.py from a bare engine still; viewed.
+- The 3.52 GB 4K MP4 is larger than GitHub's 100 MB per-file limit, so it is left in the worktree at the deliverable path and is NOT committed. The engine, story, thumbnail, description and this file are committed.
+- Nothing was uploaded, posted or scheduled.
