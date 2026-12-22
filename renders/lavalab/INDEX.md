@@ -1,4 +1,33 @@
-# Lava Lab (@LavaLabShorts) — Shorts 01–04 (lava experiment Shorts)
+# Lava Lab (@LavaLabShorts) — Shorts 01–05 (lava experiment Shorts)
+
+## Short 05 — "Candy vs Lava 🌋" (pure lava experiment Short, 4K raw → clean 1080x1920 master)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab5` in `project/src/videos/lavalab5/` (source copy `source5/`). Same real 3D crater take: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam, glow sparks, embers, flame tongues, point lights, impact flashes, bloom. Raw chunks rendered at 540x960 composed 4x = **2160x3840**, 30 fps; final clean master encoded down to **1080x1920**, 30 fps. No captions burned in, no text, no title card, no story, no verse, no hidden twist.
+- **One continuous low, close take, no cuts:** 5 shots (`jaw` 0–10.5, `pop` 10.5–21.0, `gum` 21.0–32.0, `copper` 32.0–44.0, `outro` 44.0–56.0 s), all the same `crater` scene with global time `T = T0 + t`. Rendered as 8 chunks of 210 frames (`tools/render_chunks5.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one final encode with the mixed WAV (`tools/assemble5.sh`: scale to 1080x1920, `libx264 -preset medium -crf 19 -maxrate 5.2M -bufsize 10.4M`, AAC 192k, faststart).
+- **Title:** `Candy vs Lava 🌋` (one emoji). **Description:** `Drops go in. Lava does the rest. Which one would you drop in next? #lava #experiment #shortvideo`. Audio: human-style voice (Kokoro `am_fenrir`, rate 0, no captions) + generated score (moods tense → playful → mystery → dread → wonder) + SFX (`whoosh`, `thud`, `lava_splash`, `sizzle`, `flare`, `sparkle`, `pop`, `boing`, `tick`, `rumble`) and `lavaroar` ambience.
+- **New drop set (nothing repeated from Shorts 01–04):**
+  - 0–10.5 s — hook in the first second: a **giant rainbow jawbreaker** (swirl of pink, orange, yellow, green, blue, violet, magenta) falls into frame at 0.14 s and hits the lava at 0.62 s. Magenta and cyan sparks, sweet tinted steam, it glows hot, shrinks and sinks.
+  - 10.5–21.0 s — a **pink-and-blue twin ice popsicle** with frost bands and a wooden stick hits at 11.55 s. Pink and cyan drip sparks, cold steam, it melts flat, the stick chars and burns, then it sinks.
+  - 21.0–32.0 s — a tipped glass jar with a plain paper label pours **40 gumballs** (pink, cyan, lime, yellow, orange, purple, cream) from 21.49 s, first hit at 22.0 s, one every 0.105 s. They bounce high like rubber, glow, shrink and sink.
+  - 32.0–44.0 s — a **big copper pipe** (two bolt-ringed flanges, centre collar, patina bands) falls tumbling and hits at 32.85 s. It glows and **green flame tongues** rise with a green light and green sparks — the new reaction, copper turning the fire green. It bends and sinks.
+  - 44.0–56.0 s — quiet lava aftermath: slow pull-back, drifting warm and green-tinted embers, smoke column, flowing plates. No text.
+
+### Short 05 files
+
+- `fifth/lava-lab-short-05.mp4` — final clean master: 1080x1920, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 34.39 MB (36,056,124 bytes), 56.00 s (1680 frames).
+- `fifth/lava-lab-short-05-description.txt` — description text. `fifth/title.txt` — title line.
+- `fifth/preview/` — 19 stills from the final MP4 (`preview-*.jpg`, 360x640), plus `hook.jpg` (0.6 s), `middle.jpg` (35.0 s copper green flame), `end.jpg` (55.8 s), `sheet.jpg`.
+- `fifth/checks.sh` + `checks-out/checks5.log` — checks and log for Short 05. `project/tools/render_chunks5.sh`, `project/tools/assemble5.sh` — chunked render and final encode scripts.
+- `source5/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `make_script.py`, `build_audio.py`, `render_chunks5.sh`, `assemble5.sh` (same as `project/src/videos/lavalab5/` and tools). `project/out/lavalab5/` holds the raw 4K chunk renders and `raw_video.mp4` (ignored).
+
+### Short 05 checks (final file)
+
+- **Size:** 34.39 MB (36,056,124 bytes), under 50 MB.
+- **Container:** 56.00 s, H.264 High yuv420p 1080x1920 30 fps (30 tbr), AAC LC 48 kHz stereo 206 kb/s, faststart.
+- **Frames:** 1680 total, 1680 unique (framemd5); 56 full 30-frame blocks, min 30, max 30, each block 30 unique frames.
+- **Black (d=0.01 pix_th=0.10):** 0 segments. **Freeze (n=0.003 d=0.1):** 0 events.
+- **Audio:** mean -17.2 dB, max -3.8 dB; ebur128 I -14.5 LUFS, LRA 6.7 LU, true peak -3.8 dBFS.
+
 
 ## Short 04 — "100 Ice Cubes vs Lava 🌋" (pure lava experiment Short, 4K)
 

@@ -1,0 +1,448 @@
+{
+  "title": "Candy vs Lava 🌋",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 95,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.55,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "jaw",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.85
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "jaw": 0.62,
+          "pop": 11.55,
+          "gum": 22.0,
+          "copper": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.12,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 0.62,
+          "gain": 0.5,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.62,
+          "gain": 0.48,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 0.64,
+          "gain": 0.45,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 0.78,
+          "gain": 0.4,
+          "pan": 0.12
+        },
+        {
+          "name": "sparkle",
+          "at": 0.98,
+          "gain": 0.32,
+          "pan": 0.1
+        },
+        {
+          "name": "sizzle",
+          "at": 1.7,
+          "gain": 0.22,
+          "pan": -0.15
+        },
+        {
+          "name": "flare",
+          "at": 2.55,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 2.9,
+          "gain": 0.22,
+          "pan": 0.15
+        },
+        {
+          "name": "rumble",
+          "at": 3.1,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "One: a giant rainbow jawbreaker.",
+        "It hits the lava and starts to spin.",
+        "Pink and blue sparks fly everywhere.",
+        "The candy shrinks, and sinks."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "pop",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "playful",
+        "root": "G",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 10.5,
+        "ev": {
+          "jaw": 0.62,
+          "pop": 11.55,
+          "gum": 22.0,
+          "copper": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.5,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 1.05,
+          "gain": 0.5,
+          "pan": 0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.05,
+          "gain": 0.46,
+          "pan": -0.08
+        },
+        {
+          "name": "flare",
+          "at": 1.12,
+          "gain": 0.4,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.28,
+          "gain": 0.38,
+          "pan": 0.1
+        },
+        {
+          "name": "sparkle",
+          "at": 1.8,
+          "gain": 0.26,
+          "pan": -0.12
+        },
+        {
+          "name": "pop",
+          "at": 2.9,
+          "gain": 0.22,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 3.7,
+          "gain": 0.3,
+          "pan": -0.1
+        },
+        {
+          "name": "flare",
+          "at": 4.7,
+          "gain": 0.28,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 5.5,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Two: an ice popsicle, pink and blue.",
+        "It melts fast, but it does not sink right away.",
+        "The stick goes up in flames.",
+        "Then it is gone too."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "gum",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "mystery",
+        "root": "A",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 21.0,
+        "ev": {
+          "jaw": 0.62,
+          "pop": 11.55,
+          "gum": 22.0,
+          "copper": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.5,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "tick",
+          "at": 1.0,
+          "gain": 0.18,
+          "pan": -0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.0,
+          "gain": 0.3,
+          "pan": 0.08
+        },
+        {
+          "name": "boing",
+          "at": 1.12,
+          "gain": 0.26,
+          "pan": 0.15
+        },
+        {
+          "name": "boing",
+          "at": 1.5,
+          "gain": 0.2,
+          "pan": -0.18
+        },
+        {
+          "name": "boing",
+          "at": 1.9,
+          "gain": 0.17,
+          "pan": 0.12
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.62,
+          "gain": 0.2,
+          "pan": -0.1
+        },
+        {
+          "name": "sparkle",
+          "at": 1.2,
+          "gain": 0.28,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 2.0,
+          "gain": 0.22,
+          "pan": 0.14
+        },
+        {
+          "name": "sizzle",
+          "at": 2.1,
+          "gain": 0.3,
+          "pan": 0.08
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.4,
+          "gain": 0.2,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 3.5,
+          "gain": 0.26,
+          "pan": -0.12
+        },
+        {
+          "name": "flare",
+          "at": 4.0,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 5.5,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Three: a jar of forty gumballs.",
+        "They bounce like rubber balls.",
+        "Green, yellow, purple, every colour.",
+        "One by one, they melt into the lava."
+      ],
+      "min_s": 11.0
+    },
+    {
+      "id": "copper",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "dread",
+        "root": "D",
+        "gain": 0.9
+      },
+      "params": {
+        "T0": 32.0,
+        "ev": {
+          "jaw": 0.62,
+          "pop": 11.55,
+          "gum": 22.0,
+          "copper": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.32,
+          "gain": 0.36,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 0.85,
+          "gain": 0.52,
+          "pan": -0.05
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.85,
+          "gain": 0.5,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 0.9,
+          "gain": 0.45,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.0,
+          "gain": 0.4,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 1.6,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "flare",
+          "at": 1.9,
+          "gain": 0.5,
+          "pan": 0.0
+        },
+        {
+          "name": "whoosh",
+          "at": 2.2,
+          "gain": 0.26,
+          "pan": -0.1
+        },
+        {
+          "name": "sparkle",
+          "at": 2.4,
+          "gain": 0.3,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 4.0,
+          "gain": 0.3,
+          "pan": -0.08
+        },
+        {
+          "name": "rumble",
+          "at": 5.2,
+          "gain": 0.28,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Four: a big copper pipe.",
+        "Watch the flame.",
+        "It burns bright green.",
+        "That is copper, turning the fire green.",
+        "Then the pipe glows, bends, and sinks."
+      ],
+      "min_s": 12.0
+    },
+    {
+      "id": "outro",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.75
+      },
+      "params": {
+        "T0": 44.0,
+        "ev": {
+          "jaw": 0.62,
+          "pop": 11.55,
+          "gum": 22.0,
+          "copper": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "flare",
+          "at": 1.2,
+          "gain": 0.2,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 3.0,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Which one would you drop in next?"
+      ],
+      "min_s": 12.0
+    }
+  ],
+  "scale": 4
+}
