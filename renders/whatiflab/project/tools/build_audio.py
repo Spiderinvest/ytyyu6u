@@ -70,6 +70,7 @@ def build(slug):
     if aspect not in ASPECTS[profile]:
         sys.exit(f"Unsupported aspect '{aspect}' for render_profile '{profile}'.")
     w, h, scale = ASPECTS[profile][aspect]
+    w = int(sc.get("width", w)); h = int(sc.get("height", h)); scale = int(sc.get("scale", scale))
     scale = int(sc.get("scale", scale))  # optional delivery upscale (e.g. 4 -> 2160x3840)
     seed = sc.get("seed", 1)
     vo = sc.get("voice", {})
