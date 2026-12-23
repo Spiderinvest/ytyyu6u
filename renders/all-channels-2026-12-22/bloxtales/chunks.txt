@@ -34,9 +34,9 @@ chunks:
   bt_0506_0526.mp4  frames 506-525 (20 frames, 19.2 MB)
   bt_0526_0546.mp4  frames 526-545 (20 frames, 16.5 MB)
   bt_0546_0566.mp4  frames 546-565 (20 frames, 10.8 MB)
-  bt_0566_0586.mp4  frames 566-585 (20 frames, 2.5 MB)
-  bt_0586_0606.mp4  frames 586-605 (20 frames, 0.2 MB)
-  bt_0606_0626.mp4  frames 606-625 (20 frames, 0.2 MB)
+  bt_0566_0586.mp4  frames 566-585 (20 frames, 2.9 MB)
+  bt_0586_0606.mp4  frames 586-605 (20 frames, 0.8 MB)
+  bt_0606_0626.mp4  frames 606-625 (20 frames, 0.8 MB)
   bt_0626_0627.mp4  frames 626-626 (1 frames, 0.1 MB)
 
 missing ranges:
