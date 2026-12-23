@@ -1,0 +1,112 @@
+{
+ "slug": "blitzstudios-vacuum",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 2,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 906,
+ "seconds": 30.2,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 132,
+   "params": {}
+  },
+  {
+   "id": "label",
+   "scene": "label",
+   "from": 132,
+   "to": 270,
+   "params": {}
+  },
+  {
+   "id": "suspect",
+   "scene": "suspect",
+   "from": 270,
+   "to": 414,
+   "params": {}
+  },
+  {
+   "id": "trap",
+   "scene": "trap",
+   "from": 414,
+   "to": 570,
+   "params": {}
+  },
+  {
+   "id": "evidence",
+   "scene": "evidence",
+   "from": 570,
+   "to": 738,
+   "params": {}
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "from": 738,
+   "to": 906,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 103,
+   "text": "I looked into who stole my sandwich from the office fridge.",
+   "kind": "phrase"
+  },
+  {
+   "from": 137,
+   "to": 214,
+   "text": "I wrote my name on the bag. Dan. Do not touch.",
+   "kind": "phrase"
+  },
+  {
+   "from": 275,
+   "to": 345,
+   "text": "My first suspect was Kevin from accounts.",
+   "kind": "phrase"
+  },
+  {
+   "from": 345,
+   "to": 389,
+   "text": "He was eating tuna again.",
+   "kind": "phrase"
+  },
+  {
+   "from": 419,
+   "to": 529,
+   "text": "So I set a trap. Flour on the floor and a phone on a tripod.",
+   "kind": "phrase"
+  },
+  {
+   "from": 575,
+   "to": 676,
+   "text": "At two in the morning, the camera caught a small robot vacuum.",
+   "kind": "phrase"
+  },
+  {
+   "from": 676,
+   "to": 727,
+   "text": "It had my sandwich in its bin.",
+   "kind": "phrase"
+  },
+  {
+   "from": 743,
+   "to": 808,
+   "text": "The vacuum took it. It left the pickle.",
+   "kind": "phrase"
+  },
+  {
+   "from": 808,
+   "to": 898,
+   "text": "I got my sandwich back. The vacuum got the pickle.",
+   "kind": "phrase"
+  }
+ ]
+}
