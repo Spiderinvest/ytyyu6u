@@ -45,6 +45,16 @@ Every channel now has a long-form cut: a new cold open, its own cuts in run orde
 The channel-level settings that go with this rule - country, keywords, the not-made-for-kids declaration, automatic
 dubbing, feature eligibility - and how far each channel has got with them are in [YOUTUBE-SETUP.md](YOUTUBE-SETUP.md).
 
+## Every description ends with one line
+
+Every video description this project writes ends with this exact line, on its own line and with nothing after it:
+
+```
+AI disclosure: this video was made with the help of AI tools.
+```
+
+The template is `renders/all-channels-2026-12-22/DESCRIPTION-TEMPLATE.txt`. Copy it and keep that last line as written.
+
 ## The run - the rule for every channel
 
 Every channel runs a numbered series, not a feed of one-offs: a named run with one counted unit, carried in the
