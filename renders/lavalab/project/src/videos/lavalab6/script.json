@@ -1,0 +1,32 @@
+{
+  "title": "Soda Cans vs Lava",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "width": 2160,
+  "height": 3840,
+  "scale": 1,
+  "seed": 606,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.5,
+  "caption_style": "word",
+  "voice": {"gender": "male", "name": "am_fenrir", "rate": 0},
+  "shots": [
+    {"id": "hook", "scene": "crater", "ambience": "lavaroar", "amb_gain": 0.4,
+     "music": {"mood": "tense", "root": "D", "gain": 0.8}, "params": {"T0": 0.0},
+     "sfx": [{"name": "whoosh", "at": 0.1, "gain": 0.34}, {"name": "thud", "at": 0.82, "gain": 0.5}, {"name": "pop", "at": 0.95, "gain": 0.45}, {"name": "splash", "at": 1.0, "gain": 0.3}],
+     "lines": ["Three soda cans go into lava.", "Two are sealed shut."], "min_s": 6.0},
+    {"id": "open", "scene": "crater", "ambience": "lavaroar", "amb_gain": 0.4,
+     "music": {"mood": "mystery", "root": "G", "gain": 0.74}, "params": {"T0": 6.0},
+     "sfx": [{"name": "whoosh", "at": 0.5, "gain": 0.3}, {"name": "thud", "at": 1.25, "gain": 0.4}, {"name": "splash", "at": 1.3, "gain": 0.24}],
+     "lines": ["This one is already open.", "It just sinks."], "min_s": 5.6},
+    {"id": "burst", "scene": "crater", "ambience": "lavaroar", "amb_gain": 0.4,
+     "music": {"mood": "tense", "root": "D", "gain": 0.82}, "params": {"T0": 11.6},
+     "sfx": [{"name": "whoosh", "at": 0.5, "gain": 0.32}, {"name": "thud", "at": 1.3, "gain": 0.5}, {"name": "explosion", "at": 1.45, "gain": 0.42}, {"name": "splash", "at": 1.5, "gain": 0.34}],
+     "lines": ["The sealed cans burst.", "Cola turns to steam in a flash."], "min_s": 6.4},
+    {"id": "outro", "scene": "crater", "ambience": "lavaroar", "amb_gain": 0.36,
+     "music": {"mood": "wonder", "root": "G", "gain": 0.7}, "params": {"T0": 18.0},
+     "sfx": [{"name": "sparkle", "at": 0.6, "gain": 0.16}],
+     "lines": ["Sealed bursts. Open sinks."], "min_s": 5.2}
+  ]
+}

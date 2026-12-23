@@ -1,0 +1,316 @@
+{
+ "slug": "lavalab6",
+ "fps": 30,
+ "width": 2160,
+ "height": 3840,
+ "scale": 1,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 696,
+ "seconds": 23.2,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "crater",
+   "from": 0,
+   "to": 180,
+   "params": {
+    "T0": 0.0
+   }
+  },
+  {
+   "id": "open",
+   "scene": "crater",
+   "from": 180,
+   "to": 348,
+   "params": {
+    "T0": 6.0
+   }
+  },
+  {
+   "id": "burst",
+   "scene": "crater",
+   "from": 348,
+   "to": 540,
+   "params": {
+    "T0": 11.6
+   }
+  },
+  {
+   "id": "outro",
+   "scene": "crater",
+   "from": 540,
+   "to": 696,
+   "params": {
+    "T0": 18.0
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 6,
+   "to": 14,
+   "text": "Three",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 14,
+   "to": 23,
+   "text": "soda",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 23,
+   "to": 29,
+   "text": "cans",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 29,
+   "to": 33,
+   "text": "go",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 33,
+   "to": 41,
+   "text": "into",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 41,
+   "to": 62,
+   "text": "lava.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 66,
+   "to": 69,
+   "text": "Two",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 68,
+   "to": 76,
+   "text": "are",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 76,
+   "to": 82,
+   "text": "sealed",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 82,
+   "to": 100,
+   "text": "shut.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 186,
+   "to": 191,
+   "text": "This",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 191,
+   "to": 198,
+   "text": "one",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 198,
+   "to": 201,
+   "text": "is",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 199,
+   "to": 214,
+   "text": "already",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 214,
+   "to": 229,
+   "text": "open.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 232,
+   "to": 235,
+   "text": "It",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 235,
+   "to": 242,
+   "text": "just",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 242,
+   "to": 260,
+   "text": "sinks.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 354,
+   "to": 358,
+   "text": "The",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 358,
+   "to": 372,
+   "text": "sealed",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 372,
+   "to": 377,
+   "text": "cans",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 377,
+   "to": 395,
+   "text": "burst.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 399,
+   "to": 408,
+   "text": "Cola",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 408,
+   "to": 418,
+   "text": "turns",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 418,
+   "to": 421,
+   "text": "to",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 420,
+   "to": 426,
+   "text": "steam",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 426,
+   "to": 435,
+   "text": "in",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 435,
+   "to": 438,
+   "text": "a",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 438,
+   "to": 455,
+   "text": "flash.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 546,
+   "to": 556,
+   "text": "Sealed",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 556,
+   "to": 570,
+   "text": "bursts.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 570,
+   "to": 582,
+   "text": "Open",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  },
+  {
+   "from": 582,
+   "to": 598,
+   "text": "sinks.",
+   "kind": "word",
+   "hi": false,
+   "y": "low"
+  }
+ ]
+}
