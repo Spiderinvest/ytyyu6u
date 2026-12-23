@@ -13,6 +13,7 @@ import stick3d from './skins3d/stick3d.js';
 import arena3d from './skins3d/arena3d.js';
 import diorama3d from './skins3d/diorama3d.js';
 import parliament3d from './skins3d/parliament3d.js';
+import tally3d from './skins3d/tally3d.js';
 
 const W = 1080, H = 1920;
 // physical pixels per logical pixel: 1 for 1080p, 2 for 4K (2160x3840). The scene and the overlay
@@ -23,7 +24,7 @@ const DPR = Math.max(0.25, Math.round(Number(QS.get('scale') || 1) * 1000) / 100
 const GLR = Math.max(0.25, Math.round(DPR * (Number(QS.get('gl') || 1) || 1) * 1000) / 1000);
 const LY = { top: 120, artTop: 262, artBot: 1462, capTop: 1502, capBot: 1772, foot: 1846 };
 const norm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']/g, '');
-const SKINS = { stick3d, arena3d, diorama3d, parliament3d };
+const SKINS = { stick3d, arena3d, diorama3d, parliament3d, tally3d };
 
 const gl = document.getElementById('gl');
 const ui = document.getElementById('ui');

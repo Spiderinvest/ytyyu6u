@@ -1,0 +1,3 @@
+For seven hundred years, the English treasury kept payments on sticks. A clerk cut notches into hazel wood — a bigger notch for a bigger sum — then split the stick down the middle. One half went to the person who paid, and one half stayed in the treasury. To check a payment, you put the two halves together: if the notches line up and the grain matches, the numbers are true. That is where the word tally comes from: it means to match. The stick needed no paper, and it could survive water, rats, and five hundred years in a chest. Then, in 1826, the treasury stopped, and the old sticks stayed in the building.
+
+Would you trust a bank that gave you half a stick?
