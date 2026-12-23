@@ -1,0 +1,58 @@
+##### short-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/lava-lab/lavalab-cans/lavalab-cans-short.mp4
+=== file size ===
+54245543 bytes (51.73 MB)
+=== container ===
+Duration: 00:00:23.20, start: 0.000000, bitrate: 18705 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 2160x3840 [SAR 1:1 DAR 9:16], 18484 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 212 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+DUR: Duration: 00:00:23.20
+=== unique frames ===
+frames: 696
+unique frames: 696 of 696  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 23  partial last block: 6
+partial unique: 6
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -17.2 dB
+max_volume: -4.2 dB
+=== loudness (ebur128) ===
+I:         -14.6 LUFS
+LRA:         7.6 LU
+
+##### short-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/lava-lab/lavalab-cans/lavalab-cans-short-1080.mp4
+=== file size ===
+15113367 bytes (14.41 MB)
+=== container ===
+Duration: 00:00:23.20, start: 0.000000, bitrate: 5211 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5021 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 180 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+DUR: Duration: 00:00:23.20
+=== unique frames ===
+frames: 696
+unique frames: 696 of 696  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 23  partial last block: 6
+partial unique: 6
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -17.2 dB
+max_volume: -4.3 dB
+=== loudness (ebur128) ===
+I:         -14.6 LUFS
+LRA:         7.6 LU
+
+=== web copy size limit (under 40 MB) ===
+web copy: 14.41 MB  PASS (under 40 MB)

@@ -1,0 +1,137 @@
+{
+ "slug": "whatif2",
+ "fps": 30,
+ "width": 2160,
+ "height": 3840,
+ "scale": 1,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1134,
+ "seconds": 37.8,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "earth",
+   "from": 0,
+   "to": 150,
+   "params": {
+    "T0": 0.0
+   }
+  },
+  {
+   "id": "depth",
+   "scene": "earth",
+   "from": 150,
+   "to": 398,
+   "params": {
+    "T0": 5.4
+   }
+  },
+  {
+   "id": "centre",
+   "scene": "earth",
+   "from": 398,
+   "to": 604,
+   "params": {
+    "T0": 11.8
+   }
+  },
+  {
+   "id": "falltime",
+   "scene": "earth",
+   "from": 604,
+   "to": 834,
+   "params": {
+    "T0": 18.2
+   }
+  },
+  {
+   "id": "answer",
+   "scene": "earth",
+   "from": 834,
+   "to": 972,
+   "params": {
+    "T0": 25.2
+   }
+  },
+  {
+   "id": "finding",
+   "scene": "earth",
+   "from": 972,
+   "to": 1134,
+   "params": {
+    "T0": 30.8
+   }
+  }
+ ],
+ "captions": [],
+ "overlays": [
+  {
+   "from": 7,
+   "to": 136,
+   "text": "What if you fell through Earth?",
+   "kind": "question"
+  },
+  {
+   "from": 159,
+   "to": 279,
+   "text": "Surface: g = 9.81 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 283,
+   "to": 404,
+   "text": "Halfway: g = 4.9 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 407,
+   "to": 506,
+   "text": "Centre: gravity = 0",
+   "kind": "number"
+  },
+  {
+   "from": 510,
+   "to": 609,
+   "text": "Top speed: 7.9 km/s",
+   "kind": "number"
+  },
+  {
+   "from": 613,
+   "to": 724,
+   "text": "One-way fall: 42 min",
+   "kind": "number"
+  },
+  {
+   "from": 728,
+   "to": 839,
+   "text": "Round trip: 84 min",
+   "kind": "number"
+  },
+  {
+   "from": 843,
+   "to": 908,
+   "text": "No engine. No fuel.",
+   "kind": "number"
+  },
+  {
+   "from": 912,
+   "to": 977,
+   "text": "Gravity does the whole trip.",
+   "kind": "number"
+  },
+  {
+   "from": 981,
+   "to": 1104,
+   "text": "Fall through Earth: 42 minutes, for free.",
+   "kind": "finding"
+  },
+  {
+   "from": 1098,
+   "to": 1131,
+   "text": "What If Lab",
+   "kind": "signature"
+  }
+ ]
+}

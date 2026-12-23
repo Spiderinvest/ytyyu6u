@@ -1,0 +1,62 @@
+{
+ "title": "A Boy Stole One Loaf. Was the Baker Wrong to Call the Police?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 2064,
+ "mood": "uneasy",
+ "root": "A",
+ "music_gain": 0.48,
+ "caption_style": "phrase",
+ "voice": {"gender": "male", "name": "am_michael", "rate": 0},
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": ["I looked into a boy who stole one loaf of bread.", "One loaf. Two pennies. Who was wrong?"],
+   "min_s": 5.2,
+   "ambience": "rain",
+   "amb_gain": 0.18,
+   "sfx": [{"name": "whoosh", "at": 0.15, "gain": 0.3}, {"name": "tick", "at": 0.4, "gain": 0.3}]
+  },
+  {
+   "id": "boy",
+   "scene": "boy",
+   "lines": ["The loaf cost two pennies.", "His little sister had eaten nothing for two days."],
+   "min_s": 5.4,
+   "ambience": "room",
+   "amb_gain": 0.12,
+   "music": {"mood": "uneasy", "root": "A", "gain": 0.42},
+   "sfx": [{"name": "tick", "on": "pennies", "gain": 0.4}, {"name": "thud", "on": "days", "gain": 0.35}]
+  },
+  {
+   "id": "baker",
+   "scene": "baker",
+   "lines": ["The baker had a rule: no credit, no exceptions.", "He called the police. The boy had no money."],
+   "min_s": 5.8,
+   "ambience": "rain",
+   "amb_gain": 0.14,
+   "music": {"mood": "tense", "root": "A", "gain": 0.42},
+   "sfx": [{"name": "door_slam", "on": "rule", "gain": 0.35}, {"name": "tick", "on": "police", "gain": 0.4}]
+  },
+  {
+   "id": "court",
+   "scene": "court",
+   "lines": ["The judge heard both of them.", "He let the boy go. Then he fined the baker."],
+   "min_s": 5.6,
+   "ambience": "room",
+   "amb_gain": 0.12,
+   "music": {"mood": "wonder", "root": "A", "gain": 0.42},
+   "sfx": [{"name": "impact", "on": "fined", "gain": 0.45}, {"name": "sparkle", "on": "baker", "gain": 0.35}]
+  },
+  {
+   "id": "ask",
+   "scene": "ask",
+   "lines": ["So was the boy wrong to steal?", "Or was the baker wrong to press charges?"],
+   "min_s": 5.6,
+   "ambience": "rain",
+   "amb_gain": 0.13,
+   "music": {"mood": "mystery", "root": "D", "gain": 0.46},
+   "sfx": [{"name": "thud", "on": "steal", "gain": 0.35}, {"name": "blip", "on": "charges", "gain": 0.4}]
+  }
+ ]
+}

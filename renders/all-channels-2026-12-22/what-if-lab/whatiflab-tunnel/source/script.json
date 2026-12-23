@@ -1,0 +1,279 @@
+{
+ "title": "What if you fell down a tunnel through Earth?",
+ "aspect": "9:16",
+ "render_profile": "cinematic",
+ "width": 2160,
+ "height": 3840,
+ "scale": 1,
+ "seed": 202,
+ "mood": "wonder",
+ "root": "D",
+ "music_gain": 0.5,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "male",
+  "name": "am_michael",
+  "rate": 0
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.34,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.85
+   },
+   "params": {
+    "T0": 0.0
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.15,
+     "gain": 0.26
+    },
+    {
+     "name": "sparkle",
+     "at": 0.55,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    "What if there was a tunnel straight through Earth?",
+    "I tested the fall."
+   ],
+   "min_s": 5.0
+  },
+  {
+   "id": "depth",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.3,
+   "music": {
+    "mood": "mystery",
+    "root": "G",
+    "gain": 0.78
+   },
+   "params": {
+    "T0": 5.4
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1,
+     "gain": 0.2
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    "At the surface, gravity is 9.81 meters per second squared.",
+    "Halfway down, it is already half: 4.9."
+   ],
+   "min_s": 6.2
+  },
+  {
+   "id": "centre",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.28,
+   "music": {
+    "mood": "uneasy",
+    "root": "D",
+    "gain": 0.74
+   },
+   "params": {
+    "T0": 11.8
+   },
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 0.4,
+     "gain": 0.24
+    },
+    {
+     "name": "tick",
+     "at": 2.6,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    "At the exact centre, gravity is zero.",
+    "But you are moving at 7.9 kilometers per second."
+   ],
+   "min_s": 5.8
+  },
+  {
+   "id": "falltime",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.28,
+   "music": {
+    "mood": "tense",
+    "root": "D",
+    "gain": 0.74
+   },
+   "params": {
+    "T0": 18.2
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.3,
+     "gain": 0.22
+    },
+    {
+     "name": "sparkle",
+     "at": 2.8,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    "That speed carries you past the centre and up the other side.",
+    "One way: 42 minutes. There and back: 84."
+   ],
+   "min_s": 6.4
+  },
+  {
+   "id": "answer",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.28,
+   "music": {
+    "mood": "dread",
+    "root": "G",
+    "gain": 0.72
+   },
+   "params": {
+    "T0": 25.2
+   },
+   "sfx": [
+    {
+     "name": "rumble",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "name": "tick",
+     "at": 2.2,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    "No engine. No fuel.",
+    "Gravity does the whole trip."
+   ],
+   "min_s": 4.6
+  },
+  {
+   "id": "finding",
+   "scene": "earth",
+   "no_captions": true,
+   "ambience": "space",
+   "amb_gain": 0.28,
+   "music": {
+    "mood": "wonder",
+    "root": "D",
+    "gain": 0.86
+   },
+   "params": {
+    "T0": 30.8
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "gain": 0.22
+    },
+    {
+     "name": "impact",
+     "at": 2.9,
+     "gain": 0.22
+    }
+   ],
+   "lines": [
+    "Finding: fall through Earth and you reach the other side in 42 minutes."
+   ],
+   "min_s": 5.4
+  }
+ ],
+ "overlays": [
+  {
+   "from": 0.22,
+   "to": 4.55,
+   "text": "What if you fell through Earth?",
+   "kind": "question"
+  },
+  {
+   "from": 5.3,
+   "to": 9.31,
+   "text": "Surface: g = 9.81 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 9.43,
+   "to": 13.45,
+   "text": "Halfway: g = 4.9 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 13.57,
+   "to": 16.88,
+   "text": "Centre: gravity = 0",
+   "kind": "number"
+  },
+  {
+   "from": 17.0,
+   "to": 20.31,
+   "text": "Top speed: 7.9 km/s",
+   "kind": "number"
+  },
+  {
+   "from": 20.43,
+   "to": 24.15,
+   "text": "One-way fall: 42 min",
+   "kind": "number"
+  },
+  {
+   "from": 24.27,
+   "to": 27.98,
+   "text": "Round trip: 84 min",
+   "kind": "number"
+  },
+  {
+   "from": 28.1,
+   "to": 30.28,
+   "text": "No engine. No fuel.",
+   "kind": "number"
+  },
+  {
+   "from": 30.4,
+   "to": 32.58,
+   "text": "Gravity does the whole trip.",
+   "kind": "number"
+  },
+  {
+   "from": 32.7,
+   "to": 36.8,
+   "text": "Fall through Earth: 42 minutes, for free.",
+   "kind": "finding"
+  },
+  {
+   "from": 36.6,
+   "to": 37.7,
+   "text": "What If Lab",
+   "kind": "signature"
+  }
+ ]
+}

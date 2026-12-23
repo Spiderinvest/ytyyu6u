@@ -1,0 +1,295 @@
+{
+ "title": "Borrowed \ud83c\udfc0",
+ "format": "vertical",
+ "genre": "heartfelt",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AnaNeural",
+  "speed": 1.4
+ },
+ "seed": 512,
+ "captions": true,
+ "caption": {
+  "words": 1,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "keyCase": "upper"
+ },
+ "cast": [
+  {
+   "name": "me",
+   "preset": "kid",
+   "why": "the narrator: he borrowed the ball and broke his promise",
+   "personality": "cocky"
+  },
+  {
+   "name": "friend",
+   "preset": "kid",
+   "why": "the kind friend whose ball was borrowed",
+   "personality": "calm"
+  }
+ ],
+ "places": [
+  {
+   "name": "the street",
+   "lines": [
+    "1",
+    "5-8"
+   ],
+   "build": "world:suburb",
+   "theme": "sunny",
+   "seed": 512
+  },
+  {
+   "name": "the park",
+   "lines": [
+    "2-4"
+   ],
+   "build": "world:park",
+   "theme": "sunny",
+   "seed": 77
+  }
+ ],
+ "beats": [
+  {
+   "line": "I borrowed my friend's ball and promised to bring it back before lunch.",
+   "place": "the street",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "smirk"
+     },
+     "does": "the kid runs in holding a ball and grins"
+    },
+    {
+     "on": "promised",
+     "frame": "medium",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "smirk"
+     },
+     "does": "Me points ahead, sure of it"
+    }
+   ]
+  },
+  {
+   "line": "Three hours later, I was still kicking it around.",
+   "place": "the park",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "smirk"
+     },
+     "does": "the kid kicks the ball around and laughs"
+    },
+    {
+     "on": "still",
+     "frame": "face",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "smirk"
+     },
+     "does": "the kid grins at the camera"
+    }
+   ]
+  },
+  {
+   "line": "I came back late. The ball was covered in mud.",
+   "place": "the park",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "worried"
+     },
+     "does": "the kid walks back slowly holding a muddy ball"
+    },
+    {
+     "on": "mud",
+     "frame": "medium",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "worried"
+     },
+     "does": "Me holds the ball out, head down"
+    }
+   ]
+  },
+  {
+   "line": "My friend looked at his muddy ball, and he did not say a word.",
+   "place": "the park",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "friend"
+     ],
+     "face": {
+      "friend": "worried"
+     },
+     "does": "the friend looks at the ball and says nothing"
+    },
+    {
+     "on": "word",
+     "frame": "medium",
+     "who": [
+      "friend"
+     ],
+     "face": {
+      "friend": "worried"
+     },
+     "does": "the friend folds his arms"
+    }
+   ]
+  },
+  {
+   "line": "I could have blamed the puddle. I told him the truth.",
+   "place": "the street",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "worried"
+     },
+     "does": "the kid points at the ground and shakes his head"
+    },
+    {
+     "on": "truth",
+     "frame": "face",
+     "who": [
+      "me"
+     ],
+     "face": {
+      "me": "worried"
+     },
+     "does": "Me nods and tells the truth"
+    }
+   ]
+  },
+  {
+   "line": "He cleaned it in a minute and laughed.",
+   "place": "the street",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "medium",
+     "who": [
+      "friend",
+      "me"
+     ],
+     "face": {
+      "friend": "smirk"
+     },
+     "does": "the friend wipes the ball and laughs"
+    },
+    {
+     "on": "laughed",
+     "frame": "wide",
+     "who": [
+      "me",
+      "friend"
+     ],
+     "face": {
+      "me": "smirk",
+      "friend": "smirk"
+     },
+     "does": "both kids grin at each other"
+    }
+   ]
+  },
+  {
+   "line": "The next day I lent him my new ball. He brought it back clean.",
+   "place": "the street",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me",
+      "friend"
+     ],
+     "face": {
+      "me": "smirk",
+      "friend": "smirk"
+     },
+     "does": "the kid hands over a new ball and smiles"
+    },
+    {
+     "on": "clean",
+     "frame": "medium",
+     "who": [
+      "friend"
+     ],
+     "face": {
+      "friend": "smirk"
+     },
+     "does": "the friend holds the ball up"
+    }
+   ]
+  },
+  {
+   "line": "Keep the small promise.",
+   "place": "the street",
+   "scene": "story",
+   "style": "town",
+   "shots": [
+    {
+     "on": 0,
+     "frame": "wide",
+     "who": [
+      "me",
+      "friend"
+     ],
+     "does": "both kids stand still",
+     "has": [
+      {
+       "thing": "end text"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "endNoCaptions": true
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "werewrong-loaf",
+ "fps": 30,
+ "width": 270,
+ "height": 480,
+ "scale": 4,
+ "render_profile": "retro",
+ "pixelated": true,
+ "frames": 873,
+ "seconds": 29.1,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "from": 0,
+   "to": 173,
+   "params": {}
+  },
+  {
+   "id": "boy",
+   "scene": "boy",
+   "from": 173,
+   "to": 335,
+   "params": {}
+  },
+  {
+   "id": "baker",
+   "scene": "baker",
+   "from": 335,
+   "to": 537,
+   "params": {}
+  },
+  {
+   "id": "court",
+   "scene": "court",
+   "from": 537,
+   "to": 705,
+   "params": {}
+  },
+  {
+   "id": "ask",
+   "scene": "ask",
+   "from": 705,
+   "to": 873,
+   "params": {}
+  }
+ ],
+ "captions": [
+  {
+   "from": 5,
+   "to": 96,
+   "text": "I looked into a boy who stole one loaf of bread.",
+   "kind": "phrase"
+  },
+  {
+   "from": 96,
+   "to": 169,
+   "text": "One loaf. Two pennies. Who was wrong?",
+   "kind": "phrase"
+  },
+  {
+   "from": 178,
+   "to": 233,
+   "text": "The loaf cost two pennies.",
+   "kind": "phrase"
+  },
+  {
+   "from": 233,
+   "to": 323,
+   "text": "His little sister had eaten nothing for two days.",
+   "kind": "phrase"
+  },
+  {
+   "from": 340,
+   "to": 445,
+   "text": "The baker had a rule: no credit, no exceptions.",
+   "kind": "phrase"
+  },
+  {
+   "from": 445,
+   "to": 532,
+   "text": "He called the police. The boy had no money.",
+   "kind": "phrase"
+  },
+  {
+   "from": 542,
+   "to": 602,
+   "text": "The judge heard both of them.",
+   "kind": "phrase"
+  },
+  {
+   "from": 602,
+   "to": 689,
+   "text": "He let the boy go. Then he fined the baker.",
+   "kind": "phrase"
+  },
+  {
+   "from": 710,
+   "to": 771,
+   "text": "So was the boy wrong to steal?",
+   "kind": "phrase"
+  },
+  {
+   "from": 771,
+   "to": 857,
+   "text": "Or was the baker wrong to press charges?",
+   "kind": "phrase"
+  }
+ ]
+}

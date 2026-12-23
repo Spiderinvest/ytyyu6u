@@ -1,0 +1,486 @@
+{
+ "provider": "free",
+ "voice": "en-US-AnaNeural",
+ "duration": 20.887,
+ "lines": [
+  {
+   "index": 0,
+   "text": "I borrowed my friend's ball and promised to bring it back before lunch.",
+   "start": 0,
+   "end": 2.982,
+   "words": [
+    {
+     "word": "I",
+     "start": 0.04,
+     "end": 0.157
+    },
+    {
+     "word": "borrowed",
+     "start": 0.165,
+     "end": 0.465
+    },
+    {
+     "word": "my",
+     "start": 0.473,
+     "end": 0.582
+    },
+    {
+     "word": "friend's",
+     "start": 0.59,
+     "end": 0.882
+    },
+    {
+     "word": "ball",
+     "start": 0.89,
+     "end": 1.165
+    },
+    {
+     "word": "and",
+     "start": 1.173,
+     "end": 1.273
+    },
+    {
+     "word": "promised",
+     "start": 1.282,
+     "end": 1.657
+    },
+    {
+     "word": "to",
+     "start": 1.665,
+     "end": 1.74
+    },
+    {
+     "word": "bring",
+     "start": 1.748,
+     "end": 1.915
+    },
+    {
+     "word": "it",
+     "start": 1.923,
+     "end": 2.015
+    },
+    {
+     "word": "back",
+     "start": 2.023,
+     "end": 2.248
+    },
+    {
+     "word": "before",
+     "start": 2.257,
+     "end": 2.532
+    },
+    {
+     "word": "lunch.",
+     "start": 2.54,
+     "end": 2.882
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Three hours later, I was still kicking it around.",
+   "start": 3.062,
+   "end": 5.419,
+   "words": [
+    {
+     "word": "Three",
+     "start": 3.102,
+     "end": 3.352
+    },
+    {
+     "word": "hours",
+     "start": 3.36,
+     "end": 3.669
+    },
+    {
+     "word": "later,",
+     "start": 3.677,
+     "end": 3.952
+    },
+    {
+     "word": "I",
+     "start": 4.144,
+     "end": 4.202
+    },
+    {
+     "word": "was",
+     "start": 4.21,
+     "end": 4.335
+    },
+    {
+     "word": "still",
+     "start": 4.344,
+     "end": 4.577
+    },
+    {
+     "word": "kicking",
+     "start": 4.585,
+     "end": 4.852
+    },
+    {
+     "word": "it",
+     "start": 4.86,
+     "end": 4.927
+    },
+    {
+     "word": "around.",
+     "start": 4.935,
+     "end": 5.319
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "I came back late. The ball was covered in mud.",
+   "start": 5.499,
+   "end": 8.256,
+   "words": [
+    {
+     "word": "I",
+     "start": 5.539,
+     "end": 5.656
+    },
+    {
+     "word": "came",
+     "start": 5.664,
+     "end": 5.872
+    },
+    {
+     "word": "back",
+     "start": 5.881,
+     "end": 6.072
+    },
+    {
+     "word": "late.",
+     "start": 6.081,
+     "end": 6.356
+    },
+    {
+     "word": "The",
+     "start": 6.914,
+     "end": 7.031
+    },
+    {
+     "word": "ball",
+     "start": 7.039,
+     "end": 7.289
+    },
+    {
+     "word": "was",
+     "start": 7.297,
+     "end": 7.439
+    },
+    {
+     "word": "covered",
+     "start": 7.447,
+     "end": 7.756
+    },
+    {
+     "word": "in",
+     "start": 7.764,
+     "end": 7.881
+    },
+    {
+     "word": "mud.",
+     "start": 7.889,
+     "end": 8.156
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "My friend looked at his muddy ball, and he did not say a word.",
+   "start": 8.336,
+   "end": 11.11,
+   "words": [
+    {
+     "word": "My",
+     "start": 8.376,
+     "end": 8.526
+    },
+    {
+     "word": "friend",
+     "start": 8.534,
+     "end": 8.834
+    },
+    {
+     "word": "looked",
+     "start": 8.843,
+     "end": 9.034
+    },
+    {
+     "word": "at",
+     "start": 9.043,
+     "end": 9.118
+    },
+    {
+     "word": "his",
+     "start": 9.126,
+     "end": 9.251
+    },
+    {
+     "word": "muddy",
+     "start": 9.259,
+     "end": 9.476
+    },
+    {
+     "word": "ball,",
+     "start": 9.484,
+     "end": 9.734
+    },
+    {
+     "word": "and",
+     "start": 9.959,
+     "end": 10.034
+    },
+    {
+     "word": "he",
+     "start": 10.043,
+     "end": 10.143
+    },
+    {
+     "word": "did",
+     "start": 10.151,
+     "end": 10.259
+    },
+    {
+     "word": "not",
+     "start": 10.268,
+     "end": 10.451
+    },
+    {
+     "word": "say",
+     "start": 10.459,
+     "end": 10.643
+    },
+    {
+     "word": "a",
+     "start": 10.651,
+     "end": 10.701
+    },
+    {
+     "word": "word.",
+     "start": 10.709,
+     "end": 11.009
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "I could have blamed the puddle. I told him the truth.",
+   "start": 11.19,
+   "end": 13.968,
+   "words": [
+    {
+     "word": "I",
+     "start": 11.23,
+     "end": 11.347
+    },
+    {
+     "word": "could",
+     "start": 11.355,
+     "end": 11.488
+    },
+    {
+     "word": "have",
+     "start": 11.497,
+     "end": 11.647
+    },
+    {
+     "word": "blamed",
+     "start": 11.655,
+     "end": 11.963
+    },
+    {
+     "word": "the",
+     "start": 11.972,
+     "end": 12.038
+    },
+    {
+     "word": "puddle.",
+     "start": 12.047,
+     "end": 12.38
+    },
+    {
+     "word": "I",
+     "start": 12.942,
+     "end": 13.051
+    },
+    {
+     "word": "told",
+     "start": 13.059,
+     "end": 13.293
+    },
+    {
+     "word": "him",
+     "start": 13.301,
+     "end": 13.434
+    },
+    {
+     "word": "the",
+     "start": 13.442,
+     "end": 13.509
+    },
+    {
+     "word": "truth.",
+     "start": 13.518,
+     "end": 13.868
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "He cleaned it in a minute and laughed.",
+   "start": 14.048,
+   "end": 15.705,
+   "words": [
+    {
+     "word": "He",
+     "start": 14.088,
+     "end": 14.238
+    },
+    {
+     "word": "cleaned",
+     "start": 14.246,
+     "end": 14.546
+    },
+    {
+     "word": "it",
+     "start": 14.555,
+     "end": 14.646
+    },
+    {
+     "word": "in",
+     "start": 14.655,
+     "end": 14.771
+    },
+    {
+     "word": "a",
+     "start": 14.78,
+     "end": 14.813
+    },
+    {
+     "word": "minute",
+     "start": 14.821,
+     "end": 15.121
+    },
+    {
+     "word": "and",
+     "start": 15.13,
+     "end": 15.255
+    },
+    {
+     "word": "laughed.",
+     "start": 15.263,
+     "end": 15.605
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "The next day I lent him my new ball. He brought it back clean.",
+   "start": 15.785,
+   "end": 19.025,
+   "words": [
+    {
+     "word": "The",
+     "start": 15.825,
+     "end": 15.917
+    },
+    {
+     "word": "next",
+     "start": 15.925,
+     "end": 16.175
+    },
+    {
+     "word": "day",
+     "start": 16.183,
+     "end": 16.342
+    },
+    {
+     "word": "I",
+     "start": 16.35,
+     "end": 16.442
+    },
+    {
+     "word": "lent",
+     "start": 16.45,
+     "end": 16.65
+    },
+    {
+     "word": "him",
+     "start": 16.658,
+     "end": 16.792
+    },
+    {
+     "word": "my",
+     "start": 16.8,
+     "end": 16.892
+    },
+    {
+     "word": "new",
+     "start": 16.9,
+     "end": 17.075
+    },
+    {
+     "word": "ball.",
+     "start": 17.083,
+     "end": 17.367
+    },
+    {
+     "word": "He",
+     "start": 17.925,
+     "end": 18.058
+    },
+    {
+     "word": "brought",
+     "start": 18.067,
+     "end": 18.275
+    },
+    {
+     "word": "it",
+     "start": 18.283,
+     "end": 18.375
+    },
+    {
+     "word": "back",
+     "start": 18.383,
+     "end": 18.592
+    },
+    {
+     "word": "clean.",
+     "start": 18.6,
+     "end": 18.925
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Keep the small promise.",
+   "start": 19.105,
+   "end": 20.287,
+   "words": [
+    {
+     "word": "Keep",
+     "start": 19.145,
+     "end": 19.337
+    },
+    {
+     "word": "the",
+     "start": 19.345,
+     "end": 19.42
+    },
+    {
+     "word": "small",
+     "start": 19.428,
+     "end": 19.703
+    },
+    {
+     "word": "promise.",
+     "start": 19.712,
+     "end": 20.187
+    }
+   ]
+  }
+ ]
+}

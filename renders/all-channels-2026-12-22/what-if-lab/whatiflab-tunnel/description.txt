@@ -1,0 +1,13 @@
+What if there was a vacuum tunnel straight through Earth, from pole to pole? I dropped a pod down it and ran the numbers.
+
+Surface gravity: 9.81 m/s². Halfway down, inside Earth, gravity is half that: 4.9 m/s².
+At the exact centre, gravity is zero. But the pod is moving at 7.9 km/s, its top speed.
+That speed carries it past the centre and back up the other side, slowing all the way.
+One-way fall: about 42 minutes. There and back: 84 minutes.
+Finding: the tunnel needs no engine and no fuel. Gravity does the whole trip, and you reach the other side in 42 minutes.
+
+Numbers use a straight tunnel through a uniform Earth (radius 6,371 km), in vacuum, with no air drag and no Coriolis effect.
+
+What If Lab. One bold question. One real test.
+
+#WhatIfLab #WhatIf #Earth #Physics #Science #Short

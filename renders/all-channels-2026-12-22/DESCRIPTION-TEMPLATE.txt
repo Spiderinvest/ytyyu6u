@@ -1,0 +1,15 @@
+# Description template for every video this project writes.
+# Copy the body lines below, fill them in, and keep the last two lines exactly as written.
+# The final line must be the last line of every description.txt and description.md, on its own line:
+#
+#   AI disclosure: this video was made with the help of AI tools.
+#
+# Do not add anything after it. Do not reword it.
+
+<short body: what the video shows, in two or three plain sentences>
+
+<closing line, if the channel uses one>
+
+#Hashtags #For #The #Channel
+
+AI disclosure: this video was made with the help of AI tools.

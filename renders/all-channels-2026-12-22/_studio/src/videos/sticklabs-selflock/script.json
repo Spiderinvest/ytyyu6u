@@ -1,0 +1,67 @@
+{
+ "title": "The Door That Locked Itself From the Inside",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 2042,
+ "mood": "mystery",
+ "root": "E",
+ "music_gain": 0.5,
+ "caption_style": "word",
+ "voice": {"gender": "male", "name": "am_onyx", "rate": 1},
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": ["I looked into a door that locked itself.", "From the inside."],
+   "min_s": 4.0,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.16,
+   "sfx": [{"name": "whoosh", "at": 0.15, "gain": 0.35}, {"name": "door_slam", "on": "inside", "gain": 0.5}]
+  },
+  {
+   "id": "room",
+   "scene": "room",
+   "lines": ["No one was hiding in the room.", "The key sat on the desk."],
+   "min_s": 4.4,
+   "word_y": "high",
+   "ambience": "room",
+   "amb_gain": 0.13,
+   "music": {"mood": "uneasy", "root": "E", "gain": 0.42},
+   "sfx": [{"name": "tick", "at": 0.3, "gain": 0.35}, {"name": "glass", "on": "key", "gain": 0.4}]
+  },
+  {
+   "id": "clue",
+   "scene": "clue",
+   "lines": ["One window was open.", "The curtain was moving."],
+   "min_s": 4.0,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.22,
+   "music": {"mood": "tense", "root": "E", "gain": 0.4},
+   "sfx": [{"name": "whoosh", "on": "open", "gain": 0.35}, {"name": "whoosh", "on": "moving", "gain": 0.3}]
+  },
+  {
+   "id": "test",
+   "scene": "test",
+   "lines": ["So I tested it. I opened the window wide.", "The wind pushed the door. The loose bolt slid home."],
+   "min_s": 5.6,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {"mood": "wonder", "root": "E", "gain": 0.42},
+   "sfx": [{"name": "door_creak", "on": "pushed", "gain": 0.45}, {"name": "door_slam", "on": "home", "gain": 0.5}, {"name": "pop", "on": "home", "gain": 0.4}]
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "lines": ["The door did not lock itself.", "The wind locked it."],
+   "min_s": 4.8,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.14,
+   "music": {"mood": "wonder", "root": "A", "gain": 0.46},
+   "sfx": [{"name": "sparkle", "on": "wind", "gain": 0.45}, {"name": "pop", "on": "it", "gain": 0.35}]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Why Do We Say \"By the Skin of My Teeth\"?",
+ "aspect": "9:16",
+ "render_profile": "retro",
+ "seed": 1111,
+ "mood": "mystery",
+ "root": "D",
+ "music_gain": 0.46,
+ "caption_style": "phrase",
+ "voice": {
+  "gender": "female",
+  "name": "af_nicole",
+  "rate": 3
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": [
+    "Why do we say: by the skin of my teeth?"
+   ],
+   "min_s": 3.4,
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.12,
+     "gain": 0.32
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "scene": "meaning",
+   "lines": [
+    "It means you escaped by almost nothing."
+   ],
+   "min_s": 3.2,
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "origin",
+   "scene": "origin",
+   "lines": [
+    "It comes from an old poem about a man who lost everything."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "uneasy",
+    "root": "A",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "man",
+   "scene": "man",
+   "lines": [
+    "He said: I escaped by the skin of my teeth."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.42
+   }
+  },
+  {
+   "id": "twist",
+   "scene": "twist",
+   "lines": [
+    "Teeth have no skin. That is the point."
+   ],
+   "word_y": "high",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.44
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "scene": "turn",
+   "lines": [
+    "One strange line."
+   ],
+   "word_y": "low",
+   "ambience": "wind",
+   "amb_gain": 0.2,
+   "music": {
+    "mood": "mystery",
+    "root": "D",
+    "gain": 0.4
+   }
+  },
+  {
+   "id": "reveal",
+   "scene": "reveal",
+   "lines": [],
+   "min_s": 6.4,
+   "music": {
+    "mood": "wonder",
+    "root": "C",
+    "gain": 0.38
+   },
+   "ambience": "space",
+   "amb_gain": 0.15
+  }
+ ]
+}

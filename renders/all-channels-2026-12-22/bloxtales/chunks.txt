@@ -1,0 +1,42 @@
+BloxTales "Borrowed" native 4K chunk ledger (2160x3840, 30 fps, 627 frames total)
+Chunk files live in renders/all-channels-2026-12-22/bloxtales/_chunks/ (copy) and renders/bloxtales-v42/project/out/chunks/ (working).
+Chunks are mp4 pieces (H.264 crf 10, no audio). Join in sorted order, then add the soundtrack and mix.
+
+done_frames: 627 / 627
+
+chunks:
+  bt_0000_0008.mp4  frames 0-7 (8 frames, 9.6 MB)
+  bt_0008_0026.mp4  frames 8-25 (18 frames, 20.5 MB)
+  bt_0026_0046.mp4  frames 26-45 (20 frames, 14.6 MB)
+  bt_0046_0066.mp4  frames 46-65 (20 frames, 5.5 MB)
+  bt_0066_0086.mp4  frames 66-85 (20 frames, 6.0 MB)
+  bt_0086_0106.mp4  frames 86-105 (20 frames, 28.2 MB)
+  bt_0106_0126.mp4  frames 106-125 (20 frames, 36.9 MB)
+  bt_0126_0146.mp4  frames 126-145 (20 frames, 14.5 MB)
+  bt_0146_0166.mp4  frames 146-165 (20 frames, 9.8 MB)
+  bt_0166_0186.mp4  frames 166-185 (20 frames, 9.6 MB)
+  bt_0186_0206.mp4  frames 186-205 (20 frames, 9.6 MB)
+  bt_0206_0226.mp4  frames 206-225 (20 frames, 9.6 MB)
+  bt_0226_0246.mp4  frames 226-245 (20 frames, 9.1 MB)
+  bt_0246_0266.mp4  frames 246-265 (20 frames, 8.4 MB)
+  bt_0266_0286.mp4  frames 266-285 (20 frames, 8.1 MB)
+  bt_0286_0306.mp4  frames 286-305 (20 frames, 8.4 MB)
+  bt_0306_0326.mp4  frames 306-325 (20 frames, 9.8 MB)
+  bt_0326_0346.mp4  frames 326-345 (20 frames, 18.4 MB)
+  bt_0346_0366.mp4  frames 346-365 (20 frames, 26.9 MB)
+  bt_0366_0386.mp4  frames 366-385 (20 frames, 28.4 MB)
+  bt_0386_0406.mp4  frames 386-405 (20 frames, 26.8 MB)
+  bt_0406_0426.mp4  frames 406-425 (20 frames, 8.2 MB)
+  bt_0426_0446.mp4  frames 426-445 (20 frames, 18.3 MB)
+  bt_0446_0466.mp4  frames 446-465 (20 frames, 16.1 MB)
+  bt_0466_0486.mp4  frames 466-485 (20 frames, 14.1 MB)
+  bt_0486_0506.mp4  frames 486-505 (20 frames, 21.3 MB)
+  bt_0506_0526.mp4  frames 506-525 (20 frames, 19.2 MB)
+  bt_0526_0546.mp4  frames 526-545 (20 frames, 16.5 MB)
+  bt_0546_0566.mp4  frames 546-565 (20 frames, 10.8 MB)
+  bt_0566_0586.mp4  frames 566-585 (20 frames, 2.9 MB)
+  bt_0586_0606.mp4  frames 586-605 (20 frames, 0.8 MB)
+  bt_0606_0626.mp4  frames 606-625 (20 frames, 0.8 MB)
+  bt_0626_0627.mp4  frames 626-626 (1 frames, 0.1 MB)
+
+missing ranges:

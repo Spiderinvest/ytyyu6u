@@ -1,0 +1,58 @@
+##### short-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/sticklabs/sticklabs-selflock/sticklabs-selflock-short.mp4
+=== file size ===
+42796679 bytes (40.81 MB)
+=== container ===
+Duration: 00:00:23.27, start: 0.000000, bitrate: 14715 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840, 14444 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 261 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+DUR: Duration: 00:00:23.27
+=== unique frames ===
+frames: 698
+unique frames: 698 of 698  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 23  partial last block: 8
+partial unique: 8
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -17.1 dB
+max_volume: -5.9 dB
+=== loudness (ebur128) ===
+I:         -14.1 LUFS
+LRA:         3.2 LU
+
+##### short-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/sticklabs/sticklabs-selflock/sticklabs-selflock-short-1080.mp4
+=== file size ===
+15598915 bytes (14.88 MB)
+=== container ===
+Duration: 00:00:23.27, start: 0.000000, bitrate: 5363 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5155 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 199 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+DUR: Duration: 00:00:23.27
+=== unique frames ===
+frames: 698
+unique frames: 698 of 698  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 23  partial last block: 8
+partial unique: 8
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -17.2 dB
+max_volume: -5.8 dB
+=== loudness (ebur128) ===
+I:         -14.1 LUFS
+LRA:         3.2 LU
+
+=== web copy size limit (under 40 MB) ===
+web copy: 14.88 MB  PASS (under 40 MB)

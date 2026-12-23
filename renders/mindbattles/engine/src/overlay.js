@@ -83,7 +83,7 @@ function drawTopHud(c, project, t) {
   c.fillStyle = '#ffffff'; c.font = `400 42px ${DISPLAY}`;
   c.fillText('MIND BATTLES', 80, 36);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, 'ARENA STORY  ·  EPISODE 01', 82, 65, 2.6);
+  spaced(c, 'ARENA STORY  ·  ' + String(project.episode || 'EPISODE 05').toUpperCase(), 82, 65, 2.6);
   c.restore();
 
   // beat counter pill
@@ -176,20 +176,22 @@ function drawHook(c, project, t) {
     c.lineWidth = 16; c.strokeStyle = '#05070d'; c.strokeText(txt, x, 0);
     c.fillStyle = fill; c.fillText(txt, x, 0);
   };
-  const w1 = c.measureText('1').width, w2 = c.measureText('VS').width, w3 = c.measureText('450').width;
+  const LS = String(project.actors?.[0]?.score ?? '1'), RS = String(project.actors?.[1]?.score ?? '7');
+  const LC = project.actors?.[0]?.color || '#65d7ff', RC = project.actors?.[1]?.color || '#ff6b5c';
+  const w1 = c.measureText(LS).width, w2 = c.measureText('VS').width, w3 = c.measureText(RS).width;
   const gap = 34;
   const total = w1 + gap + w2 + gap + w3;
   c.textAlign = 'left';
   let x = -total / 2;
   c.font = `400 188px ${DISPLAY}`;
-  drawPart('1', x, '#65d7ff'); x += w1 + gap;
+  drawPart(LS, x, LC); x += w1 + gap;
   c.font = `400 108px ${DISPLAY}`;
   drawPart('VS', x, '#f1b84a'); x += w2 + gap;
   c.font = `400 188px ${DISPLAY}`;
-  drawPart('450', x, '#ff6b5c');
+  drawPart(RS, x, RC);
   // top tag
   c.fillStyle = '#fff4d8'; c.font = `800 26px ${SANS}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-  spaced(c, 'ONE MAN. ONE STAGE. ONE WINNER.', 0, -140, 3.4, 'center');
+  spaced(c, project.hookTag || 'ONE STAGE. ONE WINNER.', 0, -140, 3.4, 'center');
   c.restore();
 }
 
@@ -282,7 +284,7 @@ function drawFooter(c, project, t) {
     x += w + gap;
   });
   c.fillStyle = '#e8eef9'; c.font = `800 21px ${SANS}`; c.textAlign = 'left';
-  spaced(c, 'EP 01  ·  1 VS 450  ·  MINDBATTLES', x0, y - 20, 2.0);
+  spaced(c, String(project.episodeShort || 'EP 05') + '  ·  ' + String(project.actors?.[0]?.score ?? '1') + ' VS ' + String(project.actors?.[1]?.score ?? '7') + '  ·  MINDBATTLES', x0, y - 20, 2.0);
   c.textAlign = 'right'; c.fillStyle = '#aebdd8';
   c.font = `700 21px ${SANS}`;
   c.fillText(`${Math.max(0, Math.min(total, t)).toFixed(1)}s / ${total.toFixed(1)}s`, x1, y - 20);
@@ -344,7 +346,7 @@ function drawReveal(c, project, t) {
   c.fillStyle = '#fff4d8'; c.font = `400 36px ${DISPLAY}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
   c.fillText('MIND BATTLES', 56, 128);
   c.fillStyle = '#f1b84a'; c.font = `800 20px ${SANS}`;
-  spaced(c, 'EPISODE 01  ·  THE STORY BEHIND THE BATTLE', 300, 124, 2.2);
+  spaced(c, String(project.episode || 'EPISODE 05').toUpperCase() + '  ·  THE STORY BEHIND THE BATTLE', 300, 124, 2.2);
 
   // clue payoff chip
   const chipY = 172, chipH = 86;
@@ -354,14 +356,14 @@ function drawReveal(c, project, t) {
   c.fillStyle = '#f1b84a'; rr(c, -17, -17, 34, 34, 6); c.fill();
   c.restore();
   c.fillStyle = '#f1b84a'; c.font = `800 19px ${SANS}`; c.textAlign = 'left';
-  spaced(c, 'CLUE YOU MISSED', 138, chipY + 31, 2.4);
+  spaced(c, 'WHAT I FOUND', 138, chipY + 31, 2.4);
   c.fillStyle = '#fff4d8'; c.font = `700 32px ${SANS}`;
   c.fillText(String(rv.payoff || ''), 138, chipY + 67, W - 210);
 
   // eyebrow
   c.textAlign = 'center';
   c.fillStyle = '#f1b84a'; c.font = `800 24px ${SANS}`;
-  spaced(c, 'THE REVEAL', W / 2, 316, 4.0, 'center');
+  spaced(c, 'THE ANSWER', W / 2, 316, 4.0, 'center');
 
   // story name (two lines for a strong poster look)
   c.textAlign = 'center';
@@ -388,7 +390,8 @@ function drawReveal(c, project, t) {
   // gospel (plain, 2 sentences)
   c.textAlign = 'center';
   c.font = `700 38px ${SANS}`;
-  const gLines = wrapWords(c, rv.gospel || '', W - 150);
+  const gTxt = Array.isArray(rv.gospel) ? rv.gospel.join(' ') : (rv.gospel || '');
+  const gLines = wrapWords(c, gTxt, W - 150);
   const gLH = 50;
   let gy = 822;
   gLines.forEach((line) => {
@@ -409,7 +412,7 @@ function drawReveal(c, project, t) {
 
   // footer
   c.fillStyle = '#93a7c8'; c.font = `800 20px ${SANS}`;
-  spaced(c, 'MINDBATTLES  ·  ARENA STORY  ·  EPISODE 01', W / 2, H - 146, 2.6, 'center');
+  spaced(c, 'MINDBATTLES  ·  ARENA STORY  ·  ' + String(project.episode || 'EPISODE 05').toUpperCase(), W / 2, H - 146, 2.6, 'center');
   c.restore();
   c.textBaseline = 'alphabetic';
 }

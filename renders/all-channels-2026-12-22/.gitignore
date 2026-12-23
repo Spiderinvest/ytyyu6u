@@ -1,0 +1,9 @@
+_studio/node_modules
+_studio/.venv
+_studio/models
+_studio/out
+_studio/public/audio
+_studio/chrome-profile
+_studio/.cache
+*.log
+_studio/_fast

@@ -7,7 +7,7 @@ import * as util from './lib/util.js'
 import { shapes, drawCharacter, basicPainter } from './lib/kit2d.js'
 import { makeCharacter } from './lib/kit3d.js'
 
-const SIZES = { vertical: [1080, 1920], wide: [1920, 1080], square: [1080, 1080] }
+const SIZES = { vertical: [2160, 3840], wide: [1920, 1080], square: [1080, 1080] }
 
 async function json(url) {
   const r = await fetch(url, { cache: 'no-store' })
@@ -218,7 +218,7 @@ async function main() {
       st.render(ctx, env, (paint) => b.sceneMod.draw({ ...env, paint }))
     }
 
-    if (story.captions !== false && b.sceneMod.captions !== false && !globalThis.FK_SCENE_CAPTIONS && b.chunks.length) drawCaptions(ctx, b, raw, W, H, story)   // the scene drew its own captions: never a second set
+    if (story.captions !== false && !(story.endNoCaptions && b.index === (story.beats?.length ?? 0) - 1) && b.sceneMod.captions !== false && !globalThis.FK_SCENE_CAPTIONS && b.chunks.length) drawCaptions(ctx, b, raw, W, H, story)   // the scene drew its own captions: never a second set
   }
 
   window.SIZE = [W, H]

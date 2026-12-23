@@ -1,0 +1,58 @@
+##### short-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/bloxtales/bloxtales-borrowed/bloxtales-borrowed-short.mp4
+=== file size ===
+48885973 bytes (46.62 MB)
+=== container ===
+Duration: 00:00:20.90, start: 0.000000, bitrate: 18712 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840 [SAR 1:1 DAR 9:16], 18506 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 196 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+DUR: Duration: 00:00:20.90
+=== unique frames ===
+frames: 627
+unique frames: 627 of 627  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 20  partial last block: 27
+partial unique: 27
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -18.4 dB
+max_volume: -1.3 dB
+=== loudness (ebur128) ===
+I:         -14.8 LUFS
+LRA:         1.4 LU
+
+##### short-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/bloxtales/bloxtales-borrowed/bloxtales-borrowed-short-1080.mp4
+=== file size ===
+13943045 bytes (13.30 MB)
+=== container ===
+Duration: 00:00:20.90, start: 0.000000, bitrate: 5337 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5163 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 164 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+DUR: Duration: 00:00:20.90
+=== unique frames ===
+frames: 627
+unique frames: 627 of 627  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 20  partial last block: 27
+partial unique: 27
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -18.4 dB
+max_volume: -1.2 dB
+=== loudness (ebur128) ===
+I:         -14.8 LUFS
+LRA:         1.4 LU
+
+=== web copy size limit (under 40 MB) ===
+web copy: 13.30 MB  PASS (under 40 MB)

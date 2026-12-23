@@ -1,54 +1,24 @@
-line 1 at the valley: "I bet my whole team on the giant, and I lost everything."
+line 1 at the street: "I borrowed my friend's ball and promised to bring it back be"
   people: (no blocking)
-  things: giant HELD by me
-line 2 at the valley: "The rival crew sent a champion, and our whole team hid in th"
+  things: ball HELD by me
+line 2 at the park: "Three hours later, I was still kicking it around."
   people: (no blocking)
-  things: giant HELD by me; camp tents down (me)
-line 3 at the valley: "For forty mornings the giant stood in the valley and shouted"
+  things: ball HELD by me
+line 3 at the park: "I came back late. The ball was covered in mud."
   people: (no blocking)
-  things: giant HELD by me; camp tents down (me)
-line 4 at the valley: "He was twice my height, with a spear like a fence post and a"
+  things: ball HELD by me
+line 4 at the park: "My friend looked at his muddy ball, and he did not say a wor"
   people: (no blocking)
-  things: giant HELD by me; camp tents down (me)
-line 5 at the valley: "So I put all my money on the giant."
+  things: ball HELD by me
+line 5 at the street: "I could have blamed the puddle. I told him the truth."
   people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival
-line 6 at the valley: "Then my little brother Milo walked in with bread and cheese."
+  things: ball HELD by me
+line 6 at the street: "He cleaned it in a minute and laughed."
   people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread HELD by milo; cheese on the front (milo)
-line 7 at the valley: "He heard the giant shout and asked why nobody was going out."
+  things: ball HELD by me
+line 7 at the street: "The next day I lent him my new ball. He brought it back clea"
   people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread HELD by milo; cheese on the front (milo); question down (milo)
-line 8 at the valley: "I laughed at him. He was a kid with a sling and five smooth "
+  things: ball HELD by friend
+line 8 at the street: "Keep the small promise."
   people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo)
-line 9 at the valley: "Milo walked down to the river and picked up five smooth ston"
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 10 at the valley: "The giant laughed so hard his shield shook. He told Milo to "
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 11 at the valley: "Milo put one stone in his sling and ran straight at the gian"
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 12 at the valley: "The stone hit the giant right in the forehead. He fell face "
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 13 at the valley: "The rival crew dropped their spears and ran."
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse HELD by rival; bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 14 at the valley: "I stood there with my empty purse. I had bet everything on t"
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse on the side (me); bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo
-line 15 at the valley: "The pouch had five stones that morning. One was gone."
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse on the side (me); bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo; stone pouch down (me)
-line 16 at the valley: "The wind moved the tent flap. It must be the wind. It must b"
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse on the side (me); bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo; stone pouch down (me)
-line 17 at the valley: "This is not just an old story. It is yours too."
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse on the side (me); bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo; stone pouch down (me)
-line 18 at the valley: "Was this just a story, or is it for you too?"
-  people: (no blocking)
-  things: giant on the side (me); camp tents down (me); purse on the side (me); bread on the side (milo); cheese on the front (milo); question down (milo); stone HELD by milo; stone pouch down (me)
+  things: ball HELD by friend

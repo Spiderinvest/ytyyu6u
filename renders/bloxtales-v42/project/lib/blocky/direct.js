@@ -809,6 +809,7 @@ export function captions(env) {
   drawCards(env)
   if (env.state?.cards?.some((c) => c.k === 'end')) return   // the end card speaks for itself: no caption over it
   const { ctx, W, H, raw, words, story, state } = env
+  if (story?.endNoCaptions && (env.index ?? 0) === (story.beats?.length ?? 0) - 1) return   // endNoCaptions: a quiet final line has no word captions (the custom end card speaks for itself)
   if (state.insert) drawInsert(ctx, W, H, state.insert)
   const edge = (text, x, y, size, fill, lw) => { ctx.font = `700 ${size}px Montserrat`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = size * 0.16; ctx.shadowOffsetY = size * 0.04; ctx.strokeStyle = '#0a0706'; ctx.lineWidth = lw; ctx.strokeText(text, x, y); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0; ctx.fillStyle = fill; ctx.fillText(text, x, y) }
   ctx.save()

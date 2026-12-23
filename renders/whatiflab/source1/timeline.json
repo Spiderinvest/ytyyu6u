@@ -1,0 +1,137 @@
+{
+ "slug": "whatif1",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "scale": 2,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1350,
+ "seconds": 45.0,
+ "caption_style": "phrase",
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "coast",
+   "from": 0,
+   "to": 180,
+   "params": {
+    "T0": 0.0
+   }
+  },
+  {
+   "id": "gap",
+   "scene": "coast",
+   "from": 180,
+   "to": 360,
+   "params": {
+    "T0": 6.0
+   }
+  },
+  {
+   "id": "roche",
+   "scene": "coast",
+   "from": 360,
+   "to": 576,
+   "params": {
+    "T0": 12.0
+   }
+  },
+  {
+   "id": "break",
+   "scene": "coast",
+   "from": 576,
+   "to": 816,
+   "params": {
+    "T0": 19.0
+   }
+  },
+  {
+   "id": "sea",
+   "scene": "coast",
+   "from": 816,
+   "to": 1086,
+   "params": {
+    "T0": 27.0
+   }
+  },
+  {
+   "id": "ring",
+   "scene": "coast",
+   "from": 1086,
+   "to": 1350,
+   "params": {
+    "T0": 36.0
+   }
+  }
+ ],
+ "captions": [],
+ "overlays": [
+  {
+   "from": 5,
+   "to": 147,
+   "text": "What if the Moon was 10 km above Earth?",
+   "kind": "question"
+  },
+  {
+   "from": 190,
+   "to": 250,
+   "text": "Gap: 10 km",
+   "kind": "number"
+  },
+  {
+   "from": 256,
+   "to": 350,
+   "text": "Centre to centre: 8,118 km",
+   "kind": "number"
+  },
+  {
+   "from": 370,
+   "to": 460,
+   "text": "Roche limit: 9,500 km",
+   "kind": "number"
+  },
+  {
+   "from": 470,
+   "to": 556,
+   "text": "8,118 km is inside it",
+   "kind": "number"
+  },
+  {
+   "from": 578,
+   "to": 664,
+   "text": "Tidal pull: 2.6 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 672,
+   "to": 759,
+   "text": "Moon's own gravity: 1.6 m/s\u00b2",
+   "kind": "number"
+  },
+  {
+   "from": 819,
+   "to": 912,
+   "text": "Ocean tide: about 38 km",
+   "kind": "number"
+  },
+  {
+   "from": 927,
+   "to": 1026,
+   "text": "Moon's pull on you: 0.7% of gravity",
+   "kind": "number"
+  },
+  {
+   "from": 1128,
+   "to": 1329,
+   "text": "At 10 km, the Moon can't stay a Moon. It breaks into a ring.",
+   "kind": "finding"
+  },
+  {
+   "from": 1278,
+   "to": 1346,
+   "text": "What If Lab",
+   "kind": "signature"
+  }
+ ]
+}

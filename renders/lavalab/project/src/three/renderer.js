@@ -48,7 +48,7 @@ function dispose(a) {
 function mount(canvas, timeline, scenes, index) {
   if (owner !== canvas) {
     renderer?.dispose();
-    renderer = new THREE.WebGLRenderer({canvas, antialias: timeline.render_profile === 'cinematic', preserveDrawingBuffer: true});
+    renderer = new THREE.WebGLRenderer({canvas, antialias: false, preserveDrawingBuffer: true});
     renderer.setPixelRatio(1);
     renderer.setSize(timeline.width, timeline.height, false);
     renderer.toneMapping = THREE.NoToneMapping;
@@ -69,7 +69,7 @@ function mount(canvas, timeline, scenes, index) {
   if (!build) throw new Error(`scenes.js has no scene called "${shot.scene}"`);
   const update = build(ctx, shot.params ?? {}) ?? (() => {});
 
-  const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, samples: 4}));
+  const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, samples: 0}));
   composer.addPass(new RenderPass(scene, camera));
   if (ctx.post.ao > 0) {
     const gtao = new GTAOPass(scene, camera, W, H);
@@ -77,7 +77,7 @@ function mount(canvas, timeline, scenes, index) {
     gtao.blendIntensity = 1;
     composer.addPass(gtao);
   }
-  composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), ctx.post.bloom, 0.55, ctx.post.bloomThreshold));
+  if (ctx.post.bloom > 0) composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), ctx.post.bloom, 0.55, ctx.post.bloomThreshold));
   composer.addPass(new OutputPass());
   if ((timeline.render_profile ?? 'retro') === 'retro') composer.addPass(new ShaderPass(BAYER));
   active = {index, timeline, scene, camera, composer, update, ctx, shot};
