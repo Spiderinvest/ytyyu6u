@@ -2,7 +2,7 @@ BloxTales "Borrowed" native 4K chunk ledger (2160x3840, 30 fps, 627 frames total
 Chunk files live in renders/all-channels-2026-12-22/bloxtales/_chunks/ (copy) and renders/bloxtales-v42/project/out/chunks/ (working).
 Chunks are mp4 pieces (H.264 crf 10, no audio). Join in sorted order, then add the soundtrack and mix.
 
-done_frames: 326 / 627
+done_frames: 366 / 627
 
 chunks:
   bt_0000_0008.mp4  frames 0-7 (8 frames, 9.6 MB)
@@ -22,6 +22,8 @@ chunks:
   bt_0266_0286.mp4  frames 266-285 (20 frames, 8.1 MB)
   bt_0286_0306.mp4  frames 286-305 (20 frames, 8.4 MB)
   bt_0306_0326.mp4  frames 306-325 (20 frames, 9.8 MB)
+  bt_0326_0346.mp4  frames 326-345 (20 frames, 18.4 MB)
+  bt_0346_0366.mp4  frames 346-365 (20 frames, 26.9 MB)
 
 missing ranges:
-  frames 326-626 (301 frames)
+  frames 366-626 (261 frames)
