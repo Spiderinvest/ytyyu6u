@@ -1,0 +1,72 @@
+{
+ "title": "Who Stole My Sandwich From the Office Fridge",
+ "aspect": "9:16",
+ "render_profile": "cinematic",
+ "seed": 7712,
+ "mood": "playful",
+ "root": "F",
+ "music_gain": 0.5,
+ "caption_style": "phrase",
+ "voice": {"gender": "male", "name": "am_puck", "rate": 0},
+ "shots": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "lines": ["I looked into who stole my sandwich from the office fridge."],
+   "min_s": 4.4,
+   "ambience": "room",
+   "amb_gain": 0.1,
+   "sfx": [{"name": "whoosh", "at": 0.12, "gain": 0.3}, {"name": "pop", "at": 0.4, "gain": 0.3}]
+  },
+  {
+   "id": "label",
+   "scene": "label",
+   "lines": ["I wrote my name on the bag. Dan. Do not touch."],
+   "min_s": 4.6,
+   "ambience": "room",
+   "amb_gain": 0.08,
+   "music": {"mood": "playful", "root": "F", "gain": 0.42},
+   "sfx": [{"name": "tick", "at": 0.35, "gain": 0.3}, {"name": "pop", "on": "touch", "gain": 0.35}]
+  },
+  {
+   "id": "suspect",
+   "scene": "suspect",
+   "lines": ["My first suspect was Kevin from accounts.", "He was eating tuna again."],
+   "min_s": 4.8,
+   "ambience": "room",
+   "amb_gain": 0.08,
+   "music": {"mood": "mystery", "root": "F", "gain": 0.4},
+   "sfx": [{"name": "tick", "at": 0.3, "gain": 0.3}, {"name": "tick", "on": "again", "gain": 0.3}]
+  },
+  {
+   "id": "trap",
+   "scene": "trap",
+   "lines": ["So I set a trap. Flour on the floor and a phone on a tripod."],
+   "min_s": 5.2,
+   "ambience": "room",
+   "amb_gain": 0.08,
+   "music": {"mood": "uneasy", "root": "F", "gain": 0.4},
+   "sfx": [{"name": "whoosh", "at": 0.3, "gain": 0.28}, {"name": "tick", "on": "tripod", "gain": 0.32}]
+  },
+  {
+   "id": "evidence",
+   "scene": "evidence",
+   "lines": ["At two in the morning, the camera caught a small robot vacuum.", "It had my sandwich in its bin."],
+   "min_s": 5.6,
+   "ambience": "room",
+   "amb_gain": 0.08,
+   "music": {"mood": "tense", "root": "F", "gain": 0.42},
+   "sfx": [{"name": "riser", "at": 0.4, "gain": 0.3}, {"name": "pop", "on": "bin", "gain": 0.4}]
+  },
+  {
+   "id": "finding",
+   "scene": "finding",
+   "lines": ["The vacuum took it. It left the pickle.", "I got my sandwich back. The vacuum got the pickle."],
+   "min_s": 5.6,
+   "ambience": "room",
+   "amb_gain": 0.08,
+   "music": {"mood": "playful", "root": "C", "gain": 0.46},
+   "sfx": [{"name": "sparkle", "on": "pickle", "gain": 0.4}, {"name": "pop", "on": "back", "gain": 0.35}]
+  }
+ ]
+}

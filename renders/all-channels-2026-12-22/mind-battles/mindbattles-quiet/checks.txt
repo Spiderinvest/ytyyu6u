@@ -1,0 +1,58 @@
+##### short-master-4k #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/mind-battles/mindbattles-quiet/mindbattles-quiet-short.mp4
+=== file size ===
+86687982 bytes (82.67 MB)
+=== container ===
+Duration: 00:00:49.60, start: 0.000000, bitrate: 13981 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 2160x3840 [SAR 1:1 DAR 9:16], 13780 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+=== resolution + frame count check ===
+resolution: 2160x3840  PASS (wanted 2160x3840)
+DUR: Duration: 00:00:49.60
+=== unique frames ===
+frames: 1488
+unique frames: 1488 of 1488  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 49  partial last block: 18
+partial unique: 18
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -15.3 dB
+max_volume: -2.3 dB
+=== loudness (ebur128) ===
+I:         -13.0 LUFS
+LRA:         2.0 LU
+
+##### short-web-1080 #####
+file: /workspace/chats/1ff437d6e7d95057e0dcae11/renders/all-channels-2026-12-22/mind-battles/mindbattles-quiet/mindbattles-quiet-short-1080.mp4
+=== file size ===
+31765875 bytes (30.29 MB)
+=== container ===
+Duration: 00:00:49.60, start: 0.000000, bitrate: 5123 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 4922 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+=== resolution + frame count check ===
+resolution: 1080x1920  PASS (wanted 1080x1920)
+DUR: Duration: 00:00:49.60
+=== unique frames ===
+frames: 1488
+unique frames: 1488 of 1488  PASS
+=== unique frames per 30-frame block ===
+full 30-frame blocks: 49  partial last block: 18
+partial unique: 18
+=== blackdetect (d=0.01 pix_th=0.10) ===
+black segments: 0
+=== freezedetect (n=0.003 d=0.1) ===
+freeze events: 0
+=== audio level ===
+mean_volume: -15.3 dB
+max_volume: -2.3 dB
+=== loudness (ebur128) ===
+I:         -13.0 LUFS
+LRA:         2.0 LU
+
+=== web copy size limit (under 40 MB) ===
+web copy: 30.29 MB  PASS (under 40 MB)
