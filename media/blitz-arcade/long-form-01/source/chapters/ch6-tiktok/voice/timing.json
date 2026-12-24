@@ -1,0 +1,597 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 43.251,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Next was TikTok. And here I have to be straight with you.",
+   "start": 0,
+   "end": 4.115,
+   "words": [
+    {
+     "word": "Next",
+     "start": 0.04,
+     "end": 0.415
+    },
+    {
+     "word": "was",
+     "start": 0.428,
+     "end": 0.577
+    },
+    {
+     "word": "TikTok.",
+     "start": 0.59,
+     "end": 1.277
+    },
+    {
+     "word": "And",
+     "start": 2.14,
+     "end": 2.302
+    },
+    {
+     "word": "here",
+     "start": 2.315,
+     "end": 2.615
+    },
+    {
+     "word": "I",
+     "start": 2.628,
+     "end": 2.715
+    },
+    {
+     "word": "have",
+     "start": 2.728,
+     "end": 2.953
+    },
+    {
+     "word": "to",
+     "start": 2.965,
+     "end": 3.04
+    },
+    {
+     "word": "be",
+     "start": 3.052,
+     "end": 3.165
+    },
+    {
+     "word": "straight",
+     "start": 3.177,
+     "end": 3.54
+    },
+    {
+     "word": "with",
+     "start": 3.552,
+     "end": 3.703
+    },
+    {
+     "word": "you.",
+     "start": 3.715,
+     "end": 4.015
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "It is not done.",
+   "start": 4.615,
+   "end": 5.73,
+   "words": [
+    {
+     "word": "It",
+     "start": 4.655,
+     "end": 4.793
+    },
+    {
+     "word": "is",
+     "start": 4.805,
+     "end": 4.93
+    },
+    {
+     "word": "not",
+     "start": 4.943,
+     "end": 5.205
+    },
+    {
+     "word": "done.",
+     "start": 5.218,
+     "end": 5.63
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "There is no TikTok chapter to show you today. No viral clip. No view count. Nothing to point at.",
+   "start": 6.28,
+   "end": 14.87,
+   "words": [
+    {
+     "word": "There",
+     "start": 6.32,
+     "end": 6.508
+    },
+    {
+     "word": "is",
+     "start": 6.52,
+     "end": 6.633
+    },
+    {
+     "word": "no",
+     "start": 6.645,
+     "end": 6.858
+    },
+    {
+     "word": "TikTok",
+     "start": 6.87,
+     "end": 7.383
+    },
+    {
+     "word": "chapter",
+     "start": 7.395,
+     "end": 7.795
+    },
+    {
+     "word": "to",
+     "start": 7.808,
+     "end": 7.908
+    },
+    {
+     "word": "show",
+     "start": 7.92,
+     "end": 8.158
+    },
+    {
+     "word": "you",
+     "start": 8.17,
+     "end": 8.32
+    },
+    {
+     "word": "today.",
+     "start": 8.333,
+     "end": 8.795
+    },
+    {
+     "word": "No",
+     "start": 9.658,
+     "end": 9.945
+    },
+    {
+     "word": "viral",
+     "start": 9.958,
+     "end": 10.395
+    },
+    {
+     "word": "clip.",
+     "start": 10.408,
+     "end": 10.808
+    },
+    {
+     "word": "No",
+     "start": 11.67,
+     "end": 11.958
+    },
+    {
+     "word": "view",
+     "start": 11.97,
+     "end": 12.233
+    },
+    {
+     "word": "count.",
+     "start": 12.245,
+     "end": 12.72
+    },
+    {
+     "word": "Nothing",
+     "start": 13.583,
+     "end": 13.995
+    },
+    {
+     "word": "to",
+     "start": 14.008,
+     "end": 14.108
+    },
+    {
+     "word": "point",
+     "start": 14.12,
+     "end": 14.42
+    },
+    {
+     "word": "at.",
+     "start": 14.433,
+     "end": 14.77
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "What there is, is a plan.",
+   "start": 15.37,
+   "end": 17.273,
+   "words": [
+    {
+     "word": "What",
+     "start": 15.41,
+     "end": 15.635
+    },
+    {
+     "word": "there",
+     "start": 15.648,
+     "end": 15.835
+    },
+    {
+     "word": "is,",
+     "start": 15.848,
+     "end": 16.185
+    },
+    {
+     "word": "is",
+     "start": 16.46,
+     "end": 16.585
+    },
+    {
+     "word": "a",
+     "start": 16.598,
+     "end": 16.66
+    },
+    {
+     "word": "plan.",
+     "start": 16.673,
+     "end": 17.173
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Make real clips from the game. Post them. Keep them honest, the same way the build was honest.",
+   "start": 17.723,
+   "end": 24.863,
+   "words": [
+    {
+     "word": "Make",
+     "start": 17.763,
+     "end": 18.076
+    },
+    {
+     "word": "real",
+     "start": 18.088,
+     "end": 18.401
+    },
+    {
+     "word": "clips",
+     "start": 18.413,
+     "end": 18.751
+    },
+    {
+     "word": "from",
+     "start": 18.763,
+     "end": 18.901
+    },
+    {
+     "word": "the",
+     "start": 18.913,
+     "end": 18.988
+    },
+    {
+     "word": "game.",
+     "start": 19.001,
+     "end": 19.426
+    },
+    {
+     "word": "Post",
+     "start": 20.288,
+     "end": 20.676
+    },
+    {
+     "word": "them.",
+     "start": 20.688,
+     "end": 20.988
+    },
+    {
+     "word": "Keep",
+     "start": 21.851,
+     "end": 22.088
+    },
+    {
+     "word": "them",
+     "start": 22.101,
+     "end": 22.238
+    },
+    {
+     "word": "honest,",
+     "start": 22.251,
+     "end": 22.726
+    },
+    {
+     "word": "the",
+     "start": 22.913,
+     "end": 23.026
+    },
+    {
+     "word": "same",
+     "start": 23.038,
+     "end": 23.363
+    },
+    {
+     "word": "way",
+     "start": 23.376,
+     "end": 23.551
+    },
+    {
+     "word": "the",
+     "start": 23.563,
+     "end": 23.676
+    },
+    {
+     "word": "build",
+     "start": 23.688,
+     "end": 24.001
+    },
+    {
+     "word": "was",
+     "start": 24.013,
+     "end": 24.176
+    },
+    {
+     "word": "honest.",
+     "start": 24.188,
+     "end": 24.763
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "See what lands, and make more of what lands.",
+   "start": 25.313,
+   "end": 28.266,
+   "words": [
+    {
+     "word": "See",
+     "start": 25.353,
+     "end": 25.653
+    },
+    {
+     "word": "what",
+     "start": 25.666,
+     "end": 25.866
+    },
+    {
+     "word": "lands,",
+     "start": 25.878,
+     "end": 26.378
+    },
+    {
+     "word": "and",
+     "start": 26.591,
+     "end": 26.741
+    },
+    {
+     "word": "make",
+     "start": 26.753,
+     "end": 26.991
+    },
+    {
+     "word": "more",
+     "start": 27.003,
+     "end": 27.278
+    },
+    {
+     "word": "of",
+     "start": 27.291,
+     "end": 27.391
+    },
+    {
+     "word": "what",
+     "start": 27.403,
+     "end": 27.591
+    },
+    {
+     "word": "lands.",
+     "start": 27.603,
+     "end": 28.166
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "That is the plan. It is not finished.",
+   "start": 28.716,
+   "end": 31.844,
+   "words": [
+    {
+     "word": "That",
+     "start": 28.756,
+     "end": 29.019
+    },
+    {
+     "word": "is",
+     "start": 29.031,
+     "end": 29.156
+    },
+    {
+     "word": "the",
+     "start": 29.169,
+     "end": 29.269
+    },
+    {
+     "word": "plan.",
+     "start": 29.281,
+     "end": 29.781
+    },
+    {
+     "word": "It",
+     "start": 30.644,
+     "end": 30.781
+    },
+    {
+     "word": "is",
+     "start": 30.794,
+     "end": 30.906
+    },
+    {
+     "word": "not",
+     "start": 30.919,
+     "end": 31.156
+    },
+    {
+     "word": "finished.",
+     "start": 31.169,
+     "end": 31.744
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "No promises. No fake hype.",
+   "start": 32.294,
+   "end": 35.446,
+   "words": [
+    {
+     "word": "No",
+     "start": 32.334,
+     "end": 32.597
+    },
+    {
+     "word": "promises.",
+     "start": 32.609,
+     "end": 33.434
+    },
+    {
+     "word": "No",
+     "start": 34.297,
+     "end": 34.609
+    },
+    {
+     "word": "fake",
+     "start": 34.622,
+     "end": 34.909
+    },
+    {
+     "word": "hype.",
+     "start": 34.922,
+     "end": 35.347
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "When there is something real to show, I will show it here.",
+   "start": 35.946,
+   "end": 39.049,
+   "words": [
+    {
+     "word": "When",
+     "start": 35.986,
+     "end": 36.149
+    },
+    {
+     "word": "there",
+     "start": 36.161,
+     "end": 36.311
+    },
+    {
+     "word": "is",
+     "start": 36.324,
+     "end": 36.436
+    },
+    {
+     "word": "something",
+     "start": 36.449,
+     "end": 36.849
+    },
+    {
+     "word": "real",
+     "start": 36.861,
+     "end": 37.111
+    },
+    {
+     "word": "to",
+     "start": 37.124,
+     "end": 37.211
+    },
+    {
+     "word": "show,",
+     "start": 37.224,
+     "end": 37.649
+    },
+    {
+     "word": "I",
+     "start": 37.924,
+     "end": 38.036
+    },
+    {
+     "word": "will",
+     "start": 38.049,
+     "end": 38.174
+    },
+    {
+     "word": "show",
+     "start": 38.186,
+     "end": 38.436
+    },
+    {
+     "word": "it",
+     "start": 38.449,
+     "end": 38.536
+    },
+    {
+     "word": "here.",
+     "start": 38.549,
+     "end": 38.949
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Today the TikTok score is simple: not done yet.",
+   "start": 39.499,
+   "end": 42.651,
+   "words": [
+    {
+     "word": "Today",
+     "start": 39.539,
+     "end": 39.927
+    },
+    {
+     "word": "the",
+     "start": 39.939,
+     "end": 40.052
+    },
+    {
+     "word": "TikTok",
+     "start": 40.064,
+     "end": 40.552
+    },
+    {
+     "word": "score",
+     "start": 40.564,
+     "end": 40.889
+    },
+    {
+     "word": "is",
+     "start": 40.902,
+     "end": 41.027
+    },
+    {
+     "word": "simple:",
+     "start": 41.039,
+     "end": 41.452
+    },
+    {
+     "word": "not",
+     "start": 41.739,
+     "end": 41.964
+    },
+    {
+     "word": "done",
+     "start": 41.977,
+     "end": 42.202
+    },
+    {
+     "word": "yet.",
+     "start": 42.214,
+     "end": 42.552
+    }
+   ]
+  }
+ ]
+}

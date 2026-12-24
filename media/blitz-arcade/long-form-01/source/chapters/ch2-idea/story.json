@@ -1,0 +1,51 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "The idea",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "A snowball sits at the top of a hill, above a village.",
+   "pause": 0.45
+  },
+  {
+   "line": "You roll it. It gets bigger. It rolls down. And it smashes the village.",
+   "pause": 0.5
+  },
+  {
+   "line": "That is the whole idea. One giant snowball, one hill, and a village that does not survive it.",
+   "pause": 0.45
+  },
+  {
+   "line": "Coins come in as you smash. A streak builds while you keep going.",
+   "pause": 0.45
+  },
+  {
+   "line": "Then you spend the coins on upgrades, so the next roll hits harder than the last.",
+   "pause": 0.5
+  },
+  {
+   "line": "That is the loop. Simple enough to explain in one breath.",
+   "pause": 0.45
+  },
+  {
+   "line": "And everyone who picks it up knows exactly what to do in the first second.",
+   "pause": 0.45
+  },
+  {
+   "line": "It is the kind of idea that looks easy on paper. Then you try to build it.",
+   "pause": 0.45
+  },
+  {
+   "line": "On Roblox, the page calls the game Destroy The Village! Snowball Race. Same game.",
+   "pause": 0.45
+  },
+  {
+   "line": "A snowball, a hill, a village, and a phone that nobody expected to build it.",
+   "pause": 0.5
+  }
+ ]
+}

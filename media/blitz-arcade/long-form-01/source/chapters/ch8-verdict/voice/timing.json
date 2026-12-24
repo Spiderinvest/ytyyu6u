@@ -1,0 +1,1320 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 103.265,
+ "lines": [
+  {
+   "index": 0,
+   "text": "So, was it worth it?",
+   "start": 0,
+   "end": 1.665,
+   "words": [
+    {
+     "word": "So,",
+     "start": 0.04,
+     "end": 0.515
+    },
+    {
+     "word": "was",
+     "start": 0.74,
+     "end": 0.915
+    },
+    {
+     "word": "it",
+     "start": 0.928,
+     "end": 1.027
+    },
+    {
+     "word": "worth",
+     "start": 1.04,
+     "end": 1.328
+    },
+    {
+     "word": "it?",
+     "start": 1.34,
+     "end": 1.565
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Here is the real answer, not the thumbnail answer.",
+   "start": 2.215,
+   "end": 5.068,
+   "words": [
+    {
+     "word": "Here",
+     "start": 2.255,
+     "end": 2.48
+    },
+    {
+     "word": "is",
+     "start": 2.493,
+     "end": 2.618
+    },
+    {
+     "word": "the",
+     "start": 2.63,
+     "end": 2.743
+    },
+    {
+     "word": "real",
+     "start": 2.755,
+     "end": 3.055
+    },
+    {
+     "word": "answer,",
+     "start": 3.068,
+     "end": 3.48
+    },
+    {
+     "word": "not",
+     "start": 3.668,
+     "end": 3.868
+    },
+    {
+     "word": "the",
+     "start": 3.88,
+     "end": 3.98
+    },
+    {
+     "word": "thumbnail",
+     "start": 3.993,
+     "end": 4.443
+    },
+    {
+     "word": "answer.",
+     "start": 4.455,
+     "end": 4.968
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "If worth means money: no. Not yet.",
+   "start": 5.518,
+   "end": 9.108,
+   "words": [
+    {
+     "word": "If",
+     "start": 5.558,
+     "end": 5.758
+    },
+    {
+     "word": "worth",
+     "start": 5.771,
+     "end": 6.071
+    },
+    {
+     "word": "means",
+     "start": 6.083,
+     "end": 6.396
+    },
+    {
+     "word": "money:",
+     "start": 6.408,
+     "end": 6.771
+    },
+    {
+     "word": "no.",
+     "start": 6.996,
+     "end": 7.446
+    },
+    {
+     "word": "Not",
+     "start": 8.321,
+     "end": 8.621
+    },
+    {
+     "word": "yet.",
+     "start": 8.633,
+     "end": 9.008
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Twenty cents a day, five plays, no cash out, and one hundred thousand Robux between here and the first payout.",
+   "start": 9.608,
+   "end": 16.51,
+   "words": [
+    {
+     "word": "Twenty",
+     "start": 9.648,
+     "end": 9.961
+    },
+    {
+     "word": "cents",
+     "start": 9.973,
+     "end": 10.261
+    },
+    {
+     "word": "a",
+     "start": 10.273,
+     "end": 10.361
+    },
+    {
+     "word": "day,",
+     "start": 10.373,
+     "end": 10.723
+    },
+    {
+     "word": "five",
+     "start": 10.973,
+     "end": 11.286
+    },
+    {
+     "word": "plays,",
+     "start": 11.298,
+     "end": 11.798
+    },
+    {
+     "word": "no",
+     "start": 11.986,
+     "end": 12.211
+    },
+    {
+     "word": "cash",
+     "start": 12.223,
+     "end": 12.586
+    },
+    {
+     "word": "out,",
+     "start": 12.598,
+     "end": 12.873
+    },
+    {
+     "word": "and",
+     "start": 13.161,
+     "end": 13.286
+    },
+    {
+     "word": "one",
+     "start": 13.298,
+     "end": 13.448
+    },
+    {
+     "word": "hundred",
+     "start": 13.461,
+     "end": 13.761
+    },
+    {
+     "word": "thousand",
+     "start": 13.773,
+     "end": 14.186
+    },
+    {
+     "word": "Robux",
+     "start": 14.198,
+     "end": 14.623
+    },
+    {
+     "word": "between",
+     "start": 14.636,
+     "end": 14.998
+    },
+    {
+     "word": "here",
+     "start": 15.011,
+     "end": 15.386
+    },
+    {
+     "word": "and",
+     "start": 15.398,
+     "end": 15.473
+    },
+    {
+     "word": "the",
+     "start": 15.486,
+     "end": 15.561
+    },
+    {
+     "word": "first",
+     "start": 15.573,
+     "end": 15.898
+    },
+    {
+     "word": "payout.",
+     "start": 15.911,
+     "end": 16.411
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "If worth means a money-making game, the answer is: not yet, and not close.",
+   "start": 17.01,
+   "end": 22.15,
+   "words": [
+    {
+     "word": "If",
+     "start": 17.05,
+     "end": 17.25
+    },
+    {
+     "word": "worth",
+     "start": 17.263,
+     "end": 17.55
+    },
+    {
+     "word": "means",
+     "start": 17.562,
+     "end": 17.825
+    },
+    {
+     "word": "a",
+     "start": 17.838,
+     "end": 17.888
+    },
+    {
+     "word": "money-making",
+     "start": 17.9,
+     "end": 18.5
+    },
+    {
+     "word": "game,",
+     "start": 18.513,
+     "end": 18.875
+    },
+    {
+     "word": "the",
+     "start": 19.112,
+     "end": 19.213
+    },
+    {
+     "word": "answer",
+     "start": 19.225,
+     "end": 19.65
+    },
+    {
+     "word": "is:",
+     "start": 19.662,
+     "end": 19.987
+    },
+    {
+     "word": "not",
+     "start": 20.263,
+     "end": 20.562
+    },
+    {
+     "word": "yet,",
+     "start": 20.575,
+     "end": 20.862
+    },
+    {
+     "word": "and",
+     "start": 21.1,
+     "end": 21.237
+    },
+    {
+     "word": "not",
+     "start": 21.25,
+     "end": 21.487
+    },
+    {
+     "word": "close.",
+     "start": 21.5,
+     "end": 22.05
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "If worth means the game itself: it is real. It is live. Version one hundred and forty-seven.",
+   "start": 22.7,
+   "end": 30.078,
+   "words": [
+    {
+     "word": "If",
+     "start": 22.74,
+     "end": 22.953
+    },
+    {
+     "word": "worth",
+     "start": 22.965,
+     "end": 23.278
+    },
+    {
+     "word": "means",
+     "start": 23.29,
+     "end": 23.59
+    },
+    {
+     "word": "the",
+     "start": 23.603,
+     "end": 23.703
+    },
+    {
+     "word": "game",
+     "start": 23.715,
+     "end": 23.978
+    },
+    {
+     "word": "itself:",
+     "start": 23.99,
+     "end": 24.528
+    },
+    {
+     "word": "it",
+     "start": 24.853,
+     "end": 24.94
+    },
+    {
+     "word": "is",
+     "start": 24.953,
+     "end": 25.115
+    },
+    {
+     "word": "real.",
+     "start": 25.127,
+     "end": 25.565
+    },
+    {
+     "word": "It",
+     "start": 26.428,
+     "end": 26.578
+    },
+    {
+     "word": "is",
+     "start": 26.59,
+     "end": 26.752
+    },
+    {
+     "word": "live.",
+     "start": 26.765,
+     "end": 27.328
+    },
+    {
+     "word": "Version",
+     "start": 28.19,
+     "end": 28.64
+    },
+    {
+     "word": "one",
+     "start": 28.653,
+     "end": 28.803
+    },
+    {
+     "word": "hundred",
+     "start": 28.815,
+     "end": 29.115
+    },
+    {
+     "word": "and",
+     "start": 29.127,
+     "end": 29.203
+    },
+    {
+     "word": "forty-seven.",
+     "start": 29.215,
+     "end": 29.978
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Three acts. Boss days. Five balls. Upgrades. A store. Real parts, in three dimensions, and real UI.",
+   "start": 30.578,
+   "end": 42.993,
+   "words": [
+    {
+     "word": "Three",
+     "start": 30.618,
+     "end": 30.993
+    },
+    {
+     "word": "acts.",
+     "start": 31.006,
+     "end": 31.593
+    },
+    {
+     "word": "Boss",
+     "start": 32.456,
+     "end": 32.793
+    },
+    {
+     "word": "days.",
+     "start": 32.806,
+     "end": 33.368
+    },
+    {
+     "word": "Five",
+     "start": 34.231,
+     "end": 34.693
+    },
+    {
+     "word": "balls.",
+     "start": 34.706,
+     "end": 35.331
+    },
+    {
+     "word": "Upgrades.",
+     "start": 36.193,
+     "end": 37.031
+    },
+    {
+     "word": "A",
+     "start": 37.881,
+     "end": 37.993
+    },
+    {
+     "word": "store.",
+     "start": 38.006,
+     "end": 38.581
+    },
+    {
+     "word": "Real",
+     "start": 39.443,
+     "end": 39.781
+    },
+    {
+     "word": "parts,",
+     "start": 39.793,
+     "end": 40.268
+    },
+    {
+     "word": "in",
+     "start": 40.468,
+     "end": 40.643
+    },
+    {
+     "word": "three",
+     "start": 40.656,
+     "end": 40.918
+    },
+    {
+     "word": "dimensions,",
+     "start": 40.931,
+     "end": 41.606
+    },
+    {
+     "word": "and",
+     "start": 41.818,
+     "end": 42.031
+    },
+    {
+     "word": "real",
+     "start": 42.043,
+     "end": 42.318
+    },
+    {
+     "word": "UI.",
+     "start": 42.331,
+     "end": 42.893
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Built by a fifteen-year-old, on a phone, with cloud AI chats, one pass at a time.",
+   "start": 43.443,
+   "end": 48.97,
+   "words": [
+    {
+     "word": "Built",
+     "start": 43.483,
+     "end": 43.771
+    },
+    {
+     "word": "by",
+     "start": 43.783,
+     "end": 43.946
+    },
+    {
+     "word": "a",
+     "start": 43.958,
+     "end": 44.033
+    },
+    {
+     "word": "fifteen-year-old,",
+     "start": 44.046,
+     "end": 44.921
+    },
+    {
+     "word": "on",
+     "start": 45.046,
+     "end": 45.183
+    },
+    {
+     "word": "a",
+     "start": 45.196,
+     "end": 45.246
+    },
+    {
+     "word": "phone,",
+     "start": 45.258,
+     "end": 45.671
+    },
+    {
+     "word": "with",
+     "start": 45.896,
+     "end": 46.071
+    },
+    {
+     "word": "cloud",
+     "start": 46.083,
+     "end": 46.546
+    },
+    {
+     "word": "AI",
+     "start": 46.558,
+     "end": 46.921
+    },
+    {
+     "word": "chats,",
+     "start": 46.933,
+     "end": 47.483
+    },
+    {
+     "word": "one",
+     "start": 47.633,
+     "end": 47.896
+    },
+    {
+     "word": "pass",
+     "start": 47.908,
+     "end": 48.258
+    },
+    {
+     "word": "at",
+     "start": 48.271,
+     "end": 48.346
+    },
+    {
+     "word": "a",
+     "start": 48.358,
+     "end": 48.408
+    },
+    {
+     "word": "time.",
+     "start": 48.421,
+     "end": 48.871
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "What is still weak? A highlight reel would leave this part out.",
+   "start": 49.52,
+   "end": 53.81,
+   "words": [
+    {
+     "word": "What",
+     "start": 49.56,
+     "end": 49.76
+    },
+    {
+     "word": "is",
+     "start": 49.773,
+     "end": 49.885
+    },
+    {
+     "word": "still",
+     "start": 49.898,
+     "end": 50.185
+    },
+    {
+     "word": "weak?",
+     "start": 50.198,
+     "end": 50.598
+    },
+    {
+     "word": "A",
+     "start": 51.46,
+     "end": 51.573
+    },
+    {
+     "word": "highlight",
+     "start": 51.585,
+     "end": 52.135
+    },
+    {
+     "word": "reel",
+     "start": 52.148,
+     "end": 52.473
+    },
+    {
+     "word": "would",
+     "start": 52.485,
+     "end": 52.635
+    },
+    {
+     "word": "leave",
+     "start": 52.648,
+     "end": 52.86
+    },
+    {
+     "word": "this",
+     "start": 52.873,
+     "end": 53.048
+    },
+    {
+     "word": "part",
+     "start": 53.06,
+     "end": 53.323
+    },
+    {
+     "word": "out.",
+     "start": 53.335,
+     "end": 53.71
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Nobody is really playing yet. Five plays from the ads. Ten visits on the page. Zero favorites.",
+   "start": 54.31,
+   "end": 63.025,
+   "words": [
+    {
+     "word": "Nobody",
+     "start": 54.35,
+     "end": 54.85
+    },
+    {
+     "word": "is",
+     "start": 54.863,
+     "end": 55.013
+    },
+    {
+     "word": "really",
+     "start": 55.025,
+     "end": 55.313
+    },
+    {
+     "word": "playing",
+     "start": 55.325,
+     "end": 55.713
+    },
+    {
+     "word": "yet.",
+     "start": 55.725,
+     "end": 56.05
+    },
+    {
+     "word": "Five",
+     "start": 56.913,
+     "end": 57.313
+    },
+    {
+     "word": "plays",
+     "start": 57.325,
+     "end": 57.675
+    },
+    {
+     "word": "from",
+     "start": 57.688,
+     "end": 57.825
+    },
+    {
+     "word": "the",
+     "start": 57.838,
+     "end": 57.95
+    },
+    {
+     "word": "ads.",
+     "start": 57.963,
+     "end": 58.525
+    },
+    {
+     "word": "Ten",
+     "start": 59.388,
+     "end": 59.688
+    },
+    {
+     "word": "visits",
+     "start": 59.7,
+     "end": 60.075
+    },
+    {
+     "word": "on",
+     "start": 60.088,
+     "end": 60.2
+    },
+    {
+     "word": "the",
+     "start": 60.213,
+     "end": 60.275
+    },
+    {
+     "word": "page.",
+     "start": 60.288,
+     "end": 60.863
+    },
+    {
+     "word": "Zero",
+     "start": 61.725,
+     "end": 62.2
+    },
+    {
+     "word": "favorites.",
+     "start": 62.213,
+     "end": 62.925
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "The ads are paused. TikTok is not done.",
+   "start": 63.525,
+   "end": 67.14,
+   "words": [
+    {
+     "word": "The",
+     "start": 63.565,
+     "end": 63.74
+    },
+    {
+     "word": "ads",
+     "start": 63.753,
+     "end": 64.09
+    },
+    {
+     "word": "are",
+     "start": 64.103,
+     "end": 64.215
+    },
+    {
+     "word": "paused.",
+     "start": 64.228,
+     "end": 64.853
+    },
+    {
+     "word": "TikTok",
+     "start": 65.715,
+     "end": 66.253
+    },
+    {
+     "word": "is",
+     "start": 66.265,
+     "end": 66.39
+    },
+    {
+     "word": "not",
+     "start": 66.403,
+     "end": 66.64
+    },
+    {
+     "word": "done.",
+     "start": 66.653,
+     "end": 67.04
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "And a game rebuilt again and again in one day is still young. It had real bugs.",
+   "start": 67.59,
+   "end": 73.08,
+   "words": [
+    {
+     "word": "And",
+     "start": 67.63,
+     "end": 67.805
+    },
+    {
+     "word": "a",
+     "start": 67.818,
+     "end": 67.88
+    },
+    {
+     "word": "game",
+     "start": 67.893,
+     "end": 68.205
+    },
+    {
+     "word": "rebuilt",
+     "start": 68.218,
+     "end": 68.643
+    },
+    {
+     "word": "again",
+     "start": 68.655,
+     "end": 69.005
+    },
+    {
+     "word": "and",
+     "start": 69.018,
+     "end": 69.118
+    },
+    {
+     "word": "again",
+     "start": 69.13,
+     "end": 69.468
+    },
+    {
+     "word": "in",
+     "start": 69.48,
+     "end": 69.605
+    },
+    {
+     "word": "one",
+     "start": 69.618,
+     "end": 69.818
+    },
+    {
+     "word": "day",
+     "start": 69.83,
+     "end": 70.055
+    },
+    {
+     "word": "is",
+     "start": 70.068,
+     "end": 70.205
+    },
+    {
+     "word": "still",
+     "start": 70.218,
+     "end": 70.493
+    },
+    {
+     "word": "young.",
+     "start": 70.505,
+     "end": 70.893
+    },
+    {
+     "word": "It",
+     "start": 71.755,
+     "end": 71.893
+    },
+    {
+     "word": "had",
+     "start": 71.905,
+     "end": 72.118
+    },
+    {
+     "word": "real",
+     "start": 72.13,
+     "end": 72.405
+    },
+    {
+     "word": "bugs.",
+     "start": 72.418,
+     "end": 72.98
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "So here is the verdict. Not a success story yet. Not a failure either.",
+   "start": 73.58,
+   "end": 79.545,
+   "words": [
+    {
+     "word": "So",
+     "start": 73.62,
+     "end": 73.87
+    },
+    {
+     "word": "here",
+     "start": 73.883,
+     "end": 74.17
+    },
+    {
+     "word": "is",
+     "start": 74.183,
+     "end": 74.308
+    },
+    {
+     "word": "the",
+     "start": 74.32,
+     "end": 74.408
+    },
+    {
+     "word": "verdict.",
+     "start": 74.42,
+     "end": 74.983
+    },
+    {
+     "word": "Not",
+     "start": 75.845,
+     "end": 76.12
+    },
+    {
+     "word": "a",
+     "start": 76.133,
+     "end": 76.183
+    },
+    {
+     "word": "success",
+     "start": 76.195,
+     "end": 76.645
+    },
+    {
+     "word": "story",
+     "start": 76.658,
+     "end": 77.008
+    },
+    {
+     "word": "yet.",
+     "start": 77.02,
+     "end": 77.358
+    },
+    {
+     "word": "Not",
+     "start": 78.22,
+     "end": 78.495
+    },
+    {
+     "word": "a",
+     "start": 78.508,
+     "end": 78.57
+    },
+    {
+     "word": "failure",
+     "start": 78.583,
+     "end": 79.033
+    },
+    {
+     "word": "either.",
+     "start": 79.045,
+     "end": 79.445
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "It is a real game, built by a kid with a phone, and it is still at the start.",
+   "start": 80.045,
+   "end": 84.56,
+   "words": [
+    {
+     "word": "It",
+     "start": 80.085,
+     "end": 80.235
+    },
+    {
+     "word": "is",
+     "start": 80.248,
+     "end": 80.348
+    },
+    {
+     "word": "a",
+     "start": 80.36,
+     "end": 80.423
+    },
+    {
+     "word": "real",
+     "start": 80.435,
+     "end": 80.735
+    },
+    {
+     "word": "game,",
+     "start": 80.748,
+     "end": 81.098
+    },
+    {
+     "word": "built",
+     "start": 81.36,
+     "end": 81.623
+    },
+    {
+     "word": "by",
+     "start": 81.635,
+     "end": 81.798
+    },
+    {
+     "word": "a",
+     "start": 81.81,
+     "end": 81.885
+    },
+    {
+     "word": "kid",
+     "start": 81.898,
+     "end": 82.173
+    },
+    {
+     "word": "with",
+     "start": 82.185,
+     "end": 82.31
+    },
+    {
+     "word": "a",
+     "start": 82.323,
+     "end": 82.385
+    },
+    {
+     "word": "phone,",
+     "start": 82.398,
+     "end": 82.835
+    },
+    {
+     "word": "and",
+     "start": 83.098,
+     "end": 83.21
+    },
+    {
+     "word": "it",
+     "start": 83.223,
+     "end": 83.323
+    },
+    {
+     "word": "is",
+     "start": 83.335,
+     "end": 83.448
+    },
+    {
+     "word": "still",
+     "start": 83.46,
+     "end": 83.773
+    },
+    {
+     "word": "at",
+     "start": 83.785,
+     "end": 83.873
+    },
+    {
+     "word": "the",
+     "start": 83.885,
+     "end": 83.96
+    },
+    {
+     "word": "start.",
+     "start": 83.973,
+     "end": 84.46
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "So can a fifteen-year-old make a Roblox game that makes money? Today the answer is simple. The game is real. The money is not there yet. The story is not over.",
+   "start": 85.11,
+   "end": 97.388,
+   "words": [
+    {
+     "word": "So",
+     "start": 85.15,
+     "end": 85.4
+    },
+    {
+     "word": "can",
+     "start": 85.413,
+     "end": 85.575
+    },
+    {
+     "word": "a",
+     "start": 85.588,
+     "end": 85.65
+    },
+    {
+     "word": "fifteen-year-old",
+     "start": 85.663,
+     "end": 86.4
+    },
+    {
+     "word": "make",
+     "start": 86.413,
+     "end": 86.575
+    },
+    {
+     "word": "a",
+     "start": 86.588,
+     "end": 86.625
+    },
+    {
+     "word": "Roblox",
+     "start": 86.638,
+     "end": 87.225
+    },
+    {
+     "word": "game",
+     "start": 87.238,
+     "end": 87.5
+    },
+    {
+     "word": "that",
+     "start": 87.513,
+     "end": 87.625
+    },
+    {
+     "word": "makes",
+     "start": 87.638,
+     "end": 87.875
+    },
+    {
+     "word": "money?",
+     "start": 87.888,
+     "end": 88.263
+    },
+    {
+     "word": "Today",
+     "start": 89.125,
+     "end": 89.525
+    },
+    {
+     "word": "the",
+     "start": 89.538,
+     "end": 89.638
+    },
+    {
+     "word": "answer",
+     "start": 89.65,
+     "end": 90.075
+    },
+    {
+     "word": "is",
+     "start": 90.088,
+     "end": 90.213
+    },
+    {
+     "word": "simple.",
+     "start": 90.225,
+     "end": 90.738
+    },
+    {
+     "word": "The",
+     "start": 91.6,
+     "end": 91.75
+    },
+    {
+     "word": "game",
+     "start": 91.763,
+     "end": 92.075
+    },
+    {
+     "word": "is",
+     "start": 92.088,
+     "end": 92.238
+    },
+    {
+     "word": "real.",
+     "start": 92.25,
+     "end": 92.7
+    },
+    {
+     "word": "The",
+     "start": 93.563,
+     "end": 93.688
+    },
+    {
+     "word": "money",
+     "start": 93.7,
+     "end": 94.038
+    },
+    {
+     "word": "is",
+     "start": 94.05,
+     "end": 94.175
+    },
+    {
+     "word": "not",
+     "start": 94.188,
+     "end": 94.438
+    },
+    {
+     "word": "there",
+     "start": 94.45,
+     "end": 94.65
+    },
+    {
+     "word": "yet.",
+     "start": 94.663,
+     "end": 95
+    },
+    {
+     "word": "The",
+     "start": 95.863,
+     "end": 96
+    },
+    {
+     "word": "story",
+     "start": 96.013,
+     "end": 96.463
+    },
+    {
+     "word": "is",
+     "start": 96.475,
+     "end": 96.6
+    },
+    {
+     "word": "not",
+     "start": 96.613,
+     "end": 96.85
+    },
+    {
+     "word": "over.",
+     "start": 96.863,
+     "end": 97.288
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Play it for yourself. And tell me in the comments: would you keep going?",
+   "start": 97.938,
+   "end": 102.665,
+   "words": [
+    {
+     "word": "Play",
+     "start": 97.978,
+     "end": 98.241
+    },
+    {
+     "word": "it",
+     "start": 98.253,
+     "end": 98.353
+    },
+    {
+     "word": "for",
+     "start": 98.366,
+     "end": 98.516
+    },
+    {
+     "word": "yourself.",
+     "start": 98.528,
+     "end": 99.166
+    },
+    {
+     "word": "And",
+     "start": 100.028,
+     "end": 100.191
+    },
+    {
+     "word": "tell",
+     "start": 100.203,
+     "end": 100.428
+    },
+    {
+     "word": "me",
+     "start": 100.441,
+     "end": 100.553
+    },
+    {
+     "word": "in",
+     "start": 100.566,
+     "end": 100.641
+    },
+    {
+     "word": "the",
+     "start": 100.653,
+     "end": 100.728
+    },
+    {
+     "word": "comments:",
+     "start": 100.741,
+     "end": 101.341
+    },
+    {
+     "word": "would",
+     "start": 101.591,
+     "end": 101.753
+    },
+    {
+     "word": "you",
+     "start": 101.766,
+     "end": 101.866
+    },
+    {
+     "word": "keep",
+     "start": 101.878,
+     "end": 102.116
+    },
+    {
+     "word": "going?",
+     "start": 102.128,
+     "end": 102.566
+    }
+   ]
+  }
+ ]
+}

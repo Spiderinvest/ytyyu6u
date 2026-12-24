@@ -1,0 +1,510 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "AI built my Roblox game. Here's what it made.",
+ "game": {
+  "name": "Destroy The Village! Snowball Race",
+  "place": "122664800279446",
+  "version": 147,
+  "url": "https://www.roblox.com/games/122664800279446",
+  "creator": "SouthACeYT"
+ },
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural",
+  "speed": 1.0
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "ch1-hook",
+   "start": 0,
+   "label": "THE QUESTION",
+   "title": "Can a 15-year-old make a Roblox game that makes money?",
+   "beats": [
+    {
+     "line": "Can a fifteen-year-old make a Roblox game that makes money?",
+     "pause": 0.55
+    },
+    {
+     "line": "That is the question this video has to answer.",
+     "pause": 0.4
+    },
+    {
+     "line": "It sounds like a clickbait title, or a joke, or both.",
+     "pause": 0.45
+    },
+    {
+     "line": "This is Destroy the Village, a game that is live on Roblox right now, at version one hundred and forty-seven.",
+     "pause": 0.45
+    },
+    {
+     "line": "The maker is fifteen. No computer. Only a phone.",
+     "pause": 0.5
+    },
+    {
+     "line": "The whole game was built by talking to cloud AI chats.",
+     "pause": 0.45
+    },
+    {
+     "line": "Here is the idea, the build, the art, the ads, the money, and the honest answer.",
+     "pause": 0.45
+    },
+    {
+     "line": "And the answer is not the one a thumbnail would give you.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "ch2-idea",
+   "start": 39,
+   "label": "01",
+   "title": "The idea",
+   "beats": [
+    {
+     "line": "A snowball sits at the top of a hill, above a village.",
+     "pause": 0.45
+    },
+    {
+     "line": "You roll it. It gets bigger. It rolls down. And it smashes the village.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is the whole idea. One giant snowball, one hill, and a village that does not survive it.",
+     "pause": 0.45
+    },
+    {
+     "line": "Coins come in as you smash. A streak builds while you keep going.",
+     "pause": 0.45
+    },
+    {
+     "line": "Then you spend the coins on upgrades, so the next roll hits harder than the last.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is the loop. Simple enough to explain in one breath.",
+     "pause": 0.45
+    },
+    {
+     "line": "And everyone who picks it up knows exactly what to do in the first second.",
+     "pause": 0.45
+    },
+    {
+     "line": "It is the kind of idea that looks easy on paper. Then you try to build it.",
+     "pause": 0.45
+    },
+    {
+     "line": "On Roblox, the page calls the game Destroy The Village! Snowball Race. Same game.",
+     "pause": 0.45
+    },
+    {
+     "line": "A snowball, a hill, a village, and a phone that nobody expected to build it.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "ch3-building",
+   "start": 97,
+   "label": "02",
+   "title": "Building it",
+   "beats": [
+    {
+     "line": "Here is the part nobody believes. There was no computer. No laptop. No Studio open on a desk.",
+     "pause": 0.45
+    },
+    {
+     "line": "One phone, and a cloud AI chat.",
+     "pause": 0.45
+    },
+    {
+     "line": "Ask for one change. Wait. Open the game on the phone. Test it. Find what broke. Go back to the chat. Ask again.",
+     "pause": 0.55
+    },
+    {
+     "line": "One cloud chat per pass. One job at a time.",
+     "pause": 0.45
+    },
+    {
+     "line": "On December the twenty-third, the game was rebuilt from version three to version twenty-three.",
+     "pause": 0.45
+    },
+    {
+     "line": "More than twenty builds in a single day, on a phone.",
+     "pause": 0.45
+    },
+    {
+     "line": "Some passes worked. Some did not.",
+     "pause": 0.45
+    },
+    {
+     "line": "One bad pass gave an error card instead of the game.",
+     "pause": 0.45
+    },
+    {
+     "line": "Another left the snowball wedged under the edge of a roof.",
+     "pause": 0.45
+    },
+    {
+     "line": "Another put the coin text right on top of the timer.",
+     "pause": 0.5
+    },
+    {
+     "line": "Real bugs on a real phone. Each one went back into the chat, and each one came back with a fix.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is what building with AI really looks like. Not one magic prompt. A lot of small rounds.",
+     "pause": 0.5
+    },
+    {
+     "line": "And it is the next pass that makes the game better, not the last one.",
+     "pause": 0.45
+    },
+    {
+     "line": "Today it is at version one hundred and forty-seven, the version with the big content pass.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "ch4-art",
+   "start": 179,
+   "label": "03",
+   "title": "Art and 3D models",
+   "beats": [
+    {
+     "line": "Now, the art. This matters.",
+     "pause": 0.45
+    },
+    {
+     "line": "Some AI games look like flat cut-out pictures glued to a screen. This one is not that.",
+     "pause": 0.5
+    },
+    {
+     "line": "The models in the place are real three-dimensional parts and models. Real geometry. Real UI.",
+     "pause": 0.5
+    },
+    {
+     "line": "The snowball is a real round ball in a three-dimensional world, and so are the houses it hits.",
+     "pause": 0.5
+    },
+    {
+     "line": "Look at the real pictures from the game's Roblox page. These are the images the maker put there, not live gameplay footage.",
+     "pause": 0.5
+    },
+    {
+     "line": "Snow. A long hill. A giant snowball with wooden planks stuck in it.",
+     "pause": 0.45
+    },
+    {
+     "line": "A village of small houses with red roofs, blue roofs, a tower, and trees with lights.",
+     "pause": 0.45
+    },
+    {
+     "line": "In another real picture, houses are flying through the air. In another, the snowball has the whole village under it.",
+     "pause": 0.5
+    },
+    {
+     "line": "And the icon is one angry snowball, with the village in front of it.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is built from parts, in three dimensions. No clip art. No flat cut-outs pretending to be a game.",
+     "pause": 0.55
+    },
+    {
+     "line": "Then came the big content pass, in version one hundred and forty-seven.",
+     "pause": 0.45
+    },
+    {
+     "line": "Three acts of eight days each. Twenty-four days in all.",
+     "pause": 0.45
+    },
+    {
+     "line": "Boss days.",
+     "pause": 0.5
+    },
+    {
+     "line": "Five unlockable balls.",
+     "pause": 0.45
+    },
+    {
+     "line": "Upgrades that use the coins you earn.",
+     "pause": 0.45
+    },
+    {
+     "line": "And a small optional store. There if you want it. Out of the way if you do not.",
+     "pause": 0.5
+    },
+    {
+     "line": "All of it is real three-dimensional parts and real UI.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is a lot for one phone. But that is the point of one pass per chat: each pass only has to add one thing.",
+     "pause": 0.5
+    },
+    {
+     "line": "The real test is not how the game looks on a good day. It is what happens when a stranger clicks.",
+     "pause": 0.55
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "ch5-launch",
+   "start": 291,
+   "label": "04",
+   "title": "Launch and Roblox ads",
+   "beats": [
+    {
+     "line": "The game went live on Roblox, at the link on screen.",
+     "pause": 0.45
+    },
+    {
+     "line": "Then came the test: Roblox ads.",
+     "pause": 0.45
+    },
+    {
+     "line": "The maker put in twenty cents a day. Not twenty dollars. Twenty cents.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is the whole ad budget: one dollar and forty cents a week.",
+     "pause": 0.5
+    },
+    {
+     "line": "Here is what twenty cents a day bought.",
+     "pause": 0.45
+    },
+    {
+     "line": "One thousand and ninety-five impressions.",
+     "pause": 0.4
+    },
+    {
+     "line": "Seventeen clicks.",
+     "pause": 0.4
+    },
+    {
+     "line": "Five plays.",
+     "pause": 0.5
+    },
+    {
+     "line": "A click rate of one point six percent.",
+     "pause": 0.45
+    },
+    {
+     "line": "Four cents for every play.",
+     "pause": 0.45
+    },
+    {
+     "line": "No, that is not a typo.",
+     "pause": 0.5
+    },
+    {
+     "line": "Read those numbers again. One thousand and ninety-five saw the ad. Seventeen clicked. Five played.",
+     "pause": 0.5
+    },
+    {
+     "line": "So the ad did work. People clicked. Some played.",
+     "pause": 0.45
+    },
+    {
+     "line": "But at four cents a play, and only five plays, it does not pay for anything yet.",
+     "pause": 0.45
+    },
+    {
+     "line": "And the ads are paused now. They stay paused until the game passes a check on a phone.",
+     "pause": 0.5
+    },
+    {
+     "line": "So this chapter stops here, honestly. The ads bought a small, real answer, not a win.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "ch6-tiktok",
+   "start": 360,
+   "label": "05",
+   "title": "TikTok",
+   "beats": [
+    {
+     "line": "Next was TikTok. And here I have to be straight with you.",
+     "pause": 0.5
+    },
+    {
+     "line": "It is not done.",
+     "pause": 0.55
+    },
+    {
+     "line": "There is no TikTok chapter to show you today. No viral clip. No view count. Nothing to point at.",
+     "pause": 0.5
+    },
+    {
+     "line": "What there is, is a plan.",
+     "pause": 0.45
+    },
+    {
+     "line": "Make real clips from the game. Post them. Keep them honest, the same way the build was honest.",
+     "pause": 0.45
+    },
+    {
+     "line": "See what lands, and make more of what lands.",
+     "pause": 0.45
+    },
+    {
+     "line": "That is the plan. It is not finished.",
+     "pause": 0.45
+    },
+    {
+     "line": "No promises. No fake hype.",
+     "pause": 0.5
+    },
+    {
+     "line": "When there is something real to show, I will show it here.",
+     "pause": 0.45
+    },
+    {
+     "line": "Today the TikTok score is simple: not done yet.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "ch7-money",
+   "start": 407,
+   "label": "06",
+   "title": "How much it made",
+   "beats": [
+    {
+     "line": "Here is the money. The reason for the question in the title.",
+     "pause": 0.45
+    },
+    {
+     "line": "Today, Destroy the Village has made: nothing.",
+     "pause": 0.55
+    },
+    {
+     "line": "Zero. No cash out. Not one payout.",
+     "pause": 0.5
+    },
+    {
+     "line": "Roblox pays developers through a program called DevEx.",
+     "pause": 0.45
+    },
+    {
+     "line": "DevEx pays about zero point zero zero three five dollars per Robux.",
+     "pause": 0.5
+    },
+    {
+     "line": "A thousand Robux is about three dollars and fifty cents.",
+     "pause": 0.45
+    },
+    {
+     "line": "And to cash out at all, you need one hundred thousand Robux.",
+     "pause": 0.5
+    },
+    {
+     "line": "That is three hundred and fifty dollars of Robux before one cent can leave Roblox.",
+     "pause": 0.55
+    },
+    {
+     "line": "The Roblox page today shows ten visits and zero favorites.",
+     "pause": 0.45
+    },
+    {
+     "line": "Five plays came from the ads.",
+     "pause": 0.5
+    },
+    {
+     "line": "So the honest number is not small. There is no number yet.",
+     "pause": 0.5
+    },
+    {
+     "line": "Nothing has been cashed out, because nothing can be yet.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "ch8-verdict",
+   "start": 460,
+   "label": "07",
+   "title": "Was it worth it",
+   "beats": [
+    {
+     "line": "So, was it worth it?",
+     "pause": 0.55
+    },
+    {
+     "line": "Here is the real answer, not the thumbnail answer.",
+     "pause": 0.45
+    },
+    {
+     "line": "If worth means money: no. Not yet.",
+     "pause": 0.5
+    },
+    {
+     "line": "Twenty cents a day, five plays, no cash out, and one hundred thousand Robux between here and the first payout.",
+     "pause": 0.5
+    },
+    {
+     "line": "If worth means a money-making game, the answer is: not yet, and not close.",
+     "pause": 0.55
+    },
+    {
+     "line": "If worth means the game itself: it is real. It is live. Version one hundred and forty-seven.",
+     "pause": 0.5
+    },
+    {
+     "line": "Three acts. Boss days. Five balls. Upgrades. A store. Real parts, in three dimensions, and real UI.",
+     "pause": 0.45
+    },
+    {
+     "line": "Built by a fifteen-year-old, on a phone, with cloud AI chats, one pass at a time.",
+     "pause": 0.55
+    },
+    {
+     "line": "What is still weak? A highlight reel would leave this part out.",
+     "pause": 0.5
+    },
+    {
+     "line": "Nobody is really playing yet. Five plays from the ads. Ten visits on the page. Zero favorites.",
+     "pause": 0.5
+    },
+    {
+     "line": "The ads are paused. TikTok is not done.",
+     "pause": 0.45
+    },
+    {
+     "line": "And a game rebuilt again and again in one day is still young. It had real bugs.",
+     "pause": 0.5
+    },
+    {
+     "line": "So here is the verdict. Not a success story yet. Not a failure either.",
+     "pause": 0.5
+    },
+    {
+     "line": "It is a real game, built by a kid with a phone, and it is still at the start.",
+     "pause": 0.55
+    },
+    {
+     "line": "So can a fifteen-year-old make a Roblox game that makes money? Today the answer is simple. The game is real. The money is not there yet. The story is not over.",
+     "pause": 0.55
+    },
+    {
+     "line": "Play it for yourself. And tell me in the comments: would you keep going?",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

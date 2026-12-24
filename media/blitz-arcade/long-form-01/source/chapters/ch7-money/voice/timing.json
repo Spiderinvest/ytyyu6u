@@ -1,0 +1,708 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 50.891,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Here is the money. The reason for the question in the title.",
+   "start": 0,
+   "end": 3.84,
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.04,
+     "end": 0.278
+    },
+    {
+     "word": "is",
+     "start": 0.29,
+     "end": 0.428
+    },
+    {
+     "word": "the",
+     "start": 0.44,
+     "end": 0.528
+    },
+    {
+     "word": "money.",
+     "start": 0.54,
+     "end": 0.978
+    },
+    {
+     "word": "The",
+     "start": 1.84,
+     "end": 1.978
+    },
+    {
+     "word": "reason",
+     "start": 1.99,
+     "end": 2.39
+    },
+    {
+     "word": "for",
+     "start": 2.403,
+     "end": 2.515
+    },
+    {
+     "word": "the",
+     "start": 2.528,
+     "end": 2.603
+    },
+    {
+     "word": "question",
+     "start": 2.615,
+     "end": 3.078
+    },
+    {
+     "word": "in",
+     "start": 3.09,
+     "end": 3.153
+    },
+    {
+     "word": "the",
+     "start": 3.165,
+     "end": 3.24
+    },
+    {
+     "word": "title.",
+     "start": 3.253,
+     "end": 3.74
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Today, Destroy the Village has made: nothing.",
+   "start": 4.29,
+   "end": 7.293,
+   "words": [
+    {
+     "word": "Today,",
+     "start": 4.33,
+     "end": 4.793
+    },
+    {
+     "word": "Destroy",
+     "start": 4.943,
+     "end": 5.43
+    },
+    {
+     "word": "the",
+     "start": 5.443,
+     "end": 5.543
+    },
+    {
+     "word": "Village",
+     "start": 5.555,
+     "end": 5.93
+    },
+    {
+     "word": "has",
+     "start": 5.943,
+     "end": 6.13
+    },
+    {
+     "word": "made:",
+     "start": 6.143,
+     "end": 6.467
+    },
+    {
+     "word": "nothing.",
+     "start": 6.668,
+     "end": 7.193
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Zero. No cash out. Not one payout.",
+   "start": 7.843,
+   "end": 12.508,
+   "words": [
+    {
+     "word": "Zero.",
+     "start": 7.883,
+     "end": 8.52
+    },
+    {
+     "word": "No",
+     "start": 9.37,
+     "end": 9.658
+    },
+    {
+     "word": "cash",
+     "start": 9.67,
+     "end": 10.033
+    },
+    {
+     "word": "out.",
+     "start": 10.045,
+     "end": 10.408
+    },
+    {
+     "word": "Not",
+     "start": 11.27,
+     "end": 11.583
+    },
+    {
+     "word": "one",
+     "start": 11.595,
+     "end": 11.833
+    },
+    {
+     "word": "payout.",
+     "start": 11.845,
+     "end": 12.408
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Roblox pays developers through a program called DevEx.",
+   "start": 13.008,
+   "end": 16.511,
+   "words": [
+    {
+     "word": "Roblox",
+     "start": 13.048,
+     "end": 13.686
+    },
+    {
+     "word": "pays",
+     "start": 13.698,
+     "end": 13.998
+    },
+    {
+     "word": "developers",
+     "start": 14.011,
+     "end": 14.636
+    },
+    {
+     "word": "through",
+     "start": 14.648,
+     "end": 14.811
+    },
+    {
+     "word": "a",
+     "start": 14.823,
+     "end": 14.886
+    },
+    {
+     "word": "program",
+     "start": 14.898,
+     "end": 15.398
+    },
+    {
+     "word": "called",
+     "start": 15.411,
+     "end": 15.723
+    },
+    {
+     "word": "DevEx.",
+     "start": 15.736,
+     "end": 16.411
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "DevEx pays about zero point zero zero three five dollars per Robux.",
+   "start": 16.961,
+   "end": 21.638,
+   "words": [
+    {
+     "word": "DevEx",
+     "start": 17.001,
+     "end": 17.513
+    },
+    {
+     "word": "pays",
+     "start": 17.526,
+     "end": 17.876
+    },
+    {
+     "word": "about",
+     "start": 17.888,
+     "end": 18.138
+    },
+    {
+     "word": "zero",
+     "start": 18.151,
+     "end": 18.513
+    },
+    {
+     "word": "point",
+     "start": 18.526,
+     "end": 18.826
+    },
+    {
+     "word": "zero",
+     "start": 18.838,
+     "end": 19.201
+    },
+    {
+     "word": "zero",
+     "start": 19.213,
+     "end": 19.588
+    },
+    {
+     "word": "three",
+     "start": 19.601,
+     "end": 19.938
+    },
+    {
+     "word": "five",
+     "start": 19.951,
+     "end": 20.313
+    },
+    {
+     "word": "dollars",
+     "start": 20.326,
+     "end": 20.713
+    },
+    {
+     "word": "per",
+     "start": 20.726,
+     "end": 20.913
+    },
+    {
+     "word": "Robux.",
+     "start": 20.926,
+     "end": 21.538
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "A thousand Robux is about three dollars and fifty cents.",
+   "start": 22.138,
+   "end": 25.54,
+   "words": [
+    {
+     "word": "A",
+     "start": 22.178,
+     "end": 22.291
+    },
+    {
+     "word": "thousand",
+     "start": 22.303,
+     "end": 22.778
+    },
+    {
+     "word": "Robux",
+     "start": 22.791,
+     "end": 23.253
+    },
+    {
+     "word": "is",
+     "start": 23.266,
+     "end": 23.391
+    },
+    {
+     "word": "about",
+     "start": 23.403,
+     "end": 23.666
+    },
+    {
+     "word": "three",
+     "start": 23.678,
+     "end": 23.941
+    },
+    {
+     "word": "dollars",
+     "start": 23.953,
+     "end": 24.391
+    },
+    {
+     "word": "and",
+     "start": 24.403,
+     "end": 24.528
+    },
+    {
+     "word": "fifty",
+     "start": 24.541,
+     "end": 24.878
+    },
+    {
+     "word": "cents.",
+     "start": 24.891,
+     "end": 25.441
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "And to cash out at all, you need one hundred thousand Robux.",
+   "start": 25.99,
+   "end": 29.53,
+   "words": [
+    {
+     "word": "And",
+     "start": 26.03,
+     "end": 26.18
+    },
+    {
+     "word": "to",
+     "start": 26.193,
+     "end": 26.292
+    },
+    {
+     "word": "cash",
+     "start": 26.305,
+     "end": 26.643
+    },
+    {
+     "word": "out",
+     "start": 26.655,
+     "end": 26.83
+    },
+    {
+     "word": "at",
+     "start": 26.842,
+     "end": 26.905
+    },
+    {
+     "word": "all,",
+     "start": 26.917,
+     "end": 27.23
+    },
+    {
+     "word": "you",
+     "start": 27.48,
+     "end": 27.58
+    },
+    {
+     "word": "need",
+     "start": 27.592,
+     "end": 27.818
+    },
+    {
+     "word": "one",
+     "start": 27.83,
+     "end": 28.018
+    },
+    {
+     "word": "hundred",
+     "start": 28.03,
+     "end": 28.342
+    },
+    {
+     "word": "thousand",
+     "start": 28.355,
+     "end": 28.78
+    },
+    {
+     "word": "Robux.",
+     "start": 28.792,
+     "end": 29.43
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "That is three hundred and fifty dollars of Robux before one cent can leave Roblox.",
+   "start": 30.03,
+   "end": 34.67,
+   "words": [
+    {
+     "word": "That",
+     "start": 30.07,
+     "end": 30.32
+    },
+    {
+     "word": "is",
+     "start": 30.332,
+     "end": 30.507
+    },
+    {
+     "word": "three",
+     "start": 30.52,
+     "end": 30.77
+    },
+    {
+     "word": "hundred",
+     "start": 30.783,
+     "end": 31.033
+    },
+    {
+     "word": "and",
+     "start": 31.045,
+     "end": 31.132
+    },
+    {
+     "word": "fifty",
+     "start": 31.145,
+     "end": 31.482
+    },
+    {
+     "word": "dollars",
+     "start": 31.495,
+     "end": 31.895
+    },
+    {
+     "word": "of",
+     "start": 31.908,
+     "end": 32.02
+    },
+    {
+     "word": "Robux",
+     "start": 32.033,
+     "end": 32.508
+    },
+    {
+     "word": "before",
+     "start": 32.52,
+     "end": 32.908
+    },
+    {
+     "word": "one",
+     "start": 32.92,
+     "end": 33.133
+    },
+    {
+     "word": "cent",
+     "start": 33.145,
+     "end": 33.42
+    },
+    {
+     "word": "can",
+     "start": 33.433,
+     "end": 33.595
+    },
+    {
+     "word": "leave",
+     "start": 33.607,
+     "end": 33.832
+    },
+    {
+     "word": "Roblox.",
+     "start": 33.845,
+     "end": 34.57
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "The Roblox page today shows ten visits and zero favorites.",
+   "start": 35.22,
+   "end": 39.272,
+   "words": [
+    {
+     "word": "The",
+     "start": 35.26,
+     "end": 35.397
+    },
+    {
+     "word": "Roblox",
+     "start": 35.41,
+     "end": 35.985
+    },
+    {
+     "word": "page",
+     "start": 35.997,
+     "end": 36.36
+    },
+    {
+     "word": "today",
+     "start": 36.372,
+     "end": 36.772
+    },
+    {
+     "word": "shows",
+     "start": 36.785,
+     "end": 37.16
+    },
+    {
+     "word": "ten",
+     "start": 37.172,
+     "end": 37.447
+    },
+    {
+     "word": "visits",
+     "start": 37.46,
+     "end": 37.885
+    },
+    {
+     "word": "and",
+     "start": 37.897,
+     "end": 38.085
+    },
+    {
+     "word": "zero",
+     "start": 38.097,
+     "end": 38.472
+    },
+    {
+     "word": "favorites.",
+     "start": 38.485,
+     "end": 39.172
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Five plays came from the ads.",
+   "start": 39.722,
+   "end": 41.749,
+   "words": [
+    {
+     "word": "Five",
+     "start": 39.762,
+     "end": 40.162
+    },
+    {
+     "word": "plays",
+     "start": 40.174,
+     "end": 40.524
+    },
+    {
+     "word": "came",
+     "start": 40.537,
+     "end": 40.787
+    },
+    {
+     "word": "from",
+     "start": 40.799,
+     "end": 40.949
+    },
+    {
+     "word": "the",
+     "start": 40.962,
+     "end": 41.074
+    },
+    {
+     "word": "ads.",
+     "start": 41.087,
+     "end": 41.649
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "So the honest number is not small. There is no number yet.",
+   "start": 42.249,
+   "end": 46.526,
+   "words": [
+    {
+     "word": "So",
+     "start": 42.289,
+     "end": 42.539
+    },
+    {
+     "word": "the",
+     "start": 42.552,
+     "end": 42.689
+    },
+    {
+     "word": "honest",
+     "start": 42.702,
+     "end": 43.064
+    },
+    {
+     "word": "number",
+     "start": 43.077,
+     "end": 43.389
+    },
+    {
+     "word": "is",
+     "start": 43.402,
+     "end": 43.539
+    },
+    {
+     "word": "not",
+     "start": 43.552,
+     "end": 43.777
+    },
+    {
+     "word": "small.",
+     "start": 43.789,
+     "end": 44.302
+    },
+    {
+     "word": "There",
+     "start": 45.164,
+     "end": 45.377
+    },
+    {
+     "word": "is",
+     "start": 45.389,
+     "end": 45.514
+    },
+    {
+     "word": "no",
+     "start": 45.527,
+     "end": 45.714
+    },
+    {
+     "word": "number",
+     "start": 45.727,
+     "end": 46.089
+    },
+    {
+     "word": "yet.",
+     "start": 46.102,
+     "end": 46.427
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Nothing has been cashed out, because nothing can be yet.",
+   "start": 47.026,
+   "end": 50.291,
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 47.066,
+     "end": 47.516
+    },
+    {
+     "word": "has",
+     "start": 47.529,
+     "end": 47.691
+    },
+    {
+     "word": "been",
+     "start": 47.704,
+     "end": 47.879
+    },
+    {
+     "word": "cashed",
+     "start": 47.891,
+     "end": 48.304
+    },
+    {
+     "word": "out,",
+     "start": 48.316,
+     "end": 48.566
+    },
+    {
+     "word": "because",
+     "start": 48.779,
+     "end": 49.104
+    },
+    {
+     "word": "nothing",
+     "start": 49.116,
+     "end": 49.529
+    },
+    {
+     "word": "can",
+     "start": 49.541,
+     "end": 49.691
+    },
+    {
+     "word": "be",
+     "start": 49.704,
+     "end": 49.829
+    },
+    {
+     "word": "yet.",
+     "start": 49.841,
+     "end": 50.191
+    }
+   ]
+  }
+ ]
+}

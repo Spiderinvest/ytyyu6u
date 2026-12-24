@@ -1,0 +1,1079 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 77.684,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Here is the part nobody believes. There was no computer. No laptop. No Studio open on a desk.",
+   "start": 0,
+   "end": 8.69,
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.04,
+     "end": 0.278
+    },
+    {
+     "word": "is",
+     "start": 0.29,
+     "end": 0.415
+    },
+    {
+     "word": "the",
+     "start": 0.428,
+     "end": 0.528
+    },
+    {
+     "word": "part",
+     "start": 0.54,
+     "end": 0.84
+    },
+    {
+     "word": "nobody",
+     "start": 0.852,
+     "end": 1.253
+    },
+    {
+     "word": "believes.",
+     "start": 1.265,
+     "end": 1.902
+    },
+    {
+     "word": "There",
+     "start": 2.765,
+     "end": 2.94
+    },
+    {
+     "word": "was",
+     "start": 2.953,
+     "end": 3.09
+    },
+    {
+     "word": "no",
+     "start": 3.103,
+     "end": 3.315
+    },
+    {
+     "word": "computer.",
+     "start": 3.328,
+     "end": 3.94
+    },
+    {
+     "word": "No",
+     "start": 4.803,
+     "end": 5.078
+    },
+    {
+     "word": "laptop.",
+     "start": 5.09,
+     "end": 5.753
+    },
+    {
+     "word": "No",
+     "start": 6.615,
+     "end": 6.89
+    },
+    {
+     "word": "Studio",
+     "start": 6.903,
+     "end": 7.503
+    },
+    {
+     "word": "open",
+     "start": 7.515,
+     "end": 7.828
+    },
+    {
+     "word": "on",
+     "start": 7.84,
+     "end": 7.965
+    },
+    {
+     "word": "a",
+     "start": 7.978,
+     "end": 8.053
+    },
+    {
+     "word": "desk.",
+     "start": 8.065,
+     "end": 8.59
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "One phone, and a cloud AI chat.",
+   "start": 9.14,
+   "end": 11.755,
+   "words": [
+    {
+     "word": "One",
+     "start": 9.18,
+     "end": 9.48
+    },
+    {
+     "word": "phone,",
+     "start": 9.492,
+     "end": 9.93
+    },
+    {
+     "word": "and",
+     "start": 10.118,
+     "end": 10.243
+    },
+    {
+     "word": "a",
+     "start": 10.255,
+     "end": 10.305
+    },
+    {
+     "word": "cloud",
+     "start": 10.317,
+     "end": 10.78
+    },
+    {
+     "word": "AI",
+     "start": 10.792,
+     "end": 11.155
+    },
+    {
+     "word": "chat.",
+     "start": 11.167,
+     "end": 11.655
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ask for one change. Wait. Open the game on the phone. Test it. Find what broke. Go back to the chat. Ask again.",
+   "start": 12.205,
+   "end": 24.407,
+   "words": [
+    {
+     "word": "Ask",
+     "start": 12.245,
+     "end": 12.608
+    },
+    {
+     "word": "for",
+     "start": 12.62,
+     "end": 12.783
+    },
+    {
+     "word": "one",
+     "start": 12.795,
+     "end": 13.045
+    },
+    {
+     "word": "change.",
+     "start": 13.058,
+     "end": 13.645
+    },
+    {
+     "word": "Wait.",
+     "start": 14.508,
+     "end": 15.02
+    },
+    {
+     "word": "Open",
+     "start": 15.87,
+     "end": 16.17
+    },
+    {
+     "word": "the",
+     "start": 16.183,
+     "end": 16.27
+    },
+    {
+     "word": "game",
+     "start": 16.283,
+     "end": 16.558
+    },
+    {
+     "word": "on",
+     "start": 16.57,
+     "end": 16.683
+    },
+    {
+     "word": "the",
+     "start": 16.695,
+     "end": 16.758
+    },
+    {
+     "word": "phone.",
+     "start": 16.77,
+     "end": 17.233
+    },
+    {
+     "word": "Test",
+     "start": 18.095,
+     "end": 18.458
+    },
+    {
+     "word": "it.",
+     "start": 18.47,
+     "end": 18.67
+    },
+    {
+     "word": "Find",
+     "start": 19.533,
+     "end": 19.958
+    },
+    {
+     "word": "what",
+     "start": 19.97,
+     "end": 20.145
+    },
+    {
+     "word": "broke.",
+     "start": 20.158,
+     "end": 20.62
+    },
+    {
+     "word": "Go",
+     "start": 21.483,
+     "end": 21.67
+    },
+    {
+     "word": "back",
+     "start": 21.683,
+     "end": 21.958
+    },
+    {
+     "word": "to",
+     "start": 21.97,
+     "end": 22.058
+    },
+    {
+     "word": "the",
+     "start": 22.07,
+     "end": 22.158
+    },
+    {
+     "word": "chat.",
+     "start": 22.17,
+     "end": 22.645
+    },
+    {
+     "word": "Ask",
+     "start": 23.508,
+     "end": 23.833
+    },
+    {
+     "word": "again.",
+     "start": 23.845,
+     "end": 24.308
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "One cloud chat per pass. One job at a time.",
+   "start": 24.957,
+   "end": 29.109,
+   "words": [
+    {
+     "word": "One",
+     "start": 24.997,
+     "end": 25.322
+    },
+    {
+     "word": "cloud",
+     "start": 25.335,
+     "end": 25.76
+    },
+    {
+     "word": "chat",
+     "start": 25.772,
+     "end": 26.072
+    },
+    {
+     "word": "per",
+     "start": 26.085,
+     "end": 26.235
+    },
+    {
+     "word": "pass.",
+     "start": 26.247,
+     "end": 26.822
+    },
+    {
+     "word": "One",
+     "start": 27.685,
+     "end": 27.997
+    },
+    {
+     "word": "job",
+     "start": 28.01,
+     "end": 28.347
+    },
+    {
+     "word": "at",
+     "start": 28.36,
+     "end": 28.435
+    },
+    {
+     "word": "a",
+     "start": 28.447,
+     "end": 28.51
+    },
+    {
+     "word": "time.",
+     "start": 28.522,
+     "end": 29.01
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "On December the twenty-third, the game was rebuilt from version three to version twenty-three.",
+   "start": 29.559,
+   "end": 34.549,
+   "words": [
+    {
+     "word": "On",
+     "start": 29.599,
+     "end": 29.787
+    },
+    {
+     "word": "December",
+     "start": 29.799,
+     "end": 30.237
+    },
+    {
+     "word": "the",
+     "start": 30.249,
+     "end": 30.349
+    },
+    {
+     "word": "twenty-third,",
+     "start": 30.362,
+     "end": 31.037
+    },
+    {
+     "word": "the",
+     "start": 31.274,
+     "end": 31.387
+    },
+    {
+     "word": "game",
+     "start": 31.399,
+     "end": 31.674
+    },
+    {
+     "word": "was",
+     "start": 31.687,
+     "end": 31.862
+    },
+    {
+     "word": "rebuilt",
+     "start": 31.874,
+     "end": 32.324
+    },
+    {
+     "word": "from",
+     "start": 32.337,
+     "end": 32.499
+    },
+    {
+     "word": "version",
+     "start": 32.512,
+     "end": 32.912
+    },
+    {
+     "word": "three",
+     "start": 32.924,
+     "end": 33.237
+    },
+    {
+     "word": "to",
+     "start": 33.249,
+     "end": 33.349
+    },
+    {
+     "word": "version",
+     "start": 33.362,
+     "end": 33.749
+    },
+    {
+     "word": "twenty-three.",
+     "start": 33.762,
+     "end": 34.449
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "More than twenty builds in a single day, on a phone.",
+   "start": 34.999,
+   "end": 38.039,
+   "words": [
+    {
+     "word": "More",
+     "start": 35.039,
+     "end": 35.289
+    },
+    {
+     "word": "than",
+     "start": 35.302,
+     "end": 35.452
+    },
+    {
+     "word": "twenty",
+     "start": 35.464,
+     "end": 35.789
+    },
+    {
+     "word": "builds",
+     "start": 35.802,
+     "end": 36.152
+    },
+    {
+     "word": "in",
+     "start": 36.164,
+     "end": 36.277
+    },
+    {
+     "word": "a",
+     "start": 36.289,
+     "end": 36.352
+    },
+    {
+     "word": "single",
+     "start": 36.364,
+     "end": 36.752
+    },
+    {
+     "word": "day,",
+     "start": 36.764,
+     "end": 37.102
+    },
+    {
+     "word": "on",
+     "start": 37.227,
+     "end": 37.377
+    },
+    {
+     "word": "a",
+     "start": 37.389,
+     "end": 37.439
+    },
+    {
+     "word": "phone.",
+     "start": 37.452,
+     "end": 37.939
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Some passes worked. Some did not.",
+   "start": 38.489,
+   "end": 41.779,
+   "words": [
+    {
+     "word": "Some",
+     "start": 38.529,
+     "end": 38.892
+    },
+    {
+     "word": "passes",
+     "start": 38.904,
+     "end": 39.354
+    },
+    {
+     "word": "worked.",
+     "start": 39.367,
+     "end": 39.867
+    },
+    {
+     "word": "Some",
+     "start": 40.729,
+     "end": 41.079
+    },
+    {
+     "word": "did",
+     "start": 41.092,
+     "end": 41.242
+    },
+    {
+     "word": "not.",
+     "start": 41.254,
+     "end": 41.679
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "One bad pass gave an error card instead of the game.",
+   "start": 42.229,
+   "end": 45.344,
+   "words": [
+    {
+     "word": "One",
+     "start": 42.269,
+     "end": 42.582
+    },
+    {
+     "word": "bad",
+     "start": 42.594,
+     "end": 42.907
+    },
+    {
+     "word": "pass",
+     "start": 42.919,
+     "end": 43.307
+    },
+    {
+     "word": "gave",
+     "start": 43.319,
+     "end": 43.507
+    },
+    {
+     "word": "an",
+     "start": 43.519,
+     "end": 43.657
+    },
+    {
+     "word": "error",
+     "start": 43.669,
+     "end": 43.944
+    },
+    {
+     "word": "card",
+     "start": 43.957,
+     "end": 44.269
+    },
+    {
+     "word": "instead",
+     "start": 44.282,
+     "end": 44.632
+    },
+    {
+     "word": "of",
+     "start": 44.644,
+     "end": 44.719
+    },
+    {
+     "word": "the",
+     "start": 44.732,
+     "end": 44.807
+    },
+    {
+     "word": "game.",
+     "start": 44.819,
+     "end": 45.244
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Another left the snowball wedged under the edge of a roof.",
+   "start": 45.794,
+   "end": 48.959,
+   "words": [
+    {
+     "word": "Another",
+     "start": 45.834,
+     "end": 46.259
+    },
+    {
+     "word": "left",
+     "start": 46.272,
+     "end": 46.522
+    },
+    {
+     "word": "the",
+     "start": 46.534,
+     "end": 46.634
+    },
+    {
+     "word": "snowball",
+     "start": 46.647,
+     "end": 47.247
+    },
+    {
+     "word": "wedged",
+     "start": 47.259,
+     "end": 47.597
+    },
+    {
+     "word": "under",
+     "start": 47.609,
+     "end": 47.809
+    },
+    {
+     "word": "the",
+     "start": 47.822,
+     "end": 47.922
+    },
+    {
+     "word": "edge",
+     "start": 47.934,
+     "end": 48.222
+    },
+    {
+     "word": "of",
+     "start": 48.234,
+     "end": 48.297
+    },
+    {
+     "word": "a",
+     "start": 48.309,
+     "end": 48.359
+    },
+    {
+     "word": "roof.",
+     "start": 48.372,
+     "end": 48.859
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Another put the coin text right on top of the timer.",
+   "start": 49.409,
+   "end": 52.349,
+   "words": [
+    {
+     "word": "Another",
+     "start": 49.449,
+     "end": 49.874
+    },
+    {
+     "word": "put",
+     "start": 49.887,
+     "end": 50.049
+    },
+    {
+     "word": "the",
+     "start": 50.062,
+     "end": 50.162
+    },
+    {
+     "word": "coin",
+     "start": 50.174,
+     "end": 50.512
+    },
+    {
+     "word": "text",
+     "start": 50.524,
+     "end": 50.862
+    },
+    {
+     "word": "right",
+     "start": 50.874,
+     "end": 51.137
+    },
+    {
+     "word": "on",
+     "start": 51.149,
+     "end": 51.274
+    },
+    {
+     "word": "top",
+     "start": 51.287,
+     "end": 51.562
+    },
+    {
+     "word": "of",
+     "start": 51.574,
+     "end": 51.662
+    },
+    {
+     "word": "the",
+     "start": 51.674,
+     "end": 51.749
+    },
+    {
+     "word": "timer.",
+     "start": 51.762,
+     "end": 52.249
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Real bugs on a real phone. Each one went back into the chat, and each one came back with a fix.",
+   "start": 52.849,
+   "end": 59.439,
+   "words": [
+    {
+     "word": "Real",
+     "start": 52.889,
+     "end": 53.252
+    },
+    {
+     "word": "bugs",
+     "start": 53.264,
+     "end": 53.639
+    },
+    {
+     "word": "on",
+     "start": 53.652,
+     "end": 53.764
+    },
+    {
+     "word": "a",
+     "start": 53.777,
+     "end": 53.802
+    },
+    {
+     "word": "real",
+     "start": 53.814,
+     "end": 54.114
+    },
+    {
+     "word": "phone.",
+     "start": 54.127,
+     "end": 54.577
+    },
+    {
+     "word": "Each",
+     "start": 55.439,
+     "end": 55.702
+    },
+    {
+     "word": "one",
+     "start": 55.714,
+     "end": 55.964
+    },
+    {
+     "word": "went",
+     "start": 55.977,
+     "end": 56.164
+    },
+    {
+     "word": "back",
+     "start": 56.177,
+     "end": 56.439
+    },
+    {
+     "word": "into",
+     "start": 56.452,
+     "end": 56.627
+    },
+    {
+     "word": "the",
+     "start": 56.639,
+     "end": 56.739
+    },
+    {
+     "word": "chat,",
+     "start": 56.752,
+     "end": 57.164
+    },
+    {
+     "word": "and",
+     "start": 57.427,
+     "end": 57.564
+    },
+    {
+     "word": "each",
+     "start": 57.577,
+     "end": 57.777
+    },
+    {
+     "word": "one",
+     "start": 57.789,
+     "end": 58.064
+    },
+    {
+     "word": "came",
+     "start": 58.077,
+     "end": 58.314
+    },
+    {
+     "word": "back",
+     "start": 58.327,
+     "end": 58.602
+    },
+    {
+     "word": "with",
+     "start": 58.614,
+     "end": 58.727
+    },
+    {
+     "word": "a",
+     "start": 58.739,
+     "end": 58.789
+    },
+    {
+     "word": "fix.",
+     "start": 58.802,
+     "end": 59.339
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "That is what building with AI really looks like. Not one magic prompt. A lot of small rounds.",
+   "start": 59.939,
+   "end": 67.479,
+   "words": [
+    {
+     "word": "That",
+     "start": 59.979,
+     "end": 60.242
+    },
+    {
+     "word": "is",
+     "start": 60.254,
+     "end": 60.367
+    },
+    {
+     "word": "what",
+     "start": 60.379,
+     "end": 60.567
+    },
+    {
+     "word": "building",
+     "start": 60.579,
+     "end": 60.917
+    },
+    {
+     "word": "with",
+     "start": 60.929,
+     "end": 61.079
+    },
+    {
+     "word": "AI",
+     "start": 61.092,
+     "end": 61.554
+    },
+    {
+     "word": "really",
+     "start": 61.567,
+     "end": 61.892
+    },
+    {
+     "word": "looks",
+     "start": 61.904,
+     "end": 62.179
+    },
+    {
+     "word": "like.",
+     "start": 62.192,
+     "end": 62.604
+    },
+    {
+     "word": "Not",
+     "start": 63.467,
+     "end": 63.779
+    },
+    {
+     "word": "one",
+     "start": 63.792,
+     "end": 64.054
+    },
+    {
+     "word": "magic",
+     "start": 64.067,
+     "end": 64.454
+    },
+    {
+     "word": "prompt.",
+     "start": 64.467,
+     "end": 64.992
+    },
+    {
+     "word": "A",
+     "start": 65.854,
+     "end": 65.954
+    },
+    {
+     "word": "lot",
+     "start": 65.967,
+     "end": 66.217
+    },
+    {
+     "word": "of",
+     "start": 66.229,
+     "end": 66.329
+    },
+    {
+     "word": "small",
+     "start": 66.342,
+     "end": 66.767
+    },
+    {
+     "word": "rounds.",
+     "start": 66.779,
+     "end": 67.379
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "And it is the next pass that makes the game better, not the last one.",
+   "start": 67.979,
+   "end": 71.631,
+   "words": [
+    {
+     "word": "And",
+     "start": 68.019,
+     "end": 68.207
+    },
+    {
+     "word": "it",
+     "start": 68.219,
+     "end": 68.332
+    },
+    {
+     "word": "is",
+     "start": 68.344,
+     "end": 68.469
+    },
+    {
+     "word": "the",
+     "start": 68.482,
+     "end": 68.557
+    },
+    {
+     "word": "next",
+     "start": 68.569,
+     "end": 68.882
+    },
+    {
+     "word": "pass",
+     "start": 68.894,
+     "end": 69.244
+    },
+    {
+     "word": "that",
+     "start": 69.257,
+     "end": 69.382
+    },
+    {
+     "word": "makes",
+     "start": 69.394,
+     "end": 69.657
+    },
+    {
+     "word": "the",
+     "start": 69.669,
+     "end": 69.769
+    },
+    {
+     "word": "game",
+     "start": 69.782,
+     "end": 70.032
+    },
+    {
+     "word": "better,",
+     "start": 70.044,
+     "end": 70.369
+    },
+    {
+     "word": "not",
+     "start": 70.569,
+     "end": 70.769
+    },
+    {
+     "word": "the",
+     "start": 70.782,
+     "end": 70.869
+    },
+    {
+     "word": "last",
+     "start": 70.882,
+     "end": 71.219
+    },
+    {
+     "word": "one.",
+     "start": 71.232,
+     "end": 71.532
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Today it is at version one hundred and forty-seven, the version with the big content pass.",
+   "start": 72.081,
+   "end": 77.084,
+   "words": [
+    {
+     "word": "Today",
+     "start": 72.121,
+     "end": 72.534
+    },
+    {
+     "word": "it",
+     "start": 72.546,
+     "end": 72.659
+    },
+    {
+     "word": "is",
+     "start": 72.671,
+     "end": 72.846
+    },
+    {
+     "word": "at",
+     "start": 72.859,
+     "end": 72.959
+    },
+    {
+     "word": "version",
+     "start": 72.971,
+     "end": 73.371
+    },
+    {
+     "word": "one",
+     "start": 73.384,
+     "end": 73.546
+    },
+    {
+     "word": "hundred",
+     "start": 73.559,
+     "end": 73.821
+    },
+    {
+     "word": "and",
+     "start": 73.834,
+     "end": 73.909
+    },
+    {
+     "word": "forty-seven,",
+     "start": 73.921,
+     "end": 74.609
+    },
+    {
+     "word": "the",
+     "start": 74.896,
+     "end": 74.984
+    },
+    {
+     "word": "version",
+     "start": 74.996,
+     "end": 75.409
+    },
+    {
+     "word": "with",
+     "start": 75.421,
+     "end": 75.546
+    },
+    {
+     "word": "the",
+     "start": 75.559,
+     "end": 75.671
+    },
+    {
+     "word": "big",
+     "start": 75.684,
+     "end": 75.921
+    },
+    {
+     "word": "content",
+     "start": 75.934,
+     "end": 76.421
+    },
+    {
+     "word": "pass.",
+     "start": 76.434,
+     "end": 76.984
+    }
+   ]
+  }
+ ]
+}

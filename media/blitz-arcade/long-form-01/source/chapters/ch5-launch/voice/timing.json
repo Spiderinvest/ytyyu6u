@@ -1,0 +1,905 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 67.691,
+ "lines": [
+  {
+   "index": 0,
+   "text": "The game went live on Roblox, at the link on screen.",
+   "start": 0,
+   "end": 3.265,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.04,
+     "end": 0.19
+    },
+    {
+     "word": "game",
+     "start": 0.203,
+     "end": 0.49
+    },
+    {
+     "word": "went",
+     "start": 0.502,
+     "end": 0.678
+    },
+    {
+     "word": "live",
+     "start": 0.69,
+     "end": 0.978
+    },
+    {
+     "word": "on",
+     "start": 0.99,
+     "end": 1.14
+    },
+    {
+     "word": "Roblox,",
+     "start": 1.152,
+     "end": 1.765
+    },
+    {
+     "word": "at",
+     "start": 1.902,
+     "end": 2.04
+    },
+    {
+     "word": "the",
+     "start": 2.052,
+     "end": 2.165
+    },
+    {
+     "word": "link",
+     "start": 2.177,
+     "end": 2.453
+    },
+    {
+     "word": "on",
+     "start": 2.465,
+     "end": 2.64
+    },
+    {
+     "word": "screen.",
+     "start": 2.653,
+     "end": 3.165
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Then came the test: Roblox ads.",
+   "start": 3.715,
+   "end": 6.355,
+   "words": [
+    {
+     "word": "Then",
+     "start": 3.755,
+     "end": 4.068
+    },
+    {
+     "word": "came",
+     "start": 4.08,
+     "end": 4.355
+    },
+    {
+     "word": "the",
+     "start": 4.368,
+     "end": 4.468
+    },
+    {
+     "word": "test:",
+     "start": 4.48,
+     "end": 4.918
+    },
+    {
+     "word": "Roblox",
+     "start": 5.168,
+     "end": 5.718
+    },
+    {
+     "word": "ads.",
+     "start": 5.73,
+     "end": 6.255
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "The maker put in twenty cents a day. Not twenty dollars. Twenty cents.",
+   "start": 6.805,
+   "end": 12.745,
+   "words": [
+    {
+     "word": "The",
+     "start": 6.845,
+     "end": 6.97
+    },
+    {
+     "word": "maker",
+     "start": 6.983,
+     "end": 7.345
+    },
+    {
+     "word": "put",
+     "start": 7.358,
+     "end": 7.57
+    },
+    {
+     "word": "in",
+     "start": 7.583,
+     "end": 7.695
+    },
+    {
+     "word": "twenty",
+     "start": 7.708,
+     "end": 7.983
+    },
+    {
+     "word": "cents",
+     "start": 7.995,
+     "end": 8.283
+    },
+    {
+     "word": "a",
+     "start": 8.295,
+     "end": 8.37
+    },
+    {
+     "word": "day.",
+     "start": 8.383,
+     "end": 8.758
+    },
+    {
+     "word": "Not",
+     "start": 9.62,
+     "end": 9.908
+    },
+    {
+     "word": "twenty",
+     "start": 9.92,
+     "end": 10.233
+    },
+    {
+     "word": "dollars.",
+     "start": 10.245,
+     "end": 10.858
+    },
+    {
+     "word": "Twenty",
+     "start": 11.72,
+     "end": 12.058
+    },
+    {
+     "word": "cents.",
+     "start": 12.07,
+     "end": 12.645
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "That is the whole ad budget: one dollar and forty cents a week.",
+   "start": 13.245,
+   "end": 17.11,
+   "words": [
+    {
+     "word": "That",
+     "start": 13.285,
+     "end": 13.548
+    },
+    {
+     "word": "is",
+     "start": 13.56,
+     "end": 13.685
+    },
+    {
+     "word": "the",
+     "start": 13.698,
+     "end": 13.785
+    },
+    {
+     "word": "whole",
+     "start": 13.798,
+     "end": 14.11
+    },
+    {
+     "word": "ad",
+     "start": 14.123,
+     "end": 14.36
+    },
+    {
+     "word": "budget:",
+     "start": 14.373,
+     "end": 14.785
+    },
+    {
+     "word": "one",
+     "start": 15.085,
+     "end": 15.335
+    },
+    {
+     "word": "dollar",
+     "start": 15.348,
+     "end": 15.723
+    },
+    {
+     "word": "and",
+     "start": 15.735,
+     "end": 15.835
+    },
+    {
+     "word": "forty",
+     "start": 15.848,
+     "end": 16.185
+    },
+    {
+     "word": "cents",
+     "start": 16.198,
+     "end": 16.485
+    },
+    {
+     "word": "a",
+     "start": 16.498,
+     "end": 16.573
+    },
+    {
+     "word": "week.",
+     "start": 16.585,
+     "end": 17.01
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Here is what twenty cents a day bought.",
+   "start": 17.61,
+   "end": 19.637,
+   "words": [
+    {
+     "word": "Here",
+     "start": 17.65,
+     "end": 17.888
+    },
+    {
+     "word": "is",
+     "start": 17.9,
+     "end": 18.025
+    },
+    {
+     "word": "what",
+     "start": 18.038,
+     "end": 18.225
+    },
+    {
+     "word": "twenty",
+     "start": 18.238,
+     "end": 18.513
+    },
+    {
+     "word": "cents",
+     "start": 18.525,
+     "end": 18.813
+    },
+    {
+     "word": "a",
+     "start": 18.825,
+     "end": 18.913
+    },
+    {
+     "word": "day",
+     "start": 18.925,
+     "end": 19.113
+    },
+    {
+     "word": "bought.",
+     "start": 19.125,
+     "end": 19.538
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "One thousand and ninety-five impressions.",
+   "start": 20.087,
+   "end": 22.465,
+   "words": [
+    {
+     "word": "One",
+     "start": 20.127,
+     "end": 20.427
+    },
+    {
+     "word": "thousand",
+     "start": 20.44,
+     "end": 20.865
+    },
+    {
+     "word": "and",
+     "start": 20.877,
+     "end": 20.94
+    },
+    {
+     "word": "ninety-five",
+     "start": 20.952,
+     "end": 21.552
+    },
+    {
+     "word": "impressions.",
+     "start": 21.565,
+     "end": 22.365
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Seventeen clicks.",
+   "start": 22.865,
+   "end": 24.38,
+   "words": [
+    {
+     "word": "Seventeen",
+     "start": 22.905,
+     "end": 23.68
+    },
+    {
+     "word": "clicks.",
+     "start": 23.693,
+     "end": 24.28
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Five plays.",
+   "start": 24.78,
+   "end": 25.958,
+   "words": [
+    {
+     "word": "Five",
+     "start": 24.82,
+     "end": 25.233
+    },
+    {
+     "word": "plays.",
+     "start": 25.245,
+     "end": 25.858
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "A click rate of one point six percent.",
+   "start": 26.458,
+   "end": 28.948,
+   "words": [
+    {
+     "word": "A",
+     "start": 26.498,
+     "end": 26.623
+    },
+    {
+     "word": "click",
+     "start": 26.636,
+     "end": 26.948
+    },
+    {
+     "word": "rate",
+     "start": 26.961,
+     "end": 27.223
+    },
+    {
+     "word": "of",
+     "start": 27.236,
+     "end": 27.348
+    },
+    {
+     "word": "one",
+     "start": 27.361,
+     "end": 27.636
+    },
+    {
+     "word": "point",
+     "start": 27.648,
+     "end": 27.936
+    },
+    {
+     "word": "six",
+     "start": 27.948,
+     "end": 28.236
+    },
+    {
+     "word": "percent.",
+     "start": 28.248,
+     "end": 28.848
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Four cents for every play.",
+   "start": 29.398,
+   "end": 31.063,
+   "words": [
+    {
+     "word": "Four",
+     "start": 29.438,
+     "end": 29.663
+    },
+    {
+     "word": "cents",
+     "start": 29.676,
+     "end": 30.026
+    },
+    {
+     "word": "for",
+     "start": 30.038,
+     "end": 30.238
+    },
+    {
+     "word": "every",
+     "start": 30.251,
+     "end": 30.501
+    },
+    {
+     "word": "play.",
+     "start": 30.513,
+     "end": 30.963
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "No, that is not a typo.",
+   "start": 31.513,
+   "end": 33.516,
+   "words": [
+    {
+     "word": "No,",
+     "start": 31.553,
+     "end": 32.003
+    },
+    {
+     "word": "that",
+     "start": 32.191,
+     "end": 32.378
+    },
+    {
+     "word": "is",
+     "start": 32.391,
+     "end": 32.503
+    },
+    {
+     "word": "not",
+     "start": 32.516,
+     "end": 32.741
+    },
+    {
+     "word": "a",
+     "start": 32.753,
+     "end": 32.803
+    },
+    {
+     "word": "typo.",
+     "start": 32.816,
+     "end": 33.416
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Read those numbers again. One thousand and ninety-five saw the ad. Seventeen clicked. Five played.",
+   "start": 34.016,
+   "end": 42.681,
+   "words": [
+    {
+     "word": "Read",
+     "start": 34.056,
+     "end": 34.394
+    },
+    {
+     "word": "those",
+     "start": 34.406,
+     "end": 34.619
+    },
+    {
+     "word": "numbers",
+     "start": 34.631,
+     "end": 34.994
+    },
+    {
+     "word": "again.",
+     "start": 35.006,
+     "end": 35.481
+    },
+    {
+     "word": "One",
+     "start": 36.344,
+     "end": 36.644
+    },
+    {
+     "word": "thousand",
+     "start": 36.656,
+     "end": 37.081
+    },
+    {
+     "word": "and",
+     "start": 37.094,
+     "end": 37.156
+    },
+    {
+     "word": "ninety-five",
+     "start": 37.169,
+     "end": 37.794
+    },
+    {
+     "word": "saw",
+     "start": 37.806,
+     "end": 38.044
+    },
+    {
+     "word": "the",
+     "start": 38.056,
+     "end": 38.194
+    },
+    {
+     "word": "ad.",
+     "start": 38.206,
+     "end": 38.631
+    },
+    {
+     "word": "Seventeen",
+     "start": 39.494,
+     "end": 40.269
+    },
+    {
+     "word": "clicked.",
+     "start": 40.281,
+     "end": 40.781
+    },
+    {
+     "word": "Five",
+     "start": 41.644,
+     "end": 42.056
+    },
+    {
+     "word": "played.",
+     "start": 42.069,
+     "end": 42.581
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "So the ad did work. People clicked. Some played.",
+   "start": 43.181,
+   "end": 48.171,
+   "words": [
+    {
+     "word": "So",
+     "start": 43.221,
+     "end": 43.484
+    },
+    {
+     "word": "the",
+     "start": 43.496,
+     "end": 43.634
+    },
+    {
+     "word": "ad",
+     "start": 43.646,
+     "end": 43.934
+    },
+    {
+     "word": "did",
+     "start": 43.946,
+     "end": 44.121
+    },
+    {
+     "word": "work.",
+     "start": 44.134,
+     "end": 44.571
+    },
+    {
+     "word": "People",
+     "start": 45.434,
+     "end": 45.796
+    },
+    {
+     "word": "clicked.",
+     "start": 45.809,
+     "end": 46.321
+    },
+    {
+     "word": "Some",
+     "start": 47.184,
+     "end": 47.559
+    },
+    {
+     "word": "played.",
+     "start": 47.571,
+     "end": 48.071
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "But at four cents a play, and only five plays, it does not pay for anything yet.",
+   "start": 48.621,
+   "end": 53.686,
+   "words": [
+    {
+     "word": "But",
+     "start": 48.661,
+     "end": 48.811
+    },
+    {
+     "word": "at",
+     "start": 48.824,
+     "end": 48.936
+    },
+    {
+     "word": "four",
+     "start": 48.949,
+     "end": 49.274
+    },
+    {
+     "word": "cents",
+     "start": 49.286,
+     "end": 49.561
+    },
+    {
+     "word": "a",
+     "start": 49.574,
+     "end": 49.636
+    },
+    {
+     "word": "play,",
+     "start": 49.649,
+     "end": 50.061
+    },
+    {
+     "word": "and",
+     "start": 50.286,
+     "end": 50.474
+    },
+    {
+     "word": "only",
+     "start": 50.486,
+     "end": 50.736
+    },
+    {
+     "word": "five",
+     "start": 50.749,
+     "end": 51.099
+    },
+    {
+     "word": "plays,",
+     "start": 51.111,
+     "end": 51.611
+    },
+    {
+     "word": "it",
+     "start": 51.874,
+     "end": 51.961
+    },
+    {
+     "word": "does",
+     "start": 51.974,
+     "end": 52.149
+    },
+    {
+     "word": "not",
+     "start": 52.161,
+     "end": 52.424
+    },
+    {
+     "word": "pay",
+     "start": 52.436,
+     "end": 52.661
+    },
+    {
+     "word": "for",
+     "start": 52.674,
+     "end": 52.861
+    },
+    {
+     "word": "anything",
+     "start": 52.874,
+     "end": 53.261
+    },
+    {
+     "word": "yet.",
+     "start": 53.274,
+     "end": 53.586
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "And the ads are paused now. They stay paused until the game passes a check on a phone.",
+   "start": 54.136,
+   "end": 59.926,
+   "words": [
+    {
+     "word": "And",
+     "start": 54.176,
+     "end": 54.314
+    },
+    {
+     "word": "the",
+     "start": 54.326,
+     "end": 54.451
+    },
+    {
+     "word": "ads",
+     "start": 54.464,
+     "end": 54.826
+    },
+    {
+     "word": "are",
+     "start": 54.839,
+     "end": 54.951
+    },
+    {
+     "word": "paused",
+     "start": 54.964,
+     "end": 55.451
+    },
+    {
+     "word": "now.",
+     "start": 55.464,
+     "end": 55.851
+    },
+    {
+     "word": "They",
+     "start": 56.714,
+     "end": 56.889
+    },
+    {
+     "word": "stay",
+     "start": 56.901,
+     "end": 57.189
+    },
+    {
+     "word": "paused",
+     "start": 57.201,
+     "end": 57.676
+    },
+    {
+     "word": "until",
+     "start": 57.689,
+     "end": 57.951
+    },
+    {
+     "word": "the",
+     "start": 57.964,
+     "end": 58.051
+    },
+    {
+     "word": "game",
+     "start": 58.064,
+     "end": 58.339
+    },
+    {
+     "word": "passes",
+     "start": 58.351,
+     "end": 58.764
+    },
+    {
+     "word": "a",
+     "start": 58.776,
+     "end": 58.839
+    },
+    {
+     "word": "check",
+     "start": 58.851,
+     "end": 59.176
+    },
+    {
+     "word": "on",
+     "start": 59.189,
+     "end": 59.289
+    },
+    {
+     "word": "a",
+     "start": 59.301,
+     "end": 59.351
+    },
+    {
+     "word": "phone.",
+     "start": 59.364,
+     "end": 59.826
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "So this chapter stops here, honestly. The ads bought a small, real answer, not a win.",
+   "start": 60.426,
+   "end": 67.091,
+   "words": [
+    {
+     "word": "So",
+     "start": 60.466,
+     "end": 60.716
+    },
+    {
+     "word": "this",
+     "start": 60.729,
+     "end": 60.941
+    },
+    {
+     "word": "chapter",
+     "start": 60.954,
+     "end": 61.379
+    },
+    {
+     "word": "stops",
+     "start": 61.391,
+     "end": 61.804
+    },
+    {
+     "word": "here,",
+     "start": 61.816,
+     "end": 62.091
+    },
+    {
+     "word": "honestly.",
+     "start": 62.329,
+     "end": 62.954
+    },
+    {
+     "word": "The",
+     "start": 63.816,
+     "end": 64.004
+    },
+    {
+     "word": "ads",
+     "start": 64.016,
+     "end": 64.329
+    },
+    {
+     "word": "bought",
+     "start": 64.341,
+     "end": 64.566
+    },
+    {
+     "word": "a",
+     "start": 64.579,
+     "end": 64.629
+    },
+    {
+     "word": "small,",
+     "start": 64.641,
+     "end": 65.104
+    },
+    {
+     "word": "real",
+     "start": 65.366,
+     "end": 65.629
+    },
+    {
+     "word": "answer,",
+     "start": 65.641,
+     "end": 66.054
+    },
+    {
+     "word": "not",
+     "start": 66.254,
+     "end": 66.479
+    },
+    {
+     "word": "a",
+     "start": 66.491,
+     "end": 66.566
+    },
+    {
+     "word": "win.",
+     "start": 66.579,
+     "end": 66.991
+    }
+   ]
+  }
+ ]
+}

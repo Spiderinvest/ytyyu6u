@@ -1,0 +1,16 @@
+# rebuild output, not kept in git
+stills/
+frames/
+build/
+cache/
+preview/
+bench/
+render_*.log
+*.wav
+chapters/*/voice/cache/
+chapters/*/voice/mouth.json
+chapters/*/voice/voice.mp3
+chapters/*/voice/voice48.wav
+frames1080/
+stills1080/
+__pycache__/

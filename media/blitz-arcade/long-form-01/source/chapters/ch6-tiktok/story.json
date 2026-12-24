@@ -1,0 +1,51 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "TikTok",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "Next was TikTok. And here I have to be straight with you.",
+   "pause": 0.5
+  },
+  {
+   "line": "It is not done.",
+   "pause": 0.55
+  },
+  {
+   "line": "There is no TikTok chapter to show you today. No viral clip. No view count. Nothing to point at.",
+   "pause": 0.5
+  },
+  {
+   "line": "What there is, is a plan.",
+   "pause": 0.45
+  },
+  {
+   "line": "Make real clips from the game. Post them. Keep them honest, the same way the build was honest.",
+   "pause": 0.45
+  },
+  {
+   "line": "See what lands, and make more of what lands.",
+   "pause": 0.45
+  },
+  {
+   "line": "That is the plan. It is not finished.",
+   "pause": 0.45
+  },
+  {
+   "line": "No promises. No fake hype.",
+   "pause": 0.5
+  },
+  {
+   "line": "When there is something real to show, I will show it here.",
+   "pause": 0.45
+  },
+  {
+   "line": "Today the TikTok score is simple: not done yet.",
+   "pause": 0.5
+  }
+ ]
+}

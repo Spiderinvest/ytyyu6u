@@ -1,0 +1,75 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "Was it worth it",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "So, was it worth it?",
+   "pause": 0.55
+  },
+  {
+   "line": "Here is the real answer, not the thumbnail answer.",
+   "pause": 0.45
+  },
+  {
+   "line": "If worth means money: no. Not yet.",
+   "pause": 0.5
+  },
+  {
+   "line": "Twenty cents a day, five plays, no cash out, and one hundred thousand Robux between here and the first payout.",
+   "pause": 0.5
+  },
+  {
+   "line": "If worth means a money-making game, the answer is: not yet, and not close.",
+   "pause": 0.55
+  },
+  {
+   "line": "If worth means the game itself: it is real. It is live. Version one hundred and forty-seven.",
+   "pause": 0.5
+  },
+  {
+   "line": "Three acts. Boss days. Five balls. Upgrades. A store. Real parts, in three dimensions, and real UI.",
+   "pause": 0.45
+  },
+  {
+   "line": "Built by a fifteen-year-old, on a phone, with cloud AI chats, one pass at a time.",
+   "pause": 0.55
+  },
+  {
+   "line": "What is still weak? A highlight reel would leave this part out.",
+   "pause": 0.5
+  },
+  {
+   "line": "Nobody is really playing yet. Five plays from the ads. Ten visits on the page. Zero favorites.",
+   "pause": 0.5
+  },
+  {
+   "line": "The ads are paused. TikTok is not done.",
+   "pause": 0.45
+  },
+  {
+   "line": "And a game rebuilt again and again in one day is still young. It had real bugs.",
+   "pause": 0.5
+  },
+  {
+   "line": "So here is the verdict. Not a success story yet. Not a failure either.",
+   "pause": 0.5
+  },
+  {
+   "line": "It is a real game, built by a kid with a phone, and it is still at the start.",
+   "pause": 0.55
+  },
+  {
+   "line": "So can a fifteen-year-old make a Roblox game that makes money? Today the answer is simple. The game is real. The money is not there yet. The story is not over.",
+   "pause": 0.55
+  },
+  {
+   "line": "Play it for yourself. And tell me in the comments: would you keep going?",
+   "pause": 0.6
+  }
+ ]
+}
