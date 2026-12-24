@@ -1,0 +1,537 @@
+{
+  "title": "Cement vs Lava 🌋",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 96,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.55,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "pour",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.85
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "pour": 0.62,
+          "block": 11.55,
+          "rebar": 22.0,
+          "cinder": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.12,
+          "gain": 0.32,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.62,
+          "gain": 0.44,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 0.78,
+          "gain": 0.36,
+          "pan": 0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.3,
+          "gain": 0.16,
+          "pan": -0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.1,
+          "gain": 0.15,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 1.7,
+          "gain": 0.22,
+          "pan": -0.14
+        },
+        {
+          "name": "pop",
+          "at": 2.2,
+          "gain": 0.18,
+          "pan": 0.12
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.9,
+          "gain": 0.15,
+          "pan": -0.08
+        },
+        {
+          "name": "flare",
+          "at": 3.3,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 3.7,
+          "gain": 0.18,
+          "pan": 0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 3.8,
+          "gain": 0.14,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 4.6,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "crack",
+          "at": 7.25,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 7.45,
+          "gain": 0.3,
+          "pan": -0.06
+        },
+        {
+          "name": "lava_splash",
+          "at": 7.7,
+          "gain": 0.34,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 8.1,
+          "gain": 0.28,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 8.8,
+          "gain": 0.2,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 9.2,
+          "gain": 0.2,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "One: a bucket of wet concrete.",
+        "It pours in, soft and grey.",
+        "It spreads over the lava, and sets.",
+        "Then it cracks, and sinks in chunks."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "block",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "mystery",
+        "root": "G",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 10.5,
+        "ev": {
+          "pour": 0.62,
+          "block": 11.55,
+          "rebar": 22.0,
+          "cinder": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.45,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 1.05,
+          "gain": 0.52,
+          "pan": 0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.05,
+          "gain": 0.46,
+          "pan": -0.08
+        },
+        {
+          "name": "flare",
+          "at": 1.12,
+          "gain": 0.42,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.28,
+          "gain": 0.38,
+          "pan": 0.1
+        },
+        {
+          "name": "sparkle",
+          "at": 1.8,
+          "gain": 0.24,
+          "pan": -0.12
+        },
+        {
+          "name": "crack",
+          "at": 4.05,
+          "gain": 0.34,
+          "pan": 0.05
+        },
+        {
+          "name": "sizzle",
+          "at": 4.5,
+          "gain": 0.26,
+          "pan": -0.1
+        },
+        {
+          "name": "crack",
+          "at": 6.5,
+          "gain": 0.42,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 6.58,
+          "gain": 0.36,
+          "pan": 0.06
+        },
+        {
+          "name": "flare",
+          "at": 6.6,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 7.9,
+          "gain": 0.3,
+          "pan": -0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 8.5,
+          "gain": 0.3,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 9.4,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 9.8,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Two: a cured block of concrete.",
+        "It lands hard, and the lava licks it.",
+        "A crack runs right through it.",
+        "It splits in two, and both halves sink."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "rebar",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "dread",
+        "root": "A",
+        "gain": 0.82
+      },
+      "params": {
+        "T0": 21.0,
+        "ev": {
+          "pour": 0.62,
+          "block": 11.55,
+          "rebar": 22.0,
+          "cinder": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.35,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 1.0,
+          "gain": 0.5,
+          "pan": -0.05
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.0,
+          "gain": 0.48,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 1.05,
+          "gain": 0.4,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.2,
+          "gain": 0.4,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 1.7,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 2.6,
+          "gain": 0.22,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 3.2,
+          "gain": 0.32,
+          "pan": -0.1
+        },
+        {
+          "name": "flare",
+          "at": 4.4,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 4.8,
+          "gain": 0.3,
+          "pan": 0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 5.8,
+          "gain": 0.26,
+          "pan": -0.08
+        },
+        {
+          "name": "rumble",
+          "at": 6.6,
+          "gain": 0.24,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Three: a steel rebar rod.",
+        "It glows red almost at once.",
+        "Then it bends like rubber.",
+        "The steel sinks, and the lava closes over it."
+      ],
+      "min_s": 11.0
+    },
+    {
+      "id": "cinder",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 32.0,
+        "ev": {
+          "pour": 0.62,
+          "block": 11.55,
+          "rebar": 22.0,
+          "cinder": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.28,
+          "gain": 0.36,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 0.85,
+          "gain": 0.52,
+          "pan": -0.05
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.85,
+          "gain": 0.5,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 0.9,
+          "gain": 0.42,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.0,
+          "gain": 0.4,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 1.6,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 3.2,
+          "gain": 0.32,
+          "pan": -0.1
+        },
+        {
+          "name": "pop",
+          "at": 4.3,
+          "gain": 0.2,
+          "pan": 0.12
+        },
+        {
+          "name": "sparkle",
+          "at": 4.6,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 6.0,
+          "gain": 0.3,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 7.3,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 8.3,
+          "gain": 0.36,
+          "pan": 0.05
+        },
+        {
+          "name": "lava_splash",
+          "at": 8.4,
+          "gain": 0.38,
+          "pan": -0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 9.4,
+          "gain": 0.26,
+          "pan": 0.08
+        },
+        {
+          "name": "rumble",
+          "at": 10.2,
+          "gain": 0.26,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Four: a hollow cinder block.",
+        "It floats! The holes keep it up.",
+        "Lava pours into the holes, and steam shoots out.",
+        "It tips over, and slowly goes down."
+      ],
+      "min_s": 12.0
+    },
+    {
+      "id": "outro",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.75
+      },
+      "params": {
+        "T0": 44.0,
+        "ev": {
+          "pour": 0.62,
+          "block": 11.55,
+          "rebar": 22.0,
+          "cinder": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "flare",
+          "at": 1.2,
+          "gain": 0.2,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 3.0,
+          "gain": 0.22,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Which one would you drop in next?"
+      ],
+      "min_s": 12.0
+    }
+  ],
+  "scale": 4
+}
