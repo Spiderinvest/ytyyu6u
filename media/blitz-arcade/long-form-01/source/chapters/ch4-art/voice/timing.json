@@ -1,0 +1,1494 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 105.47,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Now, the art. This matters.",
+   "start": 0,
+   "end": 3.152,
+   "words": [
+    {
+     "word": "Now,",
+     "start": 0.04,
+     "end": 0.478
+    },
+    {
+     "word": "the",
+     "start": 0.69,
+     "end": 0.827
+    },
+    {
+     "word": "art.",
+     "start": 0.84,
+     "end": 1.303
+    },
+    {
+     "word": "This",
+     "start": 2.165,
+     "end": 2.427
+    },
+    {
+     "word": "matters.",
+     "start": 2.44,
+     "end": 3.052
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Some AI games look like flat cut-out pictures glued to a screen. This one is not that.",
+   "start": 3.602,
+   "end": 9.629,
+   "words": [
+    {
+     "word": "Some",
+     "start": 3.642,
+     "end": 3.992
+    },
+    {
+     "word": "AI",
+     "start": 4.004,
+     "end": 4.429
+    },
+    {
+     "word": "games",
+     "start": 4.442,
+     "end": 4.829
+    },
+    {
+     "word": "look",
+     "start": 4.842,
+     "end": 4.992
+    },
+    {
+     "word": "like",
+     "start": 5.004,
+     "end": 5.179
+    },
+    {
+     "word": "flat",
+     "start": 5.192,
+     "end": 5.554
+    },
+    {
+     "word": "cut-out",
+     "start": 5.567,
+     "end": 5.967
+    },
+    {
+     "word": "pictures",
+     "start": 5.979,
+     "end": 6.404
+    },
+    {
+     "word": "glued",
+     "start": 6.417,
+     "end": 6.717
+    },
+    {
+     "word": "to",
+     "start": 6.729,
+     "end": 6.842
+    },
+    {
+     "word": "a",
+     "start": 6.854,
+     "end": 6.929
+    },
+    {
+     "word": "screen.",
+     "start": 6.942,
+     "end": 7.442
+    },
+    {
+     "word": "This",
+     "start": 8.304,
+     "end": 8.554
+    },
+    {
+     "word": "one",
+     "start": 8.567,
+     "end": 8.767
+    },
+    {
+     "word": "is",
+     "start": 8.779,
+     "end": 8.892
+    },
+    {
+     "word": "not",
+     "start": 8.904,
+     "end": 9.154
+    },
+    {
+     "word": "that.",
+     "start": 9.167,
+     "end": 9.529
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "The models in the place are real three-dimensional parts and models. Real geometry. Real UI.",
+   "start": 10.129,
+   "end": 17.419,
+   "words": [
+    {
+     "word": "The",
+     "start": 10.169,
+     "end": 10.282
+    },
+    {
+     "word": "models",
+     "start": 10.294,
+     "end": 10.719
+    },
+    {
+     "word": "in",
+     "start": 10.732,
+     "end": 10.794
+    },
+    {
+     "word": "the",
+     "start": 10.807,
+     "end": 10.882
+    },
+    {
+     "word": "place",
+     "start": 10.894,
+     "end": 11.244
+    },
+    {
+     "word": "are",
+     "start": 11.257,
+     "end": 11.432
+    },
+    {
+     "word": "real",
+     "start": 11.444,
+     "end": 11.682
+    },
+    {
+     "word": "three-dimensional",
+     "start": 11.694,
+     "end": 12.394
+    },
+    {
+     "word": "parts",
+     "start": 12.407,
+     "end": 12.782
+    },
+    {
+     "word": "and",
+     "start": 12.794,
+     "end": 12.894
+    },
+    {
+     "word": "models.",
+     "start": 12.907,
+     "end": 13.507
+    },
+    {
+     "word": "Real",
+     "start": 14.369,
+     "end": 14.694
+    },
+    {
+     "word": "geometry.",
+     "start": 14.707,
+     "end": 15.494
+    },
+    {
+     "word": "Real",
+     "start": 16.357,
+     "end": 16.707
+    },
+    {
+     "word": "UI.",
+     "start": 16.719,
+     "end": 17.319
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "The snowball is a real round ball in a three-dimensional world, and so are the houses it hits.",
+   "start": 17.919,
+   "end": 23.209,
+   "words": [
+    {
+     "word": "The",
+     "start": 17.959,
+     "end": 18.097
+    },
+    {
+     "word": "snowball",
+     "start": 18.109,
+     "end": 18.672
+    },
+    {
+     "word": "is",
+     "start": 18.684,
+     "end": 18.784
+    },
+    {
+     "word": "a",
+     "start": 18.797,
+     "end": 18.872
+    },
+    {
+     "word": "real",
+     "start": 18.884,
+     "end": 19.247
+    },
+    {
+     "word": "round",
+     "start": 19.259,
+     "end": 19.572
+    },
+    {
+     "word": "ball",
+     "start": 19.584,
+     "end": 19.872
+    },
+    {
+     "word": "in",
+     "start": 19.884,
+     "end": 19.984
+    },
+    {
+     "word": "a",
+     "start": 19.997,
+     "end": 20.047
+    },
+    {
+     "word": "three-dimensional",
+     "start": 20.059,
+     "end": 20.797
+    },
+    {
+     "word": "world,",
+     "start": 20.809,
+     "end": 21.172
+    },
+    {
+     "word": "and",
+     "start": 21.434,
+     "end": 21.597
+    },
+    {
+     "word": "so",
+     "start": 21.609,
+     "end": 21.872
+    },
+    {
+     "word": "are",
+     "start": 21.884,
+     "end": 21.984
+    },
+    {
+     "word": "the",
+     "start": 21.997,
+     "end": 22.072
+    },
+    {
+     "word": "houses",
+     "start": 22.084,
+     "end": 22.509
+    },
+    {
+     "word": "it",
+     "start": 22.522,
+     "end": 22.609
+    },
+    {
+     "word": "hits.",
+     "start": 22.622,
+     "end": 23.109
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Look at the real pictures from the game's Roblox page. These are the images the maker put there, not live gameplay footage.",
+   "start": 23.709,
+   "end": 31.299,
+   "words": [
+    {
+     "word": "Look",
+     "start": 23.749,
+     "end": 24.012
+    },
+    {
+     "word": "at",
+     "start": 24.024,
+     "end": 24.087
+    },
+    {
+     "word": "the",
+     "start": 24.099,
+     "end": 24.199
+    },
+    {
+     "word": "real",
+     "start": 24.212,
+     "end": 24.474
+    },
+    {
+     "word": "pictures",
+     "start": 24.487,
+     "end": 24.937
+    },
+    {
+     "word": "from",
+     "start": 24.949,
+     "end": 25.074
+    },
+    {
+     "word": "the",
+     "start": 25.087,
+     "end": 25.162
+    },
+    {
+     "word": "game's",
+     "start": 25.174,
+     "end": 25.537
+    },
+    {
+     "word": "Roblox",
+     "start": 25.549,
+     "end": 26.074
+    },
+    {
+     "word": "page.",
+     "start": 26.087,
+     "end": 26.637
+    },
+    {
+     "word": "These",
+     "start": 27.499,
+     "end": 27.812
+    },
+    {
+     "word": "are",
+     "start": 27.824,
+     "end": 27.924
+    },
+    {
+     "word": "the",
+     "start": 27.937,
+     "end": 28.037
+    },
+    {
+     "word": "images",
+     "start": 28.049,
+     "end": 28.487
+    },
+    {
+     "word": "the",
+     "start": 28.499,
+     "end": 28.587
+    },
+    {
+     "word": "maker",
+     "start": 28.599,
+     "end": 28.937
+    },
+    {
+     "word": "put",
+     "start": 28.949,
+     "end": 29.149
+    },
+    {
+     "word": "there,",
+     "start": 29.162,
+     "end": 29.424
+    },
+    {
+     "word": "not",
+     "start": 29.612,
+     "end": 29.837
+    },
+    {
+     "word": "live",
+     "start": 29.849,
+     "end": 30.137
+    },
+    {
+     "word": "gameplay",
+     "start": 30.149,
+     "end": 30.624
+    },
+    {
+     "word": "footage.",
+     "start": 30.637,
+     "end": 31.199
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Snow. A long hill. A giant snowball with wooden planks stuck in it.",
+   "start": 31.799,
+   "end": 37.864,
+   "words": [
+    {
+     "word": "Snow.",
+     "start": 31.839,
+     "end": 32.502
+    },
+    {
+     "word": "A",
+     "start": 33.352,
+     "end": 33.439
+    },
+    {
+     "word": "long",
+     "start": 33.452,
+     "end": 33.814
+    },
+    {
+     "word": "hill.",
+     "start": 33.827,
+     "end": 34.252
+    },
+    {
+     "word": "A",
+     "start": 35.114,
+     "end": 35.252
+    },
+    {
+     "word": "giant",
+     "start": 35.264,
+     "end": 35.677
+    },
+    {
+     "word": "snowball",
+     "start": 35.689,
+     "end": 36.289
+    },
+    {
+     "word": "with",
+     "start": 36.302,
+     "end": 36.452
+    },
+    {
+     "word": "wooden",
+     "start": 36.464,
+     "end": 36.764
+    },
+    {
+     "word": "planks",
+     "start": 36.777,
+     "end": 37.139
+    },
+    {
+     "word": "stuck",
+     "start": 37.152,
+     "end": 37.439
+    },
+    {
+     "word": "in",
+     "start": 37.452,
+     "end": 37.539
+    },
+    {
+     "word": "it.",
+     "start": 37.552,
+     "end": 37.764
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "A village of small houses with red roofs, blue roofs, a tower, and trees with lights.",
+   "start": 38.314,
+   "end": 44.104,
+   "words": [
+    {
+     "word": "A",
+     "start": 38.354,
+     "end": 38.467
+    },
+    {
+     "word": "village",
+     "start": 38.479,
+     "end": 38.867
+    },
+    {
+     "word": "of",
+     "start": 38.879,
+     "end": 38.979
+    },
+    {
+     "word": "small",
+     "start": 38.992,
+     "end": 39.417
+    },
+    {
+     "word": "houses",
+     "start": 39.429,
+     "end": 39.904
+    },
+    {
+     "word": "with",
+     "start": 39.917,
+     "end": 40.104
+    },
+    {
+     "word": "red",
+     "start": 40.117,
+     "end": 40.342
+    },
+    {
+     "word": "roofs,",
+     "start": 40.354,
+     "end": 40.817
+    },
+    {
+     "word": "blue",
+     "start": 41.067,
+     "end": 41.329
+    },
+    {
+     "word": "roofs,",
+     "start": 41.342,
+     "end": 41.767
+    },
+    {
+     "word": "a",
+     "start": 41.979,
+     "end": 42.042
+    },
+    {
+     "word": "tower,",
+     "start": 42.054,
+     "end": 42.542
+    },
+    {
+     "word": "and",
+     "start": 42.767,
+     "end": 42.867
+    },
+    {
+     "word": "trees",
+     "start": 42.879,
+     "end": 43.292
+    },
+    {
+     "word": "with",
+     "start": 43.304,
+     "end": 43.442
+    },
+    {
+     "word": "lights.",
+     "start": 43.454,
+     "end": 44.004
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "In another real picture, houses are flying through the air. In another, the snowball has the whole village under it.",
+   "start": 44.554,
+   "end": 51.606,
+   "words": [
+    {
+     "word": "In",
+     "start": 44.594,
+     "end": 44.744
+    },
+    {
+     "word": "another",
+     "start": 44.757,
+     "end": 45.107
+    },
+    {
+     "word": "real",
+     "start": 45.119,
+     "end": 45.332
+    },
+    {
+     "word": "picture,",
+     "start": 45.344,
+     "end": 45.794
+    },
+    {
+     "word": "houses",
+     "start": 46.057,
+     "end": 46.432
+    },
+    {
+     "word": "are",
+     "start": 46.444,
+     "end": 46.557
+    },
+    {
+     "word": "flying",
+     "start": 46.569,
+     "end": 47.007
+    },
+    {
+     "word": "through",
+     "start": 47.019,
+     "end": 47.219
+    },
+    {
+     "word": "the",
+     "start": 47.232,
+     "end": 47.307
+    },
+    {
+     "word": "air.",
+     "start": 47.319,
+     "end": 47.744
+    },
+    {
+     "word": "In",
+     "start": 48.607,
+     "end": 48.757
+    },
+    {
+     "word": "another,",
+     "start": 48.769,
+     "end": 49.182
+    },
+    {
+     "word": "the",
+     "start": 49.369,
+     "end": 49.482
+    },
+    {
+     "word": "snowball",
+     "start": 49.494,
+     "end": 50.082
+    },
+    {
+     "word": "has",
+     "start": 50.094,
+     "end": 50.282
+    },
+    {
+     "word": "the",
+     "start": 50.294,
+     "end": 50.382
+    },
+    {
+     "word": "whole",
+     "start": 50.394,
+     "end": 50.632
+    },
+    {
+     "word": "village",
+     "start": 50.644,
+     "end": 51.032
+    },
+    {
+     "word": "under",
+     "start": 51.044,
+     "end": 51.294
+    },
+    {
+     "word": "it.",
+     "start": 51.307,
+     "end": 51.507
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "And the icon is one angry snowball, with the village in front of it.",
+   "start": 52.106,
+   "end": 56.021,
+   "words": [
+    {
+     "word": "And",
+     "start": 52.146,
+     "end": 52.296
+    },
+    {
+     "word": "the",
+     "start": 52.309,
+     "end": 52.421
+    },
+    {
+     "word": "icon",
+     "start": 52.434,
+     "end": 52.971
+    },
+    {
+     "word": "is",
+     "start": 52.984,
+     "end": 53.096
+    },
+    {
+     "word": "one",
+     "start": 53.109,
+     "end": 53.396
+    },
+    {
+     "word": "angry",
+     "start": 53.409,
+     "end": 53.759
+    },
+    {
+     "word": "snowball,",
+     "start": 53.771,
+     "end": 54.396
+    },
+    {
+     "word": "with",
+     "start": 54.609,
+     "end": 54.759
+    },
+    {
+     "word": "the",
+     "start": 54.771,
+     "end": 54.859
+    },
+    {
+     "word": "village",
+     "start": 54.871,
+     "end": 55.234
+    },
+    {
+     "word": "in",
+     "start": 55.246,
+     "end": 55.359
+    },
+    {
+     "word": "front",
+     "start": 55.371,
+     "end": 55.596
+    },
+    {
+     "word": "of",
+     "start": 55.609,
+     "end": 55.696
+    },
+    {
+     "word": "it.",
+     "start": 55.709,
+     "end": 55.921
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "That is built from parts, in three dimensions. No clip art. No flat cut-outs pretending to be a game.",
+   "start": 56.521,
+   "end": 64.473,
+   "words": [
+    {
+     "word": "That",
+     "start": 56.561,
+     "end": 56.824
+    },
+    {
+     "word": "is",
+     "start": 56.836,
+     "end": 56.974
+    },
+    {
+     "word": "built",
+     "start": 56.986,
+     "end": 57.249
+    },
+    {
+     "word": "from",
+     "start": 57.261,
+     "end": 57.436
+    },
+    {
+     "word": "parts,",
+     "start": 57.449,
+     "end": 57.886
+    },
+    {
+     "word": "in",
+     "start": 58.111,
+     "end": 58.286
+    },
+    {
+     "word": "three",
+     "start": 58.299,
+     "end": 58.549
+    },
+    {
+     "word": "dimensions.",
+     "start": 58.561,
+     "end": 59.311
+    },
+    {
+     "word": "No",
+     "start": 60.174,
+     "end": 60.449
+    },
+    {
+     "word": "clip",
+     "start": 60.461,
+     "end": 60.749
+    },
+    {
+     "word": "art.",
+     "start": 60.761,
+     "end": 61.136
+    },
+    {
+     "word": "No",
+     "start": 61.999,
+     "end": 62.299
+    },
+    {
+     "word": "flat",
+     "start": 62.311,
+     "end": 62.674
+    },
+    {
+     "word": "cut-outs",
+     "start": 62.686,
+     "end": 63.149
+    },
+    {
+     "word": "pretending",
+     "start": 63.161,
+     "end": 63.624
+    },
+    {
+     "word": "to",
+     "start": 63.636,
+     "end": 63.711
+    },
+    {
+     "word": "be",
+     "start": 63.724,
+     "end": 63.861
+    },
+    {
+     "word": "a",
+     "start": 63.874,
+     "end": 63.936
+    },
+    {
+     "word": "game.",
+     "start": 63.949,
+     "end": 64.374
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Then came the big content pass, in version one hundred and forty-seven.",
+   "start": 65.023,
+   "end": 69.225,
+   "words": [
+    {
+     "word": "Then",
+     "start": 65.063,
+     "end": 65.388
+    },
+    {
+     "word": "came",
+     "start": 65.401,
+     "end": 65.651
+    },
+    {
+     "word": "the",
+     "start": 65.663,
+     "end": 65.776
+    },
+    {
+     "word": "big",
+     "start": 65.788,
+     "end": 66.013
+    },
+    {
+     "word": "content",
+     "start": 66.026,
+     "end": 66.513
+    },
+    {
+     "word": "pass,",
+     "start": 66.526,
+     "end": 67.001
+    },
+    {
+     "word": "in",
+     "start": 67.251,
+     "end": 67.401
+    },
+    {
+     "word": "version",
+     "start": 67.413,
+     "end": 67.813
+    },
+    {
+     "word": "one",
+     "start": 67.826,
+     "end": 67.988
+    },
+    {
+     "word": "hundred",
+     "start": 68.001,
+     "end": 68.276
+    },
+    {
+     "word": "and",
+     "start": 68.288,
+     "end": 68.363
+    },
+    {
+     "word": "forty-seven.",
+     "start": 68.376,
+     "end": 69.126
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Three acts of eight days each. Twenty-four days in all.",
+   "start": 69.675,
+   "end": 73.952,
+   "words": [
+    {
+     "word": "Three",
+     "start": 69.715,
+     "end": 70.103
+    },
+    {
+     "word": "acts",
+     "start": 70.115,
+     "end": 70.453
+    },
+    {
+     "word": "of",
+     "start": 70.465,
+     "end": 70.565
+    },
+    {
+     "word": "eight",
+     "start": 70.578,
+     "end": 70.79
+    },
+    {
+     "word": "days",
+     "start": 70.803,
+     "end": 71.115
+    },
+    {
+     "word": "each.",
+     "start": 71.128,
+     "end": 71.603
+    },
+    {
+     "word": "Twenty-four",
+     "start": 72.465,
+     "end": 73.003
+    },
+    {
+     "word": "days",
+     "start": 73.015,
+     "end": 73.353
+    },
+    {
+     "word": "in",
+     "start": 73.365,
+     "end": 73.465
+    },
+    {
+     "word": "all.",
+     "start": 73.478,
+     "end": 73.853
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Boss days.",
+   "start": 74.402,
+   "end": 75.455,
+   "words": [
+    {
+     "word": "Boss",
+     "start": 74.442,
+     "end": 74.78
+    },
+    {
+     "word": "days.",
+     "start": 74.792,
+     "end": 75.355
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Five unlockable balls.",
+   "start": 75.955,
+   "end": 77.82,
+   "words": [
+    {
+     "word": "Five",
+     "start": 75.995,
+     "end": 76.483
+    },
+    {
+     "word": "unlockable",
+     "start": 76.495,
+     "end": 77.12
+    },
+    {
+     "word": "balls.",
+     "start": 77.133,
+     "end": 77.72
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Upgrades that use the coins you earn.",
+   "start": 78.27,
+   "end": 80.448,
+   "words": [
+    {
+     "word": "Upgrades",
+     "start": 78.31,
+     "end": 78.898
+    },
+    {
+     "word": "that",
+     "start": 78.91,
+     "end": 79.048
+    },
+    {
+     "word": "use",
+     "start": 79.06,
+     "end": 79.298
+    },
+    {
+     "word": "the",
+     "start": 79.31,
+     "end": 79.41
+    },
+    {
+     "word": "coins",
+     "start": 79.423,
+     "end": 79.81
+    },
+    {
+     "word": "you",
+     "start": 79.823,
+     "end": 79.948
+    },
+    {
+     "word": "earn.",
+     "start": 79.96,
+     "end": 80.348
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "And a small optional store. There if you want it. Out of the way if you do not.",
+   "start": 80.898,
+   "end": 86.975,
+   "words": [
+    {
+     "word": "And",
+     "start": 80.938,
+     "end": 81.113
+    },
+    {
+     "word": "a",
+     "start": 81.126,
+     "end": 81.176
+    },
+    {
+     "word": "small",
+     "start": 81.188,
+     "end": 81.613
+    },
+    {
+     "word": "optional",
+     "start": 81.626,
+     "end": 82.063
+    },
+    {
+     "word": "store.",
+     "start": 82.076,
+     "end": 82.576
+    },
+    {
+     "word": "There",
+     "start": 83.438,
+     "end": 83.676
+    },
+    {
+     "word": "if",
+     "start": 83.688,
+     "end": 83.813
+    },
+    {
+     "word": "you",
+     "start": 83.826,
+     "end": 83.951
+    },
+    {
+     "word": "want",
+     "start": 83.963,
+     "end": 84.263
+    },
+    {
+     "word": "it.",
+     "start": 84.276,
+     "end": 84.488
+    },
+    {
+     "word": "Out",
+     "start": 85.351,
+     "end": 85.576
+    },
+    {
+     "word": "of",
+     "start": 85.588,
+     "end": 85.663
+    },
+    {
+     "word": "the",
+     "start": 85.676,
+     "end": 85.776
+    },
+    {
+     "word": "way",
+     "start": 85.788,
+     "end": 86.051
+    },
+    {
+     "word": "if",
+     "start": 86.063,
+     "end": 86.188
+    },
+    {
+     "word": "you",
+     "start": 86.201,
+     "end": 86.288
+    },
+    {
+     "word": "do",
+     "start": 86.301,
+     "end": 86.426
+    },
+    {
+     "word": "not.",
+     "start": 86.438,
+     "end": 86.876
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "All of it is real three-dimensional parts and real UI.",
+   "start": 87.475,
+   "end": 90.69,
+   "words": [
+    {
+     "word": "All",
+     "start": 87.515,
+     "end": 87.79
+    },
+    {
+     "word": "of",
+     "start": 87.803,
+     "end": 87.903
+    },
+    {
+     "word": "it",
+     "start": 87.915,
+     "end": 88.028
+    },
+    {
+     "word": "is",
+     "start": 88.04,
+     "end": 88.203
+    },
+    {
+     "word": "real",
+     "start": 88.215,
+     "end": 88.478
+    },
+    {
+     "word": "three-dimensional",
+     "start": 88.49,
+     "end": 89.178
+    },
+    {
+     "word": "parts",
+     "start": 89.19,
+     "end": 89.603
+    },
+    {
+     "word": "and",
+     "start": 89.615,
+     "end": 89.778
+    },
+    {
+     "word": "real",
+     "start": 89.79,
+     "end": 90.04
+    },
+    {
+     "word": "UI.",
+     "start": 90.053,
+     "end": 90.59
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "That is a lot for one phone. But that is the point of one pass per chat: each pass only has to add one thing.",
+   "start": 91.19,
+   "end": 98.455,
+   "words": [
+    {
+     "word": "That",
+     "start": 91.23,
+     "end": 91.493
+    },
+    {
+     "word": "is",
+     "start": 91.505,
+     "end": 91.605
+    },
+    {
+     "word": "a",
+     "start": 91.618,
+     "end": 91.68
+    },
+    {
+     "word": "lot",
+     "start": 91.693,
+     "end": 91.98
+    },
+    {
+     "word": "for",
+     "start": 91.993,
+     "end": 92.155
+    },
+    {
+     "word": "one",
+     "start": 92.168,
+     "end": 92.38
+    },
+    {
+     "word": "phone.",
+     "start": 92.393,
+     "end": 92.855
+    },
+    {
+     "word": "But",
+     "start": 93.718,
+     "end": 93.88
+    },
+    {
+     "word": "that",
+     "start": 93.893,
+     "end": 94.105
+    },
+    {
+     "word": "is",
+     "start": 94.118,
+     "end": 94.23
+    },
+    {
+     "word": "the",
+     "start": 94.243,
+     "end": 94.343
+    },
+    {
+     "word": "point",
+     "start": 94.355,
+     "end": 94.643
+    },
+    {
+     "word": "of",
+     "start": 94.655,
+     "end": 94.743
+    },
+    {
+     "word": "one",
+     "start": 94.755,
+     "end": 94.993
+    },
+    {
+     "word": "pass",
+     "start": 95.005,
+     "end": 95.343
+    },
+    {
+     "word": "per",
+     "start": 95.355,
+     "end": 95.493
+    },
+    {
+     "word": "chat:",
+     "start": 95.505,
+     "end": 95.905
+    },
+    {
+     "word": "each",
+     "start": 96.168,
+     "end": 96.38
+    },
+    {
+     "word": "pass",
+     "start": 96.393,
+     "end": 96.768
+    },
+    {
+     "word": "only",
+     "start": 96.78,
+     "end": 97.03
+    },
+    {
+     "word": "has",
+     "start": 97.043,
+     "end": 97.318
+    },
+    {
+     "word": "to",
+     "start": 97.33,
+     "end": 97.443
+    },
+    {
+     "word": "add",
+     "start": 97.455,
+     "end": 97.73
+    },
+    {
+     "word": "one",
+     "start": 97.743,
+     "end": 97.968
+    },
+    {
+     "word": "thing.",
+     "start": 97.98,
+     "end": 98.355
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "The real test is not how the game looks on a good day. It is what happens when a stranger clicks.",
+   "start": 98.955,
+   "end": 104.87,
+   "words": [
+    {
+     "word": "The",
+     "start": 98.995,
+     "end": 99.145
+    },
+    {
+     "word": "real",
+     "start": 99.158,
+     "end": 99.445
+    },
+    {
+     "word": "test",
+     "start": 99.458,
+     "end": 99.833
+    },
+    {
+     "word": "is",
+     "start": 99.845,
+     "end": 99.945
+    },
+    {
+     "word": "not",
+     "start": 99.958,
+     "end": 100.183
+    },
+    {
+     "word": "how",
+     "start": 100.195,
+     "end": 100.345
+    },
+    {
+     "word": "the",
+     "start": 100.358,
+     "end": 100.47
+    },
+    {
+     "word": "game",
+     "start": 100.483,
+     "end": 100.77
+    },
+    {
+     "word": "looks",
+     "start": 100.783,
+     "end": 101.02
+    },
+    {
+     "word": "on",
+     "start": 101.033,
+     "end": 101.158
+    },
+    {
+     "word": "a",
+     "start": 101.17,
+     "end": 101.22
+    },
+    {
+     "word": "good",
+     "start": 101.233,
+     "end": 101.445
+    },
+    {
+     "word": "day.",
+     "start": 101.458,
+     "end": 101.82
+    },
+    {
+     "word": "It",
+     "start": 102.683,
+     "end": 102.82
+    },
+    {
+     "word": "is",
+     "start": 102.833,
+     "end": 102.945
+    },
+    {
+     "word": "what",
+     "start": 102.958,
+     "end": 103.095
+    },
+    {
+     "word": "happens",
+     "start": 103.108,
+     "end": 103.545
+    },
+    {
+     "word": "when",
+     "start": 103.558,
+     "end": 103.67
+    },
+    {
+     "word": "a",
+     "start": 103.683,
+     "end": 103.733
+    },
+    {
+     "word": "stranger",
+     "start": 103.745,
+     "end": 104.208
+    },
+    {
+     "word": "clicks.",
+     "start": 104.22,
+     "end": 104.77
+    }
+   ]
+  }
+ ]
+}

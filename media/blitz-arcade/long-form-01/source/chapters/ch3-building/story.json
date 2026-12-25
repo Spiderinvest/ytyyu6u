@@ -1,0 +1,67 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "Building it",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "Here is the part nobody believes. There was no computer. No laptop. No Studio open on a desk.",
+   "pause": 0.45
+  },
+  {
+   "line": "One phone, and a cloud AI chat.",
+   "pause": 0.45
+  },
+  {
+   "line": "Ask for one change. Wait. Open the game on the phone. Test it. Find what broke. Go back to the chat. Ask again.",
+   "pause": 0.55
+  },
+  {
+   "line": "One cloud chat per pass. One job at a time.",
+   "pause": 0.45
+  },
+  {
+   "line": "On December the twenty-third, the game was rebuilt from version three to version twenty-three.",
+   "pause": 0.45
+  },
+  {
+   "line": "More than twenty builds in a single day, on a phone.",
+   "pause": 0.45
+  },
+  {
+   "line": "Some passes worked. Some did not.",
+   "pause": 0.45
+  },
+  {
+   "line": "One bad pass gave an error card instead of the game.",
+   "pause": 0.45
+  },
+  {
+   "line": "Another left the snowball wedged under the edge of a roof.",
+   "pause": 0.45
+  },
+  {
+   "line": "Another put the coin text right on top of the timer.",
+   "pause": 0.5
+  },
+  {
+   "line": "Real bugs on a real phone. Each one went back into the chat, and each one came back with a fix.",
+   "pause": 0.5
+  },
+  {
+   "line": "That is what building with AI really looks like. Not one magic prompt. A lot of small rounds.",
+   "pause": 0.5
+  },
+  {
+   "line": "And it is the next pass that makes the game better, not the last one.",
+   "pause": 0.45
+  },
+  {
+   "line": "Today it is at version one hundred and forty-seven, the version with the big content pass.",
+   "pause": 0.5
+  }
+ ]
+}

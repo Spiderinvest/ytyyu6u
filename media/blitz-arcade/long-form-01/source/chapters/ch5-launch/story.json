@@ -1,0 +1,75 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "Launch and Roblox ads",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "The game went live on Roblox, at the link on screen.",
+   "pause": 0.45
+  },
+  {
+   "line": "Then came the test: Roblox ads.",
+   "pause": 0.45
+  },
+  {
+   "line": "The maker put in twenty cents a day. Not twenty dollars. Twenty cents.",
+   "pause": 0.5
+  },
+  {
+   "line": "That is the whole ad budget: one dollar and forty cents a week.",
+   "pause": 0.5
+  },
+  {
+   "line": "Here is what twenty cents a day bought.",
+   "pause": 0.45
+  },
+  {
+   "line": "One thousand and ninety-five impressions.",
+   "pause": 0.4
+  },
+  {
+   "line": "Seventeen clicks.",
+   "pause": 0.4
+  },
+  {
+   "line": "Five plays.",
+   "pause": 0.5
+  },
+  {
+   "line": "A click rate of one point six percent.",
+   "pause": 0.45
+  },
+  {
+   "line": "Four cents for every play.",
+   "pause": 0.45
+  },
+  {
+   "line": "No, that is not a typo.",
+   "pause": 0.5
+  },
+  {
+   "line": "Read those numbers again. One thousand and ninety-five saw the ad. Seventeen clicked. Five played.",
+   "pause": 0.5
+  },
+  {
+   "line": "So the ad did work. People clicked. Some played.",
+   "pause": 0.45
+  },
+  {
+   "line": "But at four cents a play, and only five plays, it does not pay for anything yet.",
+   "pause": 0.45
+  },
+  {
+   "line": "And the ads are paused now. They stay paused until the game passes a check on a phone.",
+   "pause": 0.5
+  },
+  {
+   "line": "So this chapter stops here, honestly. The ads bought a small, real answer, not a win.",
+   "pause": 0.6
+  }
+ ]
+}

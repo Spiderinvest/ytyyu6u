@@ -1,0 +1,43 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "Can a 15-year-old make a Roblox game that makes money?",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "Can a fifteen-year-old make a Roblox game that makes money?",
+   "pause": 0.55
+  },
+  {
+   "line": "That is the question this video has to answer.",
+   "pause": 0.4
+  },
+  {
+   "line": "It sounds like a clickbait title, or a joke, or both.",
+   "pause": 0.45
+  },
+  {
+   "line": "This is Destroy the Village, a game that is live on Roblox right now, at version one hundred and forty-seven.",
+   "pause": 0.45
+  },
+  {
+   "line": "The maker is fifteen. No computer. Only a phone.",
+   "pause": 0.5
+  },
+  {
+   "line": "The whole game was built by talking to cloud AI chats.",
+   "pause": 0.45
+  },
+  {
+   "line": "Here is the idea, the build, the art, the ads, the money, and the honest answer.",
+   "pause": 0.45
+  },
+  {
+   "line": "And the answer is not the one a thumbnail would give you.",
+   "pause": 0.4
+  }
+ ]
+}

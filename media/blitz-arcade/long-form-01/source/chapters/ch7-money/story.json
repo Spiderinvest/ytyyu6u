@@ -1,0 +1,59 @@
+{
+ "channel": "Blitz Arcade",
+ "title": "How much it made",
+ "fps": 30,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-ChristopherNeural"
+ },
+ "beats": [
+  {
+   "line": "Here is the money. The reason for the question in the title.",
+   "pause": 0.45
+  },
+  {
+   "line": "Today, Destroy the Village has made: nothing.",
+   "pause": 0.55
+  },
+  {
+   "line": "Zero. No cash out. Not one payout.",
+   "pause": 0.5
+  },
+  {
+   "line": "Roblox pays developers through a program called DevEx.",
+   "pause": 0.45
+  },
+  {
+   "line": "DevEx pays about zero point zero zero three five dollars per Robux.",
+   "pause": 0.5
+  },
+  {
+   "line": "A thousand Robux is about three dollars and fifty cents.",
+   "pause": 0.45
+  },
+  {
+   "line": "And to cash out at all, you need one hundred thousand Robux.",
+   "pause": 0.5
+  },
+  {
+   "line": "That is three hundred and fifty dollars of Robux before one cent can leave Roblox.",
+   "pause": 0.55
+  },
+  {
+   "line": "The Roblox page today shows ten visits and zero favorites.",
+   "pause": 0.45
+  },
+  {
+   "line": "Five plays came from the ads.",
+   "pause": 0.5
+  },
+  {
+   "line": "So the honest number is not small. There is no number yet.",
+   "pause": 0.5
+  },
+  {
+   "line": "Nothing has been cashed out, because nothing can be yet.",
+   "pause": 0.5
+  }
+ ]
+}

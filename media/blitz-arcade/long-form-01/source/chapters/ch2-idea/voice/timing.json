@@ -1,0 +1,812 @@
+{
+ "provider": "free",
+ "voice": "en-US-ChristopherNeural",
+ "duration": 55.637,
+ "lines": [
+  {
+   "index": 0,
+   "text": "A snowball sits at the top of a hill, above a village.",
+   "start": 0,
+   "end": 3.29,
+   "words": [
+    {
+     "word": "A",
+     "start": 0.04,
+     "end": 0.165
+    },
+    {
+     "word": "snowball",
+     "start": 0.178,
+     "end": 0.753
+    },
+    {
+     "word": "sits",
+     "start": 0.765,
+     "end": 1.078
+    },
+    {
+     "word": "at",
+     "start": 1.09,
+     "end": 1.165
+    },
+    {
+     "word": "the",
+     "start": 1.178,
+     "end": 1.265
+    },
+    {
+     "word": "top",
+     "start": 1.277,
+     "end": 1.565
+    },
+    {
+     "word": "of",
+     "start": 1.578,
+     "end": 1.665
+    },
+    {
+     "word": "a",
+     "start": 1.678,
+     "end": 1.74
+    },
+    {
+     "word": "hill,",
+     "start": 1.753,
+     "end": 2.103
+    },
+    {
+     "word": "above",
+     "start": 2.302,
+     "end": 2.565
+    },
+    {
+     "word": "a",
+     "start": 2.578,
+     "end": 2.64
+    },
+    {
+     "word": "village.",
+     "start": 2.653,
+     "end": 3.19
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "You roll it. It gets bigger. It rolls down. And it smashes the village.",
+   "start": 3.74,
+   "end": 10.542,
+   "words": [
+    {
+     "word": "You",
+     "start": 3.78,
+     "end": 3.968
+    },
+    {
+     "word": "roll",
+     "start": 3.98,
+     "end": 4.23
+    },
+    {
+     "word": "it.",
+     "start": 4.243,
+     "end": 4.468
+    },
+    {
+     "word": "It",
+     "start": 5.33,
+     "end": 5.48
+    },
+    {
+     "word": "gets",
+     "start": 5.493,
+     "end": 5.73
+    },
+    {
+     "word": "bigger.",
+     "start": 5.743,
+     "end": 6.218
+    },
+    {
+     "word": "It",
+     "start": 7.08,
+     "end": 7.255
+    },
+    {
+     "word": "rolls",
+     "start": 7.268,
+     "end": 7.593
+    },
+    {
+     "word": "down.",
+     "start": 7.605,
+     "end": 8.055
+    },
+    {
+     "word": "And",
+     "start": 8.918,
+     "end": 9.08
+    },
+    {
+     "word": "it",
+     "start": 9.093,
+     "end": 9.193
+    },
+    {
+     "word": "smashes",
+     "start": 9.205,
+     "end": 9.768
+    },
+    {
+     "word": "the",
+     "start": 9.78,
+     "end": 9.868
+    },
+    {
+     "word": "village.",
+     "start": 9.88,
+     "end": 10.443
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "That is the whole idea. One giant snowball, one hill, and a village that does not survive it.",
+   "start": 11.042,
+   "end": 17.457,
+   "words": [
+    {
+     "word": "That",
+     "start": 11.082,
+     "end": 11.344
+    },
+    {
+     "word": "is",
+     "start": 11.357,
+     "end": 11.482
+    },
+    {
+     "word": "the",
+     "start": 11.494,
+     "end": 11.582
+    },
+    {
+     "word": "whole",
+     "start": 11.594,
+     "end": 11.869
+    },
+    {
+     "word": "idea.",
+     "start": 11.882,
+     "end": 12.407
+    },
+    {
+     "word": "One",
+     "start": 13.269,
+     "end": 13.582
+    },
+    {
+     "word": "giant",
+     "start": 13.594,
+     "end": 13.957
+    },
+    {
+     "word": "snowball,",
+     "start": 13.969,
+     "end": 14.582
+    },
+    {
+     "word": "one",
+     "start": 14.794,
+     "end": 14.982
+    },
+    {
+     "word": "hill,",
+     "start": 14.994,
+     "end": 15.332
+    },
+    {
+     "word": "and",
+     "start": 15.582,
+     "end": 15.682
+    },
+    {
+     "word": "a",
+     "start": 15.694,
+     "end": 15.732
+    },
+    {
+     "word": "village",
+     "start": 15.744,
+     "end": 16.169
+    },
+    {
+     "word": "that",
+     "start": 16.182,
+     "end": 16.294
+    },
+    {
+     "word": "does",
+     "start": 16.307,
+     "end": 16.469
+    },
+    {
+     "word": "not",
+     "start": 16.482,
+     "end": 16.707
+    },
+    {
+     "word": "survive",
+     "start": 16.719,
+     "end": 17.144
+    },
+    {
+     "word": "it.",
+     "start": 17.157,
+     "end": 17.357
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Coins come in as you smash. A streak builds while you keep going.",
+   "start": 17.907,
+   "end": 22.66,
+   "words": [
+    {
+     "word": "Coins",
+     "start": 17.947,
+     "end": 18.385
+    },
+    {
+     "word": "come",
+     "start": 18.397,
+     "end": 18.61
+    },
+    {
+     "word": "in",
+     "start": 18.622,
+     "end": 18.81
+    },
+    {
+     "word": "as",
+     "start": 18.822,
+     "end": 18.96
+    },
+    {
+     "word": "you",
+     "start": 18.972,
+     "end": 19.072
+    },
+    {
+     "word": "smash.",
+     "start": 19.085,
+     "end": 19.747
+    },
+    {
+     "word": "A",
+     "start": 20.61,
+     "end": 20.71
+    },
+    {
+     "word": "streak",
+     "start": 20.722,
+     "end": 21.11
+    },
+    {
+     "word": "builds",
+     "start": 21.122,
+     "end": 21.497
+    },
+    {
+     "word": "while",
+     "start": 21.51,
+     "end": 21.672
+    },
+    {
+     "word": "you",
+     "start": 21.685,
+     "end": 21.81
+    },
+    {
+     "word": "keep",
+     "start": 21.822,
+     "end": 22.085
+    },
+    {
+     "word": "going.",
+     "start": 22.097,
+     "end": 22.56
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Then you spend the coins on upgrades, so the next roll hits harder than the last.",
+   "start": 23.11,
+   "end": 27.587,
+   "words": [
+    {
+     "word": "Then",
+     "start": 23.15,
+     "end": 23.388
+    },
+    {
+     "word": "you",
+     "start": 23.4,
+     "end": 23.525
+    },
+    {
+     "word": "spend",
+     "start": 23.537,
+     "end": 23.813
+    },
+    {
+     "word": "the",
+     "start": 23.825,
+     "end": 23.9
+    },
+    {
+     "word": "coins",
+     "start": 23.912,
+     "end": 24.325
+    },
+    {
+     "word": "on",
+     "start": 24.338,
+     "end": 24.513
+    },
+    {
+     "word": "upgrades,",
+     "start": 24.525,
+     "end": 25.113
+    },
+    {
+     "word": "so",
+     "start": 25.325,
+     "end": 25.463
+    },
+    {
+     "word": "the",
+     "start": 25.475,
+     "end": 25.563
+    },
+    {
+     "word": "next",
+     "start": 25.575,
+     "end": 25.875
+    },
+    {
+     "word": "roll",
+     "start": 25.888,
+     "end": 26.138
+    },
+    {
+     "word": "hits",
+     "start": 26.15,
+     "end": 26.338
+    },
+    {
+     "word": "harder",
+     "start": 26.35,
+     "end": 26.688
+    },
+    {
+     "word": "than",
+     "start": 26.7,
+     "end": 26.813
+    },
+    {
+     "word": "the",
+     "start": 26.825,
+     "end": 26.9
+    },
+    {
+     "word": "last.",
+     "start": 26.912,
+     "end": 27.488
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "That is the loop. Simple enough to explain in one breath.",
+   "start": 28.087,
+   "end": 32.34,
+   "words": [
+    {
+     "word": "That",
+     "start": 28.127,
+     "end": 28.402
+    },
+    {
+     "word": "is",
+     "start": 28.415,
+     "end": 28.54
+    },
+    {
+     "word": "the",
+     "start": 28.552,
+     "end": 28.665
+    },
+    {
+     "word": "loop.",
+     "start": 28.677,
+     "end": 29.09
+    },
+    {
+     "word": "Simple",
+     "start": 29.952,
+     "end": 30.377
+    },
+    {
+     "word": "enough",
+     "start": 30.39,
+     "end": 30.665
+    },
+    {
+     "word": "to",
+     "start": 30.677,
+     "end": 30.802
+    },
+    {
+     "word": "explain",
+     "start": 30.815,
+     "end": 31.352
+    },
+    {
+     "word": "in",
+     "start": 31.365,
+     "end": 31.502
+    },
+    {
+     "word": "one",
+     "start": 31.515,
+     "end": 31.752
+    },
+    {
+     "word": "breath.",
+     "start": 31.765,
+     "end": 32.24
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "And everyone who picks it up knows exactly what to do in the first second.",
+   "start": 32.79,
+   "end": 36.543,
+   "words": [
+    {
+     "word": "And",
+     "start": 32.83,
+     "end": 33.03
+    },
+    {
+     "word": "everyone",
+     "start": 33.043,
+     "end": 33.418
+    },
+    {
+     "word": "who",
+     "start": 33.43,
+     "end": 33.555
+    },
+    {
+     "word": "picks",
+     "start": 33.568,
+     "end": 33.868
+    },
+    {
+     "word": "it",
+     "start": 33.88,
+     "end": 33.955
+    },
+    {
+     "word": "up",
+     "start": 33.968,
+     "end": 34.118
+    },
+    {
+     "word": "knows",
+     "start": 34.13,
+     "end": 34.418
+    },
+    {
+     "word": "exactly",
+     "start": 34.43,
+     "end": 34.943
+    },
+    {
+     "word": "what",
+     "start": 34.955,
+     "end": 35.143
+    },
+    {
+     "word": "to",
+     "start": 35.155,
+     "end": 35.243
+    },
+    {
+     "word": "do",
+     "start": 35.255,
+     "end": 35.455
+    },
+    {
+     "word": "in",
+     "start": 35.468,
+     "end": 35.543
+    },
+    {
+     "word": "the",
+     "start": 35.555,
+     "end": 35.618
+    },
+    {
+     "word": "first",
+     "start": 35.63,
+     "end": 35.943
+    },
+    {
+     "word": "second.",
+     "start": 35.955,
+     "end": 36.443
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "It is the kind of idea that looks easy on paper. Then you try to build it.",
+   "start": 36.993,
+   "end": 41.845,
+   "words": [
+    {
+     "word": "It",
+     "start": 37.033,
+     "end": 37.17
+    },
+    {
+     "word": "is",
+     "start": 37.183,
+     "end": 37.295
+    },
+    {
+     "word": "the",
+     "start": 37.308,
+     "end": 37.395
+    },
+    {
+     "word": "kind",
+     "start": 37.408,
+     "end": 37.67
+    },
+    {
+     "word": "of",
+     "start": 37.683,
+     "end": 37.758
+    },
+    {
+     "word": "idea",
+     "start": 37.77,
+     "end": 38.183
+    },
+    {
+     "word": "that",
+     "start": 38.195,
+     "end": 38.37
+    },
+    {
+     "word": "looks",
+     "start": 38.383,
+     "end": 38.633
+    },
+    {
+     "word": "easy",
+     "start": 38.645,
+     "end": 38.945
+    },
+    {
+     "word": "on",
+     "start": 38.958,
+     "end": 39.083
+    },
+    {
+     "word": "paper.",
+     "start": 39.095,
+     "end": 39.608
+    },
+    {
+     "word": "Then",
+     "start": 40.47,
+     "end": 40.695
+    },
+    {
+     "word": "you",
+     "start": 40.708,
+     "end": 40.82
+    },
+    {
+     "word": "try",
+     "start": 40.833,
+     "end": 41.095
+    },
+    {
+     "word": "to",
+     "start": 41.108,
+     "end": 41.22
+    },
+    {
+     "word": "build",
+     "start": 41.233,
+     "end": 41.533
+    },
+    {
+     "word": "it.",
+     "start": 41.545,
+     "end": 41.745
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "On Roblox, the page calls the game Destroy The Village! Snowball Race. Same game.",
+   "start": 42.295,
+   "end": 49.772,
+   "words": [
+    {
+     "word": "On",
+     "start": 42.335,
+     "end": 42.572
+    },
+    {
+     "word": "Roblox,",
+     "start": 42.585,
+     "end": 43.235
+    },
+    {
+     "word": "the",
+     "start": 43.422,
+     "end": 43.535
+    },
+    {
+     "word": "page",
+     "start": 43.547,
+     "end": 43.935
+    },
+    {
+     "word": "calls",
+     "start": 43.947,
+     "end": 44.285
+    },
+    {
+     "word": "the",
+     "start": 44.297,
+     "end": 44.397
+    },
+    {
+     "word": "game",
+     "start": 44.41,
+     "end": 44.672
+    },
+    {
+     "word": "Destroy",
+     "start": 44.685,
+     "end": 45.147
+    },
+    {
+     "word": "The",
+     "start": 45.16,
+     "end": 45.247
+    },
+    {
+     "word": "Village!",
+     "start": 45.26,
+     "end": 45.81
+    },
+    {
+     "word": "Snowball",
+     "start": 46.672,
+     "end": 47.372
+    },
+    {
+     "word": "Race.",
+     "start": 47.385,
+     "end": 47.91
+    },
+    {
+     "word": "Same",
+     "start": 48.772,
+     "end": 49.21
+    },
+    {
+     "word": "game.",
+     "start": 49.222,
+     "end": 49.672
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "A snowball, a hill, a village, and a phone that nobody expected to build it.",
+   "start": 50.222,
+   "end": 55.037,
+   "words": [
+    {
+     "word": "A",
+     "start": 50.262,
+     "end": 50.387
+    },
+    {
+     "word": "snowball,",
+     "start": 50.399,
+     "end": 51.049
+    },
+    {
+     "word": "a",
+     "start": 51.287,
+     "end": 51.337
+    },
+    {
+     "word": "hill,",
+     "start": 51.349,
+     "end": 51.749
+    },
+    {
+     "word": "a",
+     "start": 51.974,
+     "end": 52.024
+    },
+    {
+     "word": "village,",
+     "start": 52.037,
+     "end": 52.512
+    },
+    {
+     "word": "and",
+     "start": 52.662,
+     "end": 52.787
+    },
+    {
+     "word": "a",
+     "start": 52.799,
+     "end": 52.862
+    },
+    {
+     "word": "phone",
+     "start": 52.874,
+     "end": 53.237
+    },
+    {
+     "word": "that",
+     "start": 53.249,
+     "end": 53.399
+    },
+    {
+     "word": "nobody",
+     "start": 53.412,
+     "end": 53.799
+    },
+    {
+     "word": "expected",
+     "start": 53.812,
+     "end": 54.312
+    },
+    {
+     "word": "to",
+     "start": 54.324,
+     "end": 54.424
+    },
+    {
+     "word": "build",
+     "start": 54.437,
+     "end": 54.724
+    },
+    {
+     "word": "it.",
+     "start": 54.737,
+     "end": 54.937
+    }
+   ]
+  }
+ ]
+}
