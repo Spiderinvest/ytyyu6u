@@ -1,0 +1,86 @@
+{
+  "view": "3d",
+  "skin": "tally3d",
+  "channel": "HISTORYCAPS",
+  "handle": "@HistoryCaps",
+  "run": "SHORT 04",
+  "edition": "THE DAILY RECORD",
+  "title": "Why did England keep its money on sticks?",
+  "mood": "paper",
+  "fps": 30,
+  "captions": false,
+  "captionWords": 5,
+  "tail": 2.3,
+  "voice": {
+    "provider": "free",
+    "id": "en-US-ChristopherNeural",
+    "speed": 1.0
+  },
+  "beats": [
+    {
+      "line": "England's money was wood.",
+      "shots": [
+        { "on": 0, "art": "macroStick", "tag": "ENGLAND. MONEY. WOOD.", "tagStyle": "open" }
+      ],
+      "pause": 0.47
+    },
+    {
+      "line": "For seven hundred years, the English treasury kept payments on sticks.",
+      "shots": [
+        { "on": 0, "art": "wideSticks" }
+      ],
+      "pause": 0.7
+    },
+    {
+      "line": "A clerk cut notches into hazel wood. Bigger notch, bigger sum. Then he split the stick down the middle.",
+      "shots": [
+        { "on": 0, "art": "carve", "note": "1 notch = 1 sum", "noteAt": 8.0, "cuts": [[0.64, 1.70, 0.22], [1.55, 0.86, 0.50]] },
+        { "on": "Bigger", "art": "bigNotch", "note": "1 notch = 1 sum", "noteAt": 8.0, "cuts": [[0.45, -0.88, 0.66]] },
+        { "on": "Then", "art": "split", "note": "1 notch = 1 sum", "noteAt": 8.0 }
+      ],
+      "pause": 0.2
+    },
+    {
+      "line": "One half went to the person who paid. One half stayed in the treasury.",
+      "shots": [
+        { "on": 0, "art": "payer", "cards": ["HALF 1: the payer", "HALF 2: the treasury"] },
+        { "on": "stayed", "art": "treasury", "cards": ["HALF 1: the payer", "HALF 2: the treasury"] }
+      ],
+      "pause": 0.6
+    },
+    {
+      "line": "To check it, you put the two halves together. If the notches line up and the grain matches, the numbers are true.",
+      "shots": [
+        { "on": 0, "art": "matchApart" },
+        { "on": "two", "art": "matchJoin", "tag": "match the notches" }
+      ],
+      "pause": 0.5
+    },
+    {
+      "line": "That is the word tally. It means to match.",
+      "shots": [
+        { "on": 0, "art": "tally", "tag": "tally (v.): to match", "tagStyle": "small" }
+      ],
+      "pause": 0.5
+    },
+    {
+      "line": "It needed no paper. And a stick survives water, rats, and five hundred years in a chest.",
+      "shots": [
+        { "on": 0, "art": "noPaper" },
+        { "on": "survives", "art": "chest" }
+      ],
+      "pause": 0.15
+    },
+    {
+      "line": "Then, in 1826, the treasury stopped. The old sticks stayed in the building.",
+      "shots": [
+        { "on": 0, "art": "end1826", "tag": "1826: the end", "comment": "Would you trust a bank that gave you half a stick?" }
+      ]
+    }
+  ],
+  "look": {
+    "grain": 0.04,
+    "vignette": 0.16,
+    "grade": 0.08
+  }
+}
