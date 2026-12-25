@@ -1,0 +1,90 @@
+{
+ "slug": "lavalab6cement",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 4,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1680,
+ "seconds": 56.0,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "pour",
+   "scene": "crater",
+   "from": 0,
+   "to": 315,
+   "params": {
+    "T0": 0.0,
+    "ev": {
+     "pour": 0.62,
+     "block": 11.55,
+     "rebar": 22.0,
+     "cinder": 32.85
+    }
+   }
+  },
+  {
+   "id": "block",
+   "scene": "crater",
+   "from": 315,
+   "to": 630,
+   "params": {
+    "T0": 10.5,
+    "ev": {
+     "pour": 0.62,
+     "block": 11.55,
+     "rebar": 22.0,
+     "cinder": 32.85
+    }
+   }
+  },
+  {
+   "id": "rebar",
+   "scene": "crater",
+   "from": 630,
+   "to": 960,
+   "params": {
+    "T0": 21.0,
+    "ev": {
+     "pour": 0.62,
+     "block": 11.55,
+     "rebar": 22.0,
+     "cinder": 32.85
+    }
+   }
+  },
+  {
+   "id": "cinder",
+   "scene": "crater",
+   "from": 960,
+   "to": 1320,
+   "params": {
+    "T0": 32.0,
+    "ev": {
+     "pour": 0.62,
+     "block": 11.55,
+     "rebar": 22.0,
+     "cinder": 32.85
+    }
+   }
+  },
+  {
+   "id": "outro",
+   "scene": "crater",
+   "from": 1320,
+   "to": 1680,
+   "params": {
+    "T0": 44.0,
+    "ev": {
+     "pour": 0.62,
+     "block": 11.55,
+     "rebar": 22.0,
+     "cinder": 32.85
+    }
+   }
+  }
+ ],
+ "captions": []
+}

@@ -1,4 +1,58 @@
-# Lava Lab (@LavaLabShorts) — Shorts 01–05 (lava experiment Shorts)
+# Lava Lab (@LavaLabShorts) — Shorts 01–07 (lava experiment Shorts)
+
+## Short 07 — "Butter vs Lava 🌋" (pure lava experiment Short, 4K master + 1080 upload copy)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab7butter` in `project/src/videos/lavalab7butter/` (source copy `source7/`). Same real 3D crater take and look as Shorts 05 and 06: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam/fog, glow sparks, embers, point lights, impact flashes, bloom. Raw chunks at 540x960 composed 4x = **2160x3840**, 30 fps. No captions, no text, no title card: one text idea at a time is the spoken line only.
+- **One continuous low, close take, no cuts:** 5 shots (`butter` 0–10.5, `dryice` 10.5–21.0, `jar` 21.0–32.0, `bag` 32.0–44.0, `outro` 44.0–56.0 s), all the same `crater` scene with global time `T = T0 + t`. Rendered as 8 chunks of 210 frames (`tools/render_chunks7.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one encode with the mixed WAV (`tools/assemble7.sh`: 4K master at 2160x3840 crf 18 maxrate 14M; 1080x1920 copy at crf 21 maxrate 3.2M, AAC 192k, faststart).
+- **Title:** `Butter vs Lava 🌋` (one emoji). **Description:** what goes in, closing question, hashtags, then the exact AI disclosure line on its own last line. Audience: not made for kids.
+- **Four new drops (nothing repeated from Shorts 01–06):**
+  - 0–10.5 s — hook in the first second: a **whole stick of butter** (pale yellow block with a cream paper band) is already falling at frame 0 and hits the lava at 0.62 s with a splash and fizz. It flattens and melts into a glossy yellow puddle by 2.4 s, then flares up: a tall yellow-orange flame column climbs off it with dark greasy smoke and yellow sparks (2.0–5.5 s, strong warm light on the crater), and the butter chars and sinks away by 6.6 s.
+  - 10.5–21.0 s — a **block of dry ice** (frosty white-blue block with frost lumps) falls from 10.92 s and lands at 11.55 s. Cold white spray, then it hisses on the lava: thick white fog rolls low and wide over the pool (11.8–17.3 s), the block shakes and shrinks, then at 17.35 s it **bursts violently**: white flash, steam blast, 14 frost chunks fly up and out, sparks and a big lava ripple, and the fog thins out to 21.0 s.
+  - 21.0–32.0 s — a **tipped glass jar of marshmallows** swings in at 21.0 s and pours 16 white marshmallows from 21.3 s, landing at 22.0 s onward. They bob on the lava, **puff up** bigger, turn golden, then toast and char dark with a little smoke and glow; then they sink one by one (27.2–31.5 s).
+  - 32.0–44.0 s — a **brown paper bag of glass marbles** (with marbles poking out of the top) falls from 32.2 s and hits at 32.85 s with a splash; the bag flattens and sinks as 22 glossy coloured glass marbles scatter across the lava, rest, sink a little and heat up to glowing orange by ~37 s. From 38.6 s they **pop back up** as bright glowing orange blobs, arc up and trail embers, then fall back and sink until ~43 s.
+  - 44.0–56.0 s — quiet lava aftermath like Short 06: slow pull-back, drifting warm embers, steam column, flowing plates. No text.
+- **Audio:** human-style voice (Kokoro `am_fenrir`, rate 0, no captions) + generated score (moods tense → mystery → dread → playful → wonder) + SFX (`whoosh`, `thud`, `lava_splash`, `sizzle`, `flare`, `sparkle`, `pop`, `rumble`, `explosion`, `glass`) and `lavaroar` ambience.
+
+### Short 07 files
+
+- `seventh/lava-lab-short-07-4k.mp4` — 4K master: 2160x3840, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 96.12 MB (100,784,335 bytes), 56.00 s (1680 frames).
+- `seventh/lava-lab-short-07.mp4` — 1080x1920 upload copy: 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 22.89 MB (23,998,431 bytes), 56.00 s (1680 frames), under 25 MB.
+- `seventh/title.txt`, `seventh/description.txt` (ends with the AI disclosure line), `seventh/thumbnail.jpg` (1080x1920 frame at 3.1 s: butter flare), `seventh/checks.sh`, `seventh/checks.txt`.
+- `seventh/preview/` — 29 stills from the 1080 copy (`preview-*.jpg`), plus `hook.jpg` (0.35 s), `middle.jpg` (25.4 s toasted marshmallows), `end.jpg` (55.5 s), `sheet.jpg`.
+- `source7/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `make_script7.py`, `build_audio.py`, `music.py`, `sfx.py`, `voice.py`, `render_chunks7.sh`, `assemble7.sh`, `checks.sh`. `checks-out/checks7.log` — full check log. `project/out/lavalab7butter/` holds the raw 4K chunk renders and `raw_video.mp4` (ignored).
+
+### Short 07 checks (final files)
+
+- **4K master:** 96.12 MB; 56.00 s, H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Audio mean -17.2 dB, max -4.3 dB; ebur128 I -14.6 LUFS, LRA 6.9 LU, true peak -4.3 dBFS.
+- **1080 copy:** 22.89 MB (under 25 MB); 56.00 s, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Same audio levels.
+
+
+## Short 06 — "Cement vs Lava 🌋" (pure lava experiment Short, 4K master + 1080 upload copy)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab6cement` in `project/src/videos/lavalab6cement/` (source copy `source6/`). Same real 3D crater take and look as Short 05: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam, glow sparks, embers, point lights, impact flashes, bloom. Raw chunks at 540x960 composed 4x = **2160x3840**, 30 fps. No captions, no text, no title card: one text idea at a time is the spoken line only. (The earlier `lavalab6` "Soda Cans vs Lava" slug from the all-channels batch is untouched.)
+- **One continuous low, close take, no cuts:** 5 shots (`pour` 0–10.5, `block` 10.5–21.0, `rebar` 21.0–32.0, `cinder` 32.0–44.0, `outro` 44.0–56.0 s), all the same `crater` scene with global time `T = T0 + t`. Rendered as 8 chunks of 210 frames (`tools/render_chunks6.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one encode with the mixed WAV (`tools/assemble6.sh`: 4K master at 2160x3840 crf 18 maxrate 14M; 1080x1920 copy at crf 21 maxrate 3.2M, AAC 192k, faststart).
+- **Title:** `Cement vs Lava 🌋` (one emoji). **Description:** what goes in, closing question, hashtags, then the exact AI disclosure line on its own last line.
+- **Four new drops (nothing repeated from Shorts 01–05):**
+  - 0–10.5 s — hook in the first second: a **tipped steel bucket pours wet concrete** from frame one; the grey stream falls from 0.2 s and hits the lava at 0.62 s with a splash and fizz. The wet concrete spreads into a grey mound, sets darker, cracks at 7.2 s and sinks in 8 chunks (7.4–9.4 s) with steam.
+  - 10.5–21.0 s — a **cured concrete block** (two halves with chipped corners) falls from 10.9 s and lands hard at 11.55 s. It glows orange at the base, a bright crack line runs down the front face (14.45–16.0 s), then it splits in two at 17.0 s and both halves sink slowly until 21.0 s.
+  - 21.0–32.0 s — a **ribbed steel rebar rod** drops tumbling from 21.38 s and hits at 22.0 s with orange sparks. It heats red-orange, sags and bends like rubber (22.9–25.3 s), then sinks end-first at 25.6–27.6 s with a steam column.
+  - 32.0–44.0 s — a **hollow two-core cinder block** (real open holes) falls from 32.2 s and hits at 32.85 s with a big splash. It **floats** and bobs; lava rises inside both holes (34.45–37.45 s) while steam shoots out; it tips over at 37.75–40.45 s and slowly sinks at 38.85–42.55 s.
+  - 44.0–56.0 s — quiet lava aftermath like Short 05: slow pull-back, drifting warm embers, steam column, flowing plates. No text.
+- **Audio:** human-style voice (Kokoro `am_fenrir`, rate 0, no captions) + generated score (moods tense → mystery → dread → playful → wonder) + SFX (`whoosh`, `thud`, `lava_splash`, `sizzle`, `flare`, `sparkle`, `pop`, `crack`, `rumble`) and `lavaroar` ambience.
+
+### Short 06 files
+
+- `sixth/lava-lab-short-06-4k.mp4` — 4K master: 2160x3840, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 96.09 MB (100,755,455 bytes), 56.00 s (1680 frames).
+- `sixth/lava-lab-short-06.mp4` — 1080x1920 upload copy: 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 22.94 MB (24,052,460 bytes), 56.00 s (1680 frames), under 25 MB.
+- `sixth/title.txt`, `sixth/description.txt` (ends with the AI disclosure line), `sixth/checks.sh`, `sixth/checks.txt`.
+- `sixth/preview/` — 20 stills from the 1080 copy (`preview-*.jpg`), plus `hook.jpg` (0.65 s), `middle.jpg` (35.5 s floating cinder block), `end.jpg` (55.5 s), `sheet.jpg`.
+- `source6/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `make_script6.py`, `build_audio.py`, `render_chunks6.sh`, `assemble6.sh`, `checks.sh`. `checks-out/checks6.log` — full check log. `project/out/lavalab6cement/` holds the raw 4K chunk renders and `raw_video.mp4` (ignored).
+
+### Short 06 checks (final files)
+
+- **4K master:** 96.09 MB; 56.00 s, H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 206 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Audio mean -17.2 dB, max -4.4 dB; ebur128 I -14.6 LUFS, LRA 6.8 LU, true peak -4.1 dBFS.
+- **1080 copy:** 22.94 MB (under 25 MB); 56.00 s, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 206 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Same audio levels.
+
 
 ## Short 05 — "Candy vs Lava 🌋" (pure lava experiment Short, 4K raw → clean 1080x1920 master)
 

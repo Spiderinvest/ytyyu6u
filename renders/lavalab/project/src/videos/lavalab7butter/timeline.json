@@ -1,0 +1,90 @@
+{
+ "slug": "lavalab7butter",
+ "fps": 30,
+ "width": 540,
+ "height": 960,
+ "scale": 4,
+ "render_profile": "cinematic",
+ "pixelated": false,
+ "frames": 1680,
+ "seconds": 56.0,
+ "caption_style": "word",
+ "shots": [
+  {
+   "id": "butter",
+   "scene": "crater",
+   "from": 0,
+   "to": 315,
+   "params": {
+    "T0": 0.0,
+    "ev": {
+     "butter": 0.62,
+     "dryice": 11.55,
+     "jar": 22.0,
+     "bag": 32.85
+    }
+   }
+  },
+  {
+   "id": "dryice",
+   "scene": "crater",
+   "from": 315,
+   "to": 630,
+   "params": {
+    "T0": 10.5,
+    "ev": {
+     "butter": 0.62,
+     "dryice": 11.55,
+     "jar": 22.0,
+     "bag": 32.85
+    }
+   }
+  },
+  {
+   "id": "jar",
+   "scene": "crater",
+   "from": 630,
+   "to": 960,
+   "params": {
+    "T0": 21.0,
+    "ev": {
+     "butter": 0.62,
+     "dryice": 11.55,
+     "jar": 22.0,
+     "bag": 32.85
+    }
+   }
+  },
+  {
+   "id": "bag",
+   "scene": "crater",
+   "from": 960,
+   "to": 1320,
+   "params": {
+    "T0": 32.0,
+    "ev": {
+     "butter": 0.62,
+     "dryice": 11.55,
+     "jar": 22.0,
+     "bag": 32.85
+    }
+   }
+  },
+  {
+   "id": "outro",
+   "scene": "crater",
+   "from": 1320,
+   "to": 1680,
+   "params": {
+    "T0": 44.0,
+    "ev": {
+     "butter": 0.62,
+     "dryice": 11.55,
+     "jar": 22.0,
+     "bag": 32.85
+    }
+   }
+  }
+ ],
+ "captions": []
+}
