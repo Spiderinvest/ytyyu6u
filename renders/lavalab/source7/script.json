@@ -1,0 +1,633 @@
+{
+  "title": "Butter vs Lava 🌋",
+  "aspect": "9:16",
+  "render_profile": "cinematic",
+  "seed": 97,
+  "mood": "tense",
+  "root": "D",
+  "music_gain": 0.55,
+  "caption_style": "word",
+  "voice": {
+    "gender": "male",
+    "name": "am_fenrir",
+    "rate": 0
+  },
+  "shots": [
+    {
+      "id": "butter",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "tense",
+        "root": "D",
+        "gain": 0.85
+      },
+      "params": {
+        "T0": 0.0,
+        "ev": {
+          "butter": 0.62,
+          "dryice": 11.55,
+          "jar": 22.0,
+          "bag": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "gain": 0.32,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.62,
+          "gain": 0.46,
+          "pan": 0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 0.74,
+          "gain": 0.4,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 0.85,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.25,
+          "gain": 0.16,
+          "pan": -0.1
+        },
+        {
+          "name": "sizzle",
+          "at": 1.6,
+          "gain": 0.24,
+          "pan": -0.12
+        },
+        {
+          "name": "pop",
+          "at": 2.1,
+          "gain": 0.18,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 2.5,
+          "gain": 0.44,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 2.62,
+          "gain": 0.34,
+          "pan": 0.06
+        },
+        {
+          "name": "lava_splash",
+          "at": 2.9,
+          "gain": 0.16,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 3.3,
+          "gain": 0.3,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 3.7,
+          "gain": 0.18,
+          "pan": -0.1
+        },
+        {
+          "name": "flare",
+          "at": 4.1,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 4.3,
+          "gain": 0.15,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 4.6,
+          "gain": 0.24,
+          "pan": -0.08
+        },
+        {
+          "name": "rumble",
+          "at": 5.3,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 6.1,
+          "gain": 0.2,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 8.0,
+          "gain": 0.18,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "One: a whole stick of butter.",
+        "It melts in seconds, and flares up bright.",
+        "A tall yellow flame climbs off the lava.",
+        "Then the butter is gone."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "dryice",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "mystery",
+        "root": "G",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 10.5,
+        "ev": {
+          "butter": 0.62,
+          "dryice": 11.55,
+          "jar": 22.0,
+          "bag": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.42,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 1.05,
+          "gain": 0.5,
+          "pan": -0.06
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.05,
+          "gain": 0.46,
+          "pan": 0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 1.22,
+          "gain": 0.4,
+          "pan": 0.1
+        },
+        {
+          "name": "sizzle",
+          "at": 1.9,
+          "gain": 0.3,
+          "pan": -0.1
+        },
+        {
+          "name": "sizzle",
+          "at": 2.6,
+          "gain": 0.3,
+          "pan": 0.12
+        },
+        {
+          "name": "sizzle",
+          "at": 3.3,
+          "gain": 0.32,
+          "pan": -0.08
+        },
+        {
+          "name": "sizzle",
+          "at": 4.0,
+          "gain": 0.34,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 4.7,
+          "gain": 0.28,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 4.8,
+          "gain": 0.36,
+          "pan": -0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 5.6,
+          "gain": 0.38,
+          "pan": 0.08
+        },
+        {
+          "name": "rumble",
+          "at": 6.1,
+          "gain": 0.32,
+          "pan": 0.0
+        },
+        {
+          "name": "explosion",
+          "at": 6.85,
+          "gain": 0.62,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 6.9,
+          "gain": 0.52,
+          "pan": -0.06
+        },
+        {
+          "name": "flare",
+          "at": 6.94,
+          "gain": 0.42,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 7.2,
+          "gain": 0.36,
+          "pan": 0.1
+        },
+        {
+          "name": "rumble",
+          "at": 7.9,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 9.1,
+          "gain": 0.26,
+          "pan": -0.08
+        }
+      ],
+      "lines": [
+        "Two: a block of dry ice.",
+        "It hisses, and thick white fog rolls out.",
+        "The fog covers the whole pool.",
+        "Then the block bursts with a loud bang."
+      ],
+      "min_s": 10.5
+    },
+    {
+      "id": "jar",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "dread",
+        "root": "A",
+        "gain": 0.82
+      },
+      "params": {
+        "T0": 21.0,
+        "ev": {
+          "butter": 0.62,
+          "dryice": 11.55,
+          "jar": 22.0,
+          "bag": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.32,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "glass",
+          "at": 0.62,
+          "gain": 0.2,
+          "pan": -0.1
+        },
+        {
+          "name": "thud",
+          "at": 1.05,
+          "gain": 0.44,
+          "pan": 0.06
+        },
+        {
+          "name": "lava_splash",
+          "at": 1.05,
+          "gain": 0.44,
+          "pan": -0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 1.2,
+          "gain": 0.36,
+          "pan": 0.1
+        },
+        {
+          "name": "pop",
+          "at": 1.6,
+          "gain": 0.18,
+          "pan": -0.12
+        },
+        {
+          "name": "rumble",
+          "at": 2.2,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 3.1,
+          "gain": 0.3,
+          "pan": 0.08
+        },
+        {
+          "name": "flare",
+          "at": 4.0,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 4.2,
+          "gain": 0.3,
+          "pan": -0.1
+        },
+        {
+          "name": "pop",
+          "at": 5.2,
+          "gain": 0.2,
+          "pan": 0.12
+        },
+        {
+          "name": "lava_splash",
+          "at": 6.0,
+          "gain": 0.26,
+          "pan": 0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 7.0,
+          "gain": 0.28,
+          "pan": -0.08
+        },
+        {
+          "name": "flare",
+          "at": 7.8,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "lava_splash",
+          "at": 8.4,
+          "gain": 0.24,
+          "pan": 0.08
+        },
+        {
+          "name": "rumble",
+          "at": 9.0,
+          "gain": 0.24,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 9.6,
+          "gain": 0.24,
+          "pan": 0.1
+        }
+      ],
+      "lines": [
+        "Three: a jar of marshmallows.",
+        "They land on the lava and puff up.",
+        "They toast and char on top.",
+        "Then, one by one, they sink."
+      ],
+      "min_s": 11.0
+    },
+    {
+      "id": "bag",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "playful",
+        "root": "D",
+        "gain": 0.8
+      },
+      "params": {
+        "T0": 32.0,
+        "ev": {
+          "butter": 0.62,
+          "dryice": 11.55,
+          "jar": 22.0,
+          "bag": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.3,
+          "gain": 0.36,
+          "pan": 0.0
+        },
+        {
+          "name": "thud",
+          "at": 0.85,
+          "gain": 0.52,
+          "pan": -0.05
+        },
+        {
+          "name": "lava_splash",
+          "at": 0.85,
+          "gain": 0.48,
+          "pan": 0.08
+        },
+        {
+          "name": "glass",
+          "at": 0.94,
+          "gain": 0.3,
+          "pan": 0.06
+        },
+        {
+          "name": "flare",
+          "at": 1.0,
+          "gain": 0.34,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 1.1,
+          "gain": 0.36,
+          "pan": 0.1
+        },
+        {
+          "name": "pop",
+          "at": 1.5,
+          "gain": 0.18,
+          "pan": -0.12
+        },
+        {
+          "name": "pop",
+          "at": 2.1,
+          "gain": 0.18,
+          "pan": 0.12
+        },
+        {
+          "name": "rumble",
+          "at": 2.8,
+          "gain": 0.24,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 3.4,
+          "gain": 0.3,
+          "pan": -0.08
+        },
+        {
+          "name": "pop",
+          "at": 4.3,
+          "gain": 0.2,
+          "pan": 0.1
+        },
+        {
+          "name": "flare",
+          "at": 4.9,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 6.7,
+          "gain": 0.24,
+          "pan": -0.1
+        },
+        {
+          "name": "flare",
+          "at": 6.8,
+          "gain": 0.28,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 7.2,
+          "gain": 0.24,
+          "pan": 0.12
+        },
+        {
+          "name": "pop",
+          "at": 7.7,
+          "gain": 0.24,
+          "pan": -0.08
+        },
+        {
+          "name": "flare",
+          "at": 7.9,
+          "gain": 0.26,
+          "pan": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 8.3,
+          "gain": 0.24,
+          "pan": 0.1
+        },
+        {
+          "name": "pop",
+          "at": 8.8,
+          "gain": 0.22,
+          "pan": -0.1
+        },
+        {
+          "name": "lava_splash",
+          "at": 9.4,
+          "gain": 0.32,
+          "pan": 0.06
+        },
+        {
+          "name": "sizzle",
+          "at": 9.9,
+          "gain": 0.26,
+          "pan": -0.08
+        },
+        {
+          "name": "rumble",
+          "at": 10.5,
+          "gain": 0.24,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Four: a bag of glass marbles.",
+        "They sink. Then they glow orange.",
+        "Then they pop back up like blobs of fire.",
+        "And splash back down."
+      ],
+      "min_s": 12.0
+    },
+    {
+      "id": "outro",
+      "scene": "crater",
+      "no_captions": true,
+      "ambience": "lavaroar",
+      "amb_gain": 0.5,
+      "music": {
+        "mood": "wonder",
+        "root": "D",
+        "gain": 0.75
+      },
+      "params": {
+        "T0": 44.0,
+        "ev": {
+          "butter": 0.62,
+          "dryice": 11.55,
+          "jar": 22.0,
+          "bag": 32.85
+        }
+      },
+      "sfx": [
+        {
+          "name": "flare",
+          "at": 1.2,
+          "gain": 0.2,
+          "pan": 0.0
+        },
+        {
+          "name": "rumble",
+          "at": 3.0,
+          "gain": 0.22,
+          "pan": 0.0
+        },
+        {
+          "name": "sizzle",
+          "at": 5.5,
+          "gain": 0.16,
+          "pan": 0.0
+        }
+      ],
+      "lines": [
+        "Which one would you drop in next?"
+      ],
+      "min_s": 12.0
+    }
+  ],
+  "scale": 4
+}

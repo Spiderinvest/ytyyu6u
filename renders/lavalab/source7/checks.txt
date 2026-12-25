@@ -1,0 +1,20 @@
+Lava Lab Short 07 — "Butter vs Lava 🌋" — checks (final files)
+
+4K master: renders/lavalab/seventh/lava-lab-short-07-4k.mp4
+- Size: 96.12 MB (100,784,335 bytes)
+- Container: 56.00 s, H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart
+- Frames: 1680 total, 1680 unique (framemd5); 56 full 30-frame blocks, min 30, max 30, each block 30 unique frames
+- Black (d=0.01 pix_th=0.10): 0 segments
+- Freeze (n=0.003 d=0.1): 0 events
+- Audio: mean -17.2 dB, max -4.3 dB; ebur128 I -14.6 LUFS, LRA 6.9 LU, true peak -4.3 dBFS
+
+1080x1920 upload copy: renders/lavalab/seventh/lava-lab-short-07.mp4
+- Size: 22.89 MB (23,998,431 bytes) — under 25 MB
+- Container: 56.00 s, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart
+- Frames: 1680 total, 1680 unique (framemd5); 56 full 30-frame blocks, min 30, max 30, each block 30 unique frames
+- Black (d=0.01 pix_th=0.10): 0 segments
+- Freeze (n=0.003 d=0.1): 0 events
+- Audio: mean -17.2 dB, max -4.3 dB; ebur128 I -14.6 LUFS, LRA 6.9 LU, true peak -4.3 dBFS
+
+Audience setting for upload: Not made for kids. No story, no verse line.
+Full log: renders/lavalab/checks-out/checks7.log
