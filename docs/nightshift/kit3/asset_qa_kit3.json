@@ -1,0 +1,29 @@
+{
+ "note": "Summary of C:/Users/zelly/New folder/blender/reports/asset_qa_kit3.json (full QA file stays in the PC project). Kit 3 built 25 Dec 2026, QA generated 2026-12-25T00:08:19Z, Blender 5.3.1, 1 stud = 0.28 m.",
+ "script": "blender/scripts/build_kit3.py",
+ "source_blend": "blender/source/Nightshift_Kit3.blend",
+ "gate": "tris <= budget, boundary_edges == 0, nonmanifold_edges == 0, uv_layers >= 1, zmin >= -0.05 studs, dims within 0.8 studs of nominal, GLB + FBX exist",
+ "totals": {"assets": 20, "passed": 20, "tris": 4172},
+ "assets": [
+  {"id": "G09", "name": "NS_MedStim_Cabinet", "tris": 144, "budget": 500, "dims": [2.4, 1.18, 4.4], "nominal": [2.4, 1.2, 4.4], "zmin": 0.0, "glb_bytes": 17324, "fbx_bytes": 24236, "passed": true},
+  {"id": "P04", "name": "NS_Cart_Crashed", "tris": 344, "budget": 900, "dims": [8.9, 5.49, 5.44], "nominal": [9.0, 5.0, 5.0], "zmin": 0.0, "glb_bytes": 26720, "fbx_bytes": 24604, "passed": true},
+  {"id": "P06", "name": "NS_Chair_Office", "tris": 152, "budget": 250, "dims": [2.28, 2.2, 3.35], "nominal": [2.2, 2.2, 3.6], "zmin": 0.0, "glb_bytes": 14608, "fbx_bytes": 21372, "passed": true},
+  {"id": "P07", "name": "NS_Medical_Bed", "tris": 252, "budget": 500, "dims": [6.95, 3.8, 3.1], "nominal": [7.0, 4.0, 3.0], "zmin": 0.005, "glb_bytes": 20720, "fbx_bytes": 22412, "passed": true},
+  {"id": "P10", "name": "NS_Generator_Main", "tris": 420, "budget": 2200, "dims": [14.1, 5.6, 7.78], "nominal": [14.0, 6.0, 8.0], "zmin": 0.0, "glb_bytes": 35068, "fbx_bytes": 28028, "passed": true},
+  {"id": "P11", "name": "NS_Broken_Tank_ZeroCore", "tris": 892, "budget": 1800, "dims": [9.8, 9.8, 9.06], "nominal": [9.8, 9.8, 9.1], "zmin": 0.0, "glb_bytes": 46236, "fbx_bytes": 35004, "passed": true},
+  {"id": "P13", "name": "NS_PipeValve_Stand", "tris": 396, "budget": 400, "dims": [1.66, 2.01, 5.5], "nominal": [1.8, 1.8, 5.5], "zmin": 0.0, "glb_bytes": 24868, "fbx_bytes": 24732, "passed": true},
+  {"id": "P16-Lab", "name": "NS_Sign_Wing_Lab", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 11492, "fbx_bytes": 21452, "passed": true},
+  {"id": "P16-Containment", "name": "NS_Sign_Wing_Containment", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 11508, "fbx_bytes": 21468, "passed": true},
+  {"id": "P16-Generator", "name": "NS_Sign_Wing_Generator", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 10556, "fbx_bytes": 20364, "passed": true},
+  {"id": "P16-Medical", "name": "NS_Sign_Wing_Medical", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 11500, "fbx_bytes": 21452, "passed": true},
+  {"id": "P16-Security", "name": "NS_Sign_Wing_Security", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 10556, "fbx_bytes": 20364, "passed": true},
+  {"id": "P16-Storage", "name": "NS_Sign_Wing_Storage", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 11500, "fbx_bytes": 21452, "passed": true},
+  {"id": "P16-Maintenance", "name": "NS_Sign_Wing_Maintenance", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 10560, "fbx_bytes": 20380, "passed": true},
+  {"id": "P16-Lobby", "name": "NS_Sign_Wing_Lobby", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 10548, "fbx_bytes": 20364, "passed": true},
+  {"id": "P16-Evac", "name": "NS_Sign_Wing_Evac", "tris": 84, "budget": 120, "dims": [4.0, 0.35, 1.8], "nominal": [4.0, 0.3, 1.8], "zmin": 0.0, "glb_bytes": 11276, "fbx_bytes": 21452, "passed": true},
+  {"id": "P19", "name": "NS_VentFan_Big", "tris": 420, "budget": 700, "dims": [6.0, 1.54, 6.0], "nominal": [6.0, 2.0, 6.0], "zmin": 0.0, "glb_bytes": 22904, "fbx_bytes": 24876, "passed": true},
+  {"id": "P21", "name": "NS_LooseProp_Can", "tris": 108, "budget": 120, "dims": [1.18, 1.24, 1.6], "nominal": [1.2, 1.2, 1.6], "zmin": 0.0, "glb_bytes": 8900, "fbx_bytes": 18700, "passed": true},
+  {"id": "P22", "name": "NS_LooseProp_Toolbox", "tris": 60, "budget": 200, "dims": [2.36, 1.2, 1.2], "nominal": [2.4, 1.2, 1.2], "zmin": 0.0, "glb_bytes": 8060, "fbx_bytes": 19052, "passed": true},
+  {"id": "V01", "name": "NS_PressureEvent_Puff", "tris": 228, "budget": 300, "dims": [5.85, 4.8, 5.0], "nominal": [6.0, 4.8, 5.0], "zmin": 0.0, "glb_bytes": 8460, "fbx_bytes": 19500, "passed": true}
+ ]
+}
