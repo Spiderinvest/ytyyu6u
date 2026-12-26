@@ -1,4 +1,31 @@
-# Lava Lab (@LavaLabShorts) — Shorts 01–07 (lava experiment Shorts)
+# Lava Lab (@LavaLabShorts) — Shorts 01–08 (lava experiment Shorts)
+
+## Short 08 — "Fire Extinguisher vs Lava 🌋" (pure lava experiment Short, 4K master + 1080 upload copy)
+
+- **Engine:** same repo LOW-POLY studio copy (`project/`), new Remotion slug `lavalab8ext` in `project/src/videos/lavalab8ext/` (source copy `source8/`). Same real 3D crater take and look as Shorts 05–07: voronoi-plate molten lava shader, crater rim terrain, sky, ridges, smoke/steam/powder, glow sparks, embers, point lights, impact flashes, bloom. Raw chunks at 540x960 composed 4x = **2160x3840**, 30 fps. No captions, no text, no title card: one text idea at a time is the spoken line only.
+- **One continuous low, close take, no cuts:** 5 shots (`extinguisher` 0–10.5, `rice` 10.5–21.0, `plates` 21.0–32.0, `tyre` 32.0–44.0, `outro` 44.0–56.0 s), all the same `crater` scene with global time `T = T0 + t`. Rendered as 8 chunks of 210 frames (`tools/render_chunks8.sh`, `--gl=swangle --concurrency=4 --crf=10`), video stream concatenated, then one encode with the mixed WAV (`tools/assemble8.sh`: 4K master at 2160x3840 crf 18 maxrate 14M; 1080x1920 copy at crf 21 maxrate 3.2M, AAC 192k, faststart).
+- **Title:** `Fire Extinguisher vs Lava 🌋` (one emoji). **Description:** what goes in, closing question, hashtags, then the exact AI disclosure line on its own last line. Audience: not made for kids.
+- **Four new drops (nothing repeated from Shorts 01–07):**
+  - 0–10.5 s — hook in the first second: a **red fire extinguisher canister** (red tank, dark valve and handles, hose with cone nozzle, cream label) is already falling at frame 0 and hits the lava at 0.62 s with a splash and fizz. It topples and vents at 1.12 s: a hard white cone of **powder blasts out** across the crater, then a **steam puff** lifts off (1.5–3.5 s), the canister scorches black, glows hot and sinks by 6.8 s.
+  - 10.5–21.0 s — a **cloth bag of dry rice** falls from 10.92 s and lands at 11.55 s. It swells on the lava, then **splits open at 13.25 s**: two half shells peel apart and **84 rice grains spill out** across the lava, toast golden and char dark. At 15.25 s the lava **pops and spits** (four bursts: sparks, white-hot droplets, grains tossed up) while the grains sink away by 21.0 s.
+  - 21.0–32.0 s — a **stack of 5 ceramic dinner plates** (white dishes with blue rims) drops from 21.38 s and lands at 22.0 s. The stack bounces, jolts, heats up and **cracks** (chips and dust puffs at 22.6, 23.0, 23.3 s), then at 23.6 s it **shatters into 40 shards** that fly out, land and sink one by one until ~30.5 s.
+  - 32.0–44.0 s — a **car tyre** (black rubber tread ring with lugs and a steel wire bead ring) falls from 32.2 s and hits hard at 32.85 s. It lies flat, the rubber softens, glows and **curls**, then **ignites at 35.85 s**: orange flames and a thick **black smoke column** climb through the top of the frame. The rubber burns away by ~38.3 s and the **steel wire beads stay behind, glowing orange** until they sink at ~42.6 s.
+  - 44.0–56.0 s — quiet lava aftermath like Short 07: slow pull-back, drifting warm embers, steam column, flowing plates. No text.
+- **Audio:** human-style voice (Kokoro `am_fenrir`, rate 0, no captions) + generated score (moods tense → mystery → dread → playful → wonder) + SFX (`whoosh`, `thud`, `lava_splash`, `sizzle`, `flare`, `pop`, `crack`, `glass`, `rumble`) and `lavaroar` ambience.
+
+### Short 08 files
+
+- `eighth/lava-lab-short-08-4k.mp4` — 4K master: 2160x3840, 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 96.07 MB (100,740,026 bytes), 56.00 s (1680 frames).
+- `eighth/lava-lab-short-08.mp4` — 1080x1920 upload copy: 30 fps, H.264 High yuv420p + AAC LC 48 kHz stereo, 22.95 MB (24,065,826 bytes), 56.00 s (1680 frames), under 25 MB.
+- `eighth/title.txt`, `eighth/description.txt` (ends with the AI disclosure line), `eighth/thumbnail.jpg` (1080x1920 frame at 1.25 s: extinguisher down, powder blast), `eighth/checks.sh`, `eighth/checks.txt`.
+- `eighth/preview/` — 34 stills from the 1080 copy (`preview-*.jpg`), plus `hook.jpg` (0.35 s), `middle.jpg` (37.5 s tyre fire), `end.jpg` (55.5 s), `sheet.jpg`.
+- `source8/` — `scenes.js`, `script.json`, `timeline.json`, `levels.json`, `make_script8.py`, `render_chunks8.sh`, `assemble8.sh`, `checks.sh`. `checks-out/checks8.log` — full check log. `project/out/lavalab8ext/` holds the raw 4K chunk renders and `raw_video.mp4` (ignored).
+
+### Short 08 checks (final files)
+
+- **4K master:** 96.07 MB; 56.00 s, H.264 High yuv420p 2160x3840 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Audio mean -17.1 dB, max -4.8 dB; ebur128 I -14.5 LUFS, LRA 6.6 LU, true peak -4.8 dBFS.
+- **1080 copy:** 22.95 MB (under 25 MB); 56.00 s, H.264 High yuv420p 1080x1920 30 fps, AAC LC 48 kHz stereo 203 kb/s, faststart. Frames 1680 total, 1680 unique; 56 full 30-frame blocks, min 30, max 30. Black 0 segments. Freeze 0 events. Same audio levels.
+
 
 ## Short 07 — "Butter vs Lava 🌋" (pure lava experiment Short, 4K master + 1080 upload copy)
 
